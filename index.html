@@ -383,7 +383,7 @@ async function ttsUrl(text){const k=(prof.vid||DEFVOICE)+'|'+text;if(cache.has(k
   if(!r.ok){let m='';try{const j=await r.json();m=(j.detail&&(j.detail.message||j.detail.status))||JSON.stringify(j).slice(0,120)}catch(e){}throw new Error('ElevenLabs '+r.status+(m?': '+m:''))}
   const u=URL.createObjectURL(await r.blob());cache.set(k,u);return u}
 function playUrl(u){const tok=++playTok;return new Promise((res,rej)=>{AU.onended=()=>{if(tok===playTok)res()};AU.onerror=()=>{if(tok===playTok)rej(new Error('o iPhone não conseguiu tocar o áudio'))};AU.src=u;const p=AU.play();if(p)p.catch(e=>{if(tok===playTok)rej(new Error('toca no ecrã para deixar o Kiko falar'))})})}
-function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg(/401/.test(t)?'A chave do ElevenLabs não é válida. Confirma-a na área Pais.':/quota|credit|402|429/i.test(t)?'Acabaram os créditos grátis do ElevenLabs deste mês.':'A voz falhou: '+t)}
+function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg('A voz falhou: '+t)}
 function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{AU.pause()}catch(e){}paused=false}
 async function say(text){if(!keysOk())return;const tok=++sayTok;try{const u=await ttsUrl(text);if(tok!==sayTok)return;setVst('Voz do Kiko pronta');await playUrl(u)}catch(e){if(tok===sayTok)vErr(e)}}
 async function readStory(lines,onLine,onEnd){
