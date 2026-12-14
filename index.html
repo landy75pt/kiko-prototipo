@@ -238,7 +238,7 @@ main{position:relative;height:100%}
       <div class="f"><span>Português</span><div class="seg"><label><input type="radio" name="var" id="vPT" value="pt-PT"><span>de Portugal</span></label><label><input type="radio" name="var" id="vBR" value="pt-BR"><span>do Brasil</span></label></div></div>
       <label class="f"><span>Chave do ElevenLabs <em>(a voz)</em></span><input id="fEl" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk_…"></label>
       <label class="f"><span>Chave da API do Claude <em>(as histórias)</em></span><input id="fCk" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-ant-…"></label>
-      <label class="f"><span>Voz do Kiko</span><select id="fVoz"><option value="EXAVITQu4vr4xnSDxMaL">Sarah (calma)</option></select></label>
+      <label class="f"><span>Voz do Kiko</span><select id="fVoz"><option value="kUd9pEWar2e71yJYRR69">Bárbara (Portugal)</option></select></label>
       <div class="row" style="margin-top:0"><button class="big" type="button" id="vPT">Procurar vozes de Portugal</button><button class="big ghost" type="button" id="vLoad">Vozes da minha conta</button></div>
       <div id="ptList"></div>
       <label class="f"><span>Código da voz <em>(Voice ID do ElevenLabs, opcional)</em></span><input id="fVid" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Ex.: 21m00Tcm4TlvDq8ikWAM"></label>
@@ -368,7 +368,8 @@ s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(24,13,90)}<circle cx=
 const pSvg=(p,bg)=>`<svg ${bg?'class="bg" preserveAspectRatio="xMidYMid slice"':''} viewBox="0 0 320 200" aria-hidden="true">${p.s}</svg>`;
 
 /* ---------- voz: ElevenLabs ---------- */
-const DEFVOICE='EXAVITQu4vr4xnSDxMaL';
+const DEFVOICE='kUd9pEWar2e71yJYRR69';
+if(!prof.vid||prof.vid==='EXAVITQu4vr4xnSDxMaL')prof.vid=DEFVOICE;
 const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 let unlocked=false,paused=false,onLineCb=null,endCb=null,playTok=0,storyTok=0,sayTok=0;const cache=new Map();
@@ -544,7 +545,7 @@ $('#ficha').addEventListener('submit',e=>{e.preventDefault();const nome=$('#fNom
   prof={nome,idade:$('#fIdade').value,fam:$('#fFam').value.trim(),anim:$('#fAnim').value.trim(),tema:$('#fTema').value.trim(),var:$('#vBR').checked?'pt-BR':'pt-PT',el:$('#fEl').value.trim(),ck:$('#fCk').value.trim(),vid:($('#fVid').value.trim()||$('#fVoz').value),voices:prof.voices||[],serie:$('#fSerie').checked};
   store.set('prof',prof);hello();renderAnimals();$('#fOk').textContent='Ficha guardada.'});
 $('#vTest').addEventListener('click',()=>{prof.el=$('#fEl').value.trim();prof.vid=($('#fVid').value.trim()||$('#fVoz').value);cache.clear();say(`Olá! Eu sou o Kiko. Estás a ouvir a minha voz?`)});
-function fillVoices(){const v=(prof.voices&&prof.voices.length)?prof.voices:[{id:DEFVOICE,n:'Sarah (calma)'}];$('#fVoz').innerHTML=v.map(x=>`<option value="${esc(x.id)}">${esc(x.n)}</option>`).join('');$('#fVoz').value=prof.vid||v[0].id}
+function fillVoices(){const v=(prof.voices&&prof.voices.length)?prof.voices:[{id:DEFVOICE,n:'Bárbara (Portugal)'}];$('#fVoz').innerHTML=v.map(x=>`<option value="${esc(x.id)}">${esc(x.n)}</option>`).join('');$('#fVoz').value=prof.vid||v[0].id}
 $('#vLoad').addEventListener('click',async()=>{const k=$('#fEl').value.trim();if(!k){voiceMsg('Primeiro cola a chave do ElevenLabs.');return}try{let r=await fetch('https://api.elevenlabs.io/v2/voices?page_size=100&voice_type=personal',{headers:{'xi-api-key':k}});let j=r.ok?await r.json():{voices:[]};if(!(j.voices||[]).length){r=await fetch('https://api.elevenlabs.io/v1/voices',{headers:{'xi-api-key':k}});if(!r.ok)throw new Error('ElevenLabs '+r.status);j=await r.json()}const mine=(j.voices||[]).filter(x=>x.category!=='premade');if(mine.length)j.voices=mine.concat((j.voices||[]).filter(x=>x.category==='premade'));prof.voices=(j.voices||[]).map(x=>({id:x.voice_id,n:x.name+(x.labels&&x.labels.accent?' · '+x.labels.accent:'')}));fillVoices();$('#fOk').textContent=prof.voices.length+' vozes carregadas. Escolhe e guarda.'}catch(e){vErr(e)}});
 
 $('#vPT').addEventListener('click',async()=>{const k=$('#fEl').value.trim();if(!k){voiceMsg('Primeiro cola a chave do ElevenLabs.');return}
