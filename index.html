@@ -239,7 +239,8 @@ main{position:relative;height:100%}
       <label class="f"><span>Chave do ElevenLabs <em>(a voz)</em></span><input id="fEl" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk_…"></label>
       <label class="f"><span>Chave da API do Claude <em>(as histórias)</em></span><input id="fCk" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="sk-ant-…"></label>
       <label class="f"><span>Voz do Kiko</span><select id="fVoz"><option value="EXAVITQu4vr4xnSDxMaL">Sarah (calma)</option></select></label>
-      <div class="row" style="margin-top:0"><button class="big ghost" type="button" id="vLoad">Ver as vozes da minha conta</button></div>
+      <div class="row" style="margin-top:0"><button class="big" type="button" id="vPT">Procurar vozes de Portugal</button><button class="big ghost" type="button" id="vLoad">Vozes da minha conta</button></div>
+      <div id="ptList"></div>
       <div class="row" style="margin-top:0"><button class="big ghost" type="button" id="vTest">Testar a voz</button></div>
       <label class="chk"><input type="checkbox" id="fSerie"><span><b>Histórias em série</b><br><span style="color:var(--soft)">A história nova continua a anterior.</span></span></label>
       <div class="row"><button class="big" type="submit">Guardar ficha</button><span class="ok" id="fOk" role="status"></span></div>
@@ -544,6 +545,23 @@ $('#ficha').addEventListener('submit',e=>{e.preventDefault();const nome=$('#fNom
 $('#vTest').addEventListener('click',()=>{prof.el=$('#fEl').value.trim();prof.vid=$('#fVoz').value;cache.clear();say(`Olá! Eu sou o Kiko. Estás a ouvir a minha voz?`)});
 function fillVoices(){const v=(prof.voices&&prof.voices.length)?prof.voices:[{id:DEFVOICE,n:'Sarah (calma)'}];$('#fVoz').innerHTML=v.map(x=>`<option value="${esc(x.id)}">${esc(x.n)}</option>`).join('');$('#fVoz').value=prof.vid||v[0].id}
 $('#vLoad').addEventListener('click',async()=>{const k=$('#fEl').value.trim();if(!k){voiceMsg('Primeiro cola a chave do ElevenLabs.');return}try{const r=await fetch('https://api.elevenlabs.io/v1/voices',{headers:{'xi-api-key':k}});if(!r.ok)throw new Error('ElevenLabs '+r.status);const j=await r.json();prof.voices=(j.voices||[]).map(x=>({id:x.voice_id,n:x.name+(x.labels&&x.labels.accent?' · '+x.labels.accent:'')}));fillVoices();$('#fOk').textContent=prof.voices.length+' vozes carregadas. Escolhe e guarda.'}catch(e){vErr(e)}});
+
+$('#vPT').addEventListener('click',async()=>{const k=$('#fEl').value.trim();if(!k){voiceMsg('Primeiro cola a chave do ElevenLabs.');return}
+  const box=$('#ptList');box.innerHTML='<p class="lead">A procurar vozes de Portugal…</p>';
+  try{let all=[];for(const q of ['language=pt&accent=portugal','language=pt&search=portugal','language=pt&search=european','language=pt&search=lisboa','language=pt']){const r=await fetch('https://api.elevenlabs.io/v1/shared-voices?page_size=100&'+q,{headers:{'xi-api-key':k}});if(!r.ok)throw new Error('ElevenLabs '+r.status);const j=await r.json();all=all.concat(j.voices||[])}
+    const seen=new Set();const isPT=v=>{const t=[v.accent,v.locale,v.name,v.description,(v.verified_languages||[]).map(l=>[l.accent,l.locale].join(' ')).join(' ')].join(' ').toLowerCase();return /pt-pt|portugal|european|europeu|lisbo|porto/.test(t)&&!/brazil|brasil|pt-br/.test(String(v.accent||'').toLowerCase()+' '+String(v.locale||'').toLowerCase())};
+    const L=all.filter(v=>{if(seen.has(v.voice_id))return false;seen.add(v.voice_id);return isPT(v)}).slice(0,25);
+    if(!L.length){box.innerHTML='<p class="lead">Não encontrei vozes de Portugal. Diz-me e eu procuro outra forma.</p>';return}
+    box.innerHTML='<p class="lead">Ouve e escolhe a voz do Kiko:</p><ul class="hist">'+L.map((v,i)=>`<li><b>${esc(v.name)}</b><small>${esc([v.gender,v.age,v.accent,v.use_case].filter(Boolean).join(' · '))}</small><div class="row" style="margin:8px 0 0">${v.preview_url&&/^https:/.test(v.preview_url)?`<button class="big ghost" type="button" data-pv="${i}">Ouvir</button>`:''}<button class="big" type="button" data-pick="${i}">Escolher</button></div></li>`).join('')+'</ul>';
+    box.onclick=async e=>{const pv=e.target.closest('[data-pv]'),pk=e.target.closest('[data-pick]');
+      if(pv){const v=L[+pv.dataset.pv];playUrl(v.preview_url).catch(()=>{});return}
+      if(pk){const v=L[+pk.dataset.pick];pk.textContent='A adicionar…';
+        try{let id=v.voice_id;const r=await fetch(`https://api.elevenlabs.io/v1/voices/add/${encodeURIComponent(v.public_owner_id)}/${encodeURIComponent(v.voice_id)}`,{method:'POST',headers:{'xi-api-key':k,'Content-Type':'application/json'},body:JSON.stringify({new_name:'Kiko '+v.name})});
+          if(r.ok){const j=await r.json();id=j.voice_id||id}
+          prof.el=k;prof.vid=id;prof.voices=[{id,n:'Kiko · '+v.name+' (Portugal)'}].concat((prof.voices||[]).filter(x=>x.id!==id));store.set('prof',prof);cache.clear();fillVoices();
+          pk.textContent='Escolhida ✓';say('Olá! Eu sou o Kiko. Agora falo português de Portugal.')}
+        catch(err){pk.textContent='Escolher';vErr(err)}}};
+  }catch(e){box.innerHTML='';vErr(e)}});
 let clr=0;
 $('#hClear').addEventListener('click',()=>{const b=$('#hClear');if(!clr){clr=1;b.textContent='Toca outra vez para apagar';setTimeout(()=>{clr=0;b.textContent='Apagar memória das histórias'},4000);return}clr=0;hist=[];store.set('hist',hist);renderHist();b.textContent='Apagar memória das histórias'});
 $('#pClose').addEventListener('click',()=>show(back==='story'||back==='pais'?'start':back));
