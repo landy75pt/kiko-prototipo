@@ -434,17 +434,52 @@ function parseStory(t){
   const ps=s.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);return ps.length>2?{titulo:'Uma história do Kiko',resumo:ps[0].slice(0,140),paragrafos:ps}:null;
 }
 function localStory(a,p){
-  const n=prof.nome,k=a.say;
-  return {titulo:`${a.pt} e ${p.n.toLowerCase()}`,resumo:`O Kiko, transformado em ${k}, levou ${n} ${p.go}.`,local:true,paragrafos:[
-  `Era uma vez uma luzinha dourada chamada Kiko. Nessa noite, o Kiko rodopiou, soltou faíscas e transformou-se ${k.replace(/^um /,'num ').replace(/^uma /,'numa ')}, com um brilho dourado à volta.`,
-  `— Olá, ${n}! — disse o Kiko baixinho. — Hoje vamos ${p.go}. Dás-me a mão?`,
-  `${n} agarrou-se com cuidado e, num instante, os dois flutuaram por cima dos telhados, devagar, devagarinho, como uma pena levada pelo vento.`,
-  `Quando chegaram, tudo estava tranquilo. O ar cheirava a coisas boas e as estrelas piscavam lá no alto, como se dissessem olá.`,
-  `O Kiko mostrou a ${n} os seus cantinhos preferidos. Riram juntos, contaram as estrelas e encontraram uma pedrinha lisa que brilhava como a lua.`,
-  `— É para ti — disse o Kiko. — Quando a seguras, lembras-te de que estás sempre em segurança e de que há muita gente que gosta de ti.`,
-  `Aos poucos, os olhos de ${n} foram ficando pesados. O Kiko bocejou também, um bocejo grande e quentinho.`,
-  `Voltaram para casa a flutuar, muito devagar. ${n} aconchegou-se na cama e o Kiko voltou a ser uma luzinha dourada, pequenina e suave.`,
-  `A luz foi ficando mais fraca, mais fraca, até se apagar com um sorriso. — Boa noite, ${n}.`]};
+  const n=prof.nome,k=a.say,em=k.replace(/^um /,'num ').replace(/^uma /,'numa ');
+  const used=store.get('used',{});const pick=(key,arr)=>{const u=used[key]||[];let c=arr.map((_,i)=>i).filter(i=>!u.includes(i));if(!c.length){c=arr.map((_,i)=>i);used[key]=[]}const i=c[Math.floor(Math.random()*c.length)];used[key]=(used[key]||[]).concat(i).slice(-(arr.length-1));return arr[i]};
+  const O=[
+  `Naquela noite, quando a lua espreitou pela janela, apareceu no quarto de ${n} uma luzinha dourada. Era o Kiko! Deu três voltinhas no ar e — plim! — transformou-se ${em}.`,
+  `${n} já estava de pijama quando ouviu um tlim-tlim baixinho debaixo da almofada. Lá estava o Kiko, a brilhar como um pirilampo. — Hoje vou ser ${k} — sussurrou, e transformou-se num piscar de olhos.`,
+  `O relógio da sala fez tic-tac, tic-tac, e uma faísca dourada saltou da estante dos livros. — Boa noite, ${n}! — disse o Kiko, enquanto se transformava ${em}, todo envolvido em brilho.`,
+  `Lá fora caía uma chuvinha mansa. Dentro do quarto, o Kiko acendeu-se devagar ao pé da cama de ${n} e, a sorrir, transformou-se ${em}, com um brilho dourado à volta.`,
+  `${n} contou até três de olhos fechados. Quando os abriu, o Kiko já estava ali, a flutuar, e transformou-se ${em} tão fofo que ${n} se riu baixinho.`,
+  `Uma estrela pequenina desceu do céu e pousou no parapeito da janela. Não era uma estrela: era o Kiko! Espreguiçou-se, brilhou e transformou-se ${em}.`];
+  const V=[
+  `— Queres vir comigo ${p.go}? — perguntou o Kiko. ${n} disse que sim com a cabeça, e os dois partiram numa bolha de luz quentinha.`,
+  `O Kiko abriu um caminho de pó dourado no ar. ${n} subiu para cima dele e foram deslizando, como num escorrega muito lento, ${p.go}.`,
+  `— Segura-te bem — disse o Kiko. Uma nuvem macia como algodão apareceu à janela e levou-os, sem pressa nenhuma, ${p.go}.`,
+  `O Kiko soprou devagarinho e o quarto encheu-se de bolinhas de sabão brilhantes. ${n} entrou na maior de todas e flutuaram juntos ${p.go}.`,
+  `Um barquinho de papel cresceu, cresceu, até ficar do tamanho de uma cama. ${n} e o Kiko sentaram-se lá dentro e navegaram pelo céu ${p.go}.`];
+  const S={
+  mar:[`No mar, a água estava calma e a lua desenhava um caminho de prata nas ondas. Um cardume de peixinhos coloridos veio dizer olá.`,`Na praia, a areia ainda estava morna do sol. As ondinhas iam e vinham, chuá, chuá, como quem embala um bebé.`,`Uma tartaruga velhinha e simpática apareceu à tona e convidou-os a ver as conchas que brilhavam no fundo do mar.`],
+  floresta:[`Na floresta, os pinheiros cheiravam a resina e os pirilampos acendiam-se um a um, como velinhas pequeninas.`,`Um esquilo de cauda fofa mostrou-lhes a sua casinha num tronco oco, cheia de pinhas e bolotas guardadas para o inverno.`,`No meio da floresta havia um lago tão parado que parecia um espelho, e lá dentro dormia a lua.`],
+  estrelas:[`Lá no alto, as estrelas eram ainda maiores e cantavam uma canção muito baixinha, que só se ouvia de olhos fechados.`,`Passaram ao lado de um planeta cor de laranja com um anel à volta, e o Kiko deixou ${n} tocar-lhe com a pontinha do dedo.`,`A Lua acenou-lhes de longe e deu-lhes uma fatia de queijo de luar, que sabia a leite morno com mel.`],
+  castelo:[`O castelo tinha janelas acesas e torres com bandeirinhas. Lá dentro, a lareira estalava baixinho, crec, crec.`,`Nas escadas em caracol do castelo, cada degrau fazia um som diferente, como as teclas de um piano.`,`Na torre mais alta havia uma biblioteca com livros que se abriam sozinhos e contavam histórias em voz baixa.`],
+  neve:[`A neve era fofa como açúcar em pó e fazia crunch, crunch, a cada passo. Os flocos caíam devagar, cada um diferente do outro.`,`Construíram juntos um boneco de neve com um cachecol vermelho, e ele piscou-lhes o olho, a sorrir.`,`Escorregaram por uma colina branquinha, muito devagar, e no fim havia uma cabana com chocolate quente à espera.`],
+  avos:[`Na casa dos avós, cheirava a bolo acabado de fazer e a laranjas do quintal. Havia uma manta macia em cima do sofá.`,`No quintal dos avós, a laranjeira estava cheia de laranjas que brilhavam ao luar como pequenas lanternas.`,`Na cozinha dos avós, a chaleira cantava baixinho e havia uma caneca de leite morno com o nome de ${n}.`]};
+  const F=prof.fam?[`${n} lembrou-se de ${prof.fam.split(/,| e /)[0].trim()} e sorriu, porque sabia que estava a pensar nele com carinho.`]:[];
+  const D=[
+  `O Kiko encontrou uma pedrinha lisa que brilhava como a lua e deu-a a ${n}. — Guarda-a. É uma pedrinha de sonhos bons.`,
+  `Juntos, contaram as estrelas: uma, duas, três… até perderem a conta, e riram-se tanto que até o vento se riu com eles.`,
+  `O Kiko ensinou a ${n} um segredo: quando se respira devagar, o coração fica calmo e quentinho, como uma chávena de chá.`,
+  `Ajudaram um passarinho perdido a encontrar o ninho. A mãe passarinho agradeceu com uma canção de embalar.`,
+  `${n} fez um desejo baixinho, e o Kiko guardou-o numa caixinha de luz, para ficar a brilhar a noite toda.`,
+  `Apanharam um bocadinho de luar com as mãos e espalharam-no pelo caminho, para nunca se perderem.`].concat(F);
+  const Z=[
+  `Pouco a pouco, os olhos de ${n} foram ficando pesados. O Kiko bocejou também, um bocejo grande e quentinho.`,
+  `O vento cantava baixinho, e ${n} sentiu os braços e as pernas a ficarem leves, leves, como penas.`,
+  `As estrelas começaram a apagar-se uma a uma, porque também elas iam dormir. ${n} deu um bocejo pequenino.`,
+  `Tudo à volta ficou em silêncio, um silêncio bom e macio, e ${n} encostou a cabeça ao Kiko.`];
+  const R=[
+  `Voltaram para casa sem pressa nenhuma. ${n} aconchegou-se debaixo do edredão e o Kiko voltou a ser uma luzinha dourada.`,
+  `A viagem de volta foi tão suave que ${n} quase não deu por ela. Já na cama, o Kiko encolheu-se até ser outra vez uma luzinha.`,
+  `Num instante estavam outra vez no quarto. O Kiko ajeitou a almofada de ${n} e transformou-se de novo numa luzinha pequenina.`];
+  const E=[
+  `A luzinha foi ficando mais fraca, mais fraca, como uma vela a adormecer. — Boa noite, ${n}.`,
+  `O Kiko deu um último brilho, quentinho como um abraço, e apagou-se devagar. — Boa noite, ${n}.`,
+  `— Até amanhã — sussurrou o Kiko, e a sua luz apagou-se com um sorriso. — Boa noite, ${n}.`];
+  const sc=S[p.id]||S.mar;const s1=pick('s'+p.id,sc);let s2=pick('s'+p.id,sc);
+  const out={titulo:`${a.pt} e ${p.n.toLowerCase()}`,resumo:`O Kiko, transformado em ${k}, levou ${n} ${p.go}.`,local:true,paragrafos:[pick('o',O),pick('v',V),s1,s2!==s1?s2:pick('d',D),pick('d',D),pick('z',Z),pick('r',R),pick('e',E)]};
+  store.set('used',used);return out;
 }
 
 /* ---------- screens ---------- */
@@ -498,7 +533,7 @@ async function makeStory(){
   let s=null;
   if(prof.ck){
     try{s=parseStory(await claudeText(prompt(curA,curP)))}catch(e){if(my===gen)voiceMsg('A IA falhou: '+e.message)}
-  } else voiceMsg('Falta a chave do Claude na área Pais. Esta é uma história de exemplo.');
+  }
   if(my!==gen)return;
   if(!s)s=localStory(curA,curP);
   const end=`Boa noite, ${prof.nome}.`;
@@ -506,7 +541,7 @@ async function makeStory(){
   if(!lastP.includes(end))s.paragrafos.push(`O Kiko voltou a ser uma luzinha dourada e apagou-se devagarinho. ${end}`);
   story=s;
   if(!s.local){hist.push({titulo:s.titulo,resumo:s.resumo||'',animal:curA.pt,lugar:curP.n,data:new Date().toLocaleDateString('pt-PT')});hist=hist.slice(-40);store.set('hist',hist)}
-  box.innerHTML=`<h2 id="l0">${esc(s.titulo)}</h2>`+s.paragrafos.map((p,i)=>`<p id="l${i+1}">${esc(p)}</p>`).join('')+(s.local?`<p class="note">História de exemplo: a IA não respondeu, por isso o Kiko contou uma história guardada.</p>`:'');
+  box.innerHTML=`<h2 id="l0">${esc(s.titulo)}</h2>`+s.paragrafos.map((p,i)=>`<p id="l${i+1}">${esc(p)}</p>`).join('')+(s.local?`<p class="note">História do Kiko sem IA (falta a chave do Claude na área Pais).</p>`:'');
   if(!ler){$('#txtIn').insertAdjacentHTML('afterbegin','<button class="big" id="bListen" style="display:flex;align-items:center;gap:10px;margin:6px auto 16px"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M7 5v14l12-7z"/></svg>Ouvir a história</button>');$('#bListen').addEventListener('click',()=>{$('#bListen').remove();startReading()});say(`A história está pronta! Toca no botão para ouvir.`)}
 }
 function startReading(){
