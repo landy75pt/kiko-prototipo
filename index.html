@@ -370,7 +370,7 @@ const pSvg=(p,bg)=>`<svg ${bg?'class="bg" preserveAspectRatio="xMidYMid slice"':
 
 /* ---------- voz: Gemini ---------- */
 const GB='https://generativelanguage.googleapis.com/v1beta/models/';
-const TTSM=['gemini-3.8-flash-tts','gemini-3.1-flash-tts-preview','gemini-2.5-flash-preview-tts'];
+const TTSM=['gemini-3.8-flash-tts','gemini-3.8-flash-lite-tts','gemini-3.1-flash-tts-preview','gemini-2.5-flash-preview-tts'];
 const TXTM=['gemini-3.5-flash-lite','gemini-3.6-flash'];
 let ttsI=0,txtI=0;
 const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
@@ -390,7 +390,8 @@ async function gem(models,idx,body){
     catch(e){clearTimeout(to);last=new Error(e.name==='AbortError'?'o Gemini demorou demasiado':'sem ligação à internet ('+e.message+')');continue}
     clearTimeout(to);
     if(r.ok){idx(n);return r.json()}
-    let m='';try{const j=await r.json();m=j.error&&j.error.message||''}catch(e){}
+    let m='',raw='';try{raw=await r.text();const j=JSON.parse(raw);m=j.error&&j.error.message||''}catch(e){}
+    if(r.status===429&&/PerDay|per.?day|daily/i.test(raw)){last=new Error('acabaram as histórias grátis de hoje, amanhã há mais');continue}
     if(r.status===429){if(!body._w||body._w<2){const w=Math.min(60,+((m.match(/retry in ([\d.]+)s/i)||[])[1]||20));body._w=(body._w||0)+1;setVst('O Gemini pediu para esperar '+Math.ceil(w)+' segundos…');await new Promise(z=>setTimeout(z,w*1000+500));n--;continue}
       throw new Error(/per.?day|daily/i.test(m)?'acabaram as histórias grátis de hoje, amanhã há mais':'o Gemini está ocupado, tenta daqui a um minuto')}
     if(r.status===400&&/API key/i.test(m))throw new Error('a chave do Gemini não é válida');
@@ -423,10 +424,7 @@ function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{
 async function say(text){/* desligado: a quota grátis fica toda para a história */}
 async function readStory(lines,onLine,onEnd){
   stopVoice();if(!keysOk())return;const tok=++storyTok;onLineCb=onLine;endCb=onEnd;
-  const n=lines.length,cut=[0,Math.min(3,n),Math.min(3+Math.ceil((n-3)/2),n),n],G=[];
-  for(let g=0;g<3;g++)if(cut[g+1]>cut[g])G.push({ids:'l'+cut[g],t:lines.slice(cut[g],cut[g+1]).join('\n\n')});
-  const P=[];const get=i=>P[i]||(P[i]=ttsUrl(G[i].t));
-  try{for(let i=0;i<G.length;i++){setVst('O Kiko está a preparar a voz…');const u=await get(i);if(i+1<G.length)get(i+1).catch(()=>{});if(tok!==storyTok)return;setVst('Voz do Kiko pronta');onLine(G[i].ids);await playUrl(u);if(tok!==storyTok)return}
+  try{setVst('O Kiko está a preparar a voz… (uns 20 segundos)');const u=await ttsUrl(lines.join('\n\n'));if(tok!==storyTok)return;setVst('Voz do Kiko pronta');onLine('l0');await playUrl(u);
     if(tok===storyTok){endCb=null;onEnd()}}
   catch(e){if(tok===storyTok)vErr(e)}
 }
