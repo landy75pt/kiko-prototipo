@@ -383,10 +383,11 @@ function voiceMsg(t){let m=$('#vmsg');if(!m){m=document.createElement('div');m.i
 function keysOk(){if(!gk()){voiceMsg('Falta a chave do Gemini. Toca em «Pais» para a pôr.');return false}return true}
 async function gem(models,idx,body){
   let last;for(let n=idx();n<models.length;n++){
-    const r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    const r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body,(k,v)=>k==='_w'?undefined:v)});
     if(r.ok){idx(n);return r.json()}
     let m='';try{const j=await r.json();m=j.error&&j.error.message||''}catch(e){}
-    if(r.status===429)throw new Error('o limite grátis do Gemini foi atingido, tenta daqui a um bocado');
+    if(r.status===429){if(!body._w||body._w<2){const w=Math.min(60,+((m.match(/retry in ([\d.]+)s/i)||[])[1]||20));body._w=(body._w||0)+1;setVst('O Gemini pediu para esperar '+Math.ceil(w)+' segundos…');await new Promise(z=>setTimeout(z,w*1000+500));n--;continue}
+      throw new Error(/per.?day|daily/i.test(m)?'acabaram as histórias grátis de hoje, amanhã há mais':'o Gemini está ocupado, tenta daqui a um minuto')}
     if(r.status===400&&/API key/i.test(m))throw new Error('a chave do Gemini não é válida');
     if(r.status===403)throw new Error('a chave do Gemini não tem acesso ('+m.slice(0,80)+')');
     last=new Error('Gemini '+r.status+(m?': '+m.slice(0,100):''));
@@ -397,16 +398,16 @@ function pcmWav(pcm,rate){const h=new ArrayBuffer(44),d=new DataView(h),w=(o,t)=
   return new Blob([h,pcm],{type:'audio/wav'})}
 function styleTxt(){return prof.var==='pt-BR'?'Lê em português do Brasil, devagar, com voz calma e carinhosa, como quem conta uma história de embalar a uma criança':'Lê em português de Portugal, com sotaque europeu de Lisboa, nunca brasileiro, devagar, com voz calma e carinhosa, como quem conta uma história de embalar a uma criança'}
 async function ttsUrl(text){const v=prof.gv||'Zephyr',k=v+'|'+prof.var+'|'+text;if(cache.has(k))return cache.get(k);
-  const p=(async()=>{const j=await gem(TTSM,n=>n===undefined?ttsI:(ttsI=n),{contents:[{parts:[{text:styleTxt()+':\n\n'+text}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:v}}}}});
+  const p=(async()=>{const j=await gem(TTSM,n=>n===undefined?ttsI:(ttsI=n),{contents:[{parts:[{text}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:v}}}}});
     const part=((j.candidates||[])[0]?.content?.parts||[]).find(x=>x.inlineData);if(!part)throw new Error('o Gemini não devolveu áudio');
     const mt=part.inlineData.mimeType||'',raw=b64u8(part.inlineData.data);
     const blob=/wav/i.test(mt)?new Blob([raw],{type:'audio/wav'}):/mpeg|mp3/i.test(mt)?new Blob([raw],{type:'audio/mpeg'}):pcmWav(raw,+((mt.match(/rate=(\d+)/)||[])[1]||24000));
     return URL.createObjectURL(blob)})();
   cache.set(k,p);p.catch(()=>cache.delete(k));return p}
 function playUrl(u){const tok=++playTok;return new Promise((res,rej)=>{AU.onended=()=>{if(tok===playTok)res()};AU.onerror=()=>{if(tok===playTok)rej(new Error('o iPhone não conseguiu tocar o áudio'))};AU.src=u;const p=AU.play();if(p)p.catch(e=>{if(tok===playTok)rej(new Error('toca no ecrã para deixar o Kiko falar'))})})}
-function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg('A voz falhou: '+t)}
+function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg('A voz falhou: '+t);const b=document.getElementById('txtIn');if(b&&document.getElementById('story').classList.contains('on')){let x=document.getElementById('verr');if(!x){x=document.createElement('p');x.id='verr';x.className='note';x.style.cssText='color:#ffcf5c;font-weight:800';b.prepend(x)}x.textContent='A voz falhou: '+t}}
 function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{AU.pause()}catch(e){}paused=false}
-async function say(text){if(!keysOk())return;const tok=++sayTok;try{const u=await ttsUrl(text);if(tok!==sayTok)return;setVst('Voz do Kiko pronta');await playUrl(u)}catch(e){if(tok===sayTok)vErr(e)}}
+async function say(text){/* desligado: a quota grátis fica toda para a história */}
 async function readStory(lines,onLine,onEnd){
   stopVoice();if(!keysOk())return;const tok=++storyTok;onLineCb=onLine;endCb=onEnd;
   const n=lines.length,cut=[0,Math.min(3,n),Math.min(3+Math.ceil((n-3)/2),n),n],G=[];
