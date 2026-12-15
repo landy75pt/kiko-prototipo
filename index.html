@@ -28,7 +28,7 @@ body:not(.home) .moon{opacity:.25;transform:scale(.6);top:auto;bottom:22vh;right
 @keyframes shoot{0%,88%{opacity:0;transform:translate(0,0) rotate(-18deg)}90%{opacity:1}100%{opacity:0;transform:translate(-260px,90px) rotate(-18deg)}}
 #hills{position:fixed;left:0;right:0;bottom:0;width:100%;height:26vh;pointer-events:none}
 main{position:relative;height:100%}
-.scr{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow-y:auto;-webkit-overflow-scrolling:touch}
+.scr{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow-y:auto;overflow-x:hidden;overscroll-behavior-x:none;-webkit-overflow-scrolling:touch}
 .scr.on{display:flex;animation:fin .6s ease}
 @keyframes fin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .top{width:100%;max-width:760px;display:flex;justify-content:space-between;align-items:center;min-height:48px}
@@ -153,7 +153,7 @@ main{position:relative;height:100%}
 .f select option{color:#111}
 .seg{display:flex;gap:8px}
 .seg label{flex:1}
-.seg input{position:absolute;opacity:0}
+.seg label{position:relative}.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0;margin:0;pointer-events:none}
 .seg span{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:rgba(255,255,255,.08);font-weight:700;text-align:center;padding:6px}
 .seg input:checked+span{background:var(--gold);color:#4a2a05}
 .seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
