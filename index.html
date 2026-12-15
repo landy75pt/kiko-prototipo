@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kiko histórias de embalar</title>
-<meta name="claude:search" content="Protótipo de uma app de histórias de embalar para crianças, em português. A criança escolhe em que animal a luzinha dourada Kiko se transforma e para onde vão, e a IA escreve e lê uma história nova em voz alta. Ambiente noturno mágico com estrelas, lua e cenários ilustrados, e uma área para pais protegida por uma conta.">
+<meta name="claude:search" content="Protótipo de uma app de histórias de embalar para crianças, em português. A criança escolhe em que animal o pirilampo mágico Kiko se transforma e para onde vão, e a IA escreve e lê uma história nova em voz alta. Ambiente noturno mágico com estrelas, lua e cenários ilustrados, e uma área para pais protegida por uma conta.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -437,7 +437,7 @@ function prompt(a,p){
   const br=prof.var==='pt-BR';
   const prev=hist.slice(-8).map((h,i)=>`${i+1}. «${h.titulo}» (${h.animal}, ${h.lugar}): ${h.resumo}`).join('\n')||'nenhuma ainda';
   const last=hist[hist.length-1];
-  return `És o Kiko: uma pequena luz mágica dourada, sorridente, que flutua e se transforma em animais. Não és uma fada, não tens asas de fada nem varinha. Escreves histórias de embalar para crianças.
+  return `És o Kiko: um pequeno pirilampo mágico, dourado e sorridente, que voa e se transforma em animais. Fala-se sempre do Kiko no masculino («o Kiko», «ele»). Não és uma fada, não tens asas de fada nem varinha. Escreves histórias de embalar para crianças.
 
 Escreve UMA história de embalar nova em ${br?'português do Brasil (vocabulário e gramática do Brasil, tratamento por «você»)':'português de Portugal (português europeu: tratamento por «tu», vocabulário de Portugal, como «pequeno-almoço», «autocarro», «casa de banho», «miúdo»; nunca gerúndio à brasileira)'}.
 
@@ -456,7 +456,7 @@ Regras:
 - 350 a 450 palavras, em 7 a 9 parágrafos curtos, com frases simples para uma criança de ${prof.idade||'3 a 9'} anos.
 - Tom calmo, carinhoso e mágico. Nada de medo, perigo, violência, vilões, sustos, doenças ou tristeza.
 - O ritmo vai abrandando: os últimos parágrafos são cada vez mais lentos e sonolentos, com respirações, bocejos e silêncio.
-- O último parágrafo termina com o Kiko a voltar a ser luzinha, a apagar a luz devagarinho e a dizer exatamente «Boa noite, ${prof.nome}.» como últimas palavras da história.
+- O último parágrafo termina com o Kiko a voltar a ser pirilampo, a apagar a sua luzinha devagarinho e a dizer exatamente «Boa noite, ${prof.nome}.» como últimas palavras da história.
 
 Responde só com JSON válido, sem markdown, neste formato:
 {"titulo":"título curto e bonito","resumo":"uma frase que resume a história, para te lembrares dela","paragrafos":["...","..."]}`;
@@ -470,7 +470,7 @@ function localStory(a,p){
   const n=prof.nome,k=a.say,em=k.replace(/^um /,'num ').replace(/^uma /,'numa ');
   const used=store.get('used',{});const pick=(key,arr)=>{const u=used[key]||[];let c=arr.map((_,i)=>i).filter(i=>!u.includes(i));if(!c.length){c=arr.map((_,i)=>i);used[key]=[]}const i=c[Math.floor(Math.random()*c.length)];used[key]=(used[key]||[]).concat(i).slice(-(arr.length-1));return arr[i]};
   const O=[
-  `Naquela noite, quando a lua espreitou pela janela, apareceu no quarto de ${n} uma luzinha dourada. Era o Kiko! Deu três voltinhas no ar e — plim! — transformou-se ${em}.`,
+  `Naquela noite, quando a lua espreitou pela janela, apareceu no quarto de ${n} um pirilampo dourado. Era o Kiko! Deu três voltinhas no ar e — plim! — transformou-se ${em}.`,
   `${n} já estava de pijama quando ouviu um tlim-tlim baixinho debaixo da almofada. Lá estava o Kiko, a brilhar como um pirilampo. — Hoje vou ser ${k} — sussurrou, e transformou-se num piscar de olhos.`,
   `O relógio da sala fez tic-tac, tic-tac, e uma faísca dourada saltou da estante dos livros. — Boa noite, ${n}! — disse o Kiko, enquanto se transformava ${em}, todo envolvido em brilho.`,
   `Lá fora caía uma chuvinha mansa. Dentro do quarto, o Kiko acendeu-se devagar ao pé da cama de ${n} e, a sorrir, transformou-se ${em}, com um brilho dourado à volta.`,
@@ -503,11 +503,11 @@ function localStory(a,p){
   `As estrelas começaram a apagar-se uma a uma, porque também elas iam dormir. ${n} deu um bocejo pequenino.`,
   `Tudo à volta ficou em silêncio, um silêncio bom e macio, e ${n} encostou a cabeça ao Kiko.`];
   const R=[
-  `Voltaram para casa sem pressa nenhuma. ${n} aconchegou-se debaixo do edredão e o Kiko voltou a ser uma luzinha dourada.`,
-  `A viagem de volta foi tão suave que ${n} quase não deu por ela. Já na cama, o Kiko encolheu-se até ser outra vez uma luzinha.`,
-  `Num instante estavam outra vez no quarto. O Kiko ajeitou a almofada de ${n} e transformou-se de novo numa luzinha pequenina.`];
+  `Voltaram para casa sem pressa nenhuma. ${n} aconchegou-se debaixo do edredão e o Kiko voltou a ser um pirilampo dourado.`,
+  `A viagem de volta foi tão suave que ${n} quase não deu por ela. Já na cama, o Kiko encolheu-se até ser outra vez um pirilampo.`,
+  `Num instante estavam outra vez no quarto. O Kiko ajeitou a almofada de ${n} e transformou-se de novo num pirilampo pequenino.`];
   const E=[
-  `A luzinha foi ficando mais fraca, mais fraca, como uma vela a adormecer. — Boa noite, ${n}.`,
+  `A luz do pirilampo foi ficando mais fraca, mais fraca, como uma vela a adormecer. — Boa noite, ${n}.`,
   `O Kiko deu um último brilho, quentinho como um abraço, e apagou-se devagar. — Boa noite, ${n}.`,
   `— Até amanhã — sussurrou o Kiko, e a sua luz apagou-se com um sorriso. — Boa noite, ${n}.`];
   const sc=S[p.id]||S.mar;const s1=pick('s'+p.id,sc);let s2=pick('s'+p.id,sc);
@@ -572,7 +572,7 @@ async function makeStory(){
   if(!s)s=localStory(curA,curP);
   const end=`Boa noite, ${prof.nome}.`;
   const lastP=s.paragrafos[s.paragrafos.length-1];
-  if(!lastP.includes(end))s.paragrafos.push(`O Kiko voltou a ser uma luzinha dourada e apagou-se devagarinho. ${end}`);
+  if(!lastP.includes(end))s.paragrafos.push(`O Kiko voltou a ser um pirilampo dourado e apagou a sua luzinha devagarinho. ${end}`);
   story=s;
   if(!s.local){hist.push({titulo:s.titulo,resumo:s.resumo||'',animal:curA.pt,lugar:curP.n,data:new Date().toLocaleDateString('pt-PT')});hist=hist.slice(-40);store.set('hist',hist)}
   box.innerHTML=`<h2 id="l0">${esc(s.titulo)}</h2>`+s.paragrafos.map((p,i)=>`<p id="l${i+1}">${esc(p)}</p>`).join('')+(s.local?`<p class="note">História do Kiko sem IA (falta a chave do Gemini na área Pais).</p>`:'');
