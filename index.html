@@ -371,7 +371,7 @@ const pSvg=(p,bg)=>`<svg ${bg?'class="bg" preserveAspectRatio="xMidYMid slice"':
 /* ---------- voz: Gemini ---------- */
 const GB='https://generativelanguage.googleapis.com/v1beta/models/';
 const TTSM=['gemini-3.8-flash-tts','gemini-3.1-flash-tts-preview','gemini-2.5-flash-preview-tts'];
-const TXTM=['gemini-flash-latest','gemini-2.5-flash'];
+const TXTM=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite','gemini-flash-latest'];
 let ttsI=0,txtI=0;
 const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
