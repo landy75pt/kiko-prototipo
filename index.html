@@ -370,7 +370,7 @@ const pSvg=(p,bg)=>`<svg ${bg?'class="bg" preserveAspectRatio="xMidYMid slice"':
 
 /* ---------- voz: Gemini ---------- */
 const GB='https://generativelanguage.googleapis.com/v1beta/models/';
-const TTSM=['gemini-3.8-flash-tts','gemini-3.8-flash-lite-tts','gemini-3.1-flash-tts-preview','gemini-2.5-flash-preview-tts'];
+const TTSM=['gemini-3.1-flash-tts-preview','gemini-3.8-flash-tts'];
 const TXTM=['gemini-3.5-flash-lite','gemini-3.6-flash'];
 let ttsI=0,txtI=0;
 const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
@@ -389,7 +389,7 @@ async function gem(models,idx,body){
     try{r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body,(k,v)=>k==='_w'?undefined:v)})}
     catch(e){clearTimeout(to);last=new Error(e.name==='AbortError'?'o Gemini demorou demasiado':'sem ligação à internet ('+e.message+')');continue}
     clearTimeout(to);
-    if(r.ok){idx(n);return r.json()}
+    if(r.ok){const j=await r.json();if(body.generationConfig&&body.generationConfig.responseModalities&&!((j.candidates||[])[0]?.content?.parts||[]).some(x=>x.inlineData)){last=new Error('a Google não devolveu a voz ('+((j.candidates||[])[0]?.finishReason||'?')+')');continue}idx(n);return j}
     let m='',raw='';try{raw=await r.text();const j=JSON.parse(raw);m=j.error&&j.error.message||''}catch(e){}
     if(r.status===429&&/PerDay|per.?day|daily/i.test(raw)){last=new Error('acabaram as histórias grátis de hoje, amanhã há mais');continue}
     if(r.status===429){if(!body._w||body._w<2){const w=Math.min(60,+((m.match(/retry in ([\d.]+)s/i)||[])[1]||20));body._w=(body._w||0)+1;setVst('O Gemini pediu para esperar '+Math.ceil(w)+' segundos…');await new Promise(z=>setTimeout(z,w*1000+500));n--;continue}
