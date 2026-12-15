@@ -376,7 +376,9 @@ let ttsI=0,txtI=0;
 const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
 const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 let unlocked=false,paused=false,onLineCb=null,endCb=null,playTok=0,storyTok=0,sayTok=0;const cache=new Map();
-function unlock(){if(unlocked)return;unlocked=true;try{AU.src=SIL;const p=AU.play();if(p)p.catch(()=>{unlocked=false})}catch(e){unlocked=false}}
+let AC=null,CUR=null;const RAWS=new Map();
+function unlock(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running'&&!paused)AC.resume();const sb=AC.createBufferSource();sb.buffer=AC.createBuffer(1,1,22050);sb.connect(AC.destination);sb.start(0)}catch(e){}
+  if(unlocked)return;unlocked=true;try{AU.src=SIL;const p=AU.play();if(p)p.catch(()=>{unlocked=false})}catch(e){unlocked=false}}
 document.addEventListener('touchend',unlock,{passive:true});document.addEventListener('click',unlock);
 function setVst(t){const v=document.getElementById('vst');if(v)v.textContent=t;const w=document.getElementById('wc');if(w)w.textContent=t}
 function voiceMsg(t){let m=$('#vmsg');if(!m){m=document.createElement('div');m.id='vmsg';m.setAttribute('role','status');m.style.cssText='position:fixed;left:16px;right:16px;top:max(70px,calc(env(safe-area-inset-top) + 60px));z-index:50;margin:auto;max-width:460px;padding:14px 16px;border-radius:18px;background:#ffcf5c;color:#4a2a05;font-weight:800;text-align:center;font-size:15px';m.onclick=()=>m.style.display='none';document.body.appendChild(m)}m.textContent=t;m.style.display=t?'block':'none';clearTimeout(m._t);if(t)m._t=setTimeout(()=>m.style.display='none',8000)}
@@ -405,11 +407,19 @@ async function ttsUrl(text){const v=prof.gv||'Zephyr',k=v+'|'+prof.var+'|'+text;
     const part=((j.candidates||[])[0]?.content?.parts||[]).find(x=>x.inlineData);if(!part)throw new Error('o Gemini não devolveu áudio');
     const mt=part.inlineData.mimeType||'',raw=b64u8(part.inlineData.data);
     const blob=/wav/i.test(mt)?new Blob([raw],{type:'audio/wav'}):/mpeg|mp3/i.test(mt)?new Blob([raw],{type:'audio/mpeg'}):pcmWav(raw,+((mt.match(/rate=(\d+)/)||[])[1]||24000));
-    return URL.createObjectURL(blob)})();
+    const url=URL.createObjectURL(blob);RAWS.set(url,{raw,mt});return url})();
   cache.set(k,p);p.catch(()=>cache.delete(k));return p}
-function playUrl(u){const tok=++playTok;return new Promise((res,rej)=>{AU.onended=()=>{if(tok===playTok)res()};AU.onerror=()=>{if(tok===playTok)rej(new Error('o iPhone não conseguiu tocar o áudio'))};AU.src=u;const p=AU.play();if(p)p.catch(e=>{if(tok===playTok)rej(new Error('toca no ecrã para deixar o Kiko falar'))})})}
+async function toBuffer(u){const {raw,mt}=RAWS.get(u);const h=String.fromCharCode(...raw.slice(0,4));
+  if(h==='RIFF'||h.startsWith('ID3')||h==='OggS'||(raw[0]===255&&(raw[1]&224)===224))return await AC.decodeAudioData(raw.slice().buffer);
+  const rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),n=raw.length>>1,dv=new DataView(raw.buffer,raw.byteOffset,n*2),b=AC.createBuffer(1,n,rate),ch=b.getChannelData(0);
+  for(let i=0;i<n;i++)ch[i]=dv.getInt16(i*2,true)/32768;return b}
+function playUrl(u){if(AC&&RAWS.has(u))return playWA(u);return playEl(u)}
+function playWA(u){const tok=++playTok;return new Promise(async(res,rej)=>{try{if(AC.state!=='running'&&!paused)await AC.resume();const buf=await toBuffer(u);if(tok!==playTok)return res();
+  const src=AC.createBufferSource();src.buffer=buf;src.connect(AC.destination);src.onended=()=>{if(tok===playTok){CUR=null;res()}};try{CUR&&CUR.stop()}catch(e){}CUR=src;src.start()}
+  catch(e){if(tok===playTok)rej(new Error('o iPhone não conseguiu ler o áudio ('+(RAWS.get(u)||{}).mt+': '+e.message+')'))}})}
+function playEl(u){const tok=++playTok;return new Promise((res,rej)=>{AU.onended=()=>{if(tok===playTok)res()};AU.onerror=()=>{if(tok===playTok)rej(new Error('o iPhone não conseguiu tocar o áudio ('+((RAWS.get(u)||{}).mt||'?')+')'))};AU.src=u;const p=AU.play();if(p)p.catch(e=>{if(tok===playTok)rej(new Error('toca no ecrã para deixar o Kiko falar'))})})}
 function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg('A voz falhou: '+t);const b=document.getElementById('txtIn');if(b&&document.getElementById('story').classList.contains('on')){let x=document.getElementById('verr');if(!x){x=document.createElement('p');x.id='verr';x.className='note';x.style.cssText='color:#ffcf5c;font-weight:800';b.prepend(x)}x.textContent='A voz falhou: '+t}}
-function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{AU.pause()}catch(e){}paused=false}
+function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{AU.pause()}catch(e){}try{CUR&&CUR.stop()}catch(e){}CUR=null;paused=false;try{AC&&AC.state==='suspended'&&AC.resume()}catch(e){}}
 async function say(text){/* desligado: a quota grátis fica toda para a história */}
 async function readStory(lines,onLine,onEnd){
   stopVoice();if(!keysOk())return;const tok=++storyTok;onLineCb=onLine;endCb=onEnd;
@@ -420,7 +430,7 @@ async function readStory(lines,onLine,onEnd){
     if(tok===storyTok){endCb=null;onEnd()}}
   catch(e){if(tok===storyTok)vErr(e)}
 }
-function pauseVoice(){paused=!paused;try{paused?AU.pause():AU.play()}catch(e){}return paused}
+function pauseVoice(){paused=!paused;try{if(CUR&&AC){paused?AC.suspend():AC.resume()}else{paused?AU.pause():AU.play()}}catch(e){}return paused}
 
 /* ---------- IA: Gemini ---------- */
 async function aiText(text){const j=await gem(TXTM,n=>n===undefined?txtI:(txtI=n),{contents:[{parts:[{text}]}],generationConfig:{temperature:1,responseMimeType:'application/json'}});
