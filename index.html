@@ -378,12 +378,15 @@ const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAg
 let unlocked=false,paused=false,onLineCb=null,endCb=null,playTok=0,storyTok=0,sayTok=0;const cache=new Map();
 function unlock(){if(unlocked)return;unlocked=true;try{AU.src=SIL;const p=AU.play();if(p)p.catch(()=>{unlocked=false})}catch(e){unlocked=false}}
 document.addEventListener('touchend',unlock,{passive:true});document.addEventListener('click',unlock);
-function setVst(t){const v=document.getElementById('vst');if(v)v.textContent=t}
+function setVst(t){const v=document.getElementById('vst');if(v)v.textContent=t;const w=document.getElementById('wc');if(w)w.textContent=t}
 function voiceMsg(t){let m=$('#vmsg');if(!m){m=document.createElement('div');m.id='vmsg';m.setAttribute('role','status');m.style.cssText='position:fixed;left:16px;right:16px;top:max(70px,calc(env(safe-area-inset-top) + 60px));z-index:50;margin:auto;max-width:460px;padding:14px 16px;border-radius:18px;background:#ffcf5c;color:#4a2a05;font-weight:800;text-align:center;font-size:15px';m.onclick=()=>m.style.display='none';document.body.appendChild(m)}m.textContent=t;m.style.display=t?'block':'none';clearTimeout(m._t);if(t)m._t=setTimeout(()=>m.style.display='none',8000)}
 function keysOk(){if(!gk()){voiceMsg('Falta a chave do Gemini. Toca em «Pais» para a pôr.');return false}return true}
 async function gem(models,idx,body){
   let last;for(let n=idx();n<models.length;n++){
-    const r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body,(k,v)=>k==='_w'?undefined:v)});
+    const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);let r;
+    try{r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body,(k,v)=>k==='_w'?undefined:v)})}
+    catch(e){clearTimeout(to);last=new Error(e.name==='AbortError'?'o Gemini demorou demasiado':'sem ligação à internet ('+e.message+')');continue}
+    clearTimeout(to);
     if(r.ok){idx(n);return r.json()}
     let m='';try{const j=await r.json();m=j.error&&j.error.message||''}catch(e){}
     if(r.status===429){if(!body._w||body._w<2){const w=Math.min(60,+((m.match(/retry in ([\d.]+)s/i)||[])[1]||20));body._w=(body._w||0)+1;setVst('O Gemini pediu para esperar '+Math.ceil(w)+' segundos…');await new Promise(z=>setTimeout(z,w*1000+500));n--;continue}
@@ -554,7 +557,8 @@ async function makeStory(){
   say(`Vamos ${curP.go}!`);
   let s=null;
   if(gk()){
-    try{s=parseStory(await aiText(prompt(curA,curP)))}catch(e){if(my===gen)voiceMsg('A IA falhou: '+e.message)}
+    const t0=Date.now(),tick=setInterval(()=>{const w=document.getElementById('wc');if(w&&my===gen&&!/esperar/.test(w.textContent))w.textContent='A escrever… '+Math.round((Date.now()-t0)/1000)+' s (pode demorar até um minuto)'},1000);
+    try{s=parseStory(await aiText(prompt(curA,curP)))}catch(e){if(my===gen)voiceMsg('A IA falhou: '+e.message)}finally{clearInterval(tick)}
   }
   if(my!==gen)return;
   if(!s)s=localStory(curA,curP);
