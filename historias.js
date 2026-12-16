@@ -4431,6 +4431,183 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 51,
+"col": "c6",
+"titulo": "O pinguim que nadava devagar",
+"kikoEm": "pinguim",
+"cenario": "mar gelado e colónia de pinguins",
+"licao": "devagar também se chega",
+"estilo": "humor e surpresa",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "pinguim",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "pinguim",
+"de": 11
+},
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 16
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 23
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 32
+},
+{
+"fundo": "neve",
+"kiko": "a-dormir",
+"de": 37
+}
+],
+"palavras": 683,
+"paragrafos": [
+"Lá longe, no fim do mundo, onde o mar é azul-escuro e o gelo brilha como açúcar, vivia uma colónia de pinguins.",
+"Os pinguins são desajeitados em terra. Andam aos tropeções, a balançar de um lado para o outro, como quem vai cair a qualquer momento. Mas na água são rápidos como setas. Mergulham, viram, rodopiam e apanham peixes num instante.",
+"Todos, menos o Lino.",
+"O Lino era um pinguim pequenino, de barriga branca e bico amarelo. E nadava devagar. Muito devagar. Tão devagar que até as alforrecas o ultrapassavam.",
+"Todas as manhãs, os pinguins faziam fila na beira do gelo e saltavam para o mar, splash, splash, splash, à procura de peixes para o pequeno-almoço.",
+"— Vamos, Lino! — gritavam os primos. — Quem chegar primeiro aos peixes come mais!",
+"E desapareciam, rápidos como balas.",
+"O Lino saltava também. Splash. E nadava. Devagar. Com calma. A olhar para tudo.",
+"Quando chegava aos peixes, já os outros tinham comido tudo e estavam a voltar.",
+"— Outra vez último, Lino! — riam-se eles. — Vais morrer de fome!",
+"O Lino não dizia nada. Mas ficava triste.",
+"Uma noite, ficou sentado sozinho na ponta do gelo, a olhar para o mar escuro, quando uma luzinha amarela pousou ao lado dele.",
+"Era um pinguim. Pequenino como uma noz, azul e branco, com um bico dourado e uma barriga que brilhava como uma lamparina.",
+"— Olá — disse ele. — Eu sou o Kiko. Hoje sou pinguim. Estás com fome?",
+"— Estou sempre com fome — disse o Lino. — Sou o mais lento. Quando chego, já não há peixe.",
+"O Kiko inclinou a cabeça.",
+"— E enquanto nadas devagar, o que é que vês?",
+"O Lino pensou.",
+"— Vejo tudo — disse. — Vejo as conchas no fundo. Vejo as algas a ondular. Vejo os caranguejos a esconderem-se. E vejo os peixes.",
+"— Os peixes? — perguntou o Kiko.",
+"— Sim — disse o Lino. — Os outros nadam tão depressa que os peixes fogem logo. Fazem muita onda, muito barulho. Os peixes assustam-se e escondem-se nas rochas. Mas eu nado devagar, e os peixes não se assustam comigo. Às vezes nadam mesmo ao meu lado.",
+"O Kiko arregalou os olhos e a barriga dele brilhou mais.",
+"— Lino — disse ele. — E se amanhã não fosses atrás dos outros? E se fosses ao teu ritmo, para onde os peixes se escondem?",
+"No dia seguinte, os pinguins saltaram todos para a água, splash, splash, splash, e desataram a nadar para os sítios do costume.",
+"Mas os peixes, assustados com tanta confusão, fugiram todos. Esconderam-se numa gruta de gelo, ao fundo, onde a água estava calma e silenciosa.",
+"Os pinguins rápidos procuraram. E procuraram. E não encontraram nada. Voltaram para o gelo de barriga vazia, cansados e rabugentos.",
+"E o Lino?",
+"O Lino tinha nadado devagar, devagarinho, sem fazer ondas, até à gruta de gelo. Os peixes viram-no chegar e nem se mexeram, porque ele era tão calmo que não metia medo. E o Lino comeu um pequeno-almoço enorme. O maior da vida dele.",
+"E depois teve uma ideia.",
+"Voltou ao gelo, devagarinho, e disse aos primos:",
+"— Eu sei onde estão os peixes. Venham comigo. Mas há uma regra: temos de ir devagar.",
+"Os primos olharam uns para os outros. Ir devagar? Eles? Mas estavam com tanta fome…",
+"E foram. Todos atrás do Lino, em fila, devagarinho, sem fazer ondas, sem barulho. Pela primeira vez, viram as conchas no fundo. As algas a ondular. Os caranguejos a espreitar.",
+"E quando chegaram à gruta, os peixes ainda lá estavam. Calmos. E houve peixe para todos.",
+"Nessa noite, a colónia inteira dormiu de barriga cheia, encostada uns aos outros no gelo.",
+"— Lino — disse um primo, a bocejar. — Amanhã ensinas-nos a nadar devagar?",
+"O Lino sorriu.",
+"O Kiko acendeu a barriga devagarinho por cima da colónia adormecida.",
+"— Vês? — sussurrou ele. — Devagar também se chega. Às vezes, até se chega primeiro.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E nada devagarinho para dentro do sono, como um pinguim calmo num mar azul."
+],
+"audio": null
+},
+{
+"id": 52,
+"col": "c6",
+"titulo": "O farol que contava estrelas",
+"kikoEm": "raposa",
+"cenario": "aldeia portuguesa à beira-mar",
+"licao": "guiar os outros é bonito",
+"estilo": "contada pelo farol, com lição das estrelas",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 3
+},
+{
+"fundo": "farol",
+"kiko": "raposa",
+"de": 7
+},
+{
+"fundo": "caminho",
+"kiko": "a-ler",
+"de": 13
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 19
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 27
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 657,
+"paragrafos": [
+"Eu sou um farol.",
+"Estou na ponta de uma aldeia branca, em Portugal, em cima de uma rocha, a olhar para o mar. Tenho riscas vermelhas e brancas, como um rebuçado, e lá em cima, no topo, uma luz que gira, gira, gira a noite inteira.",
+"Há cem anos que guio os barcos. Quando a noite cai, acendo a minha luz e digo-lhes: por aqui. Cuidado com as rochas. A casa é ali.",
+"Mas não estou sozinho a guiar. Tenho ajudantes no céu.",
+"As estrelas.",
+"Todas as noites, enquanto a minha luz gira, eu conto-as. Uma, duas, três… E conheço-as todas pelo nome. Conheço a Estrela Polar, que nunca se mexe e mostra sempre o Norte. Conheço as Três Marias, em fila, como três irmãs de mãos dadas. Conheço a Vésper, que é a primeira a aparecer ao fim da tarde, tão brilhante que parece uma lanterna.",
+"Os pescadores antigos também as conheciam. Quando não havia faróis, eram as estrelas que os levavam a casa.",
+"Uma noite de verão, apareceu-me uma raposinha à porta. Uma raposinha azul, pequenina como uma noz, com uma cauda fofa e uma barriga que brilhava. Disse que se chamava Kiko.",
+"E trazia companhia. Uma menina chamada Matilde, de nove anos, que estava de férias na aldeia, em casa dos avós.",
+"— Senhor Farol — disse o Kiko, muito educado. — A Matilde quer aprender as estrelas.",
+"— Porquê? — perguntei eu.",
+"— Por causa do meu irmão — disse a Matilde. — O Duarte. Tem quatro anos e tem medo do escuro. Quando voltamos da praia ao fim do dia e começa a ficar de noite, ele chora e não quer andar.",
+"Eu pensei nisso. Os faróis pensam devagar, enquanto a luz dá voltas.",
+"— Senta-te aqui nas minhas pedras — disse eu. — E olha para cima.",
+"E ensinei-lhe.",
+"Ensinei-lhe a Vésper, a primeira estrela da noite. «Quando a Vésper aparece», disse eu, «quer dizer que a noite está a chegar com cuidado, a pedir licença.»",
+"Ensinei-lhe as Três Marias. «Estão sempre juntas», disse eu. «Nunca nenhuma fica sozinha.»",
+"Ensinei-lhe a Estrela Polar. «Esta nunca se mexe. Se te perderes, procura-a. Ela mostra o caminho.»",
+"A Matilde ficou até tarde, a olhar, a repetir os nomes baixinho. O Kiko adormeceu enrolado na cauda, em cima de uma pedra morna.",
+"No dia seguinte, ao fim da tarde, a Matilde e o Duarte voltavam da praia com os avós. O sol foi-se embora atrás do mar. O céu ficou cor de laranja, depois cor-de-rosa, depois azul-escuro.",
+"E o Duarte começou a choramingar.",
+"— Está a ficar escuro… não quero…",
+"Mas a Matilde pegou-lhe na mão.",
+"— Duarte, olha para cima. Vês aquela estrela muito brilhante? É a Vésper. É a primeira de todas. Chega antes das outras para dizer que a noite vem com cuidado.",
+"O Duarte parou de chorar e olhou.",
+"— E aquelas três? — perguntou ele, a apontar.",
+"— São as Três Marias — disse a Matilde. — São irmãs. Andam sempre juntas, como nós.",
+"O Duarte apertou a mão da irmã com mais força. Mas agora não era medo. Era outra coisa.",
+"E foram assim pelo caminho até casa, de mãos dadas, a contar estrelas. A Matilde a ensinar, o Duarte a perguntar. E quando chegaram, o Duarte já não tinha medo nenhum.",
+"Eu vi tudo cá de cima, a girar a minha luz.",
+"E fiquei a pensar. Há cem anos que guio barcos. Mas naquela noite, uma menina de nove anos guiou o irmão. Sem lanterna, sem luz. Só com aquilo que sabia, e com vontade de ajudar.",
+"Não há nada mais bonito do que isso.",
+"Agora é tarde. Os barcos estão no porto. O Duarte dorme. A Matilde dorme. O Kiko dorme nas minhas pedras.",
+"E eu fico acordado, como sempre, a contar as estrelas. Uma… duas… três…",
+"Fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Eu guardo o mar por ti. Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
