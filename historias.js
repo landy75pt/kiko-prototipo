@@ -6835,5 +6835,181 @@ window.KIKO_HISTORIAS=[
 "Lá em Berna, à beira do rio, os ursos já estão nas tocas. Enroscados. Quentinhos. Boa noite."
 ],
 "audio": null
+},
+{
+"id": 119,
+"col": "lendas",
+"titulo": "O homem selvagem dos Alpes",
+"kikoEm": "pirilampo",
+"cenario": "pastagem alpina e cabana de pastores, há muito tempo",
+"licao": "quem é livre ensina com o coração",
+"estilo": "lenda meiga, amizade entre um menino e o Wildmannli",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 5
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "a-acenar",
+"de": 13
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 15
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 21
+},
+{
+"fundo": "caminho",
+"kiko": "adeus",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"palavras": 734,
+"paragrafos": [
+"Há muito, muito tempo, nas montanhas da Suíça, os pastores passavam o verão lá em cima, nos prados altos, com as vacas. Bebiam leite, dormiam em cabanas de pedra e olhavam para as estrelas.",
+"Mas não sabiam fazer queijo.",
+"O leite que sobrava estragava-se. E no inverno, quando desciam para a aldeia, não tinham nada para comer a não ser pão duro e papas.",
+"Num desses verões, um pastorinho chamado Jakob, de oito anos, estava a guardar as vacas sozinho, ao pé de um bosque de pinheiros. E viu uma coisa a mexer-se entre as árvores.",
+"Era um homem. Mas um homem muito diferente. Era alto e magro, tinha uma barba comprida e verde como musgo, e o corpo coberto de folhas e líquenes, como se fosse feito da própria floresta. Os olhos eram castanhos e muito meigos.",
+"Era o Wildmannli. O homem selvagem das montanhas. Os avós falavam dele à noite, à lareira. Diziam que vivia nas florestas desde sempre, que conhecia os segredos das ervas e dos animais, e que fugia de toda a gente.",
+"O Jakob devia ter tido medo. Mas o Wildmannli estava a olhar para uma vaca que mancava, com uma pedra presa no casco. E tinha um ar preocupado.",
+"Então o Jakob aproximou-se devagar, tirou a pedra do casco da vaca e fez-lhe uma festinha. A vaca mugiu, aliviada.",
+"O Wildmannli sorriu. Tinha um sorriso cheio de rugas, como uma casca de árvore.",
+"E foi assim que ficaram amigos.",
+"Todas as tardes, o Wildmannli aparecia na orla do bosque. Não falava muito. Mas mostrava coisas ao Jakob. As ervas que curam as dores de barriga. As nuvens que trazem chuva. O sítio onde as marmotas fazem as tocas.",
+"Uma tarde, apareceu também uma luzinha amarela, que pousou no ombro do Jakob. Era um pirilampo redondinho e azul, com uma barriga que brilhava.",
+"— Olá, Jakob — disse o pirilampo. — Eu sou o Kiko. Acho que o teu amigo te quer ensinar uma coisa importante hoje.",
+"E queria.",
+"O Wildmannli foi à cabana dos pastores. Pegou num caldeirão grande, deitou lá o leite da manhã e pôs ao lume, devagar, mexendo com uma colher de pau. Depois juntou uma coisinha que trazia numa bolsa de couro: um bocado do estômago de um vitelo, seco, que fazia o leite coalhar. E com as mãos grandes e calmas, separou a parte grossa, branca e fofa, e apertou-a num pano.",
+"— Queijo — disse o Wildmannli, com uma voz rouca, como vento nas árvores. Foi a primeira palavra que o Jakob o ouviu dizer.",
+"Durante todo o verão, o Wildmannli ensinou o Jakob. Como aquecer o leite sem queimar. Como esperar. Como virar os queijos e salgá-los. Como os guardar na cave fresca.",
+"E quando o outono chegou, os pastores desceram para a aldeia com a carroça cheia de rodas de queijo, douradas e cheirosas. Foi a primeira vez. Nesse inverno, ninguém passou fome.",
+"Mas na aldeia, as pessoas ficaram curiosas. Quem tinha ensinado o Jakob? Quando ele contou, alguns quiseram ir buscar o Wildmannli. Para o trazerem para a aldeia. Para ele lhes ensinar mais segredos. Para o mostrarem a toda a gente.",
+"O Jakob ficou preocupado.",
+"— Kiko — disse ele. — Ele não vai gostar. Ele é da floresta.",
+"— Pois não — disse o Kiko. — Quem é livre não se fecha numa aldeia. Vai avisá-lo.",
+"Nessa noite, o Jakob subiu sozinho ao bosque. O Wildmannli estava à espera, como se soubesse.",
+"— Querem levar-te — disse o Jakob, com os olhos molhados. — Tens de ir para longe.",
+"O Wildmannli pôs a mão enorme e verde na cabeça do Jakob. Ficou assim um bocadinho. Depois disse a segunda palavra que o Jakob lhe ouviu:",
+"— Obrigado.",
+"E desapareceu entre as árvores, devagar, como uma sombra a dissolver-se no escuro.",
+"Nunca mais ninguém o viu. Mas o queijo ficou. Os pastores ensinaram os filhos, e os filhos ensinaram os netos. E é por isso, contam os avós das montanhas, que a Suíça tem tantos queijos bons.",
+"O Jakob, quando cresceu, tornou-se o melhor queijeiro do vale. E todos os verões, no primeiro dia nos Alpes, deixava um queijo pequenino à beira do bosque.",
+"De manhã, o queijo tinha desaparecido.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá nas florestas das montanhas, alguém de barba verde está a dormir debaixo dos pinheiros. Livre. E agradecido. Boa noite."
+],
+"audio": null
+},
+{
+"id": 120,
+"col": "lendas",
+"titulo": "O Dahu, o bicho das pernas tortas",
+"kikoEm": "raposa",
+"cenario": "acampamento de verão no Jura, à noite",
+"licao": "uma boa partida faz rir toda a gente",
+"estilo": "humor, partida meiga entre amigos",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "lanternas",
+"kiko": "raposa",
+"de": 11
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 24
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 31
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 39
+}
+],
+"palavras": 750,
+"paragrafos": [
+"Na Suíça romanda, onde se fala francês, e nas montanhas do Jura, há um bicho muito especial. Um bicho que toda a gente conhece e ninguém nunca viu.",
+"Chama-se Dahu.",
+"O Dahu vive nas encostas das montanhas. E tem uma particularidade extraordinária: as pernas de um lado são mais curtas do que as pernas do outro. Assim, consegue andar à volta da montanha sem cair, sempre de lado, sempre na mesma direção, com o corpo direitinho.",
+"Mas há um problema. Se o Dahu quiser dar meia volta… cai. Pum! Rebola pela encosta abaixo.",
+"A Romane e o Nathan estavam num acampamento de verão no Jura, com a escola. Dormiam em tendas, faziam fogueiras, cantavam canções. E na terceira noite, à volta da fogueira, o monitor do acampamento, um rapaz alto chamado Bastien, disse com uma voz muito séria:",
+"— Esta noite vamos à caça do Dahu.",
+"A Romane e o Nathan olharam um para o outro.",
+"— O quê? — perguntou o Nathan.",
+"E o Bastien explicou tudo. O Dahu, as pernas tortas, as encostas. E o segredo da caça.",
+"— É muito simples — disse ele. — Um de nós fica lá em baixo, com um saco aberto. Os outros vão lá para cima e assobiam do lado certo. O Dahu, assustado, vira-se para ver quem é. E como tem as pernas tortas… cai, rebola pela encosta e vai parar direitinho dentro do saco.",
+"— E depois? — perguntou a Romane, de olhos arregalados.",
+"— Depois soltamo-lo, claro — disse o Bastien. — O Dahu é um bicho protegido. Só queremos vê-lo.",
+"Nessa altura, uma luzinha amarela saltou para o colo da Romane. Era uma raposinha. Pequenina como uma noz, azul, com uma cauda fofa e uma barriga que brilhava.",
+"— Psst — sussurrou ela. — Eu sou o Kiko. Hoje sou raposa, porque as raposas são boas a farejar. Posso ir à caça convosco?",
+"— Podes ajudar a encontrar o Dahu? — sussurrou a Romane.",
+"O Kiko piscou o olho.",
+"— Vou fazer o meu melhor.",
+"E foram.",
+"A Romane ficou lá em baixo, num prado, com um saco de batatas aberto à frente dela e uma lanterna. O Nathan e os outros subiram pela encosta com o Bastien, no escuro, para assobiar.",
+"E a Romane esperou.",
+"Esperou um bocado. Ouviu os grilos. Ouviu uma coruja. Ouviu, lá ao longe, assobios: fiiiiu, fiiiiu.",
+"E esperou mais um bocado.",
+"O Kiko estava ao lado dela, de orelhas espetadas.",
+"— Ouves alguma coisa? — perguntou a Romane.",
+"— Ouço — disse o Kiko, muito sério. — Ouço risinhos. Lá em cima.",
+"A Romane apurou o ouvido. E era verdade. Lá em cima, na encosta, entre os assobios, ouvia-se o Bastien e os outros a abafar gargalhadas.",
+"A Romane olhou para o saco vazio. Olhou para a encosta. E de repente percebeu.",
+"— Não existe Dahu nenhum! — disse ela. — É uma partida!",
+"O Kiko rebolou-se na erva de tanto rir.",
+"— É a partida mais antiga da Suíça romanda — disse ele. — Toda a gente que vai acampar já foi caçar o Dahu uma vez. Os teus pais. Os teus avós. O Bastien também foi, quando era pequeno.",
+"A Romane cruzou os braços, a fingir que estava zangada. Mas não aguentou. Começou a rir também.",
+"E teve uma ideia.",
+"Quando o Bastien e os outros desceram, a rir, à espera de ver a cara dela, encontraram a Romane muito séria, com o saco fechado e atado.",
+"— Apanhei-o — disse ela. — Está aqui dentro. Mas está muito assustado. Ninguém pode abrir até amanhã.",
+"O sorriso do Bastien desapareceu.",
+"— Apanhaste… o quê?",
+"— O Dahu — disse a Romane. — Tem as pernas tortas e tudo.",
+"O saco mexeu-se. Era o Kiko, lá dentro, a dar pulinhos.",
+"Os meninos deram um grito. O Bastien ficou branco como a lua.",
+"E a Romane desatou a rir. E o Kiko saiu do saco a brilhar. E toda a gente percebeu a partida dentro da partida. Riram-se tanto à volta da fogueira que o eco se ouviu do outro lado do vale.",
+"Nessa noite, na tenda, a Romane e o Nathan adormeceram ainda a rir baixinho.",
+"— Kiko — sussurrou o Nathan. — Achas que existe mesmo um Dahu algures?",
+"— Quem sabe — disse o Kiko, a bocejar. — Se existir, agora está a dormir. Encostado à montanha. Do lado certo.",
+"Respira fundo uma vez… duas vezes… três vezes. Boa noite. E não te vires para o lado errado."
+],
+"audio": null
 }
 ];
