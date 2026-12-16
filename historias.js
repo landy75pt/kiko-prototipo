@@ -4244,6 +4244,193 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 49,
+"col": "c5",
+"titulo": "O panda e o bambu",
+"kikoEm": "panda",
+"cenario": "bosque de bambu",
+"licao": "comer bem dá energia",
+"estilo": "humor",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "panda",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 4
+},
+{
+"fundo": "caminho",
+"kiko": "cara-com-sono",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "panda",
+"de": 16
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 25
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-orgulhosa",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 714,
+"paragrafos": [
+"Num bosque de bambu, verde e fresquinho, vivia um panda chamado Bambino.",
+"O Bambino era redondo, fofo, branco e preto, com manchas escuras à volta dos olhos que pareciam óculos de sol. E era muito, muito guloso.",
+"Os pandas comem bambu. Muito bambu. Folhas, caules, rebentos, tudo. É o que lhes dá força para subir às árvores, rebolar na erva e brincar o dia inteiro.",
+"Mas o Bambino tinha descoberto outra coisa.",
+"Um dia, ao pé do caminho da floresta, uma família tinha feito um piquenique. E tinha deixado cair um pacote de bolachas de chocolate.",
+"O Bambino provou uma. E os olhos dele brilharam.",
+"— Isto — disse ele — é a melhor coisa do mundo.",
+"Desde esse dia, o Bambino não queria outra coisa. Ia todos os dias ao caminho à procura de restos de piqueniques. Bolachas. Gomas. Rebuçados. Batatas fritas. E o bambu ficava esquecido, a crescer sozinho.",
+"— Bambino — dizia a mãe panda — come o teu bambu.",
+"— Bambu é aborrecido — respondia o Bambino, com a boca cheia de gomas. — É verde e sabe a… verde.",
+"Ao princípio, estava tudo bem. Mas depois começaram a acontecer coisas estranhas.",
+"O Bambino tentou subir à árvore preferida. Chegou a meio e ficou pendurado, sem forças, a escorregar devagarinho até cair de rabo no chão. Pum.",
+"Tentou rebolar pela encosta com os primos. Rebolou uma vez e ficou deitado, a arfar.",
+"Tentou brincar às escondidas. Escondeu-se atrás de um arbusto e adormeceu. Ninguém o encontrou durante duas horas.",
+"E à noite, em vez de dormir bem, tinha dores de barriga e acordava rabugento.",
+"— Não percebo — disse o Bambino, deitado de costas, com a barriga a fazer barulhos esquisitos. — Como tanta coisa boa e fico sem força nenhuma.",
+"— Hum — disse uma vozinha em cima da barriga dele.",
+"Era um panda pequenino como uma noz. Azul e branco, com manchas escuras à volta dos olhos e uma barriga que brilhava como uma lamparina.",
+"— Eu sou o Kiko — disse ele. — Hoje sou panda. Diz-me uma coisa, Bambino: quando foi a última vez que comeste bambu?",
+"O Bambino pensou. E pensou. E pensou.",
+"— Já não me lembro.",
+"— Então já sei o que se passa — disse o Kiko. — Tu és como um foguetão. As bolachas e as gomas são como fogo-de-artifício: fazem «pum!», brilham um bocadinho, e acabam logo. O bambu é como lenha: arde devagar e dá energia o dia todo.",
+"O Bambino franziu o nariz.",
+"— Mas o bambu sabe a verde.",
+"— Já experimentaste comê-lo de maneiras diferentes? — perguntou o Kiko, a piscar o olho.",
+"E o Kiko mostrou-lhe. Os rebentos novos de bambu, macios e doces, que estalavam entre os dentes. As folhas tenras do cimo, que sabiam a chá fresco. Os caules estaladiços, bons para roer devagar enquanto se olha para as nuvens. E até a água fresquinha que se junta nas folhas de manhã.",
+"O Bambino provou. Primeiro com cara feia. Depois com cara de surpresa. Depois com cara de quem quer mais.",
+"— Isto… afinal não é aborrecido — disse ele, de boca cheia. — Este rebento sabe a milho doce!",
+"Nesse dia comeu bambu ao pequeno-almoço, ao almoço e ao lanche. E guardou uma bolacha de chocolate para o fim, só uma, como sobremesa, que soube muito melhor por ser só uma.",
+"E no dia seguinte?",
+"O Bambino subiu à árvore mais alta do bosque, sem escorregar. Rebolou pela encosta cinco vezes seguidas e ainda pediu mais. E nas escondidas, encontrou toda a gente em dois minutos.",
+"— Bambino! — disse a mãe, espantada. — Estás cheio de energia!",
+"— É o bambu — disse o Bambino, todo orgulhoso. — É combustível de panda.",
+"Nessa noite, o Bambino deitou-se na sua cama de folhas. A barriga estava quieta e quentinha. O corpo estava cansado, mas cansado de brincar, que é o melhor cansaço que há.",
+"E adormeceu logo. Sem dores. Sem rabugice.",
+"— Boa noite, Kiko — disse ele, a bocejar.",
+"— Boa noite, foguetão — disse o Kiko.",
+"E tu? O que comeste hoje que te deu força para brincar?",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Amanhã, a tua energia vai estar à tua espera. Agora, é hora de descansar."
+],
+"audio": null
+},
+{
+"id": 50,
+"col": "c5",
+"titulo": "O lago dos sapos cantores",
+"kikoEm": "pato",
+"cenario": "lago da floresta ao anoitecer",
+"licao": "cada voz é especial",
+"estilo": "música, termina muito calmo",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "microfone",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 7
+},
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 15
+},
+{
+"fundo": "farol",
+"kiko": "auscultadores",
+"de": 22
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 28
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 38
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 41
+}
+],
+"palavras": 683,
+"paragrafos": [
+"No fundo da floresta, onde os pinheiros se abrem e a água fica parada e escura, há um lago pequenino. E nesse lago, todas as noites de verão, há um concerto.",
+"É o coro dos sapos.",
+"Quando o sol se põe, os sapos sobem para as folhas dos nenúfares, enchem as bochechas de ar e cantam. O maestro é um sapo velho, gordo e verde, chamado Maestro Coaxo, que dirige o coro com um pauzinho de junco.",
+"— E um, e dois, e três!",
+"E os sapos cantam:",
+"— Croac, croac, croac…",
+"Os sapos grandes faziam as vozes graves. CROOOAC. Os sapos médios faziam as vozes do meio. Croac. E os sapinhos pequenos faziam as vozes agudas. Criic.",
+"E havia o Pepe.",
+"O Pepe era um sapinho pequenino, verde-limão, com manchas castanhas. E tinha uma voz diferente de todas. Não era grave. Não era aguda. Era… esquisita. Uma espécie de «brrrup» engraçado, que saía sempre um bocadinho fora do tempo.",
+"— Croac, croac, croac… BRRRUP.",
+"Os outros sapos riam-se.",
+"— Pepe, estás a estragar o coro!",
+"O Maestro Coaxo abanava a cabeça.",
+"— Pepe, talvez seja melhor ficares a ouvir. Só esta noite.",
+"E o Pepe ficava a ouvir. Esta noite, e a seguinte, e a outra. Sentado numa pedra, à beira do lago, sozinho, com a garganta cheia de música que não podia sair.",
+"Uma noite, uma luzinha amarela pousou ao lado dele. Era um patinho. Pequenino, azul, com um bico amarelo e uma barriga que brilhava.",
+"— Quá — disse ele, baixinho. — Eu sou o Kiko. Também fico de fora dos coros. Os patos só sabem fazer quá.",
+"O Pepe sorriu um bocadinho.",
+"— A minha voz é feia — disse ele. — Faz «brrrup». Ninguém quer um «brrrup» num coro.",
+"— Hum — disse o Kiko. — Deixa-me ouvir.",
+"O Pepe hesitou. Depois encheu as bochechas e fez, baixinho:",
+"— Brrrup.",
+"O Kiko ficou calado um bocadinho. Depois disse:",
+"— Sabes o que é que isso me lembra? O som de uma gota a cair na água. Plup. É um som bonito. Só que não é igual aos outros.",
+"Nessa noite, aconteceu uma coisa.",
+"O coro estava a cantar, como sempre, quando uma nuvem tapou a Lua. E de repente veio um vento frio, e começou a chover. Gotas grandes, a cair no lago. Plic. Plic. Plup.",
+"Os sapos continuaram a cantar. Mas a música estava diferente. As gotas da chuva faziam um ritmo por baixo das vozes. Plic, croac. Plup, croac. E faltava qualquer coisa. Um som que ligasse a chuva à música.",
+"O Maestro Coaxo parou o pauzinho no ar, a ouvir.",
+"E foi então que, da pedra à beira do lago, se ouviu:",
+"— Brrrup.",
+"Mesmo no meio de duas gotas. Plic… brrrup… plup.",
+"O Maestro virou a cabeça devagar. Os sapos pararam. E o lago ficou em silêncio, só com a chuva.",
+"— Outra vez, Pepe — disse o Maestro.",
+"E o Pepe, com o coração aos saltos, cantou outra vez.",
+"— Croac, croac, croac — fizeram os grandes.",
+"— Criic, criic — fizeram os pequenos.",
+"— Plic, plup — fez a chuva.",
+"— Brrrup — fez o Pepe.",
+"E a música ficou completa. Era a música mais bonita que o lago já tinha ouvido. A música de uma noite de chuva, que só ficava inteira com a voz esquisita do Pepe.",
+"— Pepe — disse o Maestro Coaxo, com os olhos a brilhar — o teu lugar é aqui. No meio do coro.",
+"Desde essa noite, o Pepe canta todas as noites. E quando chove, os sapos esperam por ele.",
+"O Kiko voou devagar para cima de um nenúfar, a ouvir. E a música foi ficando mais baixa. Mais lenta. Mais calma. Os sapos grandes foram-se calando um a um. Depois os médios. Depois os pequenos.",
+"E no fim, só ficou a chuva, plic, plup, e uma voz pequenina, muito baixinha, a dizer boa noite ao lago.",
+"Brrrup…",
+"A tua voz também é especial. Não há outra igual no mundo inteiro.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Plic… plup… brrrup… boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",

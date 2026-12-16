@@ -24,8 +24,9 @@ const COLECOES = [
   {id:'c2', nome:'Amizade', sub:'Coleção 2'},
   {id:'c3', nome:'Viagem à Lua', sub:'Coleção 3 · série'},
   {id:'c4', nome:'Na quinta', sub:'Coleção 4'},
+  {id:'c5', nome:'Floresta e natureza', sub:'Coleção 5'},
 ];
-const EM_BREVE = [['Floresta e natureza','Coleção 5'],
+const EM_BREVE = [
   ['Mar e lagos','Coleção 6'],['Suíça: tradições do ano','Coleção 7'],['Montanhas suíças e Portugal','Coleção 8'],['Rotinas da noite','Coleção 9']];
 const NEVA = {neve:1, lanternas:1, igreja:1};
 const img = n => 'img/kiko/' + n + '.webp';
