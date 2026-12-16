@@ -2468,6 +2468,196 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 31,
+"col": "c4",
+"titulo": "A vaca que contava estrelas",
+"kikoEm": "vaca",
+"cenario": "quinta à noite",
+"licao": "contar devagar ajuda a adormecer",
+"estilo": "contagem lenta, para adormecer",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "vaca",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"de": 3
+},
+{
+"fundo": "caminho",
+"kiko": "vaca",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 14
+},
+{
+"fundo": "caminho",
+"kiko": "cara-com-sono",
+"de": 28
+},
+{
+"fundo": "caminho",
+"kiko": "a-bocejar",
+"de": 35
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 40
+}
+],
+"palavras": 660,
+"paragrafos": [
+"Na quinta do senhor Gerber, no meio das colinas verdes do Emmental, vivia uma vaca chamada Rosa.",
+"A Rosa era castanha e branca, tinha um sino ao pescoço que fazia «dlim, dlom» quando ela andava, e uns olhos grandes e pestanudos, cor de chocolate.",
+"E a Rosa tinha um problema. Não conseguia dormir.",
+"Todas as noites, as outras vacas deitavam-se na palha do estábulo, dobravam as patas, fechavam os olhos e pronto. Em dois minutos estavam a ressonar. Mas a Rosa ficava acordada, de olhos abertos, a mexer as orelhas, a pensar em tudo e mais alguma coisa.",
+"Na erva que ia comer amanhã. No vitelo da vizinha, que tinha nascido nessa semana. Na mosca que a tinha chateado à tarde. Na nuvem que tinha a forma de um queijo.",
+"— Pensas demasiado, Rosa — dizia-lhe a vaca mais velha, a Berta, a bocejar. — Dorme.",
+"Mas a Rosa não conseguia.",
+"Uma noite, saiu do estábulo devagarinho, dlim, dlom, e foi deitar-se no prado, debaixo do céu. A noite estava limpa e fresca. E lá em cima havia estrelas. Muitas estrelas.",
+"Foi então que uma delas desceu.",
+"Não era uma estrela. Era uma luzinha amarela, pequenina, que pousou mesmo em cima do nariz da Rosa. E quando a Rosa a olhou de perto, viu que era uma vaquinha. Uma vaquinha do tamanho de uma noz, azul, com manchas brancas, dois corninhos pequeninos e uma barriga que brilhava.",
+"— Muuu — disse a vaquinha, baixinho. — Eu sou o Kiko. Também não consegues dormir?",
+"— Não — disse a Rosa. — A minha cabeça não para quieta.",
+"— Conheço um truque — disse o Kiko. — Vamos contar estrelas. Mas devagar. Muito devagar. Tão devagar como uma vaca a mastigar.",
+"A Rosa achou aquilo esquisito. Mas tentou.",
+"— Uma — disse o Kiko, e apontou para uma estrela grande e amarela, por cima da montanha.",
+"— Uma — repetiu a Rosa.",
+"— Agora respira — disse o Kiko. — Devagarinho. Pelo nariz.",
+"A Rosa respirou. O ar da noite cheirava a erva e a feno.",
+"— Duas — disse o Kiko, e apontou para uma estrela pequenina, azulada, ao lado da Lua.",
+"— Duas — disse a Rosa.",
+"— Respira.",
+"A Rosa respirou.",
+"— Três — disse o Kiko. — Aquela, que pisca.",
+"— Três…",
+"E a Rosa reparou que a erva para amanhã já não lhe parecia tão importante.",
+"— Quatro. Aquela, por cima do telhado do estábulo.",
+"— Quatro…",
+"E o vitelo da vizinha, e a mosca, e a nuvem em forma de queijo começaram a ficar longe, longe, como se estivessem a ir embora num comboio.",
+"— Cinco — sussurrou o Kiko. — A que está mesmo por cima de nós.",
+"— Cinco… — disse a Rosa, e a voz dela já saiu mais lenta.",
+"O sino fez dlim… muito baixinho.",
+"— Seis… — disse o Kiko.",
+"— Seeeis… — disse a Rosa, e as pestanas compridas começaram a pesar.",
+"— Sete… a estrela que parece um grão de milho…",
+"— Seeete…",
+"As orelhas da Rosa pararam de mexer. As patas dobraram-se devagar debaixo do corpo. O pescoço ficou pesado, quentinho.",
+"— Oito… — sussurrou o Kiko, quase sem voz.",
+"A Rosa já não respondeu. Só fez um «mmm» comprido, baixinho, como uma vaca muito feliz.",
+"— Nove…",
+"Os olhos cor de chocolate fecharam-se.",
+"O Kiko sorriu e acendeu a barriga devagarinho, muito devagarinho, como uma estrela a dar as boas-noites.",
+"— Dez — disse ele, para ninguém.",
+"E a Rosa dormia. A primeira vaca da quinta do senhor Gerber a adormecer debaixo das estrelas.",
+"De manhã, a Berta encontrou-a no prado, a acordar fresca e bem disposta.",
+"— Como é que conseguiste dormir? — perguntou a Berta, espantada.",
+"— Contei estrelas — disse a Rosa. — Devagarinho. Só cheguei às nove.",
+"E agora, é a tua vez. Olha para o teto, ou para a janela, e imagina as estrelas. Conta comigo, devagar.",
+"Uma… respira…",
+"Duas… respira…",
+"Três…"
+],
+"audio": null
+},
+{
+"id": 32,
+"col": "c4",
+"titulo": "O porquinho que não queria tomar banho",
+"kikoEm": "porco",
+"cenario": "quinta e pocilga",
+"licao": "limpinho dorme-se melhor",
+"estilo": "humor",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "porco",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "nuvens",
+"kiko": "porco",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 22
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 672,
+"paragrafos": [
+"Na quinta do senhor Gerber vivia um porquinho chamado Bolota.",
+"O Bolota era cor-de-rosa. Ou melhor: devia ser cor-de-rosa. Porque o Bolota adorava lama. Adorava rebolar na lama, saltar para a lama, tomar banhos de lama, fazer castelos de lama. Tinha lama nas orelhas, lama no rabo enrolado, lama entre os dedos das patas e, às vezes, lama até no nariz.",
+"Os porcos gostam de lama, é verdade. Ajuda-os a não ter calor. Mas o Bolota exagerava.",
+"E à noite, quando era hora de deitar, a mãe dele dizia sempre a mesma coisa:",
+"— Bolota, antes de dormir vais passar pela água do bebedouro para te limpares um bocadinho.",
+"E o Bolota respondia sempre a mesma coisa:",
+"— Óinc! Não quero! A água é fria e molhada!",
+"— A água é sempre molhada, Bolota.",
+"— Então não quero ainda mais!",
+"E ia deitar-se assim mesmo, cheio de lama.",
+"Mas depois acontecia uma coisa. A lama secava. E quando a lama seca, fica dura e faz comichão. Muita comichão. O Bolota passava a noite a coçar-se: nas orelhas, nas costas, na barriga. Rebolava de um lado para o outro na palha. Esfregava-se na parede. Não dormia nada.",
+"E de manhã acordava com olheiras e mau feitio.",
+"Uma noite, o Bolota estava a coçar-se contra um poste da cerca, a resmungar, quando apareceu uma luzinha amarela.",
+"Era um porquinho. Um porquinho do tamanho de uma noz, azul, com orelhas cor-de-rosa e um rabinho em caracol. E brilhava. E estava limpíssimo.",
+"— Óinc — disse ele. — Boa noite. Eu sou o Kiko. Estás com comichão?",
+"— Muita — disse o Bolota, a coçar a orelha com a pata de trás. — A lama seca faz uma comichão horrível.",
+"— Hum — disse o Kiko. — E se tirasses a lama?",
+"— Isso era tomar banho — disse o Bolota, muito desconfiado. — Não gosto de banhos. São aborrecidos.",
+"O Kiko pensou um bocadinho.",
+"— E se o banho não fosse aborrecido?",
+"O Bolota parou de coçar.",
+"— Como assim?",
+"O Kiko voou até ao bebedouro, uma tina grande de pedra cheia de água. Tocou na água com a ponta da asa. E a água começou a brilhar, dourada, como se tivesse estrelas lá dentro. E da tina começaram a sair bolhas. Bolhas grandes, redondas, que voavam pelo ar e rebentavam com um «plic!».",
+"— Isto é um banho de pirilampo — disse o Kiko. — Experimenta.",
+"O Bolota hesitou. Pôs uma pata na água. Estava morna! Quentinha, como uma manta.",
+"Pôs a outra pata. E depois, splash!, saltou lá para dentro.",
+"E foi a maior festa da quinta. O Bolota mergulhava e saía a soprar bolhas pelo focinho. Fazia ondas com o rabo. Apanhava bolhas com a boca. A lama foi saindo, primeiro das patas, depois da barriga, depois das orelhas. E por baixo apareceu… um porquinho cor-de-rosa. Mesmo cor-de-rosa.",
+"— Sou eu! — disse o Bolota, a olhar para o reflexo na água. — Já nem me lembrava da minha cor!",
+"As outras vacas acordaram com o barulho e espreitaram por cima da cerca. A Rosa, a vaca, riu-se tanto que o sino fez dlim, dlom, dlim, dlom.",
+"Quando saiu da tina, o Bolota sacudiu-se como um cão. Estava fresquinho e a cheirar a água limpa. E deitou-se na palha seca.",
+"E aconteceu uma coisa extraordinária.",
+"Não tinha comichão. Nem uma. A palha estava macia. O corpo estava leve. Os olhos começaram a fechar-se sozinhos.",
+"— Kiko — disse ele, a bocejar. — Acho que um porquinho limpinho dorme melhor.",
+"— Acho que tens razão — disse o Kiko, a rir baixinho.",
+"— Mas amanhã posso brincar na lama outra vez?",
+"— Claro que podes — disse o Kiko. — De dia, lama. À noite, banho. E depois, sonhos bons.",
+"O Bolota já não ouviu. Estava a ressonar. Óinc… óinc… óinc… baixinho.",
+"E tu? Já tomaste banho hoje? Estás limpinho e quentinho no pijama?",
+"Então respira fundo uma vez… duas vezes… três vezes.",
+"E dorme bem, como um porquinho cor-de-rosa na palha seca."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
