@@ -2775,6 +2775,195 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 33,
+"col": "c4",
+"titulo": "A ovelha que perdeu o sono",
+"kikoEm": "ovelha",
+"cenario": "quinta à noite",
+"licao": "o corpo cansado pede descanso",
+"estilo": "com uma rima que se repete",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "ovelha",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"de": 7
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 14
+},
+{
+"fundo": "quarto",
+"kiko": "ovelha",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 23
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-feliz",
+"de": 34
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 39
+}
+],
+"palavras": 637,
+"paragrafos": [
+"Na quinta do senhor Gerber vivia uma ovelha muito curiosa chamada Algodão.",
+"A Algodão queria ver tudo. Queria saber o que fazia a coruja à noite. Queria ver o ouriço a passear no jardim. Queria ouvir o que diziam os grilos e saber para onde ia a Lua quando desaparecia atrás da montanha.",
+"Por isso, uma noite, decidiu uma coisa.",
+"— Esta noite não durmo — disse ela às outras ovelhas. — Vou ficar acordada a noite toda, a ver tudo.",
+"E ficou.",
+"Ficou à janela do curral a ver a coruja a passar. Ficou a contar os pirilampos no prado. Ficou a ouvir os grilos, cri-cri, cri-cri, até de manhã.",
+"E quando o sol nasceu, a Algodão ainda estava acordada.",
+"Nesse dia, a neta do senhor Gerber, a Vreni, veio ao curral brincar com as ovelhas, como fazia sempre.",
+"— Algodão! Vamos correr no prado!",
+"Mas a Algodão não conseguia correr. As patas pareciam de chumbo. Tropeçou numa pedra. Caiu de focinho na erva.",
+"— Algodão! Vamos saltar a cerca!",
+"Mas a Algodão não tinha forças para saltar. Ficou presa a meio, com a lã enrolada no arame.",
+"— Algodão, estás tão rabugenta hoje! — disse a Vreni.",
+"E era verdade. A Algodão estava rabugenta. Tudo a irritava. O sol estava demasiado forte. A erva estava demasiado verde. As outras ovelhas estavam demasiado barulhentas. E quando uma delas, sem querer, lhe pisou a pata, a Algodão desatou a chorar.",
+"À noite, estava tão cansada que nem conseguia fechar os olhos. É uma coisa esquisita, mas acontece: às vezes, quando estamos cansados demais, o sono foge.",
+"Deitou-se na palha a fungar. E foi então que uma luzinha amarela pousou na lã dela. Era uma ovelhinha. Pequenina como uma noz, azul, com lã branca encaracolada e uma barriga que brilhava.",
+"— Béé — disse ela, baixinho. — Eu sou o Kiko. Estás triste, Algodão?",
+"— Estou cansada — disse a Algodão. — Mas não consigo dormir. E hoje não consegui fazer nada. Nem correr, nem saltar, nem brincar com a Vreni.",
+"O Kiko aconchegou-se na lã dela.",
+"— Sabes porquê? — disse ele. — O teu corpo é como uma lanterna. Durante o dia, gasta a luz a correr, a saltar, a brincar. E à noite, enquanto dormes, enche-se de luz outra vez. Se não dormires, a lanterna fica sem pilhas.",
+"A Algodão pensou nisso.",
+"— Mas eu queria ver a noite — disse ela.",
+"— A noite é bonita — disse o Kiko. — Mas é das corujas e dos grilos. Para ti, a noite é para descansar. E sabes uma coisa? Os sonhos também são uma maneira de ver o mundo.",
+"E então o Kiko cantou-lhe baixinho uma rima:",
+"«Patinhas cansadas, vão descansar,\nlã quentinha, vai-te aconchegar,\nolhos pesados, podem fechar,\nque amanhã o sol vem para brincar.»",
+"— Outra vez — pediu a Algodão, já com a voz lenta.",
+"«Patinhas cansadas, vão descansar…»",
+"As patas da Algodão ficaram moles.",
+"«…lã quentinha, vai-te aconchegar…»",
+"O corpo dela afundou-se na palha macia.",
+"«…olhos pesados, podem fechar…»",
+"Os olhos fecharam-se.",
+"«…que amanhã o sol vem para brincar.»",
+"E a Algodão dormiu. Dormiu a noite inteira, sem acordar uma única vez.",
+"De manhã, a Vreni chegou ao curral.",
+"— Algodão! Vamos correr?",
+"E a Algodão correu. Correu tanto que deu três voltas ao prado. Saltou a cerca de um pulo. Riu-se com a Vreni até as duas caírem de costas na erva.",
+"— Hoje estás outra vez tu! — disse a Vreni, a abraçá-la.",
+"E a Algodão sabia porquê.",
+"Agora é a tua vez. As tuas patinhas também correram hoje. A tua lanterna também precisa de se encher de luz.",
+"«Patinhas cansadas, vão descansar,\nlã quentinha, vai-te aconchegar,\nolhos pesados, podem fechar,\nque amanhã o sol vem para brincar.»",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite."
+],
+"audio": null
+},
+{
+"id": 34,
+"col": "c4",
+"titulo": "O patinho atrasado",
+"kikoEm": "pato",
+"cenario": "lago da quinta",
+"licao": "cada um tem o seu tempo",
+"estilo": "ternura e espera",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 5
+},
+{
+"fundo": "farol",
+"kiko": "lanterna",
+"de": 14
+},
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 16
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 23
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 32
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 37
+}
+],
+"palavras": 644,
+"paragrafos": [
+"Ao pé do lago da quinta do senhor Gerber, escondido entre os juncos, havia um ninho. E no ninho, a mãe pata chocava sete ovos.",
+"A Vreni, a neta do senhor Gerber, ia vê-los todos os dias depois da escola. Sentava-se na margem, muito quietinha, para não assustar a mãe pata, e contava os ovos.",
+"— Um, dois, três, quatro, cinco, seis, sete — dizia ela baixinho. — Quando é que nascem?",
+"— Quando estiverem prontos — dizia o avô.",
+"E numa manhã de primavera, crac! O primeiro ovo abriu-se. Saiu um patinho amarelo, molhado e despenteado, a piar. Depois crac, o segundo. Crac, o terceiro. E até ao fim do dia, tinham nascido seis patinhos, fofos e amarelos, a seguir a mãe pelas margens do lago em fila indiana.",
+"Mas o sétimo ovo continuava fechado.",
+"No dia seguinte, continuava fechado.",
+"E no outro dia também.",
+"A mãe pata já levava os seis patinhos a nadar. E o sétimo ovo ficava sozinho no ninho, quieto, branco, calado.",
+"A Vreni ficou preocupada.",
+"— Avô, o último ovo não nasce. Será que está estragado?",
+"O avô olhou para o ovo e encolheu os ombros.",
+"— Às vezes os últimos demoram mais — disse. — Cada um tem o seu tempo.",
+"Mas a Vreni não ficou descansada. Nessa noite, não conseguia dormir a pensar no ovo sozinho, ao frio, enquanto os irmãos dormiam debaixo da asa da mãe.",
+"Vestiu o casaco por cima do pijama e foi até ao lago com uma lanterna.",
+"E quando lá chegou, viu uma luzinha amarela pousada mesmo ao lado do ovo. Era um patinho. Um patinho azul, do tamanho de uma noz, com um bico amarelo e uma barriga que brilhava como uma lamparina.",
+"— Quá — disse ele, baixinho. — Olá, Vreni. Eu sou o Kiko. Também vieste fazer companhia ao ovo?",
+"— Vim — disse a Vreni. — Os irmãos dele já nasceram todos. Ele está atrasado.",
+"O Kiko encostou a barriga quente ao ovo.",
+"— Atrasado em relação a quê? — perguntou.",
+"A Vreni não soube responder.",
+"— Sabes — disse o Kiko — os pintainhos nascem num dia, os patinhos noutro, as tartarugas ainda mais tarde. Uns meninos começam a andar com nove meses, outros com quinze. Uns aprendem a ler aos cinco anos, outros aos sete. Não é uma corrida. Cada um chega quando está pronto.",
+"A Vreni sentou-se ao lado do ninho. Pôs a mão no ovo, com muito cuidado. Estava quentinho, por causa da luz do Kiko.",
+"E então sentiu.",
+"Toc.",
+"Uma coisa pequenina, lá dentro, a bater.",
+"Toc. Toc.",
+"— Está a mexer! — sussurrou ela.",
+"Toc, toc, crac!",
+"Apareceu uma rachinha. Depois um bico pequenino. Depois uma cabecinha molhada, com uns olhos pretos e brilhantes que piscaram para a luz da lanterna.",
+"E com um último empurrão, o sétimo patinho saiu do ovo. Era mais pequenino do que os irmãos. E não era amarelo. Era castanho-claro, com uma pintinha branca na cabeça.",
+"— Piu — disse ele.",
+"A Vreni ficou com os olhos cheios de lágrimas.",
+"— Olá — disse ela. — Estávamos à tua espera.",
+"A mãe pata ouviu o piar e veio logo a nadar, com os seis patinhos atrás. Aconchegou o sétimo debaixo da asa, com os irmãos. E o patinho castanho fechou os olhos, quentinho, no meio de todos.",
+"— Vou chamar-lhe Paciência — disse a Vreni.",
+"— É um nome bonito — disse o Kiko. — E certo.",
+"A Vreni voltou para casa devagar, pela erva molhada. Lá atrás, no lago, a luzinha do Kiko foi-se apagando entre os juncos.",
+"E tu também, não tens pressa. Cresces ao teu ritmo, aprendes ao teu ritmo, e está tudo bem.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá no lago, sete patinhos dormem debaixo da asa da mãe. E o mais pequenino é o mais quentinho de todos."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
