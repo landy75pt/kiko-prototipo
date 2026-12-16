@@ -4608,6 +4608,186 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 53,
+"col": "c6",
+"titulo": "O barquinho do lago",
+"kikoEm": "pato",
+"cenario": "lago de Lucerna ao fim da tarde",
+"licao": "esperar a vez com calma",
+"estilo": "ternura com um bocadinho de humor",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "ampulheta",
+"de": 6
+},
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 9
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 18
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "farol",
+"kiko": "beijinho",
+"de": 32
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 660,
+"paragrafos": [
+"À beira do lago de Lucerna, onde as montanhas se refletem na água e os barcos brancos apitam ao chegar ao cais, havia um senhor que alugava barquinhos.",
+"Eram barquinhos a pedais. Uns eram azuis, outros vermelhos, outros amarelos. Mas havia um que era especial: tinha a forma de um cisne branco, com um pescoço comprido e elegante.",
+"E o Simão queria andar no cisne.",
+"Era a única coisa que queria naquelas férias. Tinha falado nisso no comboio, no hotel, ao pequeno-almoço. O cisne. O cisne. O cisne.",
+"Mas quando chegaram ao cais, havia uma fila. Uma fila enorme. Famílias, crianças, avós, todos à espera do cisne.",
+"— Vamos ter de esperar um bocadinho — disse a mãe.",
+"O Simão bufou.",
+"Esperou um minuto. Bufou outra vez. Esperou dois minutos. Sentou-se no chão. Levantou-se. Deu pontapés numa pedrinha. Perguntou quanto faltava. Perguntou outra vez. E outra.",
+"— Isto é a coisa mais aborrecida do mundo — disse ele.",
+"Foi então que uma luzinha amarela pousou na borda do cais, mesmo ao lado dele. Era um patinho. Pequenino como uma noz, azul, com bico amarelo e uma barriga que brilhava.",
+"— Quá — disse ele, baixinho. — Eu sou o Kiko. Também estás à espera?",
+"— Estou — resmungou o Simão. — Há séculos.",
+"— Hum — disse o Kiko. — Os patos são muito bons a esperar. Queres ver?",
+"E apontou com a asa para o lago.",
+"Ali perto, na água, havia uma família de patos. A mãe à frente, e atrás dela, em fila, seis patinhos. Estavam à espera de passar por baixo de uma ponte estreitinha, onde só cabia um de cada vez.",
+"E passavam assim: um, depois o outro, depois o outro. Sem empurrar. Sem bufar. Enquanto esperavam, os que estavam atrás mergulhavam a cabeça na água, apanhavam bocadinhos de pão, sacudiam as penas, olhavam para os peixes.",
+"— Eles não se aborrecem — disse o Simão, admirado.",
+"— Não — disse o Kiko. — Porque enquanto esperam, olham à volta. A espera só é aborrecida se ficarmos só a pensar no que queremos.",
+"O Simão olhou à volta.",
+"E reparou em coisas que não tinha visto. Um barco a vapor antigo, com uma chaminé, a deitar fumo branco. Uma ponte de madeira coberta, com pinturas lá dentro. Um menino na fila, mais pequenino do que ele, a chorar de cansaço ao colo do pai.",
+"O Simão foi até lá.",
+"— Também queres o cisne? — perguntou ao menino.",
+"O menino fungou e disse que sim.",
+"— Eu também — disse o Simão. — Queres ver os patos enquanto esperamos?",
+"E ficaram os dois à beira do cais, a contar os patinhos, a atirar migalhas, a ver o barco a vapor. O menino parou de chorar. O Simão esqueceu-se de bufar.",
+"E a fila foi andando.",
+"Quando finalmente chegou a vez do Simão, o sol já estava a baixar. E o lago tinha mudado de cor. Já não era azul. Era dourado. As montanhas estavam cor-de-rosa, e a água brilhava como se tivesse moedas lá dentro.",
+"O Simão subiu para o cisne com a mãe e pedalou devagar para o meio do lago.",
+"Era muito mais bonito assim, ao pôr do sol, do que teria sido de manhã.",
+"— Sabes, mãe — disse ele. — Se não tivéssemos esperado, não tínhamos visto isto.",
+"A mãe sorriu e deu-lhe um beijo na cabeça.",
+"No cais, o menino pequenino acenou-lhe. Ia ser o próximo.",
+"E o Kiko, pousado no pescoço do cisne, acendeu a barriga devagarinho, como mais um reflexo dourado na água.",
+"— Às vezes — sussurrou ele — as coisas boas chegam na hora certa. Mesmo que não seja a hora que queríamos.",
+"Nessa noite, no hotel, o Simão adormeceu a sentir o barco a balançar. Para a frente e para trás. Para a frente e para trás.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E deixa-te ir, devagarinho, num barquinho dourado, para dentro do sono."
+],
+"audio": null
+},
+{
+"id": 54,
+"col": "c6",
+"titulo": "A concha que guardava o mar",
+"kikoEm": "pirilampo",
+"cenario": "quarto na Suíça e praia em Portugal",
+"licao": "as memórias boas ficam connosco",
+"estilo": "saudade e memória",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "presente",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "auscultadores",
+"de": 12
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 614,
+"paragrafos": [
+"A Inês tinha uma concha.",
+"Não era uma concha qualquer. Era grande, enrolada como um caracol, cor-de-rosa por dentro e creme por fora, com riscas castanhas como as de um tigre. Tinha-a encontrado no último dia das férias, na praia da aldeia da avó, em Portugal, mesmo na beira da água, quando a onda recuou.",
+"— Leva-a contigo — disse a avó. — Assim levas um bocadinho do mar.",
+"E a Inês trouxe-a para a Suíça, embrulhada numa meia, dentro da mochila.",
+"Agora estava em cima da mesinha de cabeceira, no quarto dela. E lá fora era inverno. A neve tapava os telhados de Zurique, o céu estava cinzento, e às cinco da tarde já era noite.",
+"A Inês tinha saudades.",
+"Saudades da avó. Do sol. Do cheiro a sardinhas assadas no quintal. Da água fria do mar a bater-lhe nos tornozelos. Das noites quentes na varanda, a ouvir os grilos.",
+"Nessa noite, não conseguia dormir. Pegou na concha e ficou a olhar para ela.",
+"— Já nem me lembro bem de como era o mar — sussurrou ela, triste.",
+"— Encosta-a ao ouvido — disse uma voz.",
+"Na mesinha de cabeceira, ao lado do candeeiro, estava uma luzinha amarela. Era um pirilampo redondinho e azul, com antenas que acabavam em bolinhas de luz e uma barriga que brilhava.",
+"— Eu sou o Kiko — disse ele. — Encosta a concha ao ouvido. Devagarinho.",
+"A Inês encostou.",
+"E ouviu.",
+"Shhhhhhh… shhhhhhh…",
+"Era o mar. O som das ondas, a ir e a vir. Longe, baixinho, mas era o mar.",
+"— Está aqui dentro! — sussurrou a Inês.",
+"— Fecha os olhos — disse o Kiko. — E continua a ouvir.",
+"A Inês fechou os olhos.",
+"Shhhhhhh…",
+"E de repente, lembrou-se. Lembrou-se do sol quente nos ombros. Da areia a fugir debaixo dos pés quando a onda recuava. Do grito das gaivotas. Do avô a ensiná-la a fazer castelos com torres de areia molhada.",
+"Shhhhhhh…",
+"Lembrou-se da avó a chamar da janela: «Inês, vem lanchar!» E do pão com manteiga e açúcar, que sabia a férias.",
+"Shhhhhhh…",
+"Lembrou-se da última noite, sentada na varanda ao colo da avó, a ver as luzes dos barcos lá longe no mar. E da avó a cantar baixinho uma canção antiga.",
+"A Inês abriu os olhos. Estavam um bocadinho molhados. Mas ela estava a sorrir.",
+"— Afinal lembro-me de tudo — disse ela.",
+"— As memórias boas são como esta concha — disse o Kiko. — Parecem pequeninas e fechadas. Mas quando as encostas ao coração e escutas com atenção, está lá tudo. O mar inteiro.",
+"— E elas não fogem? — perguntou a Inês. — Mesmo que passe muito tempo?",
+"— As memórias boas ficam connosco — disse o Kiko. — Às vezes escondem-se, como o mar dentro da concha. Mas não fogem. E quando tiveres saudades, é só procurares.",
+"A Inês ficou a pensar.",
+"No dia seguinte, ligou à avó. E contou-lhe da concha, e do mar lá dentro.",
+"— Sabes, Inês — disse a avó, do outro lado do telefone —, eu também tenho uma coisa tua. O balde vermelho que deixaste na praia. Está aqui na varanda. Quando tenho saudades tuas, olho para ele.",
+"A Inês riu-se.",
+"— Então estamos as duas a guardar memórias, avó.",
+"— Estamos — disse a avó. — Até ao verão.",
+"Nessa noite, a Inês adormeceu com a concha encostada à almofada, ao pé do ouvido.",
+"Shhhhhhh… shhhhhhh…",
+"E sonhou com o mar.",
+"Agora é a tua vez. Pensa numa memória boa. Um dia feliz. Um sítio de que gostas. Alguém que te abraça.",
+"Encosta-a ao coração. E escuta.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Shhhhhhh… boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
