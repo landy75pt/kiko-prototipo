@@ -2964,6 +2964,186 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 35,
+"col": "c4",
+"titulo": "O cavalo e o celeiro vazio",
+"kikoEm": "cavalo",
+"cenario": "quinta antes da tempestade",
+"licao": "ajudar faz o trabalho mais leve",
+"estilo": "aventura contra o tempo",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "cavalo",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 3
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "cavalo",
+"de": 12
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 739,
+"paragrafos": [
+"Na quinta do senhor Gerber vivia um cavalo grande e forte chamado Max. Tinha o pelo cor de castanha, uma crina loira e patas tão grandes como tachos.",
+"O Max era o cavalo mais trabalhador da quinta. Puxava a carroça, puxava o arado, puxava os troncos da floresta. E nunca pedia ajuda a ninguém.",
+"— Eu consigo sozinho — dizia sempre.",
+"Numa tarde de fim de verão, o senhor Gerber olhou para o céu e ficou preocupado. Lá ao longe, por cima das montanhas, estavam a crescer nuvens escuras, pesadas, cor de ardósia.",
+"— Vem aí uma tempestade — disse ele. — E o feno ainda está todo no prado. Se apanhar chuva, apodrece, e no inverno os animais não têm o que comer.",
+"O celeiro estava vazio. E o prado estava cheio de fardos de feno, dourados, à espera.",
+"— Eu trato disso — disse o Max, a bater com a pata no chão.",
+"E começou a puxar a carroça. Ia ao prado, a Vreni e o avô carregavam os fardos, e o Max puxava a carroça até ao celeiro. E voltava. E puxava. E voltava.",
+"Mas os fardos eram muitos. E a carroça era pequena. E as nuvens estavam cada vez mais perto.",
+"À sexta viagem, o Max já tinha as pernas a tremer. À oitava, o suor escorria-lhe pelo pescoço. À décima, parou no meio do caminho, a arfar.",
+"— Não consigo — disse ele, baixinho. Era a primeira vez que dizia aquilo. — São muitos. Não chego a tempo.",
+"Lá em cima, o céu fez «brrrrum». O vento começou a soprar.",
+"E foi então que uma luzinha amarela pousou na crina do Max. Era um cavalinho. Pequenino como uma noz, azul, com uma crina dourada e uma barriga que brilhava.",
+"— Iiih — relinchou ele. — Eu sou o Kiko. Estás com dificuldades, Max?",
+"— Estou — disse o Max. — Mas eu é que sou o cavalo forte. Tenho de conseguir sozinho.",
+"— Hum — disse o Kiko. — E se não tivesses de conseguir sozinho?",
+"O Max olhou à volta. Ao pé da cerca, a Rosa, a vaca, estava a olhar para ele. Ao lado, o Bolota, o porquinho. A Algodão, a ovelha. E até os sete patinhos, em fila.",
+"Todos à espera.",
+"— Eles querem ajudar — disse o Kiko. — Só estão à espera que lhes peças.",
+"O Max engoliu em seco. Pedir ajuda era difícil. Mas o céu fez «brrrrum» outra vez, mais perto.",
+"— Amigos — disse ele. — Preciso de ajuda. Sozinho não consigo.",
+"E foi uma correria.",
+"A Rosa, a vaca, que era larga e forte, pôs um fardo em cima das costas e levou-o ao celeiro, dlim, dlom, dlim, dlom. A Berta foi atrás com outro. O Bolota, que era baixinho, empurrou os fardos pequenos com o focinho, a rebolar pela erva. A Algodão e as outras ovelhas fizeram uma fila e passaram os molhos de palha de boca em boca, como uma corrente. E os patinhos apanharam os bocadinhos de feno que caíam pelo caminho, um a um, para não se perder nada.",
+"O Max puxava a carroça. A Vreni e o avô carregavam. O Kiko voava à frente, a iluminar o caminho, porque o céu já estava escuro como a noite.",
+"Um fardo. Dois. Dez. Vinte.",
+"E quando a primeira gota de chuva caiu, plic, mesmo no nariz do Max, o último fardo entrou no celeiro.",
+"O senhor Gerber fechou a porta grande de madeira. E lá fora, a tempestade rebentou: chuva, vento, trovões. Mas lá dentro, no celeiro cheio de feno dourado e cheiroso, estava tudo seco, quentinho e seguro.",
+"Os animais deitaram-se todos juntos no feno, cansados, a rir.",
+"— Conseguimos — disse o Max, espantado. — Era impossível. E conseguimos.",
+"— Sozinho era impossível — disse o Kiko. — Juntos, foi só trabalho. Quando muitos ajudam, até o trabalho mais pesado fica leve.",
+"O Max encostou a cabeça grande ao feno. Lá fora a chuva caía, tic tic tic, no telhado.",
+"— Obrigado a todos — disse ele.",
+"E a Rosa respondeu, a bocejar:",
+"— Da próxima vez, pede mais cedo.",
+"Toda a gente se riu.",
+"E tu, fecha os olhos. Ouve a chuva no telhado. Respira fundo uma vez… duas vezes… três vezes.",
+"No celeiro quentinho, os animais da quinta dormem juntos, no meio do feno dourado. E o cavalo mais forte de todos aprendeu que também pode pedir ajuda."
+],
+"audio": null
+},
+{
+"id": 36,
+"col": "c4",
+"titulo": "O ratinho e o queijo da Suíça",
+"kikoEm": "rato",
+"cenario": "cave do chalé com queijos",
+"licao": "pedir com jeito é melhor do que tirar",
+"estilo": "humor",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "rato",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 6
+},
+{
+"fundo": "quarto",
+"kiko": "rato",
+"de": 10
+},
+{
+"fundo": "quarto",
+"kiko": "lanterna",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 22
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 41
+}
+],
+"palavras": 662,
+"paragrafos": [
+"Debaixo da casa do senhor Gerber havia uma cave. E na cave havia prateleiras de madeira. E nas prateleiras havia queijos. Queijos enormes, redondos, dourados, com buracos.",
+"Queijo Emmental. O mais famoso da Suíça.",
+"E atrás de uma das prateleiras, num buraquinho na parede, morava um ratinho chamado Fritz.",
+"O Fritz adorava queijo. Sonhava com queijo. Às vezes até falava com o queijo durante a noite.",
+"— Olá, queijo — dizia ele, a espreitar do buraco. — És tão bonito. Tão amarelo. Tão cheiroso.",
+"Mas o queijo não era dele. Era do senhor Gerber.",
+"Uma noite, o Fritz não aguentou mais. Esperou que a casa ficasse em silêncio, saiu do buraco em bicos de pés e começou a roer o queijo maior. Crunch, crunch, crunch.",
+"E quando acabou, olhou para o queijo e ficou muito preocupado.",
+"Tinha feito um buraco. Um buraco enorme, maior do que todos os outros.",
+"— Ai — disse o Fritz. — O senhor Gerber vai perceber.",
+"— Hum — disse uma vozinha atrás dele. — Vai, sim.",
+"O Fritz deu um salto de susto. Atrás dele, em cima de um frasco de pickles, estava uma luzinha amarela. Era um ratinho. Azul, do tamanho de uma noz, com orelhas redondas e uma barriga que brilhava.",
+"— Eu sou o Kiko — disse o ratinho azul. — Estás em apuros, Fritz?",
+"— Talvez um bocadinho — disse o Fritz, a limpar as migalhas do bigode. — Talvez muito.",
+"— E se tapasses o buraco? — sugeriu o Kiko.",
+"O Fritz achou que era uma ótima ideia. Foi buscar um bocado de pão e tentou enfiá-lo no buraco. Caiu. Tentou com um bocado de cartão. Ficou torto. Tentou com uma meia velha. Ficou a parecer um queijo com uma meia lá dentro.",
+"— Isto não está a resultar — disse o Fritz.",
+"E foi então que se ouviram passos na escada.",
+"Pom. Pom. Pom.",
+"A porta da cave abriu-se. Era a Vreni, de pijama, com uma lanterna. Tinha descido para ir buscar leite.",
+"A luz da lanterna passou pelas prateleiras. E parou no queijo. No queijo com o buraco enorme. E a meia lá dentro.",
+"E depois parou no Fritz.",
+"O Fritz ficou paralisado. Podia fugir. Podia esconder-se no buraco da parede. Podia fingir que tinha sido outro rato qualquer.",
+"Mas o Kiko sussurrou-lhe ao ouvido:",
+"— Às vezes, a coisa mais corajosa é dizer a verdade.",
+"O Fritz respirou fundo. Endireitou o bigode. E disse, com uma vozinha muito pequenina:",
+"— Desculpa. Fui eu. Tinha muita fome, e o queijo cheirava tão bem. Não devia ter tirado sem pedir.",
+"A Vreni ficou muito espantada. Nunca tinha ouvido um rato pedir desculpa.",
+"Depois baixou-se, com cuidado, até ficar à altura do Fritz.",
+"— Se tivesses pedido — disse ela — eu tinha-te dado um bocadinho. Há queijo que chegue para todos.",
+"O Fritz arregalou os olhos.",
+"— A sério?",
+"A Vreni foi buscar uma faca pequenina, de manteiga. Cortou uma fatiazinha de queijo, fina e dourada, do tamanho certo para um ratinho. E pousou-a no chão, ao pé do buraco da parede.",
+"— Esta é tua — disse ela. — E quando quiseres mais, é só deixares um bilhete. Combinado?",
+"— Combinado! — disse o Fritz, a abanar o rabo como um cão.",
+"No dia seguinte, o senhor Gerber desceu à cave e viu o queijo com o buraco enorme. Ficou a olhar muito tempo. Depois encolheu os ombros e disse:",
+"— Este ano o Emmental saiu com os buracos maiores.",
+"A Vreni riu-se tanto que teve de subir a escada a correr.",
+"E desde então, de vez em quando, aparece na cave um bilhete pequenino, escrito com letras tortas:",
+"«Por favor, um bocadinho de queijo. Obrigado. Fritz.»",
+"E aparece sempre uma fatiazinha ao pé do buraco da parede.",
+"Agora fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá na cave, um ratinho dorme com a barriga cheia e a consciência tranquila. E sonha com queijo, claro."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
