@@ -842,7 +842,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 11,
-"col": "c2",
+"col": "amizade",
 "titulo": "O elefante que não cabia",
 "kikoEm": "elefante",
 "cenario": "quarto com cabana de lençóis",
@@ -922,91 +922,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 12,
-"col": "c2",
-"titulo": "O rato e o leão adormecido",
-"kikoEm": "rato",
-"cenario": "floresta à noite",
-"licao": "os pequenos também ajudam os grandes",
-"estilo": "fábula, aventura pequena",
-"cenas": [
-{
-"fundo": "caminho",
-"kiko": "leao",
-"de": 0
-},
-{
-"fundo": "caminho",
-"kiko": "rato",
-"de": 2
-},
-{
-"fundo": "caminho",
-"kiko": "cara-surpreendida",
-"de": 4
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-a-consolar",
-"de": 13
-},
-{
-"fundo": "caminho",
-"kiko": "rato",
-"de": 22
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-orgulhosa",
-"de": 26
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 30
-}
-],
-"palavras": 654,
-"paragrafos": [
-"Era uma vez, numa floresta muito antiga, um leão chamado Bruno.",
-"O Bruno era grande. Tinha uma juba dourada e uma voz tão forte que, quando bocejava, as folhas das árvores tremiam. Os outros animais tinham-lhe um bocadinho de respeito. E um bocadinho de medo também.",
-"Naquela floresta vivia também um ratinho. Mas não era um ratinho qualquer: era azul, tinha orelhas redondas e uma barriga que brilhava como uma lamparina. Era o Kiko, que nessa semana tinha decidido ser rato, para conhecer a floresta lá de baixo, por entre as raízes.",
-"Uma noite, o Kiko andava à procura de sementes quando tropeçou numa coisa macia e quente. Era a pata do Bruno, que dormia a sesta mais comprida do mundo.",
-"O leão abriu um olho. Depois o outro.",
-"— Quem se atreve a acordar-me? — rugiu ele, e apanhou o Kiko com a pata.",
-"O Kiko ficou tão assustado que a barriga dele piscou três vezes.",
-"— Desculpe, senhor leão — disse, com a voz a tremer. — Foi sem querer. Se me deixar ir, prometo que um dia o ajudo também.",
-"O Bruno riu-se tanto que a juba abanou.",
-"— Tu? Ajudares-me a mim? Um ratinho do tamanho de uma noz?",
-"Mas estava bem disposto, e tinha mais sono do que fome. Abriu a pata.",
-"— Vai lá, pequenino. E não me acordes outra vez.",
-"O Kiko fugiu a correr por entre as raízes. Mas não se esqueceu da promessa.",
-"Passaram umas noites. E uma noite de vento, ouviu-se na floresta um som que ninguém tinha ouvido antes. Não era um rugido. Era um gemido baixinho, triste.",
-"— Socorro…",
-"O Kiko correu na direção do som. E encontrou o Bruno no meio de um silvado enorme, cheio de espinhos. O leão tinha ido atrás de uma borboleta, saltou para o meio das silvas, e agora a juba dourada estava toda presa. Quanto mais ele puxava, mais se enrolava.",
-"Os outros animais tinham ouvido. O veado olhou de longe e disse: «Os meus cascos não servem para isto.» O javali disse: «Eu só pioro as coisas.» E foram-se embora.",
-"O Bruno ficou sozinho, preso, com os olhos molhados.",
-"— Ninguém me pode ajudar — disse ele. — Sou grande demais para ser ajudado.",
-"— Eu posso — disse uma vozinha.",
-"O Bruno olhou para baixo. Lá estava o ratinho azul, com a barriga acesa no escuro.",
-"— Tu? — disse o leão. Mas desta vez não se riu.",
-"O Kiko não respondeu. Subiu pelo silvado, devagar, por entre os espinhos, onde só cabia uma coisa pequenina. E começou a trabalhar. Com os dentes afiados, roeu um raminho. Depois outro. Depois outro. Com as patinhas, desenrolou um caracol da juba. E a barriga dele iluminava cada nó, para ver onde roer a seguir.",
-"Demorou muito tempo. A lua passou por cima das árvores. O Kiko tinha as patinhas cansadas e os dentes a doer.",
-"Mas não parou.",
-"E então, de repente, com um último crec, o último raminho partiu-se. O Bruno sacudiu a juba e saltou cá para fora, livre.",
-"Ficou muito tempo a olhar para o ratinho. Depois baixou a cabeça enorme até ficar à altura do Kiko.",
-"— Desculpa ter-me rido de ti — disse ele. — Afinal, quem me salvou foi o mais pequeno de todos.",
-"— Às vezes é preciso ser pequenino — disse o Kiko — para chegar onde os grandes não chegam.",
-"Desde essa noite, o leão e o ratinho ficaram amigos. O Bruno levava o Kiko às costas para ver a floresta lá de cima. E o Kiko mostrava ao Bruno os caminhos secretos por entre as raízes.",
-"E quando chegava a hora de dormir, o Kiko enroscava-se no meio da juba dourada, que era a cama mais quentinha da floresta.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"E ouve, lá longe, um leão a ressonar baixinho, com um ratinho a brilhar no meio da juba."
-],
-"audio": null
-},
-{
 "id": 13,
-"col": "c2",
+"col": "inverno",
 "titulo": "A ovelha diferente",
 "kikoEm": "ovelha",
 "cenario": "quinta nos Alpes com neve",
@@ -1095,7 +1012,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 14,
-"col": "c2",
+"col": "amizade",
 "titulo": "O pato que partilhou o lago",
 "kikoEm": "pato",
 "cenario": "lago ao entardecer",
@@ -1182,91 +1099,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 15,
-"col": "c2",
-"titulo": "O cão que esperou",
-"kikoEm": "cão",
-"cenario": "aldeia portuguesa à beira-mar",
-"licao": "os amigos voltam sempre",
-"estilo": "saudade, contada pelas estações do ano",
-"cenas": [
-{
-"fundo": "farol",
-"kiko": "cao",
-"de": 0
-},
-{
-"fundo": "farol",
-"kiko": "cara-a-consolar",
-"de": 3
-},
-{
-"fundo": "farol",
-"kiko": "cao",
-"de": 6
-},
-{
-"fundo": "farol",
-"kiko": "cara-feliz",
-"de": 11
-},
-{
-"fundo": "farol",
-"kiko": "coracao",
-"de": 17
-},
-{
-"fundo": "farol",
-"kiko": "cara-surpreendida",
-"de": 21
-},
-{
-"fundo": "farol",
-"kiko": "a-dormir",
-"de": 27
-}
-],
-"palavras": 643,
-"paragrafos": [
-"Numa aldeia branca à beira-mar, em Portugal, vivia um cão chamado Farrusco. Tinha o pelo cor de caramelo, uma orelha em pé e outra caída, e um rabo que nunca parava quieto.",
-"O Farrusco tinha um melhor amigo. Chamava-se Rafael e morava na Suíça.",
-"Todos os anos, em agosto, o Rafael chegava de carro com os pais, depois de uma viagem muito comprida. E durante um mês inteiro, ele e o Farrusco eram inseparáveis. Corriam na praia. Apanhavam conchas. Dormiam a sesta debaixo da figueira do avô. E à noite, o Rafael adormecia na varanda com a mão em cima da cabeça do Farrusco.",
-"Mas em setembro, o Rafael ia-se embora.",
-"E começava a espera.",
-"No outono, as folhas da figueira ficaram amarelas e caíram. O Farrusco ia todos os dias até ao fim da rua, sentava-se ao pé do muro e olhava para a estrada. Nenhum carro parava.",
-"Uma noite de vento, quando o Farrusco estava sozinho à porta, apareceu uma luzinha amarela. Era um cão. Um cão pequenino, azul, de orelhas caídas, com a barriga a brilhar.",
-"— Ão — disse ele, baixinho. — Eu sou o Kiko. Hoje sou cão, para te fazer companhia. Estás à espera de alguém?",
-"O Farrusco abanou o rabo devagar.",
-"— Do Rafael — disse. — Mas ele foi-se embora. E se não voltar?",
-"— Vai voltar — disse o Kiko. — Os amigos voltam sempre. Mas enquanto esperas, vou mostrar-te uma coisa.",
-"No inverno, a chuva bateu nos telhados cor de laranja e o mar ficou cinzento e zangado. O Farrusco tinha saudades. Mas o Kiko levou-o até à cozinha da avó do Rafael. Ela estava a falar ao telefone.",
-"— Sim, meu querido — dizia a avó. — O Farrusco está bem. Está aqui ao meu lado.",
-"E do telefone, pequenina, ouviu-se uma voz que o Farrusco conhecia melhor do que qualquer outra.",
-"— Farrusco! Olá, Farrusco! Tenho saudades tuas!",
-"O Farrusco ladrou tão alto que a avó deixou cair a colher de pau.",
-"— Vês? — disse o Kiko. — Lá longe, na Suíça, o Rafael também se lembra de ti.",
-"Na primavera, a figueira encheu-se de folhas verdes, pequeninas, como mãos a acenar. A avó pendurou na parede da cozinha um desenho que tinha chegado pelo correio. Era um cão cor de caramelo, com uma orelha em pé e outra caída. Por baixo estava escrito, com letras tortas: «O meu melhor amigo.»",
-"O Farrusco ficou muito tempo a olhar para o desenho.",
-"— Kiko — disse ele. — Esperar continua a custar.",
-"— Pois custa — disse o Kiko, encostado a ele. — Mas sabes o que eu acho? Esperar por alguém de quem gostamos é uma maneira de gostar dele. Todos os dias.",
-"E chegou o verão. Os dias ficaram compridos, o mar ficou azul, as cigarras começaram a cantar.",
-"E numa tarde de agosto, ao fim da rua, parou um carro com matrícula suíça.",
-"A porta abriu-se antes de o carro parar bem. E um menino saiu a correr, mais alto do que no ano passado, com o cabelo mais comprido, mas com os mesmos olhos.",
-"— FARRUSCO!",
-"O Farrusco correu tanto, tanto, que as orelhas voavam para trás. E saltou para os braços do Rafael, e os dois caíram no chão, a rir e a lamber e a abraçar, tudo ao mesmo tempo.",
-"Ninguém se lembra de quanto tempo ficaram ali.",
-"Nessa noite, na varanda, o Rafael adormeceu com a mão em cima da cabeça do Farrusco. Como sempre.",
-"E o Kiko, pousado no ramo da figueira, acendeu a barriga devagarinho.",
-"— Eu disse-te — sussurrou ele ao Farrusco. — Os amigos voltam sempre.",
-"O mar fazia shhh, shhh, lá em baixo na praia.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"E pensa em alguém de quem tens saudades. Essa pessoa também está a pensar em ti."
-],
-"audio": null
-},
-{
 "id": 16,
-"col": "c2",
+"col": "amizade",
 "titulo": "O unicórnio sem cor",
 "kikoEm": "unicórnio",
 "cenario": "nuvens ao luar",
@@ -1351,7 +1185,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 17,
-"col": "c2",
+"col": "amizade",
 "titulo": "O dinossauro que falava baixinho",
 "kikoEm": "dinossauro",
 "cenario": "floresta antiga à noite",
@@ -1447,7 +1281,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 18,
-"col": "c2",
+"col": "amizade",
 "titulo": "O gato e o cão que não se davam",
 "kikoEm": "gato",
 "cenario": "quarto numa noite de trovoada",
@@ -1541,7 +1375,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 19,
-"col": "c2",
+"col": "inverno",
 "titulo": "O cavalo e a corrida",
 "kikoEm": "cavalo",
 "cenario": "lago gelado nos Alpes",
@@ -1629,7 +1463,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 20,
-"col": "c2",
+"col": "inverno",
 "titulo": "O presente feito à mão",
 "kikoEm": "urso",
 "cenario": "chalé nas montanhas",
@@ -1754,13 +1588,13 @@ window.KIKO_HISTORIAS=[
 "de": 31
 }
 ],
-"palavras": 619,
+"palavras": 631,
 "paragrafos": [
 "O Leo tinha um sonho. Queria ir à Lua.",
 "Não era um sonho de vez em quando. Era um sonho de todos os dias. Tinha um livro sobre planetas que já tinha as páginas moles de tanto ser lido. Tinha estrelas que brilhavam no escuro coladas no teto do quarto. E todas as noites, antes de dormir, abria a janela e dizia baixinho:",
 "— Boa noite, Lua. Um dia vou visitar-te.",
 "A Lua nunca respondia. Mas o Leo tinha a certeza de que ouvia.",
-"Atrás da casa do Leo, no fundo do quintal, havia uma colina pequenina. E em cima da colina, o avô tinha deixado, há muitos anos, um monte de tábuas velhas, uma roda de bicicleta e um barril de madeira.",
+"O Leo morava numa aldeia suíça, entre colinas verdes e vacas com sinos. Atrás da casa dele, no fundo do quintal, havia uma colina pequenina. E em cima da colina, o avô tinha deixado, há muitos anos, um monte de tábuas velhas, uma roda de bicicleta e um barril de madeira.",
 "Numa tarde de sábado, o Leo olhou para aquilo tudo e teve uma ideia.",
 "— Vou fazer um foguetão — disse.",
 "O irmão mais velho riu-se.",
@@ -2586,7 +2420,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 31,
-"col": "c4",
+"col": "primavera",
 "titulo": "A vaca que contava estrelas",
 "kikoEm": "vaca",
 "cenario": "quinta à noite",
@@ -2686,7 +2520,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 32,
-"col": "c4",
+"col": "primavera",
 "titulo": "O porquinho que não queria tomar banho",
 "kikoEm": "porco",
 "cenario": "quinta e pocilga",
@@ -2776,7 +2610,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 33,
-"col": "c4",
+"col": "primavera",
 "titulo": "A ovelha que perdeu o sono",
 "kikoEm": "ovelha",
 "cenario": "quinta à noite",
@@ -2874,7 +2708,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 34,
-"col": "c4",
+"col": "primavera",
 "titulo": "O patinho atrasado",
 "kikoEm": "pato",
 "cenario": "lago da quinta",
@@ -2965,7 +2799,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 35,
-"col": "c4",
+"col": "verao",
 "titulo": "O cavalo e o celeiro vazio",
 "kikoEm": "cavalo",
 "cenario": "quinta antes da tempestade",
@@ -3052,7 +2886,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 36,
-"col": "c4",
+"col": "outono",
 "titulo": "O ratinho e o queijo da Suíça",
 "kikoEm": "rato",
 "cenario": "cave do chalé com queijos",
@@ -3145,7 +2979,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 37,
-"col": "c4",
+"col": "verao",
 "titulo": "O cão pastor",
 "kikoEm": "cão",
 "cenario": "pastagem nos Alpes no verão",
@@ -3230,7 +3064,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 38,
-"col": "c4",
+"col": "primavera",
 "titulo": "O pato e o ovo surpresa",
 "kikoEm": "pato",
 "cenario": "lago da quinta",
@@ -3325,7 +3159,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 39,
-"col": "c4",
+"col": "verao",
 "titulo": "A noite dos grilos",
 "kikoEm": "coelho",
 "cenario": "prado da quinta numa noite de verão",
@@ -3423,7 +3257,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 40,
-"col": "c4",
+"col": "verao",
 "titulo": "O dia em que choveu na quinta",
 "kikoEm": "porco",
 "cenario": "quinta num dia de chuva",
@@ -3515,7 +3349,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 41,
-"col": "c5",
+"col": "inverno",
 "titulo": "O urso que não queria hibernar",
 "kikoEm": "urso",
 "cenario": "floresta no fim do outono",
@@ -3609,7 +3443,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 42,
-"col": "c5",
+"col": "outono",
 "titulo": "A raposa e o caminho de folhas",
 "kikoEm": "raposa",
 "cenario": "floresta no outono",
@@ -3709,7 +3543,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 43,
-"col": "c5",
+"col": "animais",
 "titulo": "O mocho e a lição das estrelas",
 "kikoEm": "mocho",
 "cenario": "clareira da floresta à noite",
@@ -3803,7 +3637,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 44,
-"col": "c5",
+"col": "outono",
 "titulo": "A árvore mais velha da floresta",
 "kikoEm": "urso",
 "cenario": "floresta antiga",
@@ -3890,7 +3724,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 45,
-"col": "c5",
+"col": "animais",
 "titulo": "Os pirilampos da floresta",
 "kikoEm": "pirilampo",
 "cenario": "floresta numa noite de verão",
@@ -3978,7 +3812,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 46,
-"col": "c5",
+"col": "outono",
 "titulo": "O coelho e a cenoura gigante",
 "kikoEm": "coelho",
 "cenario": "horta à beira da floresta",
@@ -4073,7 +3907,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 47,
-"col": "c5",
+"col": "verao",
 "titulo": "A flor que só abria à noite",
 "kikoEm": "gato",
 "cenario": "jardim da avó no Ticino, à noite",
@@ -4164,7 +3998,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 48,
-"col": "c5",
+"col": "animais",
 "titulo": "O dinossauro e a floresta antiga",
 "kikoEm": "dinossauro",
 "cenario": "floresta de há muitos milhões de anos e floresta de hoje",
@@ -4244,98 +4078,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 49,
-"col": "c5",
-"titulo": "O panda e o bambu",
-"kikoEm": "panda",
-"cenario": "bosque de bambu",
-"licao": "comer bem dá energia",
-"estilo": "humor",
-"cenas": [
-{
-"fundo": "caminho",
-"kiko": "panda",
-"de": 0
-},
-{
-"fundo": "caminho",
-"kiko": "cara-feliz",
-"de": 4
-},
-{
-"fundo": "caminho",
-"kiko": "cara-com-sono",
-"de": 10
-},
-{
-"fundo": "caminho",
-"kiko": "panda",
-"de": 16
-},
-{
-"fundo": "caminho",
-"kiko": "cara-curiosa",
-"de": 25
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-orgulhosa",
-"de": 29
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 33
-}
-],
-"palavras": 714,
-"paragrafos": [
-"Num bosque de bambu, verde e fresquinho, vivia um panda chamado Bambino.",
-"O Bambino era redondo, fofo, branco e preto, com manchas escuras à volta dos olhos que pareciam óculos de sol. E era muito, muito guloso.",
-"Os pandas comem bambu. Muito bambu. Folhas, caules, rebentos, tudo. É o que lhes dá força para subir às árvores, rebolar na erva e brincar o dia inteiro.",
-"Mas o Bambino tinha descoberto outra coisa.",
-"Um dia, ao pé do caminho da floresta, uma família tinha feito um piquenique. E tinha deixado cair um pacote de bolachas de chocolate.",
-"O Bambino provou uma. E os olhos dele brilharam.",
-"— Isto — disse ele — é a melhor coisa do mundo.",
-"Desde esse dia, o Bambino não queria outra coisa. Ia todos os dias ao caminho à procura de restos de piqueniques. Bolachas. Gomas. Rebuçados. Batatas fritas. E o bambu ficava esquecido, a crescer sozinho.",
-"— Bambino — dizia a mãe panda — come o teu bambu.",
-"— Bambu é aborrecido — respondia o Bambino, com a boca cheia de gomas. — É verde e sabe a… verde.",
-"Ao princípio, estava tudo bem. Mas depois começaram a acontecer coisas estranhas.",
-"O Bambino tentou subir à árvore preferida. Chegou a meio e ficou pendurado, sem forças, a escorregar devagarinho até cair de rabo no chão. Pum.",
-"Tentou rebolar pela encosta com os primos. Rebolou uma vez e ficou deitado, a arfar.",
-"Tentou brincar às escondidas. Escondeu-se atrás de um arbusto e adormeceu. Ninguém o encontrou durante duas horas.",
-"E à noite, em vez de dormir bem, tinha dores de barriga e acordava rabugento.",
-"— Não percebo — disse o Bambino, deitado de costas, com a barriga a fazer barulhos esquisitos. — Como tanta coisa boa e fico sem força nenhuma.",
-"— Hum — disse uma vozinha em cima da barriga dele.",
-"Era um panda pequenino como uma noz. Azul e branco, com manchas escuras à volta dos olhos e uma barriga que brilhava como uma lamparina.",
-"— Eu sou o Kiko — disse ele. — Hoje sou panda. Diz-me uma coisa, Bambino: quando foi a última vez que comeste bambu?",
-"O Bambino pensou. E pensou. E pensou.",
-"— Já não me lembro.",
-"— Então já sei o que se passa — disse o Kiko. — Tu és como um foguetão. As bolachas e as gomas são como fogo-de-artifício: fazem «pum!», brilham um bocadinho, e acabam logo. O bambu é como lenha: arde devagar e dá energia o dia todo.",
-"O Bambino franziu o nariz.",
-"— Mas o bambu sabe a verde.",
-"— Já experimentaste comê-lo de maneiras diferentes? — perguntou o Kiko, a piscar o olho.",
-"E o Kiko mostrou-lhe. Os rebentos novos de bambu, macios e doces, que estalavam entre os dentes. As folhas tenras do cimo, que sabiam a chá fresco. Os caules estaladiços, bons para roer devagar enquanto se olha para as nuvens. E até a água fresquinha que se junta nas folhas de manhã.",
-"O Bambino provou. Primeiro com cara feia. Depois com cara de surpresa. Depois com cara de quem quer mais.",
-"— Isto… afinal não é aborrecido — disse ele, de boca cheia. — Este rebento sabe a milho doce!",
-"Nesse dia comeu bambu ao pequeno-almoço, ao almoço e ao lanche. E guardou uma bolacha de chocolate para o fim, só uma, como sobremesa, que soube muito melhor por ser só uma.",
-"E no dia seguinte?",
-"O Bambino subiu à árvore mais alta do bosque, sem escorregar. Rebolou pela encosta cinco vezes seguidas e ainda pediu mais. E nas escondidas, encontrou toda a gente em dois minutos.",
-"— Bambino! — disse a mãe, espantada. — Estás cheio de energia!",
-"— É o bambu — disse o Bambino, todo orgulhoso. — É combustível de panda.",
-"Nessa noite, o Bambino deitou-se na sua cama de folhas. A barriga estava quieta e quentinha. O corpo estava cansado, mas cansado de brincar, que é o melhor cansaço que há.",
-"E adormeceu logo. Sem dores. Sem rabugice.",
-"— Boa noite, Kiko — disse ele, a bocejar.",
-"— Boa noite, foguetão — disse o Kiko.",
-"E tu? O que comeste hoje que te deu força para brincar?",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"Amanhã, a tua energia vai estar à tua espera. Agora, é hora de descansar."
-],
-"audio": null
-},
-{
 "id": 50,
-"col": "c5",
+"col": "animais",
 "titulo": "O lago dos sapos cantores",
 "kikoEm": "pato",
 "cenario": "lago da floresta ao anoitecer",
@@ -4431,185 +4175,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 51,
-"col": "c6",
-"titulo": "O pinguim que nadava devagar",
-"kikoEm": "pinguim",
-"cenario": "mar gelado e colónia de pinguins",
-"licao": "devagar também se chega",
-"estilo": "humor e surpresa",
-"cenas": [
-{
-"fundo": "neve",
-"kiko": "pinguim",
-"de": 0
-},
-{
-"fundo": "neve",
-"kiko": "cara-a-consolar",
-"de": 9
-},
-{
-"fundo": "neve",
-"kiko": "pinguim",
-"de": 11
-},
-{
-"fundo": "neve",
-"kiko": "cara-curiosa",
-"de": 16
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-surpreendida",
-"de": 23
-},
-{
-"fundo": "neve",
-"kiko": "coracao",
-"de": 32
-},
-{
-"fundo": "neve",
-"kiko": "a-dormir",
-"de": 37
-}
-],
-"palavras": 683,
-"paragrafos": [
-"Lá longe, no fim do mundo, onde o mar é azul-escuro e o gelo brilha como açúcar, vivia uma colónia de pinguins.",
-"Os pinguins são desajeitados em terra. Andam aos tropeções, a balançar de um lado para o outro, como quem vai cair a qualquer momento. Mas na água são rápidos como setas. Mergulham, viram, rodopiam e apanham peixes num instante.",
-"Todos, menos o Lino.",
-"O Lino era um pinguim pequenino, de barriga branca e bico amarelo. E nadava devagar. Muito devagar. Tão devagar que até as alforrecas o ultrapassavam.",
-"Todas as manhãs, os pinguins faziam fila na beira do gelo e saltavam para o mar, splash, splash, splash, à procura de peixes para o pequeno-almoço.",
-"— Vamos, Lino! — gritavam os primos. — Quem chegar primeiro aos peixes come mais!",
-"E desapareciam, rápidos como balas.",
-"O Lino saltava também. Splash. E nadava. Devagar. Com calma. A olhar para tudo.",
-"Quando chegava aos peixes, já os outros tinham comido tudo e estavam a voltar.",
-"— Outra vez último, Lino! — riam-se eles. — Vais morrer de fome!",
-"O Lino não dizia nada. Mas ficava triste.",
-"Uma noite, ficou sentado sozinho na ponta do gelo, a olhar para o mar escuro, quando uma luzinha amarela pousou ao lado dele.",
-"Era um pinguim. Pequenino como uma noz, azul e branco, com um bico dourado e uma barriga que brilhava como uma lamparina.",
-"— Olá — disse ele. — Eu sou o Kiko. Hoje sou pinguim. Estás com fome?",
-"— Estou sempre com fome — disse o Lino. — Sou o mais lento. Quando chego, já não há peixe.",
-"O Kiko inclinou a cabeça.",
-"— E enquanto nadas devagar, o que é que vês?",
-"O Lino pensou.",
-"— Vejo tudo — disse. — Vejo as conchas no fundo. Vejo as algas a ondular. Vejo os caranguejos a esconderem-se. E vejo os peixes.",
-"— Os peixes? — perguntou o Kiko.",
-"— Sim — disse o Lino. — Os outros nadam tão depressa que os peixes fogem logo. Fazem muita onda, muito barulho. Os peixes assustam-se e escondem-se nas rochas. Mas eu nado devagar, e os peixes não se assustam comigo. Às vezes nadam mesmo ao meu lado.",
-"O Kiko arregalou os olhos e a barriga dele brilhou mais.",
-"— Lino — disse ele. — E se amanhã não fosses atrás dos outros? E se fosses ao teu ritmo, para onde os peixes se escondem?",
-"No dia seguinte, os pinguins saltaram todos para a água, splash, splash, splash, e desataram a nadar para os sítios do costume.",
-"Mas os peixes, assustados com tanta confusão, fugiram todos. Esconderam-se numa gruta de gelo, ao fundo, onde a água estava calma e silenciosa.",
-"Os pinguins rápidos procuraram. E procuraram. E não encontraram nada. Voltaram para o gelo de barriga vazia, cansados e rabugentos.",
-"E o Lino?",
-"O Lino tinha nadado devagar, devagarinho, sem fazer ondas, até à gruta de gelo. Os peixes viram-no chegar e nem se mexeram, porque ele era tão calmo que não metia medo. E o Lino comeu um pequeno-almoço enorme. O maior da vida dele.",
-"E depois teve uma ideia.",
-"Voltou ao gelo, devagarinho, e disse aos primos:",
-"— Eu sei onde estão os peixes. Venham comigo. Mas há uma regra: temos de ir devagar.",
-"Os primos olharam uns para os outros. Ir devagar? Eles? Mas estavam com tanta fome…",
-"E foram. Todos atrás do Lino, em fila, devagarinho, sem fazer ondas, sem barulho. Pela primeira vez, viram as conchas no fundo. As algas a ondular. Os caranguejos a espreitar.",
-"E quando chegaram à gruta, os peixes ainda lá estavam. Calmos. E houve peixe para todos.",
-"Nessa noite, a colónia inteira dormiu de barriga cheia, encostada uns aos outros no gelo.",
-"— Lino — disse um primo, a bocejar. — Amanhã ensinas-nos a nadar devagar?",
-"O Lino sorriu.",
-"O Kiko acendeu a barriga devagarinho por cima da colónia adormecida.",
-"— Vês? — sussurrou ele. — Devagar também se chega. Às vezes, até se chega primeiro.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"E nada devagarinho para dentro do sono, como um pinguim calmo num mar azul."
-],
-"audio": null
-},
-{
-"id": 52,
-"col": "c6",
-"titulo": "O farol que contava estrelas",
-"kikoEm": "raposa",
-"cenario": "aldeia portuguesa à beira-mar",
-"licao": "guiar os outros é bonito",
-"estilo": "contada pelo farol, com lição das estrelas",
-"cenas": [
-{
-"fundo": "farol",
-"kiko": "cara-curiosa",
-"de": 0
-},
-{
-"fundo": "caminho",
-"kiko": "com-luz-nas-maos",
-"de": 3
-},
-{
-"fundo": "farol",
-"kiko": "raposa",
-"de": 7
-},
-{
-"fundo": "caminho",
-"kiko": "a-ler",
-"de": 13
-},
-{
-"fundo": "farol",
-"kiko": "cara-a-consolar",
-"de": 19
-},
-{
-"fundo": "caminho",
-"kiko": "coracao",
-"de": 27
-},
-{
-"fundo": "farol",
-"kiko": "a-dormir",
-"de": 32
-}
-],
-"palavras": 657,
-"paragrafos": [
-"Eu sou um farol.",
-"Estou na ponta de uma aldeia branca, em Portugal, em cima de uma rocha, a olhar para o mar. Tenho riscas vermelhas e brancas, como um rebuçado, e lá em cima, no topo, uma luz que gira, gira, gira a noite inteira.",
-"Há cem anos que guio os barcos. Quando a noite cai, acendo a minha luz e digo-lhes: por aqui. Cuidado com as rochas. A casa é ali.",
-"Mas não estou sozinho a guiar. Tenho ajudantes no céu.",
-"As estrelas.",
-"Todas as noites, enquanto a minha luz gira, eu conto-as. Uma, duas, três… E conheço-as todas pelo nome. Conheço a Estrela Polar, que nunca se mexe e mostra sempre o Norte. Conheço as Três Marias, em fila, como três irmãs de mãos dadas. Conheço a Vésper, que é a primeira a aparecer ao fim da tarde, tão brilhante que parece uma lanterna.",
-"Os pescadores antigos também as conheciam. Quando não havia faróis, eram as estrelas que os levavam a casa.",
-"Uma noite de verão, apareceu-me uma raposinha à porta. Uma raposinha azul, pequenina como uma noz, com uma cauda fofa e uma barriga que brilhava. Disse que se chamava Kiko.",
-"E trazia companhia. Uma menina chamada Matilde, de nove anos, que estava de férias na aldeia, em casa dos avós.",
-"— Senhor Farol — disse o Kiko, muito educado. — A Matilde quer aprender as estrelas.",
-"— Porquê? — perguntei eu.",
-"— Por causa do meu irmão — disse a Matilde. — O Duarte. Tem quatro anos e tem medo do escuro. Quando voltamos da praia ao fim do dia e começa a ficar de noite, ele chora e não quer andar.",
-"Eu pensei nisso. Os faróis pensam devagar, enquanto a luz dá voltas.",
-"— Senta-te aqui nas minhas pedras — disse eu. — E olha para cima.",
-"E ensinei-lhe.",
-"Ensinei-lhe a Vésper, a primeira estrela da noite. «Quando a Vésper aparece», disse eu, «quer dizer que a noite está a chegar com cuidado, a pedir licença.»",
-"Ensinei-lhe as Três Marias. «Estão sempre juntas», disse eu. «Nunca nenhuma fica sozinha.»",
-"Ensinei-lhe a Estrela Polar. «Esta nunca se mexe. Se te perderes, procura-a. Ela mostra o caminho.»",
-"A Matilde ficou até tarde, a olhar, a repetir os nomes baixinho. O Kiko adormeceu enrolado na cauda, em cima de uma pedra morna.",
-"No dia seguinte, ao fim da tarde, a Matilde e o Duarte voltavam da praia com os avós. O sol foi-se embora atrás do mar. O céu ficou cor de laranja, depois cor-de-rosa, depois azul-escuro.",
-"E o Duarte começou a choramingar.",
-"— Está a ficar escuro… não quero…",
-"Mas a Matilde pegou-lhe na mão.",
-"— Duarte, olha para cima. Vês aquela estrela muito brilhante? É a Vésper. É a primeira de todas. Chega antes das outras para dizer que a noite vem com cuidado.",
-"O Duarte parou de chorar e olhou.",
-"— E aquelas três? — perguntou ele, a apontar.",
-"— São as Três Marias — disse a Matilde. — São irmãs. Andam sempre juntas, como nós.",
-"O Duarte apertou a mão da irmã com mais força. Mas agora não era medo. Era outra coisa.",
-"E foram assim pelo caminho até casa, de mãos dadas, a contar estrelas. A Matilde a ensinar, o Duarte a perguntar. E quando chegaram, o Duarte já não tinha medo nenhum.",
-"Eu vi tudo cá de cima, a girar a minha luz.",
-"E fiquei a pensar. Há cem anos que guio barcos. Mas naquela noite, uma menina de nove anos guiou o irmão. Sem lanterna, sem luz. Só com aquilo que sabia, e com vontade de ajudar.",
-"Não há nada mais bonito do que isso.",
-"Agora é tarde. Os barcos estão no porto. O Duarte dorme. A Matilde dorme. O Kiko dorme nas minhas pedras.",
-"E eu fico acordado, como sempre, a contar as estrelas. Uma… duas… três…",
-"Fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
-"Eu guardo o mar por ti. Boa noite."
-],
-"audio": null
-},
-{
 "id": 53,
-"col": "c6",
+"col": "verao",
 "titulo": "O barquinho do lago",
 "kikoEm": "pato",
 "cenario": "lago de Lucerna ao fim da tarde",
@@ -4695,101 +4262,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 54,
-"col": "c6",
-"titulo": "A concha que guardava o mar",
-"kikoEm": "pirilampo",
-"cenario": "quarto na Suíça e praia em Portugal",
-"licao": "as memórias boas ficam connosco",
-"estilo": "saudade e memória",
-"cenas": [
-{
-"fundo": "farol",
-"kiko": "presente",
-"de": 0
-},
-{
-"fundo": "neve",
-"kiko": "cara-a-consolar",
-"de": 4
-},
-{
-"fundo": "quarto",
-"kiko": "a-acenar",
-"de": 9
-},
-{
-"fundo": "quarto",
-"kiko": "auscultadores",
-"de": 12
-},
-{
-"fundo": "farol",
-"kiko": "coracao",
-"de": 18
-},
-{
-"fundo": "quarto",
-"kiko": "cara-feliz",
-"de": 30
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 36
-}
-],
-"palavras": 614,
-"paragrafos": [
-"A Inês tinha uma concha.",
-"Não era uma concha qualquer. Era grande, enrolada como um caracol, cor-de-rosa por dentro e creme por fora, com riscas castanhas como as de um tigre. Tinha-a encontrado no último dia das férias, na praia da aldeia da avó, em Portugal, mesmo na beira da água, quando a onda recuou.",
-"— Leva-a contigo — disse a avó. — Assim levas um bocadinho do mar.",
-"E a Inês trouxe-a para a Suíça, embrulhada numa meia, dentro da mochila.",
-"Agora estava em cima da mesinha de cabeceira, no quarto dela. E lá fora era inverno. A neve tapava os telhados de Zurique, o céu estava cinzento, e às cinco da tarde já era noite.",
-"A Inês tinha saudades.",
-"Saudades da avó. Do sol. Do cheiro a sardinhas assadas no quintal. Da água fria do mar a bater-lhe nos tornozelos. Das noites quentes na varanda, a ouvir os grilos.",
-"Nessa noite, não conseguia dormir. Pegou na concha e ficou a olhar para ela.",
-"— Já nem me lembro bem de como era o mar — sussurrou ela, triste.",
-"— Encosta-a ao ouvido — disse uma voz.",
-"Na mesinha de cabeceira, ao lado do candeeiro, estava uma luzinha amarela. Era um pirilampo redondinho e azul, com antenas que acabavam em bolinhas de luz e uma barriga que brilhava.",
-"— Eu sou o Kiko — disse ele. — Encosta a concha ao ouvido. Devagarinho.",
-"A Inês encostou.",
-"E ouviu.",
-"Shhhhhhh… shhhhhhh…",
-"Era o mar. O som das ondas, a ir e a vir. Longe, baixinho, mas era o mar.",
-"— Está aqui dentro! — sussurrou a Inês.",
-"— Fecha os olhos — disse o Kiko. — E continua a ouvir.",
-"A Inês fechou os olhos.",
-"Shhhhhhh…",
-"E de repente, lembrou-se. Lembrou-se do sol quente nos ombros. Da areia a fugir debaixo dos pés quando a onda recuava. Do grito das gaivotas. Do avô a ensiná-la a fazer castelos com torres de areia molhada.",
-"Shhhhhhh…",
-"Lembrou-se da avó a chamar da janela: «Inês, vem lanchar!» E do pão com manteiga e açúcar, que sabia a férias.",
-"Shhhhhhh…",
-"Lembrou-se da última noite, sentada na varanda ao colo da avó, a ver as luzes dos barcos lá longe no mar. E da avó a cantar baixinho uma canção antiga.",
-"A Inês abriu os olhos. Estavam um bocadinho molhados. Mas ela estava a sorrir.",
-"— Afinal lembro-me de tudo — disse ela.",
-"— As memórias boas são como esta concha — disse o Kiko. — Parecem pequeninas e fechadas. Mas quando as encostas ao coração e escutas com atenção, está lá tudo. O mar inteiro.",
-"— E elas não fogem? — perguntou a Inês. — Mesmo que passe muito tempo?",
-"— As memórias boas ficam connosco — disse o Kiko. — Às vezes escondem-se, como o mar dentro da concha. Mas não fogem. E quando tiveres saudades, é só procurares.",
-"A Inês ficou a pensar.",
-"No dia seguinte, ligou à avó. E contou-lhe da concha, e do mar lá dentro.",
-"— Sabes, Inês — disse a avó, do outro lado do telefone —, eu também tenho uma coisa tua. O balde vermelho que deixaste na praia. Está aqui na varanda. Quando tenho saudades tuas, olho para ele.",
-"A Inês riu-se.",
-"— Então estamos as duas a guardar memórias, avó.",
-"— Estamos — disse a avó. — Até ao verão.",
-"Nessa noite, a Inês adormeceu com a concha encostada à almofada, ao pé do ouvido.",
-"Shhhhhhh… shhhhhhh…",
-"E sonhou com o mar.",
-"Agora é a tua vez. Pensa numa memória boa. Um dia feliz. Um sítio de que gostas. Alguém que te abraça.",
-"Encosta-a ao coração. E escuta.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"Shhhhhhh… boa noite."
-],
-"audio": null
-},
-{
 "id": 55,
-"col": "c6",
+"col": "amizade",
 "titulo": "O peixinho perdido",
 "kikoEm": "pinguim",
 "cenario": "fundo do mar",
@@ -4879,188 +4353,12 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 56,
-"col": "c6",
-"titulo": "Os corais que brilhavam",
-"kikoEm": "unicórnio",
-"cenario": "recife de coral à noite",
-"licao": "cada um tem a sua luz",
-"estilo": "humor e encanto",
-"cenas": [
-{
-"fundo": "nuvens",
-"kiko": "com-luz-nas-maos",
-"de": 0
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-surpreendida",
-"de": 10
-},
-{
-"fundo": "nuvens",
-"kiko": "unicornio",
-"de": 13
-},
-{
-"fundo": "nuvens",
-"kiko": "cara-curiosa",
-"de": 17
-},
-{
-"fundo": "caminho",
-"kiko": "cara-feliz",
-"de": 25
-},
-{
-"fundo": "caminho",
-"kiko": "coracao",
-"de": 34
-},
-{
-"fundo": "nuvens",
-"kiko": "a-dormir",
-"de": 35
-}
-],
-"palavras": 674,
-"paragrafos": [
-"No fundo do mar, num sítio onde a água é quente e transparente, há um recife de coral. E à noite, quando o sol se vai embora, os corais acendem-se.",
-"Não é magia. É mesmo assim. Há corais e bichinhos do mar que brilham no escuro, com luzes suaves, azuis, verdes, cor-de-rosa. E o recife fica como uma cidade iluminada debaixo de água.",
-"Naquele recife viviam três corais muito vaidosos.",
-"O Coral Azul, que brilhava como o céu de verão.",
-"O Coral Verde, que brilhava como uma esmeralda.",
-"E a Coral Rosa, que brilhava como um algodão-doce.",
-"E os três tinham uma discussão que nunca acabava.",
-"— Eu sou o que brilha mais — dizia o Azul.",
-"— Não és nada — dizia o Verde. — Eu sou muito mais brilhante.",
-"— Vocês os dois estão enganados — dizia a Rosa. — Toda a gente sabe que sou eu.",
-"E todas as noites faziam um concurso. Cada um enchia-se de luz o mais que podia. Mais! Mais! Mais forte!",
-"O recife ficava tão iluminado que parecia de dia. Os peixes não conseguiam dormir. Os caranguejos tapavam os olhos com as pinças. Os cavalos-marinhos, coitados, que são muito sensíveis, andavam com olheiras.",
-"— Isto não pode continuar — disse um polvo velho, rabugento. — Ninguém dorme neste recife há uma semana!",
-"Foi nessa noite que chegou uma luzinha nova ao recife. Era um unicórnio. Um unicórnio do mar, pequenino como uma noz, azul, com um corno dourado, uma crina de algas e uma barriga que brilhava.",
-"— Olá — disse ele. — Eu sou o Kiko. Está tanta luz aqui que se via da superfície. Está tudo bem?",
-"Os três corais começaram a falar ao mesmo tempo.",
-"— Kiko! Diz-nos tu! Qual de nós brilha mais?",
-"O Kiko olhou para o Azul. Depois para o Verde. Depois para a Rosa. Pensou muito.",
-"— Não sei — disse ele. — Com tanta luz, não consigo ver nenhum de vocês.",
-"Os corais ficaram muito surpreendidos.",
-"— Como assim? — disse o Azul.",
-"— Quando os três brilham com toda a força ao mesmo tempo — explicou o Kiko —, as cores misturam-se todas. Fica tudo branco, a encandear. O azul desaparece. O verde desaparece. O rosa desaparece. Ninguém vê a cor bonita de cada um.",
-"Os corais olharam uns para os outros. Nunca tinham pensado nisso.",
-"— Querem experimentar uma coisa? — disse o Kiko. — Brilhem só um bocadinho. Devagar. Com calma. Cada um com a sua luz, sem tentar ganhar.",
-"Os corais hesitaram. Mas estavam cansados. Muito cansados de tanto concurso.",
-"E baixaram a luz.",
-"O Azul ficou um azul suave, como o céu ao fim da tarde.",
-"O Verde ficou um verde macio, como musgo ao luar.",
-"A Rosa ficou um cor-de-rosa meigo, como bochechas de bebé.",
-"E aconteceu uma coisa bonita. Agora via-se tudo. As três cores lado a lado, a brilhar devagarinho. Azul, verde, rosa. Como um arco-íris debaixo de água.",
-"E entre elas, outras luzes que ninguém tinha visto, porque estavam escondidas pela luz forte. Pequenas alforrecas cor de lilás. Um peixinho com pintinhas amarelas. Uma estrela-do-mar cor de laranja, que brilhava baixinho, envergonhada.",
-"— Que bonito — sussurrou a Rosa.",
-"— Eu nem sabia que a estrela-do-mar brilhava — disse o Verde.",
-"— Nem eu — disse o Azul. — Estava sempre a tapá-la.",
-"— Cada um tem a sua luz — disse o Kiko. — Não é preciso ser a mais forte. Quando cada um brilha à sua maneira, sem apagar os outros, o recife fica muito mais bonito.",
-"Nessa noite, pela primeira vez em muito tempo, o recife ficou calmo. As luzes brilhavam suaves, todas juntas, como uma manta de cores.",
-"Os peixes adormeceram entre as algas. Os caranguejos destaparam os olhos. Os cavalos-marinhos enrolaram as caudas nos corais e fecharam os olhos. E até o polvo rabugento suspirou de alívio e dormiu.",
-"O Kiko apagou a barriga devagarinho.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"Azul… verde… rosa… luzes suaves, a embalar o mar. Boa noite."
-],
-"audio": null
-},
-{
-"id": 57,
-"col": "c6",
-"titulo": "A tartaruga sem pressa",
-"kikoEm": "elefante",
-"cenario": "praia em Portugal ao fim do dia",
-"licao": "a pressa estraga as coisas",
-"estilo": "humor e calma",
-"cenas": [
-{
-"fundo": "farol",
-"kiko": "cara-a-consolar",
-"de": 0
-},
-{
-"fundo": "farol",
-"kiko": "cara-surpreendida",
-"de": 10
-},
-{
-"fundo": "farol",
-"kiko": "elefante",
-"de": 14
-},
-{
-"fundo": "farol",
-"kiko": "ampulheta",
-"de": 18
-},
-{
-"fundo": "farol",
-"kiko": "cara-feliz",
-"de": 25
-},
-{
-"fundo": "farol",
-"kiko": "cara-orgulhosa",
-"de": 29
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 32
-}
-],
-"palavras": 680,
-"paragrafos": [
-"O Lourenço fazia tudo a correr.",
-"Comia a correr, e ficava com soluços. Vestia-se a correr, e saía de casa com a camisola ao contrário. Lavava os dentes a correr, e ficava com pasta de dentes no nariz. Fazia os trabalhos de casa a correr, e as letras saíam tortas como minhocas.",
-"— Lourenço — dizia a mãe — devagar.",
-"— Não há tempo! — dizia o Lourenço, já a correr para outra coisa.",
-"Nesse verão, estavam de férias numa praia em Portugal, perto de casa dos avós. E o Lourenço queria fazer o maior castelo de areia da praia.",
-"Começou logo de manhã. A correr. Cavou depressa, encheu o balde depressa, virou-o depressa.",
-"E o castelo caiu.",
-"Tentou outra vez. Mais depressa. Caiu outra vez.",
-"Tentou uma terceira vez, a correr como um foguete. E quando ia pôr a última torre, tropeçou no balde e caiu em cima do castelo inteiro.",
-"Ficou sentado na areia, de braços cruzados, com areia no cabelo, zangado com o mundo.",
-"E foi então que viu uma coisa a sair do mar.",
-"Era uma tartaruga. Uma tartaruga marinha enorme, com uma carapaça verde e castanha, coberta de algas pequeninas, como se tivesse um jardim às costas. Saía da água devagar. Muito devagar. Uma pata. Depois outra. Depois outra. A areia molhada fazia «flop» debaixo de cada pata.",
-"O Lourenço ficou a olhar.",
-"— Porque é que ela é tão lenta? — resmungou.",
-"— Fruuu — disse uma vozinha ao pé dele. — Porque tem cem anos e não tem pressa nenhuma.",
-"O Lourenço olhou para baixo. Ao lado do balde estava um elefantezinho. Azul, pequenino como uma noz, com orelhas grandes como folhas e uma tromba pequenina. E uma barriga que brilhava.",
-"— Eu sou o Kiko — disse ele. — Hoje sou elefante. Os elefantes também são devagarinhos. Queres ver uma coisa?",
-"E apontou com a tromba para a tartaruga.",
-"A tartaruga tinha chegado à areia seca, lá em cima, perto das dunas. E estava a fazer uma coisa muito cuidadosa. Com as patas de trás, cavava um buraco. Devagar. Uma pazada de areia. Parava. Respirava. Outra pazada. Parava. Respirava.",
-"— O que é que ela está a fazer? — sussurrou o Lourenço.",
-"— Está a fazer um ninho — disse o Kiko. — Para pôr os ovos. Se fizer à pressa, o buraco cai. A areia tapa os ovos mal. E os bebés não nascem. Por isso faz devagar. Bem feito. Uma vez só.",
-"O Lourenço ficou a ver. Durante muito tempo. A tartaruga cavou, pôs os ovos, tapou-os com cuidado, alisou a areia por cima como quem aconchega um cobertor. E depois, devagarinho, voltou para o mar.",
-"Nunca se tinha apressado. E tinha feito tudo perfeito.",
-"— Kiko — disse o Lourenço. — Achas que eu consigo fazer o castelo devagar?",
-"— Acho que sim — disse o Kiko. — Eu ajudo. Eu tenho uma tromba.",
-"E fizeram. Devagar.",
-"O Lourenço molhou bem a areia. Encheu o balde e calcou-a com as mãos, devagarinho. Virou-o com cuidado. E levantou-o, muito, muito devagar.",
-"E a torre ficou de pé.",
-"Fez outra. Devagar. E outra. O Kiko enchia a tromba de água do mar e regava a areia, «fruuu», para ficar molhadinha e firme. Fizeram muralhas, pontes, um fosso à volta. E no fim, uma bandeira feita com um pauzinho e uma folha.",
-"Quando o sol começou a pôr-se, o castelo do Lourenço era o maior da praia. As pessoas paravam para ver. O avô tirou uma fotografia.",
-"— Como é que fizeste isto? — perguntou a mãe, admirada.",
-"— Devagar — disse o Lourenço, a sorrir. — Como a tartaruga.",
-"Nessa noite, o Lourenço lavou os dentes devagar. Sem pasta no nariz. Vestiu o pijama devagar, do lado certo. E deitou-se devagar na cama, com o corpo cansado do sol.",
-"Lá na praia, debaixo da areia morna, os ovos da tartaruga dormiam. Daqui a umas semanas, iam nascer tartaruguinhas. Sem pressa nenhuma.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"Devagar… devagarinho… como uma tartaruga a voltar para o mar. Boa noite."
-],
-"audio": null
-},
-{
 "id": 58,
-"col": "c6",
+"col": "amizade",
 "titulo": "A onda que queria dormir",
 "kikoEm": "pirilampo",
-"cenario": "mar de uma aldeia portuguesa à noite",
-"licao": "até o mar descansa",
+"cenario": "Lago Léman à noite",
+"licao": "até o lago descansa",
 "estilo": "muito calma, ritmo de ondas, para adormecer",
 "cenas": [
 {
@@ -5099,29 +4397,29 @@ window.KIKO_HISTORIAS=[
 "de": 32
 }
 ],
-"palavras": 556,
+"palavras": 570,
 "paragrafos": [
-"Numa praia pequenina, ao pé de uma aldeia branca em Portugal, vivia uma onda.",
+"No Lago Léman, que é tão grande que parece um mar, há uma praia pequenina ao pé de uma aldeia com vinhas. E nessa praia vivia uma onda.",
 "Chamava-se Marola.",
 "Era uma onda pequena, com uma crista de espuma branca, como um chapéu de renda. E durante o dia, a Marola não parava.",
-"Ia até à areia. Voltava para o mar. Ia até à areia. Voltava para o mar. Brincava com as crianças, que fugiam aos gritos quando ela lhes molhava os pés. Empurrava as bolas de praia. Levava as conchas para a frente e para trás. Fazia cócegas aos caranguejos.",
+"Ia até à areia. Voltava para o lago. Ia até à areia. Voltava para o lago. Brincava com as crianças, que fugiam aos gritos quando ela lhes molhava os pés. Empurrava as bolas de praia. Levava as conchas para a frente e para trás. Fazia cócegas aos caranguejos.",
 "Ia e vinha. Ia e vinha. Todo o dia.",
 "E quando chegava a noite, a Marola estava cansadíssima.",
 "— Quero dormir — dizia ela. — Mas as ondas não param. Como é que uma onda dorme?",
 "Uma noite, quando a praia já estava vazia e a Lua estava alta, uma luzinha amarela pousou na espuma da Marola. Era um pirilampo redondinho e azul, com uma barriga que brilhava como uma lamparina.",
 "— Olá, Marola — disse ele, muito baixinho. — Eu sou o Kiko. Estás cansada?",
 "— Muito — disse a Marola. — Mas não sei dormir. Nunca paro.",
-"— Ah — disse o Kiko. — Mas o mar sabe. Vou mostrar-te.",
+"— Ah — disse o Kiko. — Mas o lago sabe. Vou mostrar-te.",
 "E o Kiko pousou mesmo no meio da Marola, e começou a falar devagar. Muito devagar. Ao ritmo dela.",
 "— Quando vais até à areia… respira para dentro.",
 "A Marola foi até à areia, devagarinho. Shhhhh.",
-"— Quando voltas para o mar… respira para fora.",
-"A Marola voltou para o mar. Haaaaa.",
+"— Quando voltas para o lago… respira para fora.",
+"A Marola voltou para o lago. Haaaaa.",
 "— Outra vez — sussurrou o Kiko. — Mais devagar.",
 "Shhhhhh… vai até à areia.",
-"Haaaaaa… volta para o mar.",
-"E a Marola reparou numa coisa. À volta dela, todas as outras ondas estavam a fazer o mesmo. Mais devagar. Mais baixinho. O mar inteiro estava a abrandar.",
-"— O mar também se cansa — disse o Kiko. — Durante o dia, o vento sopra e as ondas correm. Mas à noite, o vento vai dormir. E o mar fica calmo. As ondas não param, mas ficam pequeninas e lentas. Assim é que o mar descansa. A respirar devagar.",
+"Haaaaaa… volta para o lago.",
+"E a Marola reparou numa coisa. À volta dela, todas as outras ondas estavam a fazer o mesmo. Mais devagar. Mais baixinho. O lago inteiro estava a abrandar.",
+"— O lago também se cansa — disse o Kiko. — Durante o dia, o vento sopra e as ondas correm. Mas à noite, o vento vai dormir. E o lago fica calmo. As ondas não param, mas ficam pequeninas e lentas. Assim é que o lago descansa. A respirar devagar.",
 "Shhhhhhh…",
 "Haaaaaaa…",
 "A Marola foi ficando mais baixa. A espuma branca ficou mais fininha. Já não ia tão longe na areia. Só um bocadinho. Só até à pontinha da praia, onde a areia é mais macia.",
@@ -5130,26 +4428,26 @@ window.KIKO_HISTORIAS=[
 "Haaaaaaa…",
 "A Lua desenhou um caminho de prata em cima da água. E a Marola deitou-se em cima dele, comprida e quieta.",
 "— Kiko — disse ela, com uma voz de quem já está quase a dormir. — Estou a descansar.",
-"— Estás — disse o Kiko. — Estás a respirar como o mar.",
+"— Estás — disse o Kiko. — Estás a respirar como o lago.",
 "Shhhhhhh…",
 "Haaaaaaa…",
 "O Kiko foi apagando a luz da barriga devagarinho. Muito devagarinho. Ao ritmo da onda.",
 "E agora é a tua vez. Imagina que és uma onda pequenina, numa praia calma, à noite.",
 "Respira para dentro… e vai até à areia. Shhhhhhh…",
-"Respira para fora… e volta para o mar. Haaaaaaa…",
+"Respira para fora… e volta para o lago. Haaaaaaa…",
 "Outra vez. Mais devagar.",
 "Shhhhhhh…",
 "Haaaaaaa…",
 "O vento foi dormir. O barco balança. A Lua brilha.",
 "Shhhhhhh…",
 "Haaaaaaa…",
-"Até o mar descansa. Boa noite."
+"Até o lago descansa. Boa noite."
 ],
 "audio": null
 },
 {
 "id": 59,
-"col": "c6",
+"col": "verao",
 "titulo": "O cão que tinha medo da água",
 "kikoEm": "cão",
 "cenario": "lago suíço no verão",
@@ -5238,109 +4536,8 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 60,
-"col": "c6",
-"titulo": "O tesouro da maré baixa",
-"kikoEm": "raposa",
-"cenario": "praia de uma aldeia portuguesa na maré baixa",
-"licao": "o verdadeiro tesouro são os amigos",
-"estilo": "mistério e caça ao tesouro",
-"cenas": [
-{
-"fundo": "farol",
-"kiko": "cara-surpreendida",
-"de": 0
-},
-{
-"fundo": "quarto",
-"kiko": "raposa",
-"de": 9
-},
-{
-"fundo": "farol",
-"kiko": "cara-curiosa",
-"de": 13
-},
-{
-"fundo": "farol",
-"kiko": "raposa",
-"de": 16
-},
-{
-"fundo": "farol",
-"kiko": "cara-a-consolar",
-"de": 28
-},
-{
-"fundo": "farol",
-"kiko": "presente",
-"de": 32
-},
-{
-"fundo": "farol",
-"kiko": "coracao",
-"de": 37
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 40
-}
-],
-"palavras": 768,
-"paragrafos": [
-"O Gaspar encontrou o mapa numa garrafa.",
-"Estava presa entre as rochas, na ponta da praia da aldeia do avô, em Portugal. Uma garrafa de vidro verde, velha, com uma rolha de cortiça. E lá dentro, enrolado, um papel amarelado.",
-"O Gaspar abriu-a com o coração aos saltos. Desenrolou o papel.",
-"Era um mapa.",
-"Tinha a praia desenhada, com o farol e as rochas. Tinha setas, números e um X vermelho. E por baixo, uma frase escrita com letra antiga:",
-"«Na maré baixa, segue a raposa. O tesouro está onde o mar dorme.»",
-"— Um mapa do tesouro! — gritou o Gaspar.",
-"Mas havia um problema. O mapa estava rasgado. Faltava um bocado, mesmo ao pé do X.",
-"E o Gaspar estava sozinho. Os primos ainda não tinham chegado à aldeia. E os meninos da praia… bem, o Gaspar não os conhecia. Era tímido. Passava os dias sozinho, a fazer castelos.",
-"Nessa noite, não conseguia dormir a olhar para o mapa. Foi quando uma luzinha amarela pousou na janela.",
-"Era uma raposinha. Azul, pequenina como uma noz, com uma cauda fofa de ponta dourada e uma barriga que brilhava.",
-"— Segue a raposa — leu o Gaspar, de olhos arregalados. — És tu?",
-"— Talvez — disse o Kiko, a piscar o olho. — Eu sou o Kiko. Amanhã a maré baixa é às dez da manhã. Mas sabes uma coisa? Um mapa rasgado sozinho não chega. Vais precisar de ajuda.",
-"No dia seguinte, às dez, o mar tinha recuado muito. A praia estava enorme. Apareciam rochas, poças, algas, caminhos de areia molhada que de manhã estavam debaixo de água.",
-"O Gaspar foi com o mapa. E o Kiko ao ombro.",
-"A primeira seta mandava ir até à rocha grande em forma de baleia. O Gaspar encontrou-a. Mas depois o mapa dizia «20 passos de pirata para o lado do sol», e o Gaspar não sabia quanto era um passo de pirata.",
-"Ao pé da rocha estava uma menina a apanhar conchas. Tinha tranças e um balde azul.",
-"O Gaspar ficou vermelho. Mas o Kiko deu-lhe um empurrãozinho com a cauda.",
-"— Olá — disse o Gaspar, baixinho. — Sabes quanto é um passo de pirata?",
-"A menina chamava-se Benedita. E sabia. O avô dela era pescador e tinha-lhe ensinado.",
-"— É um passo grande, assim — disse ela, e saltou. — Porquê?",
-"O Gaspar mostrou-lhe o mapa.",
-"Os olhos da Benedita brilharam.",
-"— Posso ir contigo?",
-"E foram os dois. Vinte passos de pirata. Depois «até à poça onde mora o polvo». Mas havia muitas poças.",
-"Ao pé delas estava um menino com uma rede de pesca e óculos de mergulho. Chamava-se Rui.",
-"— A poça do polvo? — disse o Rui. — É aquela ali, a funda. Eu vejo-o todos os dias. Chama-se Senhor Bigodes.",
-"E foram os três.",
-"Até que chegaram ao bocado onde o mapa estava rasgado.",
-"— E agora? — disse o Gaspar, desanimado. — Falta o fim.",
-"Os três ficaram calados. E foi o Rui que disse:",
-"— «Onde o mar dorme.» O meu avô diz que o mar dorme na enseada pequena, atrás das rochas. É o sítio mais calmo da praia. Nunca há ondas.",
-"Correram para lá. E na enseada, encostada a uma rocha, meio enterrada na areia, estava uma caixa de madeira pequenina, com um cadeado ferrugento que se abriu logo.",
-"Os três olharam uns para os outros. Depois abriram-na juntos.",
-"Lá dentro havia… conchas. Conchas bonitas, coloridas. Um búzio. Uma pedrinha em forma de coração. E um papel dobrado.",
-"O Gaspar leu em voz alta:",
-"«Se chegaste até aqui, não vieste sozinho. Este é o verdadeiro tesouro: os amigos que encontraste pelo caminho. Guarda-os bem. Assinado: um menino que também já foi tímido.»",
-"Os três ficaram muito tempo calados.",
-"Depois a Benedita riu-se. E o Rui riu-se. E o Gaspar riu-se também. Era a primeira vez, naquelas férias, que se ria com alguém.",
-"Dividiram as conchas. E nessa tarde, construíram juntos o maior castelo da praia.",
-"Nessa noite, o Gaspar pôs a pedrinha em forma de coração em cima da mesinha de cabeceira. E o Kiko pousou ao lado.",
-"— Afinal o tesouro existia — disse o Gaspar.",
-"— Existia — disse o Kiko. — E amanhã de manhã vais vê-lo outra vez. Na praia. Com um balde azul e uns óculos de mergulho.",
-"O Gaspar sorriu e fechou os olhos. Lá fora, a maré estava a subir, devagarinho, a tapar a enseada onde o mar dorme.",
-"Respira fundo uma vez… duas vezes… três vezes.",
-"O teu tesouro também tem nome. Pensa nos teus amigos. E dorme bem."
-],
-"audio": null
-},
-{
 "id": 61,
-"col": "c7",
+"col": "outono",
 "titulo": "As lanternas de nabo",
 "kikoEm": "pirilampo",
 "cenario": "aldeia suíça numa noite de novembro",
@@ -5430,7 +4627,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 62,
-"col": "c7",
+"col": "inverno",
 "titulo": "Os sinos do Chalandamarz",
 "kikoEm": "vaca",
 "cenario": "aldeia da Engadina no fim do inverno",
@@ -5519,7 +4716,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 63,
-"col": "c7",
+"col": "primavera",
 "titulo": "A subida das vacas aos Alpes",
 "kikoEm": "vaca",
 "cenario": "caminho de Appenzell até ao pasto alto",
@@ -5606,7 +4803,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 64,
-"col": "c7",
+"col": "primavera",
 "titulo": "O boneco de neve do Sechseläuten",
 "kikoEm": "pinguim",
 "cenario": "Zurique na primavera, à beira do lago",
@@ -5690,7 +4887,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 65,
-"col": "c7",
+"col": "inverno",
 "titulo": "As máscaras da Fasnacht",
 "kikoEm": "raposa",
 "cenario": "Basileia na madrugada do Morgestraich",
@@ -5775,7 +4972,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 66,
-"col": "c7",
+"col": "verao",
 "titulo": "A festa do 1.º de Agosto",
 "kikoEm": "pirilampo",
 "cenario": "Alpes numa noite de verão, com fogueiras nos montes",
@@ -5865,7 +5062,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 67,
-"col": "c7",
+"col": "inverno",
 "titulo": "O fondue da família",
 "kikoEm": "rato",
 "cenario": "chalé numa noite de inverno",
@@ -5964,7 +5161,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 68,
-"col": "c7",
+"col": "outono",
 "titulo": "O mercado das cebolas",
 "kikoEm": "coelho",
 "cenario": "Berna no Zibelemärit, em novembro",
@@ -6050,7 +5247,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 69,
-"col": "c7",
+"col": "inverno",
 "titulo": "O trenó pela encosta",
 "kikoEm": "urso",
 "cenario": "aldeia suíça com neve",
@@ -6143,7 +5340,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "id": 70,
-"col": "c7",
+"col": "verao",
 "titulo": "O comboio vermelho dos Alpes",
 "kikoEm": "rato",
 "cenario": "viagem no comboio vermelho da Bernina, da neve às palmeiras",
@@ -6473,96 +5670,6 @@ window.KIKO_HISTORIAS=[
 "O Tomás foi para a cama cansado e feliz. Lá fora, na neve, havia agora dois caminhos de pegadas: umas grandes e umas pequenas, lado a lado.",
 "Respirou fundo uma vez… duas vezes… três vezes.",
 "E na janela, a luzinha do Kiko apagou-se devagar, como quem diz boa noite."
-],
-"audio": null
-},
-{
-"id": 94,
-"col": "natal",
-"titulo": "Natal na aldeia do farol",
-"kikoEm": "pirilampo de gorro",
-"cenario": "aldeia portuguesa com farol",
-"licao": "uma luz pequenina, com ajuda, chega muito longe",
-"estilo": "aventura pequena",
-"cenas": [
-{
-"fundo": "praca",
-"kiko": "cara-a-consolar",
-"de": 0
-},
-{
-"fundo": "farol",
-"kiko": "cara-surpreendida",
-"de": 5
-},
-{
-"fundo": "quarto",
-"kiko": "natal-gorro",
-"de": 10
-},
-{
-"fundo": "farol",
-"kiko": "lanterna",
-"de": 16
-},
-{
-"fundo": "farol",
-"kiko": "com-luz-nas-maos",
-"de": 24
-},
-{
-"fundo": "farol",
-"kiko": "cara-orgulhosa",
-"de": 28
-},
-{
-"fundo": "praca",
-"kiko": "coracao",
-"de": 30
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 32
-}
-],
-"palavras": 677,
-"paragrafos": [
-"A Leonor morava na Suíça, numa cidade com montanhas e comboios vermelhos. Mas no Natal ia sempre para a aldeia dos avós, em Portugal, onde as casas são brancas, os telhados cor de laranja, e há um farol velhinho que olha para o mar.",
-"O avô Joaquim tinha sido o guarda do farol durante quarenta anos. Agora a luz acendia-se sozinha, com um botão, e o avô já não subia os cento e dez degraus da escada em caracol. Os joelhos não deixavam.",
-"Na véspera de Natal, a mesa estava posta. Bacalhau, couves, filhós a cheirar a canela. Só faltava uma pessoa: o tio Zé, que tinha ido ao mar de manhã no barco azul e ainda não tinha voltado.",
-"E então veio o nevoeiro.",
-"Subiu do mar devagar, branco e espesso como algodão. Engoliu a praia, engoliu as casas, engoliu as luzes da rua.",
-"E de repente, com um estalido, a luz do farol apagou-se.",
-"— A tempestade de ontem estragou-a — disse o avô, a olhar pela janela, muito sério. — Sem farol, o Zé não encontra a entrada do porto.",
-"A avó apertou as mãos uma na outra. Ninguém disse mais nada.",
-"A Leonor foi para o quarto com um nó na garganta. Encostou a testa ao vidro frio.",
-"— Por favor — sussurrou. — Alguém ajude o tio Zé.",
-"Toc, toc.",
-"Do outro lado do vidro apareceu uma luzinha amarela. Era um pirilampo redondinho e azul, com um gorro vermelho de Natal na cabeça.",
-"— Olá, Leonor. Eu sou o Kiko. Ouvi alguém pedir ajuda.",
-"— O farol apagou-se — disse a Leonor, quase a chorar. — E o meu tio está no mar.",
-"O Kiko olhou para a barriga dele, que brilhava como uma lamparina pequenina.",
-"— A minha luz não chega ao mar — disse ele. — É pequenina demais. Mas tenho uma ideia. Vens comigo?",
-"A Leonor vestiu o casaco, calçou as botas e saiu pela porta das traseiras, sem fazer barulho. O Kiko ia à frente, a iluminar o caminho de pedras molhadas.",
-"A porta do farol estava aberta. Lá dentro, a escada em caracol subia, subia, e perdia-se no escuro.",
-"— Cento e dez degraus — disse a Leonor.",
-"— Vamos contá-los juntos — disse o Kiko.",
-"Um, dois, três… As pernas da Leonor começaram a doer ao degrau trinta. Ao degrau sessenta, quis parar. Ao degrau noventa, sentou-se, sem fôlego.",
-"— Não consigo — disse ela.",
-"— Consegues — disse o Kiko, baixinho. — Pensa no tio Zé. Só mais vinte.",
-"E a Leonor levantou-se. Noventa e um. Noventa e dois. Cento e nove. Cento e dez.",
-"Lá em cima estava a lanterna do farol. Uma lente enorme, de vidro grosso, cheia de anéis, como um olho gigante a dormir.",
-"— Esta lente foi feita para uma coisa — disse o Kiko. — Para pegar numa luz pequenina e fazê-la chegar muito longe.",
-"O Kiko voou para dentro da lente e pousou mesmo no meio. Respirou fundo e brilhou com toda a força que tinha.",
-"E a lente fez o resto.",
-"A luzinha do Kiko atravessou o vidro e saiu do outro lado transformada num raio enorme, dourado, que furou o nevoeiro e se estendeu por cima do mar escuro.",
-"Lá longe, muito longe, ouviu-se uma buzina. Uma vez. Duas vezes. Era o barco azul.",
-"Quando a Leonor desceu os cento e dez degraus, o tio Zé já estava à porta, molhado e a rir, com a avó pendurada ao pescoço dele. O avô olhou para a Leonor e para o farol aceso, e não perguntou nada. Só lhe piscou o olho.",
-"Nessa noite, comeram filhós até tarde. E o tio Zé contou a toda a gente que tinha sido guiado por uma luz mais dourada do que alguma vez tinha visto.",
-"Quando a Leonor se deitou, o nevoeiro já tinha ido embora. Pela janela via-se o farol, outra vez quietinho, e o mar calmo por baixo das estrelas.",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu a contar degraus, devagarinho, até cento e dez."
 ],
 "audio": null
 },
@@ -6898,87 +6005,6 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
-"id": 99,
-"col": "natal",
-"titulo": "O bolo de Reis da avó",
-"kikoEm": "pirilampo ratinho",
-"cenario": "cozinha à noite e aldeia suíça com neve",
-"licao": "as tradições unem a família, mesmo longe",
-"estilo": "saudade e família",
-"cenas": [
-{
-"fundo": "neve",
-"kiko": "cara-com-sono",
-"de": 0
-},
-{
-"fundo": "sala",
-"kiko": "rato",
-"de": 6
-},
-{
-"fundo": "sala",
-"kiko": "cara-curiosa",
-"de": 12
-},
-{
-"fundo": "sala",
-"kiko": "cara-feliz",
-"de": 17
-},
-{
-"fundo": "sala",
-"kiko": "com-luz-nas-maos",
-"de": 21
-},
-{
-"fundo": "sala",
-"kiko": "coracao",
-"de": 26
-},
-{
-"fundo": "quarto",
-"kiko": "a-dormir",
-"de": 29
-}
-],
-"palavras": 697,
-"paragrafos": [
-"A Beatriz morava em Zurique com os pais. A avó Vreni morava lá no alto, numa aldeia pequenina das montanhas, onde, todos os anos no Dia de Reis, a cozinha cheirava a manteiga, a passas e a massa acabada de sair do forno.",
-"Cheirava a Dreikönigskuchen, o bolo de Reis.",
-"A Beatriz ia sempre lá nas férias de inverno. Ajudava a avó a fazer as bolinhas de massa e a pô-las em roda, umas encostadas às outras, como pétalas de uma flor, com uma bolinha maior no meio. Por cima espalhavam pérolas de açúcar, que brilhavam como neve. E havia um segredo só das duas: era a Beatriz que escondia o reizinho de brincar dentro de uma das bolinhas. Quem o encontrasse era rei por um dia e punha a coroa de papel dourado.",
-"Mas naquele ano não podia ir. Tinha nevado tanto que o comboio para a aldeia da avó não andava, e a estrada estava fechada.",
-"— Este Dia de Reis não vai saber a nada — disse a Beatriz, com o queixo apoiado nas mãos.",
-"Nessa noite, não conseguia adormecer. Tinha saudades da avó. As saudades pesavam-lhe no peito como uma pedra.",
-"Então ouviu um barulhinho na cozinha. Tic, tic, tic.",
-"Desceu em bicos de pés e acendeu a luz. Em cima da bancada estava um ratinho. Mas era um ratinho muito esquisito: azul, de orelhas redondas, com a barriga a brilhar como uma lamparina.",
-"— Ups — disse o ratinho. — Fui apanhado. Eu sou o Kiko. Hoje estou vestido de rato, porque os ratos sabem sempre onde é a cozinha.",
-"— O que é que estás a fazer? — perguntou a Beatriz.",
-"— A cheirar — disse o Kiko. — Esta cozinha não cheira a festa. Porquê?",
-"E a Beatriz contou-lhe. A avó lá longe, nas montanhas. O comboio parado na neve. O bolo de Reis que este ano não ia haver.",
-"O Kiko ficou a pensar, com uma orelha redonda inclinada para o lado.",
-"— E se o bolo viesse ter contigo? — disse ele.",
-"— Os bolos não viajam sozinhos.",
-"— Os bolos não. Mas as receitas sim — disse o Kiko. — Vivem na cabeça das avós. E as avós têm telefone.",
-"No dia seguinte, a Beatriz pediu à mãe para ligar à avó Vreni. Pousaram o telemóvel encostado à fruteira, em cima da bancada.",
-"E do outro lado, na cozinha das montanhas, apareceu a avó, de avental, com as mãos já cheias de farinha.",
-"— Então, Schätzli? Vamos a isto?",
-"Foi a tarde mais engraçada do ano. A avó dizia «agora a manteiga» e a Beatriz punha a manteiga. A avó dizia «agora amassas com força» e a Beatriz amassava tanto que ficou com farinha no nariz. A avó ria-se do outro lado do ecrã e dizia: — Estás igualzinha à tua mãe quando era pequena!",
-"Às vezes a imagem ficava parada, e a avó ficava com uma cara muito engraçada, de boca aberta. A Beatriz ria-se tanto que tinha de se sentar no chão.",
-"Quando chegou a hora das bolinhas, a avó pôs as dela em roda, lá nas montanhas, e a Beatriz pôs as suas, em Zurique. Uma bolinha, outra bolinha, outra bolinha, e a grande no meio. Ao mesmo tempo, cada uma no seu bolo.",
-"— E o reizinho? — perguntou a Beatriz baixinho.",
-"— O reizinho escondes tu, como sempre — disse a avó. — É o nosso segredo.",
-"Os dois bolos foram ao forno à mesma hora. E nessa noite, a casa da Beatriz cheirou a manteiga, a passas e a massa acabada de sair do forno.",
-"Cheirou a festa.",
-"O Kiko, escondido atrás da fruteira, encheu o peito daquele cheirinho.",
-"— Vês? — sussurrou ele à Beatriz, quando ela se foi deitar. — A distância é grande. Mas uma receita feita com amor é como uma ponte. Liga uma cozinha à outra.",
-"A Beatriz sorriu. A pedra das saudades já não pesava tanto.",
-"Puxou o cobertor até ao queixo. Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu a sonhar com duas cozinhas, uma na cidade e outra nas montanhas, com a mesma luz acesa e o mesmo cheiro no ar."
-],
-"audio": null
-},
-{
 "id": 100,
 "col": "natal",
 "titulo": "A noite mais luminosa do ano",
@@ -7022,9 +6048,9 @@ window.KIKO_HISTORIAS=[
 "de": 18
 }
 ],
-"palavras": 544,
+"palavras": 545,
 "paragrafos": [
-"Foi um Natal muito cheio para o Kiko. Ajudou a Lena a curar uma estrela rasgada. Caiu ao lado de um floco de neve com um braço torto. Acendeu o farol da Leonor no meio do nevoeiro. Aprendeu um Versli com a Nina, mesmo sem orelhas que servissem. E perdeu-se na neve com o Christkind, até um mocho os levar para casa.",
+"Foi um Natal muito cheio para o Kiko. Ajudou a Lena a curar uma estrela rasgada. Caiu ao lado de um floco de neve com um braço torto. Ajudou um menino a encontrar o senhor Huber, sozinho no Natal. Aprendeu um Versli com a Nina, mesmo sem orelhas que servissem. E perdeu-se na neve com o Christkind, até um mocho os levar para casa.",
 "Quando acabou, já era muito tarde. A barriga dele brilhava baixinho, cansada.",
 "— Agora vou para casa — disse ele.",
 "E voou até à sua casa, que ficava num ramo alto de uma árvore antiga, no meio da floresta. Lá dentro, à volta de uma mesa pequenina com uma toalha vermelha, estava a família toda dele: a mãe pirilampo, o pai pirilampo, a avó, o avô e os primos. Todos com a barriga acesa, todos a rir.",
@@ -7037,9 +6063,9 @@ window.KIKO_HISTORIAS=[
 "— Então vamos mostrar-lhes que não estão sozinhos — disse ela.",
 "E saíram todos. A mãe, o pai, os avós, os primos e o Kiko. Voaram para cima, cada vez mais alto, por cima das árvores, por cima das nuvens. E lá em cima, no meio do céu escuro, juntaram-se uns aos outros, muito perto, até as luzes de todos formarem uma só.",
 "Uma estrela enorme, dourada e quentinha.",
-"A estrela brilhou por cima da Suíça, onde uma menina olhava pela janela de um quarto com vista para as montanhas. Brilhou por cima de Portugal, onde uma avó olhava para o mar ao lado do farol. Brilhou por cima de cidades e aldeias, de casas grandes e casas pequeninas.",
+"A estrela brilhou por cima da Suíça, onde uma menina olhava pela janela de um quarto com vista para as montanhas. Brilhou por cima de uma casinha longe, muito longe, onde uma avó olhava pela janela. Brilhou por cima de cidades e aldeias, de casas grandes e casas pequeninas.",
 "E cada pessoa que olhou para o céu nessa noite sentiu a mesma coisa: um calorzinho no peito, como um abraço de quem está longe.",
-"A menina na Suíça sorriu e pensou na avó. A avó em Portugal sorriu e pensou na neta. Estavam a olhar para a mesma estrela.",
+"A menina na Suíça sorriu e pensou na avó. A avó, lá longe, sorriu e pensou na neta. Estavam a olhar para a mesma estrela.",
 "— Vês, Kiko? — disse a mãe pirilampo, a brilhar ao lado dele. — Uma luz sozinha é pequenina. Mas quando nos juntamos com amor, iluminamos o mundo inteiro.",
 "— O amor é a luz mais forte — disse o Kiko.",
 "Quando o céu começou a clarear, os pirilampos voltaram para casa, devagar, devagarinho, cansados e felizes. O Kiko enroscou-se na sua caminha de folhas, com a barriga a brilhar muito baixinho, como uma luz de presença.",

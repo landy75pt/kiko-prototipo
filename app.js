@@ -19,17 +19,23 @@ const AMIGOS = [
 ];
 const COLECOES = [
   {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
-  {id:'natal', nome:'Natal com o Kiko', sub:'Só em dezembro'},
-  {id:'c1', nome:'Medo do escuro e sentimentos', sub:'Coleção 1'},
-  {id:'c2', nome:'Amizade', sub:'Coleção 2'},
-  {id:'c3', nome:'Viagem à Lua', sub:'Coleção 3 · série'},
-  {id:'c4', nome:'Na quinta', sub:'Coleção 4'},
-  {id:'c5', nome:'Floresta e natureza', sub:'Coleção 5'},
-  {id:'c6', nome:'Mar e lagos', sub:'Coleção 6'},
-  {id:'c7', nome:'Suíça: tradições do ano', sub:'Coleção 7'},
+  {id:'natal', nome:'Natal na Suíça', sub:'Dezembro', meses:[12]},
+  {id:'inverno', nome:'Inverno', sub:'Tradições e neve', meses:[1,2]},
+  {id:'primavera', nome:'Primavera', sub:'Tradições e flores', meses:[3,4,5]},
+  {id:'verao', nome:'Verão', sub:'Lagos e montanhas', meses:[6,7,8]},
+  {id:'outono', nome:'Outono', sub:'Colheitas e lanternas', meses:[9,10,11]},
+  {id:'lendas', nome:'Lendas da Suíça', sub:'Histórias antigas'},
+  {id:'animais', nome:'Animais da Suíça', sub:'Floresta, lagos e Alpes'},
+  {id:'c3', nome:'Viagem à Lua', sub:'Série · uma por noite'},
+  {id:'c1', nome:'Medo do escuro e sentimentos', sub:'Emoções'},
+  {id:'amizade', nome:'Amizade', sub:'Amigos e vizinhos'},
 ];
-const EM_BREVE = [
-  ['Montanhas suíças e Portugal','Coleção 8'],['Rotinas da noite','Coleção 9']];
+/* A coleção da época do ano aparece logo a seguir a «Começa aqui». */
+function colecoesOrdenadas(){
+  const mes = new Date().getMonth()+1;
+  const daEpoca = COLECOES.find(c => c.meses && c.meses.includes(mes));
+  return daEpoca ? [COLECOES[0], daEpoca, ...COLECOES.filter(c => c!==COLECOES[0] && c!==daEpoca)] : COLECOES;
+}
 const NEVA = {neve:1, lanternas:1, igreja:1};
 const img = n => 'img/kiko/' + n + '.webp';
 const fundo = n => 'img/fundos/' + n + '.webp';
@@ -89,8 +95,10 @@ function desenharBiblioteca(){
   $('#amigoMini').src = img(S.amigo);
   $('#ola').textContent = S.nome ? `Boa noite, ${S.nome}!` : 'Boa noite!';
   let html = '';
-  for(const c of COLECOES){
+  const vazias = [];
+  for(const c of colecoesOrdenadas()){
     const lista = H.filter(h => h.col===c.id);
+    if(!lista.length){ vazias.push([c.nome, c.sub]); continue; }
     html += `<div class="col"><div class="col-titulo"><h3>${c.nome}</h3><small>${c.sub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
@@ -101,7 +109,7 @@ function desenharBiblioteca(){
     }
     html += '</div></div>';
   }
-  html += `<div class="col"><div class="col-titulo"><h3>Em breve</h3><small>100 histórias</small></div><div class="embreve">${EM_BREVE.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('')}</div></div>`;
+  if(vazias.length) html += `<div class="col"><div class="col-titulo"><h3>Em breve</h3><small>100 histórias</small></div><div class="embreve">${vazias.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('')}</div></div>`;
   $('#colecoes').innerHTML = html;
 }
 $('#colecoes').addEventListener('click', e => { const b=e.target.closest('.cartao-h'); if(b){ desbloquearSom(); abrirHistoria(+b.dataset.h); } });
