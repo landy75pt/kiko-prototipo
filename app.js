@@ -39,10 +39,10 @@ const fundo = n => 'img/fundos/' + n + '.webp';
   if(Math.random()<.2){e.style.width=e.style.height='3px'} c.appendChild(e);} })();
 
 /* ---------- selo Made in Switzerland ---------- */
-const SELO = `<svg viewBox="0 0 100 100" aria-label="Made in Switzerland · Qualität"><defs><path id="cs" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
-<circle cx="50" cy="50" r="47" fill="none" stroke="#f8ecd2" stroke-width="1.6"/><circle cx="50" cy="50" r="29" fill="none" stroke="#f8ecd2" stroke-width="1"/>
-<text font-size="9.2" font-family="Nunito,sans-serif" font-weight="800" fill="#f8ecd2" letter-spacing="1.2"><textPath href="#cs">MADE IN SWITZERLAND · QUALITÄT ·</textPath></text>
-<rect x="38" y="38" width="24" height="24" rx="3" fill="none" stroke="#f8ecd2" stroke-width="1.6"/><path d="M47 42h6v5h5v6h-5v5h-6v-5h-5v-6h5z" fill="#f8ecd2"/></svg>`;
+const SELO = `<svg viewBox="0 0 100 100" aria-label="Made in Switzerland"><defs><path id="cs" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+<g opacity=".6"><circle cx="50" cy="50" r="47" fill="none" stroke="#f8ecd2" stroke-width="1.6"/><circle cx="50" cy="50" r="29" fill="none" stroke="#f8ecd2" stroke-width="1"/>
+<text font-size="10" font-family="Nunito,sans-serif" font-weight="800" fill="#f8ecd2"><textPath href="#cs" textLength="234" lengthAdjust="spacing">MADE IN SWITZERLAND · MADE IN SWITZERLAND ·</textPath></text></g>
+<rect x="37" y="37" width="26" height="26" rx="3.5" fill="#DA291C"/><path d="M47.3 42h5.4v5.3H58v5.4h-5.3V58h-5.4v-5.3H42v-5.4h5.3z" fill="#fff"/></svg>`;
 $$('.selo-wrap').forEach(e => e.innerHTML = SELO);
 
 /* ---------- navegação ---------- */
