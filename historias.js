@@ -5689,6 +5689,181 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 65,
+"col": "c7",
+"titulo": "As máscaras da Fasnacht",
+"kikoEm": "raposa",
+"cenario": "Basileia na madrugada do Morgestraich",
+"licao": "por trás da máscara somos amigos",
+"estilo": "tradição suíça (Fasnacht de Basileia), mistério com revelação",
+"cenas": [
+{
+"fundo": "lanternas",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-a-consolar",
+"de": 3
+},
+{
+"fundo": "lanternas",
+"kiko": "raposa",
+"de": 8
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-surpreendida",
+"de": 11
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-feliz",
+"de": 19
+},
+{
+"fundo": "lanternas",
+"kiko": "coracao",
+"de": 23
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"palavras": 710,
+"paragrafos": [
+"Em Basileia, uma vez por ano, a cidade inteira faz uma coisa muito estranha.",
+"Às quatro da manhã, quando ainda é noite cerrada, apagam-se todas as luzes da cidade. Todas. Os candeeiros da rua, as montras, as janelas. E no escuro, de repente, ouve-se o som de pífaros e de tambores. E pelas ruas começam a aparecer lanternas enormes, pintadas, a brilhar, carregadas por pessoas mascaradas.",
+"Chama-se Morgestraich. É o princípio da Fasnacht, o carnaval de Basileia. Durante três dias, a cidade enche-se de música, de confetti e de máscaras.",
+"A Noemi tinha seis anos e nesse ano ia ver o Morgestraich pela primeira vez. Os pais acordaram-na às três da manhã, vestiram-lhe o casaco mais quente e levaram-na para a rua.",
+"Mas a Noemi tinha medo de máscaras.",
+"As máscaras da Fasnacht são grandes. Cobrem a cabeça inteira. Têm narizes compridos, olhos enormes, bocas abertas, cabelos de lã. Algumas são engraçadas. Outras são… um bocadinho assustadoras, sobretudo no escuro, às quatro da manhã.",
+"A Noemi agarrou-se às pernas do pai.",
+"— Não gosto — sussurrou ela. — Não sei quem está lá dentro.",
+"Foi então que, dentro do capuz do casaco dela, alguma coisa se mexeu. Uma luzinha amarela. Uma raposinha azul, pequenina como uma noz, com uma cauda fofa e uma barriga que brilhava.",
+"— Shhh — disse ela. — Eu sou o Kiko. Hoje sou raposa, porque as raposas são boas a descobrir segredos. Queres descobrir quem está dentro das máscaras?",
+"A Noemi espreitou para fora do capuz, desconfiada.",
+"As luzes apagaram-se. A cidade ficou escura como breu. E depois, ao longe, começou a música. Tum-tum-tum, faziam os tambores. Fiiii-fiii-fiii, faziam os pífaros. E à esquina da rua apareceu uma lanterna enorme, pintada com um dragão, e atrás dela um grupo de máscaras.",
+"A primeira tinha um nariz comprido e vermelho e um chapéu enorme. Tocava pífaro.",
+"— Olha bem para as mãos — sussurrou o Kiko.",
+"A Noemi olhou. As mãos que seguravam o pífaro tinham luvas de lã verdes. Com uma estrela bordada.",
+"— São as luvas da senhora Meier da padaria! — disse a Noemi, de boca aberta. — Ela tem umas iguais!",
+"— E aquele ali? — disse o Kiko.",
+"Era uma máscara de olhos enormes, assustadora, a tocar tambor. Mas a Noemi viu os sapatos. Eram sapatos de ténis azuis, com um atacador cor de laranja.",
+"— É o Jan! — disse ela. — O irmão mais velho da minha amiga! Ele tem esses ténis!",
+"A Noemi começou a rir. Já não estava agarrada ao pai.",
+"E foi descobrindo. Uma máscara de bigode enorme tinha a voz do carteiro. Uma máscara de bruxa tinha um cão pela trela que a Noemi conhecia do parque. Uma máscara de palhaço tinha óculos por cima da máscara, e só podia ser o professor de música.",
+"— Toda a gente é alguém que eu conheço! — disse a Noemi.",
+"— Pois é — disse o Kiko. — As máscaras são só para brincar. Por trás de cada uma está uma pessoa. O padeiro, o carteiro, o vizinho, o professor. Às vezes, uma máscara parece assustadora. Mas por trás está um amigo.",
+"Nesse momento, a máscara do pífaro com as luvas verdes parou ao pé da Noemi. Baixou-se. E levantou a máscara só um bocadinho, para a Noemi ver a cara.",
+"Era mesmo a senhora Meier, a sorrir, com as bochechas vermelhas do frio.",
+"— Bom dia, Noemi! — disse ela. — Toma.",
+"E deu-lhe uma mão cheia de confetti coloridos e uma laranja.",
+"A Noemi riu-se e atirou os confetti para o ar. E eles caíram como neve de cores, à luz das lanternas.",
+"Ficaram na rua até o céu começar a clarear. A Noemi já não tinha medo nenhum. Até pediu ao pai para fazer uma máscara para o ano seguinte.",
+"— De raposa — disse ela. — Com uma cauda fofa.",
+"Quando voltaram para casa, a Noemi estava tão cansada que adormeceu no colo do pai, com confetti no cabelo e a laranja na mão.",
+"O Kiko enroscou-se ao lado dela, no capuz.",
+"— Por trás das máscaras somos todos amigos — sussurrou ele.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Tum-tum-tum, fazem os tambores lá longe, cada vez mais baixinho. Boa noite."
+],
+"audio": null
+},
+{
+"id": 66,
+"col": "c7",
+"titulo": "A festa do 1.º de Agosto",
+"kikoEm": "pirilampo",
+"cenario": "Alpes numa noite de verão, com fogueiras nos montes",
+"licao": "o país é uma grande família",
+"estilo": "tradição suíça (festa nacional), encanto e várias línguas",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "caminho",
+"kiko": "linguas",
+"de": 11
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 21
+},
+{
+"fundo": "espaco",
+"kiko": "cara-feliz",
+"de": 28
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 33
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 734,
+"paragrafos": [
+"No dia 1 de agosto, a Suíça faz anos.",
+"É a festa nacional. E nesse dia, em todo o país, acontecem coisas bonitas. As casas penduram bandeiras vermelhas com uma cruz branca. As crianças levam lanternas de papel, redondas, coloridas, com uma vela lá dentro. Há música, há salsichas grelhadas, há pão com a cruz suíça desenhada na crosta.",
+"E à noite, em cima dos montes, acendem-se fogueiras. Fogueiras grandes, umas aqui, outras ali, outras lá longe, por cima dos vales, como se as montanhas tivessem acendido velas de aniversário.",
+"O Gian estava a passar o verão numa cabana de madeira nos Alpes, com os pais. E na noite de 1 de agosto, subiram todos a um monte onde ia ser a fogueira.",
+"Havia muita gente. Famílias inteiras, com mantas, cestos e lanternas de papel. Mas o Gian reparou numa coisa esquisita.",
+"Não percebia o que diziam as outras crianças.",
+"Ao lado dele, uma menina dizia «Regarde, le feu!». Mais à frente, um menino gritava «Guarda, mamma!». E um senhor velho, de chapéu, falava uma língua que o Gian nunca tinha ouvido.",
+"— Pai — disse o Gian, baixinho. — Esta gente é toda estrangeira?",
+"O pai riu-se.",
+"— Não, Gian. São todos suíços, como nós.",
+"O Gian ficou muito confuso.",
+"Quando a fogueira se acendeu e toda a gente ficou a olhar para as chamas, uma luzinha amarela pousou no ombro dele. Era um pirilampo redondinho e azul, com uma barriga que brilhava como uma lamparina.",
+"— Olá, Gian — disse ele. — Eu sou o Kiko. Estás com cara de quem tem uma pergunta.",
+"— Como é que são todos suíços se falam todos línguas diferentes? — perguntou o Gian.",
+"O Kiko sorriu.",
+"— Ah. Esse é o segredo da Suíça. Sabes quantas línguas há neste país?",
+"O Gian não sabia.",
+"— Quatro — disse o Kiko. — Há quem fale alemão, como tu, em Zurique e em Berna. Há quem fale francês, em Genebra e em Lausana. Há quem fale italiano, no Ticino, onde há palmeiras. E há quem fale romanche, uma língua muito antiga, nas montanhas dos Grisões. É a mais rara de todas. Aquele senhor de chapéu está a falar romanche.",
+"O Gian olhou para o senhor. E depois para a menina. E para o menino.",
+"— Mas então, como é que se entendem?",
+"— Às vezes não se entendem — disse o Kiko, a rir. — Mas aprenderam uma coisa há muito tempo. Que não é preciso falar igual para ser família. A Suíça é como uma casa com quatro quartos. Em cada quarto fala-se uma língua diferente. Mas é a mesma casa. E hoje, no dia de anos, estão todos na sala.",
+"A menina francesa estava com a lanterna de papel apagada. A vela tinha-se apagado com o vento.",
+"O Gian hesitou. Depois aproximou-se com a lanterna dele.",
+"— Queres? — disse, e encostou a chama dele à vela dela.",
+"A vela acendeu-se. A menina sorriu.",
+"— Merci! — disse ela.",
+"— Merci — repetiu o Gian. E riu-se.",
+"O menino italiano viu e veio também, com a lanterna dele. E depois o neto do senhor do chapéu, que falava romanche. E ficaram os quatro juntos, com as lanternas de papel, à beira da fogueira, sem perceberem quase nada do que diziam, a rir.",
+"Quando lá em baixo, no vale, começou o fogo de artifício, os quatro gritaram ao mesmo tempo:",
+"— Uau!",
+"— Oh là là!",
+"— Che bello!",
+"E o senhor do chapéu disse uma palavra em romanche que ninguém percebeu. Mas pela cara dele, queria dizer «que bonito» também.",
+"O Gian olhou à volta. Lá longe, por cima de outros montes, brilhavam outras fogueiras. Dezenas delas. Em montanhas onde se falava alemão, francês, italiano, romanche. Todas acesas na mesma noite, para a mesma festa.",
+"— É como uma família muito grande — disse o Gian ao Kiko.",
+"— É mesmo — disse o Kiko. — Cada um com a sua língua. Mas todos com a mesma luz.",
+"Nessa noite, o Gian adormeceu na cabana com a lanterna de papel pendurada à janela. E antes de fechar os olhos, disse baixinho, nas quatro línguas da Suíça, a última ensinada pelo senhor do chapéu:",
+"— Gute Nacht. Bonne nuit. Buona notte. Buna notg.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá fora, nos montes, as últimas fogueiras apagam-se devagar. Boa noite, em todas as línguas."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
