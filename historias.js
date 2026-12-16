@@ -1233,6 +1233,196 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 17,
+"col": "c2",
+"titulo": "O dinossauro que falava baixinho",
+"kikoEm": "dinossauro",
+"cenario": "floresta antiga à noite",
+"licao": "ouvir também é ser amigo",
+"estilo": "encanto com sons",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "dinossauro",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "nuvens",
+"kiko": "dinossauro",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "auscultadores",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 27
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 33
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 670,
+"paragrafos": [
+"Há muito, muito tempo, quando o mundo era quentinho e as árvores eram altas como torres, vivia numa floresta antiga uma família de dinossauros.",
+"Eram dinossauros barulhentos. Muito barulhentos.",
+"O pai Trovão, quando falava, fazia tremer as folhas. A mãe Rocha, quando ria, fazia saltar as pedras. E os irmãos, o Estrondo e a Tempestade, passavam o dia a correr e a gritar: «OLHA PARA MIM! OUVE ISTO! EU PRIMEIRO!»",
+"E havia o mais novo. Chamava-se Tito.",
+"O Tito era pequenino para um dinossauro, verde-claro, com umas bossas cor de laranja nas costas. E falava baixinho. Tão baixinho que ninguém o ouvia.",
+"— Mãe — dizia o Tito. — Vi uma coisa bonita hoje.",
+"— O QUÊ? — gritava a mãe, que estava a ouvir o Estrondo a gritar.",
+"— Nada — dizia o Tito.",
+"E ia-se sentar sozinho debaixo de um feto gigante.",
+"Uma noite, o Tito estava lá sentado quando uma luzinha amarela pousou ao lado dele. Era um dinossauro. Pequenino, azul, com bossas verdes nas costas e uma barriga que brilhava.",
+"— Olá — sussurrou ele. — Eu sou o Kiko. Hoje sou dinossauro. Mas falo baixinho, como tu.",
+"O Tito arregalou os olhos. Era a primeira vez que alguém lhe falava à altura dele.",
+"— Os outros não me ouvem — disse o Tito.",
+"— Pois não — disse o Kiko. — Mas sabes uma coisa? Tu ouves tudo. Ouves coisas que eles nem sabem que existem.",
+"— Ouço? — disse o Tito.",
+"— Fecha os olhos — disse o Kiko. — E diz-me o que ouves.",
+"O Tito fechou os olhos. E ficou muito quieto.",
+"— Ouço… — disse devagar. — Ouço o riacho a correr por cima das pedras. Plic, plic, plic. Ouço uma folha a cair. Ffff. Ouço um grilo, lá longe, a cantar. Cri, cri. E ouço… ouço uma coisa a chorar.",
+"O Kiko abriu os olhos.",
+"— A chorar?",
+"— Ali — disse o Tito, a apontar para o escuro. — Muito baixinho.",
+"Foram os dois ver, devagar, por entre os fetos. E atrás de uma pedra grande encontraram um ovo. Um ovo partido. E dentro dele, a tremer, um dinossauro bebé, tão pequenino que cabia na pata do Tito.",
+"— Perdeu-se da mãe — disse o Kiko.",
+"Lá ao longe ouvia-se a família do Tito, a gritar como sempre. «EU PRIMEIRO! OUVE ISTO!» Ninguém tinha ouvido o bebé a chorar. Ninguém, a não ser o Tito.",
+"O Tito pegou no bebé com muito cuidado e levou-o até casa.",
+"— Pai — disse ele, baixinho. — Mãe.",
+"Ninguém ouviu.",
+"E então o Kiko fez uma coisa. Acendeu a barriga com toda a força, tão forte que a clareira ficou dourada. A família inteira parou de gritar e olhou.",
+"E no meio do silêncio, pela primeira vez, toda a gente ouviu a voz do Tito.",
+"— Encontrei este bebé. Estava a chorar sozinho. Eu ouvi-o.",
+"A mãe Rocha baixou-se devagar. Olhou para o bebé. Olhou para o Tito.",
+"— Como é que o ouviste? — perguntou ela, e desta vez não gritou.",
+"— Porque eu oiço — disse o Tito. — Oiço sempre. Vocês é que não paravam para me ouvir a mim.",
+"A família ficou calada muito tempo. Depois o pai Trovão sentou-se ao lado do Tito, e o Estrondo e a Tempestade também, e ninguém disse nada. Só ouviram.",
+"E lá ao fundo, na floresta, ouviu-se uma voz grande e aflita a chamar pelo bebé. Era a mãe dele. O Tito levou-o até ela, e a mãe dinossauro chorou de alegria.",
+"Nessa noite, à hora de dormir, a família do Tito fez uma coisa nova. Antes de fechar os olhos, ficaram todos calados um bocadinho, a ouvir a floresta.",
+"Plic, plic, faz o riacho.",
+"Ffff, faz a folha a cair.",
+"Cri, cri, faz o grilo lá longe.",
+"Faz tu também. Fecha os olhos e escuta. Respira fundo uma vez… duas vezes… três vezes.",
+"O que é que ouves? Talvez ouças o teu coração a bater devagarinho, a dizer boa noite."
+],
+"audio": null
+},
+{
+"id": 18,
+"col": "c2",
+"titulo": "O gato e o cão que não se davam",
+"kikoEm": "gato",
+"cenario": "quarto numa noite de trovoada",
+"licao": "fazer as pazes sabe bem",
+"estilo": "humor, contada aos bocadinhos pelo gato e pelo cão",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "gato",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 22
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 38
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 40
+}
+],
+"palavras": 656,
+"paragrafos": [
+"Na casa da Marta havia dois animais. Um gato chamado Pirata, preto, com uma mancha branca num olho. E um cão chamado Bolacha, castanho, gorducho e com as orelhas sempre a abanar.",
+"E os dois não se davam nada bem.",
+"O Pirata dizia que o Bolacha era barulhento, babão e cheirava a cão.",
+"O Bolacha dizia que o Pirata era mandão, convencido e cheirava a gato.",
+"E havia um problema maior do que todos os outros: a cama da Marta.",
+"Aos pés da cama havia um cantinho quente, mesmo por cima do aquecedor. Era o melhor sítio da casa inteira. E os dois queriam-no.",
+"Todas as noites era a mesma coisa. O Pirata saltava para o cantinho. O Bolacha subia logo atrás e empurrava-o com o rabo. O Pirata assobiava: «Fffff!» O Bolacha ladrava: «Ão!» E a Marta acordava e dizia:",
+"— Ai, vocês os dois! Outra vez?!",
+"Uma noite, o Kiko apareceu na janela. Nessa noite tinha decidido ser gato: tinha orelhas pontiagudas, bigodes compridos e uma cauda que se enrolava como um ponto de interrogação.",
+"— Miau — disse ele. — Que barulheira é esta?",
+"O Pirata apontou para o Bolacha.",
+"— Ele roubou-me o lugar.",
+"O Bolacha apontou para o Pirata.",
+"— Ele é que me roubou o lugar a mim.",
+"— Hum — disse o Kiko. — E se cada um me contasse a sua parte da história?",
+"O Pirata endireitou os bigodes e começou:",
+"— Eu cheguei primeiro a esta casa. Era pequenino, cabia numa caixa de sapatos. E aquele cantinho era só meu. Depois chegou ele, com aquelas patas enormes e aquele focinho molhado, e toda a gente dizia «ai que fofinho!». E eu fiquei… fiquei…",
+"— Ficaste com ciúmes — disse o Kiko, baixinho.",
+"O Pirata não respondeu. Mas a cauda dele baixou.",
+"Agora era a vez do Bolacha.",
+"— Eu cheguei a esta casa quando a minha mãe ficou longe. Tinha muito frio e muito medo. E o cantinho quente cheirava a esta família. Era o único sítio onde eu deixava de tremer.",
+"O Pirata olhou para o Bolacha. Nunca tinha pensado nisso.",
+"Foi nessa altura que se ouviu.",
+"CABRUUUM!",
+"Um trovão. Enorme. A janela tremeu, a luz piscou e a chuva começou a bater no vidro com toda a força.",
+"O Pirata deu um salto de um metro e enfiou-se debaixo da cama. O Bolacha tapou os olhos com as patas e começou a ganir. A Marta, meio a dormir, puxou o cobertor por cima da cabeça.",
+"CABRUUUM! Outra vez.",
+"E debaixo da cama, no escuro, o Pirata ouviu o Bolacha a tremer lá em cima. A tremer como no primeiro dia.",
+"O Pirata hesitou. Depois saiu de debaixo da cama, devagar. Saltou para o cantinho quente. E em vez de empurrar o Bolacha, encostou-se a ele.",
+"O Bolacha abriu um olho.",
+"— O que estás a fazer?",
+"— Tenho frio — disse o Pirata, a olhar para o outro lado. — Só isso.",
+"Mas não era só isso. E os dois sabiam.",
+"O Bolacha deixou de tremer. E o Pirata, encostado àquele cão gorducho e quentinho, descobriu uma coisa: o cantinho era muito melhor a dois.",
+"CABRUUUM, fez o trovão, mais longe.",
+"— Já não mete tanto medo — disse o Bolacha.",
+"— Pois não — disse o Pirata. — Desculpa, Bolacha.",
+"— Desculpa também, Pirata.",
+"O Kiko, pousado na janela, ficou tão contente que a barriga dele brilhou como um candeeiro.",
+"— Sabe bem, não sabe? — disse ele. — Fazer as pazes.",
+"De manhã, a Marta acordou e olhou para os pés da cama. Lá estavam os dois, no cantinho quente, enrolados um no outro: uma bola preta e uma bola castanha, a ressonar ao mesmo tempo.",
+"— Ora vejam só — sussurrou ela, a sorrir.",
+"E tu, fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá fora a trovoada já foi embora. E no cantinho quente, há lugar para todos."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
