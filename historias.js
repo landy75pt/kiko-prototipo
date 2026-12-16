@@ -3324,6 +3324,196 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 39,
+"col": "c4",
+"titulo": "A noite dos grilos",
+"kikoEm": "coelho",
+"cenario": "prado da quinta numa noite de verão",
+"licao": "o silêncio também tem música",
+"estilo": "muito calma, feita de sons",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "coelho",
+"de": 7
+},
+{
+"fundo": "caminho",
+"kiko": "auscultadores",
+"de": 11
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"de": 19
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 27
+},
+{
+"fundo": "nuvens",
+"kiko": "a-bocejar",
+"de": 37
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 45
+}
+],
+"palavras": 566,
+"paragrafos": [
+"Era uma noite quente de verão na quinta do senhor Gerber. A Vreni tinha pedido para dormir lá fora, no prado, numa tenda pequenina com uma janela de rede.",
+"O avô deixou. Mas avisou:",
+"— Lá fora há muito silêncio. Não te assustes.",
+"A Vreni deitou-se no saco-cama, com a cabeça de fora, a olhar para as estrelas. E ficou à espera.",
+"Não se ouvia nada. Nem o carro do vizinho, nem a televisão, nem a máquina de lavar. Só silêncio.",
+"E o silêncio era tão grande que a Vreni ficou um bocadinho inquieta.",
+"— Está muito calado — sussurrou ela.",
+"Foi então que uma luzinha amarela pousou na rede da janela. Era um coelhinho. Azul, do tamanho de uma noz, com orelhas compridas e uma barriga que brilhava baixinho.",
+"— Shhh — disse ele, muito devagar. — Eu sou o Kiko. Hoje sou coelho, porque os coelhos têm as orelhas maiores. E esta noite vamos precisar delas.",
+"— Para quê? — sussurrou a Vreni.",
+"— Para ouvir o silêncio — disse o Kiko. — O silêncio não é vazio, Vreni. Está cheio de música. Só que é uma música muito baixinha. Fecha os olhos. E escuta comigo.",
+"A Vreni fechou os olhos.",
+"Ao princípio, não ouviu nada.",
+"Mas depois, devagar, muito devagar, começou a ouvir.",
+"Cri-cri. Cri-cri.",
+"Um grilo. Ali perto, na erva.",
+"— Ouviste? — sussurrou o Kiko. — É o primeiro violino da orquestra.",
+"Cri-cri, cri-cri. E depois outro, mais longe. E outro, ainda mais longe. Dezenas de grilos, por todo o prado, a tocar a mesma música, cada um no seu tempo.",
+"— Agora escuta mais fundo — disse o Kiko.",
+"Shhhhh.",
+"Era o vento. A passar devagar pela erva alta, a fazer as folhas encostarem-se umas às outras. Shhhhh. Como alguém a pedir silêncio com muito carinho.",
+"Dlim… dlom…",
+"Lá longe, no estábulo, a Rosa, a vaca, mexeu-se a dormir. E o sino dela tocou duas vezes, devagarinho.",
+"Glup.",
+"Um peixe saltou no lago e voltou a cair na água.",
+"Uuu… uuu…",
+"Uma coruja, no pinheiro grande, a dizer boa noite à floresta.",
+"E depois, se a Vreni escutasse com muita, muita atenção…",
+"Tum-tum. Tum-tum.",
+"Era o coração dela. A bater devagar, calmo, quentinho, dentro do peito.",
+"— Tudo isto estava aqui — sussurrou a Vreni, de olhos fechados. — Eu é que não ouvia.",
+"— Pois é — disse o Kiko, tão baixinho que quase não se ouviu. — Durante o dia há tanto barulho que a música da noite fica escondida. Mas quando tudo se cala, ela aparece. Os grilos. O vento. Os sinos. O teu coração.",
+"A Vreni sorriu.",
+"Cri-cri, cantavam os grilos.",
+"Shhhh, fazia o vento.",
+"Dlim, dlom, tocava o sino da Rosa.",
+"Tum-tum, batia o coração.",
+"E a Vreni já não estava inquieta. Estava quentinha dentro do saco-cama, a ouvir a orquestra da noite.",
+"O Kiko apagou a luz da barriga devagarinho, para não incomodar os músicos.",
+"E agora é a tua vez. Fecha os olhos. Fica muito quieto.",
+"O que é que ouves?",
+"Talvez um carro, lá longe, na estrada. Talvez alguém na cozinha, a arrumar a loiça. Talvez o vento na janela. Talvez a respiração de alguém que dorme perto de ti.",
+"E se escutares com muita atenção…",
+"Tum-tum. Tum-tum.",
+"O teu coração. A tocar a música mais bonita de todas.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Cri-cri… shhhh… tum-tum…",
+"Boa noite."
+],
+"audio": null
+},
+{
+"id": 40,
+"col": "c4",
+"titulo": "O dia em que choveu na quinta",
+"kikoEm": "porco",
+"cenario": "quinta num dia de chuva",
+"licao": "a chuva também faz falta",
+"estilo": "humor e despedida da quinta",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "porco",
+"de": 12
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"de": 20
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 22
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-feliz",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 38
+}
+],
+"palavras": 713,
+"paragrafos": [
+"Fazia muito tempo que não chovia na quinta do senhor Gerber.",
+"Ao princípio, toda a gente ficou contente. Sol todos os dias! Céu azul! A Vreni andava de calções, os animais dormiam a sesta ao sol, e o Bolota, o porquinho, passava as tardes deitado de barriga para o ar.",
+"Mas os dias foram passando. E o sol continuou. E continuou. E continuou.",
+"E as coisas começaram a mudar.",
+"A erva do prado ficou amarela e seca, a estalar debaixo das patas. A Rosa e a Berta, as vacas, tinham de andar muito para encontrar um bocadinho verde. O lago dos patos ficou pequenino, com uma beira de lama rachada à volta. As couves da horta ficaram com as folhas murchas, caídas como orelhas tristes.",
+"E o Bolota… o Bolota estava desesperado.",
+"— Não há lama — dizia ele, a olhar para o sítio onde antes havia uma poça enorme. — Não há lama nenhuma! Só pó!",
+"O senhor Gerber olhava para o céu todas as manhãs e abanava a cabeça.",
+"— Precisamos de chuva — dizia ele.",
+"A Vreni não percebia.",
+"— Mas avô, a chuva é aborrecida. Não se pode brincar lá fora.",
+"— Às vezes — disse o avô — as coisas aborrecidas são as que fazem mais falta.",
+"Nessa noite, a Vreni foi ao estábulo dar as boas-noites aos animais. Estavam todos tristes e com sede. E em cima do Bolota, que estava deitado no pó, havia uma luzinha amarela.",
+"Era um porquinho. Azul, pequenino como uma noz, com orelhas cor-de-rosa e um rabinho em caracol.",
+"— Óinc — disse ele. — Olá, Vreni. Eu sou o Kiko.",
+"— Kiko — disse a Vreni. — Tu consegues fazer chover?",
+"O Kiko riu-se baixinho.",
+"— Não. A chuva vem quando quer. Mas posso ensinar-te uma coisa. Queres saber para onde vai a chuva quando cai?",
+"E o Kiko contou-lhe. Que a chuva enche os rios e os lagos. Que entra na terra e vai beber das raízes das plantas. Que faz crescer a erva que as vacas comem, e que vira leite, e que vira queijo. Que enche os poços de onde vem a água das torneiras. Que lava o pó das folhas e deixa o ar cheiroso.",
+"— A chuva é como um abraço que o céu dá à terra — disse o Kiko. — Quando falta, toda a gente fica com saudades.",
+"A Vreni foi para a cama a pensar nisso. E antes de adormecer, olhou para a janela e disse baixinho:",
+"— Chuva, se puderes, vem.",
+"E durante a noite, alguém ouviu.",
+"Tic.",
+"Uma gota no telhado.",
+"Tic. Tic.",
+"Outra. E outra.",
+"Tic tic tic tic tic tic…",
+"E depois, shhhhhhh. Chuva a sério. Chuva calma, fresca, a cair por todo o lado.",
+"De manhã, a Vreni correu lá para fora, de galochas amarelas e impermeável.",
+"A quinta estava diferente. A erva parecia mais verde, a brilhar com gotinhas. O lago tinha crescido e os patos nadavam a grasnar de alegria. As couves tinham as folhas levantadas, como quem estica os braços. As vacas estavam paradas debaixo da chuva, de olhos fechados, a deixar a água escorrer pelas costas. E o ar cheirava a terra molhada, o cheiro mais bonito do mundo.",
+"E o Bolota?",
+"O Bolota estava no meio de uma poça de lama enorme, a rebolar, de barriga para o ar, aos gritos:",
+"— LAMA! LAMA! Bem-vinda de volta, lama!",
+"A Vreni riu-se tanto que escorregou e caiu sentada na poça ao lado dele. E ficou lá, toda enlameada, a rir com o porquinho, à chuva.",
+"O avô veio à porta e abanou a cabeça a sorrir.",
+"— Afinal, a chuva não é assim tão aborrecida, pois não?",
+"— Não, avô — disse a Vreni. — Faz falta.",
+"Nessa noite, a chuva continuou a cair, devagarinho, no telhado do estábulo. E todos os animais da quinta dormiram descansados: a Rosa e a Berta, a Algodão, o Max, os patinhos, o Fritz na cave, o Bäri à porta. E o Bolota, depois de um banho de pirilampo, limpinho na palha seca.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E ouve. Se calhar, lá fora, também está a chover. Tic, tic, tic. A terra a beber. As plantas a crescer.",
+"Boa noite, quinta. Boa noite, chuva."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
