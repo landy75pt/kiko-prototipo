@@ -5339,6 +5339,185 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 61,
+"col": "c7",
+"titulo": "As lanternas de nabo",
+"kikoEm": "pirilampo",
+"cenario": "aldeia suíça numa noite de novembro",
+"licao": "uma luz pequenina guia o caminho",
+"estilo": "tradição suíça (Räbeliechtli), com canção",
+"cenas": [
+{
+"fundo": "lanternas",
+"kiko": "lanterna",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 20
+},
+{
+"fundo": "lanternas",
+"kiko": "lanterna",
+"de": 24
+},
+{
+"fundo": "lanternas",
+"kiko": "coracao",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 695,
+"paragrafos": [
+"Em novembro, na Suíça, quando as noites começam cedo e o ar cheira a folhas molhadas, as crianças fazem uma coisa muito especial.",
+"Fazem lanternas de nabo.",
+"Chamam-lhes Räbeliechtli. São nabos grandes e redondos, que se esvaziam por dentro com uma colher. Depois, com uma faquinha, desenham-se estrelas, luas, corações e caras na casca. E quando se põe uma vela lá dentro, os desenhos acendem-se, cor de laranja, e a lanterna brilha como uma abóbora pequenina.",
+"Depois, numa noite escura, as crianças da aldeia fazem um desfile. Apagam-se as luzes da rua, e toda a gente passeia com as lanternas penduradas num pau, a cantar.",
+"O Moritz tinha cinco anos e era a primeira vez que fazia uma Räbeliechtli.",
+"Mas a dele não estava a correr bem.",
+"O nabo era duro. A colher escorregava. O Moritz tentou fazer uma estrela, e saiu uma coisa torta que parecia um ovo estrelado. Tentou fazer uma lua, e o nabo rachou.",
+"Os outros meninos tinham lanternas lindas. Castelos, flores, gatos. A do Moritz tinha um ovo estrelado e uma racha.",
+"— A minha é feia — disse ele à mãe, com a voz a tremer. — Não quero ir ao desfile.",
+"Nessa noite, antes do desfile, o Moritz estava sentado no quarto com a lanterna feia ao colo quando uma luzinha amarela entrou pela racha do nabo.",
+"Era um pirilampo redondinho e azul, com antenas que acabavam em bolinhas de luz e uma barriga que brilhava.",
+"— Olá, Moritz — disse ele, lá de dentro do nabo. — Eu sou o Kiko. Que casa tão boa. Tem uma janela em forma de ovo estrelado.",
+"O Moritz riu-se, sem querer.",
+"— É uma estrela. Saiu mal.",
+"— Hum — disse o Kiko. — Sabes para que servem as Räbeliechtli?",
+"— Para serem bonitas?",
+"— Para iluminar o caminho — disse o Kiko. — Antigamente, há muito tempo, as pessoas voltavam do campo a pé, à noite, em novembro, quando já estava escuro. E levavam lanternas feitas de nabo para ver o caminho. Não importava se eram bonitas. Importava que dessem luz.",
+"O Moritz olhou para a lanterna dele.",
+"— E esta dá luz?",
+"— Vamos ver — disse o Kiko.",
+"A mãe acendeu a vela lá dentro. E a lanterna do Moritz acendeu-se.",
+"A estrela torta brilhou, cor de laranja. E a racha, aquela racha feia, também brilhou. Era uma linha de luz comprida, a atravessar o nabo, como um raio de sol.",
+"— Parece um cometa — disse o Moritz, baixinho.",
+"— Pois parece — disse o Kiko. — Um cometa e uma estrela. Mais nenhuma lanterna tem isso.",
+"E o Moritz foi ao desfile.",
+"As luzes da rua apagaram-se. A aldeia ficou escura. E pela rua abaixo começaram a passar as lanternas, uma atrás da outra, a balançar nos paus. Castelos, flores, gatos, corações. Centenas de luzinhas cor de laranja, a andar devagarinho no escuro, como um rio de estrelas.",
+"E as crianças cantavam:",
+"«Räbeliechtli, Räbeliechtli, wo gaasch hii?»",
+"Lanterninha, lanterninha, para onde vais?",
+"O Moritz ia no meio, com a lanterna dele. E o Kiko ia lá dentro, a brilhar com a vela.",
+"A meio do caminho, uma menina pequenina, mais nova do que ele, tropeçou. A vela dela apagou-se. Ficou no escuro, a chorar.",
+"O Moritz parou. Aproximou a lanterna dele da dela. E com cuidado, com muito cuidado, a mãe acendeu a vela da menina com a chama da lanterna do Moritz.",
+"A lanterna da menina acendeu-se outra vez. Ela parou de chorar e deu a mão ao Moritz.",
+"E foram os dois juntos até ao fim do desfile, ele com a estrela torta e o cometa, ela com uma lanterna em forma de flor.",
+"Nessa noite, o Moritz pôs a Räbeliechtli na janela do quarto, com uma vela de pilhas lá dentro.",
+"— Kiko — disse ele, já na cama. — A minha lanterna não era feia.",
+"— Nunca foi — disse o Kiko. — Era uma lanterna que dava luz. E ainda acendeu outra.",
+"Lá fora, na aldeia, as últimas lanternas iam a caminho de casa, a balançar no escuro.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Räbeliechtli, Räbeliechtli… boa noite."
+],
+"audio": null
+},
+{
+"id": 62,
+"col": "c7",
+"titulo": "Os sinos do Chalandamarz",
+"kikoEm": "vaca",
+"cenario": "aldeia da Engadina no fim do inverno",
+"licao": "acordar a primavera com alegria",
+"estilo": "tradição suíça (Chalandamarz), humor e ruído alegre",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "vaca",
+"de": 11
+},
+{
+"fundo": "igreja",
+"kiko": "cara-surpreendida",
+"de": 19
+},
+{
+"fundo": "igreja",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "igreja",
+"kiko": "coracao",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 666,
+"paragrafos": [
+"Lá no alto das montanhas, na Engadina, os invernos são compridos. Muito compridos. A neve chega em novembro e não quer ir embora. Os telhados ficam brancos, os caminhos ficam brancos, até as pestanas das pessoas ficam brancas quando sopra o vento.",
+"Mas no dia 1 de março acontece uma coisa. Uma festa barulhenta. A maior barulheira do ano.",
+"Chama-se Chalandamarz.",
+"Nesse dia, as crianças da aldeia penduram sinos ao pescoço. Sinos de vaca, grandes e pequenos. E percorrem as ruas a tocá-los com toda a força, dlém, dlém, dlém, a cantar e a gritar. Dizem que é para acordar a primavera e espantar o inverno para longe.",
+"O Flurin tinha seis anos e era o mais pequeno da escola.",
+"E no Chalandamarz, os meninos maiores ficavam com os sinos maiores. Sinos enormes, que faziam DLÓM, DLÓM e se ouviam do outro lado do vale.",
+"Ao Flurin calhou o mais pequeno de todos. Um sininho de cabra, do tamanho de uma noz, que fazia… tlim.",
+"Só tlim.",
+"— Com isto não acordo nada — disse o Flurin, desanimado. — Nem um caracol.",
+"Na noite antes da festa, estava sentado no quarto, a abanar o sininho triste. Tlim. Tlim. Tlim.",
+"E de repente ouviu-se outro som.",
+"Mmmuuuu.",
+"Em cima da cómoda estava uma vaquinha. Pequenina como uma noz, azul com manchas brancas, dois corninhos pequeninos e uma barriga que brilhava como uma lamparina.",
+"— Mmmuuuu — disse ela outra vez, a sorrir. — Eu sou o Kiko. Hoje sou vaca, porque amanhã é dia de sinos. Porque é que estás triste?",
+"O Flurin mostrou-lhe o sininho.",
+"— É o mais pequeno. Os outros vão fazer DLÓM e eu vou fazer tlim. A primavera nem me vai ouvir.",
+"O Kiko pensou um bocadinho, a abanar o rabinho.",
+"— Sabes como é que a primavera acorda? — disse ele. — Não é de uma vez. É aos bocadinhos. Primeiro um passarinho. Depois uma gota a pingar de um telhado. Depois uma florzinha a espreitar da neve. Os barulhos pequeninos também contam. Às vezes, são os que ela ouve primeiro.",
+"O Flurin não ficou muito convencido. Mas foi dormir.",
+"No dia seguinte, a aldeia acordou com a barulheira. DLÓM! DLÉM! DLÓM! Os meninos grandes iam à frente, a abanar os sinos enormes. As pessoas abriam as janelas, a rir, e davam-lhes castanhas e moedas. O barulho era tanto que as gralhas fugiram dos telhados.",
+"O Flurin ia atrás de todos. Tlim, tlim, tlim.",
+"Ninguém o ouvia.",
+"Até que chegaram à praça. E os meninos grandes, cansados de tanto abanar, pararam para descansar. Os sinos grandes calaram-se. A praça ficou em silêncio.",
+"E nesse silêncio, ouviu-se:",
+"Tlim. Tlim. Tlim.",
+"O sininho do Flurin. Pequenino, claro, como uma gota de água.",
+"E então aconteceu uma coisa. Do telhado da igreja, onde a neve estava a derreter, caiu uma gota. Plic. E outra. Plic, plic. E de um pinheiro ao lado da fonte, um passarinho, um melro preto, abriu o bico amarelo e cantou.",
+"Era a primeira vez que cantava desde o outono.",
+"Toda a gente olhou para o melro. E depois para o Flurin.",
+"— Foi o sininho! — disse uma senhora, a bater palmas. — O sininho do pequenino acordou o melro!",
+"Os meninos grandes riram-se e levantaram o Flurin aos ombros. E o Flurin ficou lá em cima, a abanar o sininho com toda a força. Tlim, tlim, tlim!",
+"E os sinos grandes juntaram-se outra vez. DLÓM, DLÉM, tlim. DLÓM, DLÉM, tlim.",
+"À tarde, o sol apareceu por trás das montanhas. E pela primeira vez naquele ano, estava quentinho.",
+"Nessa noite, o Flurin pendurou o sininho na cabeceira da cama.",
+"— Kiko — disse ele. — Acho que a primavera me ouviu.",
+"— Tenho a certeza — disse o Kiko. — Os sinos grandes acordam a aldeia. Mas os pequeninos acordam os passarinhos.",
+"Lá fora, a neve continuava a derreter, devagarinho. Plic… plic… plic.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Tlim… a primavera está a chegar. Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
