@@ -4788,6 +4788,187 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 55,
+"col": "c6",
+"titulo": "O peixinho perdido",
+"kikoEm": "pinguim",
+"cenario": "fundo do mar",
+"licao": "pedir ajuda não é vergonha",
+"estilo": "contada pelo peixinho, com uma surpresa",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "pinguim",
+"de": 5
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 13
+},
+{
+"fundo": "farol",
+"kiko": "pinguim",
+"de": 24
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 28
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 34
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 37
+}
+],
+"palavras": 717,
+"paragrafos": [
+"Olá. Eu sou um peixinho.",
+"Chamo-me Bolha. Sou cor de laranja com riscas brancas, tenho barbatanas transparentes e moro numa anémona cor-de-rosa, no fundo do mar, ao pé de umas rochas cheias de algas.",
+"Esta é a história do dia em que encontrei uma coisa perdida. E não era um peixe.",
+"Foi numa tarde calma. Eu andava a passear perto da minha anémona quando vi uma luzinha amarela a nadar aos ziguezagues por cima das rochas. Ia para a esquerda. Depois para a direita. Depois para cima. Depois para baixo. Parecia muito atrapalhada.",
+"Aproximei-me.",
+"Era um pinguim. Mas um pinguim muito pequenino, azul e branco, do tamanho de uma noz, com uma barriga que brilhava como uma lamparina.",
+"— Olá — disse eu. — Estás bem?",
+"— Estou ótimo! — disse ele, muito depressa. — Estou só a… a passear. Por aqui. Sei muito bem onde estou.",
+"E bateu com a cabeça numa estrela-do-mar.",
+"— Desculpe — disse ele à estrela-do-mar.",
+"Eu fiquei a olhar para ele. Os peixes percebem quando alguém está perdido. Nadam de uma maneira diferente. Mais depressa, sem saber para onde.",
+"— Como te chamas? — perguntei.",
+"— Kiko — disse ele. — Sou um pirilampo mágico. Hoje decidi ser pinguim para conhecer o fundo do mar. Entrei na água ao pé daquela praia ali… ou ali… ou talvez ali…",
+"E ficou calado.",
+"— Estás perdido — disse eu, com muito cuidado, para não o envergonhar.",
+"O Kiko baixou a cabeça. A luz da barriga ficou mais fraquinha.",
+"— Estou — disse ele, por fim, baixinho. — É engraçado. Eu passo a vida a ajudar meninos e animais que se perdem. E agora sou eu. E custa-me tanto dizer.",
+"— Porquê? — perguntei.",
+"— Porque eu é que costumo ajudar — disse ele. — Tenho vergonha de precisar de ajuda.",
+"Eu pensei nisso. E depois disse uma coisa que a minha avó me ensinou, quando eu era um ovinho:",
+"— No mar, toda a gente se perde. As correntes mudam, as algas crescem, as rochas parecem todas iguais. Os peixes que se safam não são os que nunca se perdem. São os que sabem pedir ajuda.",
+"O Kiko olhou para mim.",
+"— A sério?",
+"— A sério — disse eu. — E sabes que mais? Eu sei o caminho para a praia. Venho de lá todos os dias. Queres que te leve?",
+"O Kiko ficou calado um bocadinho. Depois endireitou as asinhas de pinguim e disse, devagar, muito claramente:",
+"— Bolha. Estou perdido. Podes ajudar-me, por favor?",
+"E a barriga dele brilhou outra vez. Mais forte do que antes.",
+"Fomos juntos. Eu à frente, ele atrás. Mostrei-lhe o caminho.",
+"Passámos pela floresta de algas, que dançam com a corrente como cabelos verdes. Passámos pelo jardim das anémonas, onde moram os meus primos. Passámos por cima de um polvo que estava a dormir, todo enrolado, e fizemos silêncio para não o acordar. Passámos por um cardume de sardinhas prateadas, que se viraram todas ao mesmo tempo, como uma onda de luz.",
+"E o Kiko ia a olhar para tudo.",
+"— Se eu não me tivesse perdido — disse ele — nunca tinha visto isto. E se não tivesse pedido ajuda, ainda andava às voltas a bater em estrelas-do-mar.",
+"Eu ri-me. Os peixes riem-se com bolhinhas.",
+"E então a água começou a ficar mais clara. Mais quente. A areia subia. E lá em cima, a brilhar, estava a superfície. E a praia.",
+"— Chegaste — disse eu.",
+"O Kiko deu-me um abraço. Os pinguins abraçam com as asas, e as asas dele eram tão pequenas que só me abraçaram a barbatana.",
+"— Obrigado, Bolha — disse ele. — Aprendi uma coisa hoje. Pedir ajuda não é vergonha. É coragem.",
+"E saiu da água, sacudiu-se e voltou a ser uma luzinha amarela, a voar por cima das ondas, em direção à aldeia.",
+"Eu voltei para a minha anémona, devagarinho. Ela fechou-se à minha volta como um cobertor macio.",
+"E agora é a tua vez. Se algum dia te perderes, ou não souberes fazer uma coisa, ou estiveres triste e não souberes porquê, lembra-te do Kiko. Pede ajuda. Não há vergonha nenhuma nisso.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá no fundo do mar, um peixinho cor de laranja já está a dormir. E sorri."
+],
+"audio": null
+},
+{
+"id": 56,
+"col": "c6",
+"titulo": "Os corais que brilhavam",
+"kikoEm": "unicórnio",
+"cenario": "recife de coral à noite",
+"licao": "cada um tem a sua luz",
+"estilo": "humor e encanto",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "nuvens",
+"kiko": "unicornio",
+"de": 13
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 17
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 34
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 674,
+"paragrafos": [
+"No fundo do mar, num sítio onde a água é quente e transparente, há um recife de coral. E à noite, quando o sol se vai embora, os corais acendem-se.",
+"Não é magia. É mesmo assim. Há corais e bichinhos do mar que brilham no escuro, com luzes suaves, azuis, verdes, cor-de-rosa. E o recife fica como uma cidade iluminada debaixo de água.",
+"Naquele recife viviam três corais muito vaidosos.",
+"O Coral Azul, que brilhava como o céu de verão.",
+"O Coral Verde, que brilhava como uma esmeralda.",
+"E a Coral Rosa, que brilhava como um algodão-doce.",
+"E os três tinham uma discussão que nunca acabava.",
+"— Eu sou o que brilha mais — dizia o Azul.",
+"— Não és nada — dizia o Verde. — Eu sou muito mais brilhante.",
+"— Vocês os dois estão enganados — dizia a Rosa. — Toda a gente sabe que sou eu.",
+"E todas as noites faziam um concurso. Cada um enchia-se de luz o mais que podia. Mais! Mais! Mais forte!",
+"O recife ficava tão iluminado que parecia de dia. Os peixes não conseguiam dormir. Os caranguejos tapavam os olhos com as pinças. Os cavalos-marinhos, coitados, que são muito sensíveis, andavam com olheiras.",
+"— Isto não pode continuar — disse um polvo velho, rabugento. — Ninguém dorme neste recife há uma semana!",
+"Foi nessa noite que chegou uma luzinha nova ao recife. Era um unicórnio. Um unicórnio do mar, pequenino como uma noz, azul, com um corno dourado, uma crina de algas e uma barriga que brilhava.",
+"— Olá — disse ele. — Eu sou o Kiko. Está tanta luz aqui que se via da superfície. Está tudo bem?",
+"Os três corais começaram a falar ao mesmo tempo.",
+"— Kiko! Diz-nos tu! Qual de nós brilha mais?",
+"O Kiko olhou para o Azul. Depois para o Verde. Depois para a Rosa. Pensou muito.",
+"— Não sei — disse ele. — Com tanta luz, não consigo ver nenhum de vocês.",
+"Os corais ficaram muito surpreendidos.",
+"— Como assim? — disse o Azul.",
+"— Quando os três brilham com toda a força ao mesmo tempo — explicou o Kiko —, as cores misturam-se todas. Fica tudo branco, a encandear. O azul desaparece. O verde desaparece. O rosa desaparece. Ninguém vê a cor bonita de cada um.",
+"Os corais olharam uns para os outros. Nunca tinham pensado nisso.",
+"— Querem experimentar uma coisa? — disse o Kiko. — Brilhem só um bocadinho. Devagar. Com calma. Cada um com a sua luz, sem tentar ganhar.",
+"Os corais hesitaram. Mas estavam cansados. Muito cansados de tanto concurso.",
+"E baixaram a luz.",
+"O Azul ficou um azul suave, como o céu ao fim da tarde.",
+"O Verde ficou um verde macio, como musgo ao luar.",
+"A Rosa ficou um cor-de-rosa meigo, como bochechas de bebé.",
+"E aconteceu uma coisa bonita. Agora via-se tudo. As três cores lado a lado, a brilhar devagarinho. Azul, verde, rosa. Como um arco-íris debaixo de água.",
+"E entre elas, outras luzes que ninguém tinha visto, porque estavam escondidas pela luz forte. Pequenas alforrecas cor de lilás. Um peixinho com pintinhas amarelas. Uma estrela-do-mar cor de laranja, que brilhava baixinho, envergonhada.",
+"— Que bonito — sussurrou a Rosa.",
+"— Eu nem sabia que a estrela-do-mar brilhava — disse o Verde.",
+"— Nem eu — disse o Azul. — Estava sempre a tapá-la.",
+"— Cada um tem a sua luz — disse o Kiko. — Não é preciso ser a mais forte. Quando cada um brilha à sua maneira, sem apagar os outros, o recife fica muito mais bonito.",
+"Nessa noite, pela primeira vez em muito tempo, o recife ficou calmo. As luzes brilhavam suaves, todas juntas, como uma manta de cores.",
+"Os peixes adormeceram entre as algas. Os caranguejos destaparam os olhos. Os cavalos-marinhos enrolaram as caudas nos corais e fecharam os olhos. E até o polvo rabugento suspirou de alívio e dormiu.",
+"O Kiko apagou a barriga devagarinho.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Azul… verde… rosa… luzes suaves, a embalar o mar. Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
