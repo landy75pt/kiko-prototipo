@@ -3514,6 +3514,200 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 41,
+"col": "c5",
+"titulo": "O urso que não queria hibernar",
+"kikoEm": "urso",
+"cenario": "floresta no fim do outono",
+"licao": "descansar é preciso",
+"estilo": "humor",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "urso",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 3
+},
+{
+"fundo": "caminho",
+"kiko": "a-bocejar",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "cara-com-sono",
+"de": 20
+},
+{
+"fundo": "caminho",
+"kiko": "urso",
+"de": 21
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 31
+},
+{
+"fundo": "neve",
+"kiko": "a-dormir",
+"de": 38
+}
+],
+"palavras": 712,
+"paragrafos": [
+"Na floresta, quando as folhas ficam cor de laranja e o vento começa a cheirar a neve, os ursos fazem uma coisa muito especial.",
+"Vão dormir. E dormem o inverno inteiro.",
+"Chama-se hibernar. Os ursos comem muito no outono, ficam gordinhos e fofos, e depois enfiam-se numa toca quentinha e só acordam na primavera.",
+"Mas o urso Gustavo não queria.",
+"— Não vou hibernar — disse ele, de braços cruzados. — Recuso-me.",
+"— Porquê? — perguntou o esquilo Pinha, que era o melhor amigo dele.",
+"— Porque vou perder tudo! — disse o Gustavo. — A primeira neve! Os pinheiros brancos! As vossas brincadeiras! Vocês vão divertir-se o inverno todo e eu vou estar a ressonar numa toca escura. Não é justo!",
+"E decidiu ficar acordado.",
+"Na primeira noite, o Gustavo sentou-se à porta da toca e ficou a olhar para as estrelas. Bocejou. Abanou a cabeça. Bocejou outra vez.",
+"— Não durmo — disse ele. — Não durmo, não durmo, não durmo…",
+"Ronc.",
+"Acordou de repente, com o nariz enfiado num monte de folhas.",
+"— Não dormi! — disse logo. — Só estava a descansar os olhos.",
+"Na segunda noite, tentou outra técnica. Foi até ao riacho e meteu as patas na água gelada.",
+"— Brrrr! Assim não adormeço!",
+"E não adormeceu. Mas ficou com as patas tão frias que passou a noite a tremer e a espirrar. Atchim! Atchim!",
+"Na terceira noite, pôs-se a cantar. Bem alto.",
+"— LÁ-LÁ-LÁ, O URSO NÃO DORME, LÁ-LÁ-LÁ!",
+"O mocho acordou. As corujas acordaram. Até os morcegos, que estavam a dormir de pernas para o ar, ficaram muito ofendidos.",
+"— Gustavo! — gritou o mocho. — Há quem queira descansar!",
+"Na quarta noite, o Gustavo estava tão cansado que tropeçava nas próprias patas. Tinha olheiras até ao queixo. Estava rabugento com toda a gente. E quando tentou subir a uma árvore para apanhar mel, adormeceu a meio do tronco, pendurado como um casaco.",
+"Foi lá que o Kiko o encontrou.",
+"Era uma luzinha amarela, que se transformou num ursinho. Azul, pequenino como uma noz, com orelhas redondas e uma barriga que brilhava.",
+"— Grrr — disse ele, baixinho. — Eu sou o Kiko. Estás com sono, Gustavo?",
+"— Não — disse o Gustavo, de olhos fechados. — Sim. Muito. Mas não quero perder o inverno.",
+"O Kiko pensou um bocadinho.",
+"— Sabes porque é que os ursos hibernam? — disse ele. — Não é para perder o inverno. É porque o corpo deles precisa. Se não descansares, na primavera não vais ter forças para nada. Nem para brincar, nem para subir às árvores, nem para apanhar mel.",
+"— Mas e as coisas bonitas? — disse o Gustavo, com a voz a tremer. — A neve, os amigos…",
+"— Hum — disse o Kiko. — E se os teus amigos guardassem o inverno para ti?",
+"O Gustavo abriu um olho.",
+"— Como assim?",
+"No dia seguinte, os amigos do Gustavo vieram todos à toca dele. O esquilo Pinha, o mocho, a raposa, os coelhos. E o Kiko explicou o plano.",
+"Durante o inverno, cada um ia fazer uma coisa. O esquilo ia desenhar a primeira neve numa casca de árvore. O mocho ia guardar uma pena branca de cada noite de geada. A raposa ia apanhar pinhas cobertas de gelo. Os coelhos iam contar tudo o que acontecesse, para lhe contarem na primavera.",
+"— Vamos guardar-te o inverno numa caixa — disse o Pinha. — Prometido.",
+"O Gustavo ficou com os olhos cheios de lágrimas. Mas desta vez eram de alegria.",
+"Nessa noite, enfiou-se na toca. Fez uma cama de folhas secas e musgo. Enrolou-se como uma bola grande e peluda.",
+"— Boa noite, amigos — disse ele. — Até à primavera.",
+"— Boa noite, Gustavo — disseram todos.",
+"E dormiu. Dormiu um sono comprido, profundo e quentinho, enquanto lá fora a neve caía, branca e silenciosa, por cima da toca.",
+"E na primavera, quando acordou, cheio de energia, encontrou à porta da toca uma caixa de madeira cheia de desenhos, penas brancas, pinhas e histórias.",
+"O inverno inteiro, guardado para ele.",
+"Agora é a tua vez. Não vais perder nada. Amanhã ainda cá está tudo à tua espera.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E dorme quentinho, como um urso na toca."
+],
+"audio": null
+},
+{
+"id": 42,
+"col": "c5",
+"titulo": "A raposa e o caminho de folhas",
+"kikoEm": "raposa",
+"cenario": "floresta no outono",
+"licao": "seguir o caminho certo, devagar",
+"estilo": "com uma lengalenga de cores",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "raposa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 7
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "raposa",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 43
+}
+],
+"palavras": 678,
+"paragrafos": [
+"Na floresta, no outono, as árvores pintam-se de cores. As folhas ficam amarelas como o sol, vermelhas como morangos, cor de laranja como abóboras e castanhas como chocolate. E depois caem, devagarinho, e fazem um tapete no chão.",
+"Nessa floresta vivia uma raposinha chamada Ruiva. Tinha o pelo cor de fogo, uma cauda fofa com a ponta branca e umas patas muito, muito rápidas.",
+"A Ruiva tinha sempre pressa.",
+"— Mais depressa! — dizia ela. — Por aqui é mais rápido!",
+"E cortava caminho por todo o lado. Por baixo dos arbustos. Por cima dos troncos. Pelo meio dos espinhos.",
+"— Ruiva — dizia a mãe raposa — segue o caminho. O caminho é mais seguro.",
+"— O caminho é muito comprido — respondia a Ruiva. — Eu vou pelo atalho!",
+"Uma tarde, a mãe mandou-a ao outro lado da floresta, levar um cesto de amoras à avó raposa.",
+"— Vai pelo caminho das folhas — disse a mãe. — Segue as folhas pela ordem certa: amarela, vermelha, cor de laranja, castanha. E outra vez. Assim nunca te perdes.",
+"A Ruiva pegou no cesto e partiu a correr. Mas ao fim de dez passos já estava aborrecida.",
+"— Isto é muito lento — disse ela. — Vou por ali!",
+"E saiu do caminho, a correr pelo meio dos fetos.",
+"Correu, correu, correu. Saltou um riacho. Passou por baixo de um tronco. Atravessou um silvado.",
+"E parou.",
+"À volta dela, tudo era igual. Árvores, árvores, árvores. Nenhum caminho. Nenhuma casa. E o sol estava a ir-se embora.",
+"— Onde estou? — sussurrou a Ruiva.",
+"E o cesto de amoras, com tanto salto, estava meio vazio.",
+"A Ruiva sentou-se em cima de uma raiz, com as orelhas caídas. A floresta estava a ficar escura.",
+"Foi então que uma folhinha amarela caiu à frente dela. E a folhinha brilhava. Não era uma folha. Era uma raposinha pequenina, azul, com uma cauda fofa de ponta dourada e uma barriga que brilhava como uma lamparina.",
+"— Olá, Ruiva — disse ela. — Eu sou o Kiko. Perdeste-te?",
+"— Perdi — disse a Ruiva. — Fui pelo atalho.",
+"— Os atalhos às vezes são assim — disse o Kiko. — Parecem mais curtos. E acabam por ser mais compridos. Mas não faz mal. Vamos encontrar o caminho outra vez. Lembras-te do que a tua mãe disse?",
+"A Ruiva lembrava-se.",
+"— Amarela, vermelha, cor de laranja, castanha.",
+"— Então vamos procurar — disse o Kiko. — Devagar. Com atenção.",
+"O Kiko acendeu a barriga, e no chão escuro começaram a aparecer as cores. E a Ruiva, desta vez, foi devagar. Folha a folha. E foi dizendo, baixinho:",
+"«Folha amarela, como o sol a brilhar,\nfolha vermelha, para o coração aquecer,\nfolha laranja, como abóbora a crescer,\nfolha castanha, que me ensina a voltar.»",
+"E lá estava o caminho. Um carreiro estreitinho, coberto de folhas pela ordem certa.",
+"— Encontrei! — disse a Ruiva.",
+"— Não te esqueças — disse o Kiko. — Devagar.",
+"«Folha amarela, como o sol a brilhar…»",
+"Passo a passo.",
+"«…folha vermelha, para o coração aquecer…»",
+"Sem pressa.",
+"«…folha laranja, como abóbora a crescer…»",
+"Sem atalhos.",
+"«…folha castanha, que me ensina a voltar.»",
+"E ao fim do caminho apareceu uma toca pequenina, com uma luz acesa à porta. A avó raposa estava lá, de xaile pelos ombros, à espera.",
+"— Ruiva! Estava preocupada!",
+"A Ruiva deu-lhe o cesto. Só tinha metade das amoras.",
+"— Desculpa, avó — disse ela. — Vim pelo atalho. Perdi-me e perdi as amoras.",
+"A avó riu-se e deu-lhe um abraço quentinho.",
+"— As amoras não importam. O importante é que encontraste o caminho.",
+"Nessa noite, a Ruiva dormiu na toca da avó, enroscada na cauda fofa. E antes de adormecer, perguntou ao Kiko:",
+"— Amanhã volto pelo caminho das folhas?",
+"— Amanhã — disse o Kiko — vais ver que o caminho certo também é bonito. Quando se vai devagar, vê-se tudo.",
+"E agora é a tua vez. Devagar.",
+"«Folha amarela… folha vermelha… folha laranja… folha castanha…»",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
