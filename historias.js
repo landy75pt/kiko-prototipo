@@ -1939,6 +1939,184 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 25,
+"col": "c3",
+"titulo": "Os saltos gigantes",
+"kikoEm": "coelho",
+"cenario": "superfície da Lua",
+"licao": "brincar faz bem ao coração",
+"estilo": "série, episódio 5, brincadeira e riso",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "na-lua",
+"de": 10
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 12
+},
+{
+"fundo": "espaco",
+"kiko": "coelho",
+"de": 18
+},
+{
+"fundo": "espaco",
+"kiko": "cara-feliz",
+"de": 24
+},
+{
+"fundo": "espaco",
+"kiko": "cara-curiosa",
+"de": 33
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 38
+}
+],
+"palavras": 643,
+"paragrafos": [
+"O dia na escola tinha corrido mal.",
+"O Leo tinha-se enganado nas contas, a professora tinha-lhe chamado a atenção à frente de todos, e no recreio ninguém o tinha escolhido para a equipa de futebol. Chegou a casa com a cara fechada como uma porta.",
+"À noite, foi para a cama sem dizer nada. Nem estava com vontade de ir à Lua.",
+"Toc, toc.",
+"O Kiko espreitou pela janela. Olhou para a cara do Leo e não disse nada. Só entrou, pousou na almofada e ficou ali, quentinho, ao lado dele.",
+"— Tive um dia mau — disse o Leo, passado um bocado.",
+"— Eu sei — disse o Kiko. — Vê-se na tua cara. E sabes qual é o melhor remédio para um dia mau?",
+"— Qual?",
+"— Saltar — disse o Kiko. — A Lua-Clara está à nossa espera.",
+"O Leo suspirou. Mas foi.",
+"Quando aterraram no pó prateado, a Lua-Clara veio a correr. Não, não a correr. Aos saltos. Cada salto dela era tão alto que ficava um bocadinho pendurada no ar antes de descer, como uma pena.",
+"— Na Lua — explicou ela — somos muito levezinhos. Experimenta!",
+"O Leo dobrou os joelhos e saltou. Só um saltinho, sem grande vontade.",
+"E subiu. E subiu. E continuou a subir, devagar, até ficar mais alto do que o foguetão. Lá em cima, ficou um bocadinho parado no ar, de braços abertos, a ver a cratera inteira lá em baixo.",
+"— Ahhh! — gritou ele.",
+"E depois desceu, devagarinho, devagarinho, e pousou no pó, pof.",
+"O Leo ficou parado. E depois fez uma coisa que não tinha feito o dia todo.",
+"Riu-se.",
+"O Kiko abanou-se e ficou coelho outra vez, com as orelhas compridas a balançar.",
+"— Agora vamos ver quem salta mais alto!",
+"E foi uma festa. A Lua-Clara saltava às cambalhotas. O Kiko saltava com as orelhas a abanar como hélices. E o Leo saltava cada vez mais alto, a fazer piruetas no ar, a rir tanto que até lhe doía a barriga.",
+"Jogaram ao salto mais alto. Ganhou a Lua-Clara.",
+"Jogaram ao salto mais comprido. Ganhou o Leo, que foi parar mesmo à beira da cratera.",
+"Jogaram ao salto mais esquisito. Ganhou o Kiko, que saltou de pernas para o ar e aterrou com a cabeça no pó, com as orelhas todas enroladas.",
+"Ficaram os três deitados de costas no chão prateado, a recuperar o fôlego, a olhar para as estrelas.",
+"— Kiko — disse o Leo, ainda a rir. — Já não me lembro bem porque é que estava triste.",
+"— Ah — disse o Kiko. — É isso que acontece quando brincamos. O coração fica mais leve. Como os saltos na Lua.",
+"— A professora ralhou comigo — lembrou-se o Leo.",
+"— E amanhã? — perguntou a Lua-Clara.",
+"O Leo pensou.",
+"— Amanhã faço as contas com mais calma. E se ninguém me escolher para o futebol… peço eu para jogar.",
+"— Esse é um salto gigante — disse o Kiko, a sorrir.",
+"Voltaram ao foguetão devagarinho. O Leo ainda deu mais três saltos pelo caminho, só porque sim.",
+"— Lua-Clara — perguntou ele, já à porta do barril. — Amanhã há mais?",
+"A coelhinha ficou de repente séria. Olhou para cima, para o céu.",
+"— Amanhã preciso da vossa ajuda — disse ela, baixinho. — Há uma coisa que aconteceu à Lua. Uma coisa triste. Amanhã conto.",
+"O Leo quis perguntar o quê. Mas o Kiko pôs-lhe a pata no ombro.",
+"— Amanhã — disse ele.",
+"Em casa, o Leo enfiou-se na cama. As pernas estavam cansadas, cansadas de tanto saltar. E o coração estava leve, leve, como se ainda estivesse na Lua.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E imagina que estás a flutuar, devagar, por cima de uma cratera prateada. Leve como uma pena. Devagarinho a descer até à tua cama."
+],
+"audio": null
+},
+{
+"id": 26,
+"col": "c3",
+"titulo": "A Lua que perdeu a canção",
+"kikoEm": "pirilampo",
+"cenario": "casa na Lua",
+"licao": "cantar com vergonha também é coragem",
+"estilo": "série, episódio 6, com uma cantiga",
+"cenas": [
+{
+"fundo": "espaco",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "auscultadores",
+"de": 3
+},
+{
+"fundo": "espaco",
+"kiko": "cara-curiosa",
+"de": 8
+},
+{
+"fundo": "espaco",
+"kiko": "cara-a-consolar",
+"de": 15
+},
+{
+"fundo": "espaco",
+"kiko": "microfone",
+"de": 21
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 604,
+"paragrafos": [
+"Na sexta noite, a Lua-Clara estava à espera deles à porta da casinha da cratera. Tinha as orelhas caídas e os olhos cor de mel muito tristes.",
+"— O que aconteceu? — perguntou o Leo, logo que saiu do foguetão.",
+"A coelhinha levou-os até ao ponto mais alto da Lua, uma montanha prateada de onde se via o céu inteiro.",
+"— Escutem — disse ela.",
+"O Leo escutou. E não ouviu nada. Nada mesmo. Um silêncio enorme, frio, vazio.",
+"— Antes — disse a Lua-Clara — a Lua cantava. Todas as noites, quando as crianças da Terra iam dormir, a Lua cantava-lhes uma canção de embalar. Baixinho, tão baixinho que só se ouvia nos sonhos. Mas há muitas noites que a Lua se calou. Esqueceu-se da canção.",
+"— E as crianças? — perguntou o Leo.",
+"— Dormem pior — disse a Lua-Clara. — Têm mais pesadelos. Acordam mais vezes.",
+"O Kiko pousou no chão prateado, pensativo, com a barriga a brilhar baixinho.",
+"— Uma canção não se perde de vez — disse ele. — Fica escondida. Para ela voltar, alguém tem de a cantar primeiro.",
+"— Mas eu não sei a canção — disse a Lua-Clara.",
+"O Kiko olhou para o Leo.",
+"— Tu sabes uma canção de embalar, não sabes, Leo?",
+"O Leo ficou vermelho como um tomate.",
+"Sabia. Era a canção que a mãe lhe cantava quando ele era bebé. Mas ele não cantava. Nunca. Nem na escola, nem no carro, nem no banho. Tinha vergonha. Uma vez tinha cantado na festa da escola e um menino tinha-se rido. E desde aí, nunca mais.",
+"— Não consigo — disse ele baixinho. — Canto mal. E tenho vergonha.",
+"O Kiko não insistiu. Ficou só ao lado dele, quietinho.",
+"E a Lua-Clara disse:",
+"— Aqui não está ninguém para se rir. Só nós. E a Lua.",
+"O Leo olhou para a Lua-Clara, com as orelhas caídas. Olhou para baixo, para a Terra pequenina e azul, onde havia tantas crianças a dormir mal. E pensou na mãe, sentada na beira da cama dele, a cantar baixinho.",
+"Respirou fundo. A voz tremeu.",
+"E cantou.",
+"«Dorme, dorme, pequenino,\nque a Lua já vai alta,\nas estrelas fazem ninho\ne ninguém de ti tem falta…»",
+"A voz dele era pequenina. Tremia um bocadinho. Saiu um bocadinho desafinada no fim.",
+"Mas então aconteceu uma coisa.",
+"Debaixo dos pés deles, a Lua começou a vibrar, devagar, como um gato a ronronar. E do chão prateado, das crateras, das montanhas, começou a subir um som. Primeiro baixinho. Depois mais alto. Uma melodia doce, quente, como um abraço.",
+"A Lua estava a cantar outra vez.",
+"Tinha-se lembrado. Só precisava que alguém começasse.",
+"A Lua-Clara pôs as patas no peito e chorou de alegria. O Kiko acendeu a barriga com toda a força. E o Leo ficou ali, de boca aberta, a ouvir a Lua inteira a cantar a canção da mãe dele.",
+"Lá em baixo, na Terra, em milhares de quartos, milhares de crianças viraram-se na cama, suspiraram e sorriram a dormir.",
+"— Leo — disse o Kiko, baixinho. — Tiveste medo e cantaste na mesma. Isso chama-se coragem.",
+"O Leo não disse nada. Mas estava muito orgulhoso.",
+"No caminho para casa, ainda se ouvia a canção, a descer pelo caminho das estrelas, a passar pelas nuvens.",
+"— Amanhã — disse a Lua-Clara, à despedida — quero mostrar-vos uma coisa que nunca ninguém viu. Uma sementinha.",
+"O Leo deitou-se na cama. E pela janela, muito, muito baixinho, ouviu a Lua a cantar.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Escuta bem. Talvez a Lua esteja a cantar para ti agora mesmo."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
