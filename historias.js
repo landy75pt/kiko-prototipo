@@ -7947,5 +7947,285 @@ window.KIKO_HISTORIAS=[
 "Lá longe, nas montanhas, as fadas estão a dançar por cima de um lago turquesa. Muito devagar. Muito baixinho. Boa noite."
 ],
 "audio": null
+},
+{
+"id": 123,
+"col": "animais",
+"titulo": "A marmota que não queria dormir",
+"kikoEm": "pirilampo",
+"cenario": "um prado alpino no Parque Nacional, no fim de outubro, e a toca das marmotas debaixo da terra",
+"licao": "dormir é bom, porque o mundo espera por nós",
+"estilo": "canção de embalar, lenta e aconchegante",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "a-bocejar",
+"de": 24
+},
+{
+"fundo": "neve",
+"kiko": "a-dormir",
+"de": 35
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 38
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 43
+}
+],
+"palavras": 696,
+"paragrafos": [
+"Lá no alto das montanhas, onde as árvores já não crescem e só há erva, pedras e flores pequeninas, vivem as marmotas.",
+"São gorduchas e castanhas, com dentes da frente compridos e mãos pequeninas, como luvas. Passam o verão a comer flores e erva, sentadas nas pedras ao sol. E quando veem uma águia no céu, põem-se de pé e assobiam muito alto:",
+"Fiiiiiu!",
+"E toda a família corre para dentro da toca.",
+"A Lulu era a marmota mais pequena da família. Tinha nascido nessa primavera. E tinha passado o verão inteiro a brincar, a rebolar na erva, a correr atrás das borboletas, a assobiar às nuvens só para ver os irmãos a fugir.",
+"Mas agora era o fim de outubro. O ar estava frio. A erva estava amarela. E a mãe marmota disse:",
+"— Meninos, está na hora. Vamos para dentro. Vamos dormir.",
+"— Dormir? — disse a Lulu. — Mas ainda é de dia!",
+"— Vamos dormir o inverno inteiro — disse a mãe.",
+"A Lulu ficou de boca aberta.",
+"— O inverno inteiro? Mas isso é muito tempo! E se eu perder alguma coisa?",
+"Nessa tarde, enquanto os irmãos já carregavam erva seca para dentro da toca, para fazer uma cama macia, a Lulu ficou sentada numa pedra, amuada.",
+"Uma luzinha apareceu ao lado dela. Um pirilampo azul e redondo.",
+"— Olá, Lulu — disse ele. — Eu sou o Kiko. Porque estás aqui sozinha?",
+"— Porque não quero dormir — disse a Lulu. — Vou perder a neve. Vou perder as estrelas. Vou perder tudo.",
+"O Kiko sentou-se na pedra.",
+"— Sabes o que acontece quando as marmotas dormem? — perguntou ele.",
+"A Lulu abanou a cabeça.",
+"— Lá fora, a neve cai devagarinho e tapa a montanha como um cobertor branco. As estrelas acendem-se todas as noites. O vento sopra. Os lagos gelam. E tudo, tudo isso, fica à tua espera.",
+"— À minha espera?",
+"— Sim. A neve não vai fugir. As estrelas não vão fugir. A montanha não vai fugir. E quando acordares, na primavera, vai estar tudo aqui. A erva nova. As flores. O sol nas pedras. Os teus irmãos para brincar.",
+"A Lulu ficou a pensar.",
+"— E não vou ter frio?",
+"— Não. Vão estar todos juntos, enroladinhos uns nos outros, lá no fundo da toca, onde a neve não chega. A mãe, o pai, os irmãos. Quentinhos como pãezinhos no forno.",
+"A Lulu bocejou. Não queria, mas bocejou.",
+"— E vais ficar comigo até eu adormecer? — perguntou.",
+"— Vou — disse o Kiko.",
+"Então a Lulu desceu pela toca. O túnel era escuro e cheirava a terra e a erva seca. Lá no fundo, havia uma sala redonda, forrada de feno macio. A família inteira já estava lá, enroscada numa grande bola de pelo castanho.",
+"A Lulu meteu-se no meio. Entre a mãe e o irmão mais velho. Estava quente. Estava macio. Ouvia o coração da mãe a bater, tum… tum… tum… devagarinho.",
+"O Kiko pousou à entrada da sala, a brilhar baixinho, como uma lanterna de presença.",
+"Lá em cima, começou a cair o primeiro floco de neve.",
+"— Kiko — murmurou a Lulu, de olhos quase fechados. — Prometes que a primavera volta?",
+"— Prometo — disse o Kiko. — Volta sempre.",
+"E a Lulu adormeceu.",
+"O coração dela ficou devagar. Muito devagar. A respiração ficou leve. Leve como uma pena.",
+"Lá fora, a neve caiu e caiu. Tapou a toca. Tapou a pedra onde a Lulu se sentava. Tapou a montanha inteira. As estrelas brilharam. Os lagos gelaram. O vento cantou.",
+"E lá em baixo, debaixo da neve, a família das marmotas dormia. Quentinha. Juntinha. Sem pressa nenhuma.",
+"Porque o mundo espera por quem dorme.",
+"E sabes o que aconteceu em abril?",
+"A neve derreteu. Um raio de sol entrou pela toca. E uma marmota pequenina saiu cá para fora, esfregou os olhos, cheirou o ar…",
+"E assobiou, muito alto, de alegria.",
+"Fiiiiiu!",
+"A primavera tinha voltado. Tal como o Kiko prometeu.",
+"Agora enrosca-te tu também, como uma marmota na toca. O mundo vai ficar aqui à tua espera. Amanhã, quando acordares, está tudo no mesmo sítio. Dorme descansado. Boa noite."
+],
+"audio": null
+},
+{
+"id": 124,
+"col": "animais",
+"titulo": "O íbex que voltou a casa",
+"kikoEm": "pirilampo",
+"cenario": "as rochas altas dos Alpes, hoje e há mais de cem anos",
+"licao": "nunca é tarde para voltar e recomeçar",
+"estilo": "história verdadeira contada como uma aventura, com regresso a casa",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 5
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 10
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 22
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 25
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"palavras": 670,
+"paragrafos": [
+"Esta história é verdadeira. E começa com uma coisa triste, mas acaba com uma coisa muito bonita. Por isso, fica comigo até ao fim.",
+"Conheces o íbex? Em alemão chamam-lhe Steinbock. É uma cabra selvagem das montanhas, castanha e forte, com uns cornos enormes, curvos para trás, cheios de anéis. Os machos têm cornos tão compridos como o braço de um homem.",
+"E o íbex é o maior equilibrista do mundo. Sobe por rochas quase direitas, onde parece que não há nada onde pôr os pés. Salta de pedra em pedra por cima dos precipícios. Os cabritinhos, com poucos dias de vida, já sabem fazer isso.",
+"Há muito, muito tempo, os Alpes da Suíça estavam cheios de íbex.",
+"Mas as pessoas caçaram-nos. Caçaram tanto, tanto, que um dia não sobrou nenhum. Nenhum. Nas montanhas da Suíça, já não havia um único íbex.",
+"As rochas ficaram vazias. Silenciosas. Os íbex tinham desaparecido.",
+"Ou quase.",
+"Lá longe, do outro lado da fronteira, em Itália, num vale chamado Gran Paradiso, um rei tinha protegido os últimos íbex. Eram poucos. Mas estavam vivos.",
+"E na Suíça, havia pessoas que tinham saudades deles. Pessoas que olhavam para as montanhas e diziam: falta aqui qualquer coisa.",
+"Então, num dia de 1906, aconteceu uma coisa extraordinária.",
+"Imagina. É de madrugada. Numa montanha entre a Itália e a Suíça, uns homens caminham em silêncio pelos trilhos. Levam às costas cestos de vime. E dentro dos cestos, embrulhados em feno, quentinhos, vão uns cabritinhos de íbex. Pequeninos. A dormir.",
+"O Kiko estava lá. Era um pirilampo azul, a voar ao lado de um dos cestos, a iluminar o caminho.",
+"Dentro daquele cesto ia uma cabritinha com uma mancha clara no focinho. Chamemos-lhe Stella. Estrela, em italiano.",
+"A Stella acordou a meio do caminho. Espreitou pela fresta do cesto. Viu montanhas que nunca tinha visto. Teve medo.",
+"— Onde vou? — perguntou ela ao pirilampo.",
+"— Vais para casa — disse o Kiko.",
+"— Mas a minha casa é lá atrás.",
+"— A casa da tua família é muito maior do que isso — disse o Kiko. — Os teus tetravós viveram nestas montanhas. Aqui, nestas rochas. Há muito tempo que elas estão à tua espera.",
+"A Stella não percebeu bem. Mas encostou o focinho ao feno e voltou a adormecer.",
+"Os cabritinhos chegaram a um parque na Suíça, onde foram tratados com muito cuidado. Cresceram. Ficaram fortes. Os cornos começaram a crescer. E alguns anos mais tarde, levaram a Stella e os outros para as montanhas a sério.",
+"Abriram as portas.",
+"A Stella deu um passo. Depois outro. Cheirou o ar frio. Olhou para cima, para as rochas altíssimas, cinzentas, cheias de sol.",
+"E alguma coisa, lá muito no fundo dela, reconheceu aquele sítio.",
+"Correu. Saltou para a primeira pedra. Depois para a segunda. Depois subiu pela rocha acima, tão depressa, tão leve, como se sempre tivesse vivido ali. Lá em cima, parou na ponta de um rochedo, contra o céu azul.",
+"E ficou a olhar para os Alpes.",
+"Estava em casa.",
+"O Kiko, cá em baixo, brilhou tanto de felicidade que parecia uma estrelinha a meio do dia.",
+"E sabes o que aconteceu depois? A Stella teve cabritinhos. E os cabritinhos tiveram cabritinhos. E esses tiveram mais. E mais. E mais.",
+"Hoje, na Suíça, há outra vez milhares e milhares de íbex nas montanhas. Se fores aos Alpes, e olhares com atenção para as rochas lá no alto, talvez vejas um. Parado na ponta de uma pedra, de cornos para o céu, como quem diz: estou aqui. Voltei.",
+"E se vires, pensa na Stella. E nos cabritinhos a dormir nos cestos de vime. E nas pessoas que tiveram saudades e decidiram fazer alguma coisa.",
+"Às vezes, as coisas perdem-se. Mas com cuidado, paciência e um bocadinho de coragem, podem voltar.",
+"Agora fecha os olhos. Imagina-te lá no alto de uma rocha, como a Stella, a ver o sol a pôr-se nos Alpes. O vento é fresco. As estrelas começam a aparecer. E tu estás em casa. Boa noite."
+],
+"audio": null
+},
+{
+"id": 125,
+"col": "animais",
+"titulo": "Um ramo de cada vez",
+"kikoEm": "pirilampo",
+"cenario": "a margem do rio Thur, de noite, quando os castores acordam",
+"licao": "as coisas grandes fazem-se aos bocadinhos, sem desistir",
+"estilo": "repetitiva e ritmada, com um refrão",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 21
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 34
+},
+{
+"fundo": "caminho",
+"kiko": "a-bocejar",
+"de": 38
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 42
+}
+],
+"palavras": 751,
+"paragrafos": [
+"Quando tu vais para a cama, há uns animais que acabam de acordar.",
+"São os castores.",
+"Vivem à beira dos rios da Suíça, como o rio Thur. Durante o dia dormem dentro de casa, uma casa feita de ramos e lama, com a porta escondida debaixo de água. E à noite, quando o céu fica escuro e as estrelas aparecem, saem para trabalhar.",
+"O Pirmin era um castor pequenino. Era a primeira vez que saía para trabalhar com o pai.",
+"— Hoje vamos arranjar a nossa barragem — disse o pai castor. — A água do rio fez-lhe um buraco. Temos de o tapar, senão a nossa casa fica sem água à volta, e as raposas conseguem lá chegar.",
+"O Pirmin estava tão orgulhoso que tinha a cauda espalmada a bater no chão, plof, plof, plof.",
+"Uma luzinha azul pousou num junco, mesmo ao lado dele.",
+"— Olá, Pirmin — disse o pirilampo. — Eu sou o Kiko. Posso ver-te trabalhar? Eu ilumino.",
+"— Claro! — disse o Pirmin. — Vou tapar o buraco num instante!",
+"Foi até um salgueiro. Roeu, roeu, roeu um ramo com os seus dentes cor de laranja. Crac! O ramo caiu. Arrastou-o até à água. Nadou com ele até à barragem. E meteu-o no buraco.",
+"A água passou à volta do ramo, como se nada fosse.",
+"O Pirmin olhou para o buraco. Continuava lá.",
+"— Um ramo de cada vez — disse o pai castor, a passar com outro ramo na boca.",
+"O Pirmin foi buscar outro ramo. Roeu, roeu, roeu. Crac. Arrastou. Nadou. Meteu no buraco.",
+"A água continuava a passar.",
+"— Um ramo de cada vez — disse o pai.",
+"Terceiro ramo. Quarto ramo. Quinto ramo. O Pirmin já tinha os dentes cansados e a cauda pesada.",
+"E então, veio uma corrente mais forte. E levou dois dos ramos dele, rio abaixo, a rodopiar.",
+"O Pirmin ficou a olhar para eles a ir embora. Sentou-se na margem, com as patinhas no focinho.",
+"— Não consigo — disse ele, baixinho. — O buraco é muito grande. E eu sou muito pequeno. E o rio leva tudo.",
+"O Kiko pousou-lhe na ponta do nariz, quentinho.",
+"— Olha para trás, Pirmin — disse ele.",
+"O Pirmin olhou. Lá ao fundo, à luz da lua, estava a barragem inteira dos castores. Era enorme. Comprida como uma rua. Feita de centenas e centenas de ramos, todos entrelaçados, com lama pelo meio.",
+"— Sabes como é que aquela barragem foi feita? — perguntou o Kiko.",
+"O Pirmin pensou.",
+"— Um ramo de cada vez — disse ele, devagar.",
+"— Um ramo de cada vez — disse o Kiko. — O teu pai, a tua mãe, os teus avós. Noite após noite. Às vezes o rio levava alguns. E eles voltavam a pôr. Ninguém fez a barragem numa noite.",
+"O Pirmin olhou para o buraco. Depois olhou para os dentes. Depois respirou fundo e levantou-se.",
+"Foi ao salgueiro. Roeu, roeu, roeu. Crac. Arrastou. Nadou. Desta vez, enfiou o ramo de lado, bem entalado entre dois ramos grossos, como tinha visto o pai fazer. E foi buscar lama do fundo do rio com as patinhas e tapou à volta.",
+"Um ramo de cada vez.",
+"Mais um.",
+"E mais um.",
+"A meio da noite, a mãe castor veio ajudar. Depois a irmã. Trabalhavam todos juntos, calados, à luz das estrelas e do pirilampo. Ouvia-se só crac, plof, chap, e o rio a correr.",
+"E de repente, o Pirmin reparou.",
+"A água já não passava. O buraco estava tapado.",
+"Ele tinha conseguido. Não sozinho, e não depressa. Mas tinha conseguido.",
+"— Pai! Pai! Olha!",
+"O pai castor olhou para o remendo. Bateu com a cauda na água, plof, que é a maneira de os castores darem os parabéns.",
+"Quando o céu começou a ficar cor-de-rosa, a família toda nadou para casa, pela porta escondida debaixo de água. Lá dentro estava seco e escuro e quentinho. Os castores enroscaram-se uns nos outros, na cama de lascas de madeira.",
+"O Pirmin tinha os dentes doridos e as patas cansadas. Mas estava tão feliz.",
+"— Kiko — murmurou ele, já a fechar os olhos. — Amanhã ajudo outra vez.",
+"— Um ramo de cada vez — sussurrou o Kiko.",
+"Lá fora, o sol estava a nascer. Os meninos estavam a acordar. E os castores estavam a adormecer.",
+"E tu, agora, que já é de noite, podes fazer como o Pirmin ao amanhecer. Fecha os olhos. Uma respiração de cada vez. Mais uma. E mais uma. Boa noite."
+],
+"audio": null
 }
 ];
