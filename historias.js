@@ -6579,5 +6579,180 @@ window.KIKO_HISTORIAS=[
 "Lá em Basileia, nas fontes, os basiliscos estão acordados. A guardar o teu sono. Boa noite."
 ],
 "audio": null
+},
+{
+"id": 117,
+"col": "lendas",
+"titulo": "Os anõezinhos do Valais",
+"kikoEm": "pirilampo",
+"cenario": "aldeia de montanha no vale de Saas",
+"licao": "agradecer e respeitar os segredos dos outros",
+"estilo": "lenda meiga, mistério com final de esperança",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "com-luz-nas-maos",
+"de": 5
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 10
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 20
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 25
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 668,
+"paragrafos": [
+"Lá no alto do Valais, no vale de Saas, onde as montanhas são tão altas que tocam nas nuvens, contam-se histórias de uns anõezinhos muito especiais.",
+"Chamavam-lhes Gotwergini.",
+"Eram pequeninos, mais pequenos do que uma criança de três anos. Tinham barbas compridas, gorros de lã e casacos de musgo. Viviam escondidos nas grutas das montanhas. E à noite, quando toda a gente dormia, desciam às aldeias para ajudar.",
+"Ninguém os via. Mas de manhã, as pessoas encontravam coisas feitas.",
+"O feno estava cortado e arrumado. As vacas estavam ordenhadas. O leite estava nas bilhas, fresquinho. A lenha estava empilhada à porta. Às vezes, até o pão estava amassado, à espera de ir ao forno.",
+"E os camponeses agradeciam deixando à porta uma tigela de papas de leite quentinhas. De manhã, a tigela estava sempre vazia e lavada.",
+"Numa dessas aldeias vivia uma menina chamada Agathe. A Agathe tinha sete anos e uma curiosidade do tamanho das montanhas.",
+"— Mãe — perguntava ela. — Como são os Gotwergini?",
+"— Ninguém sabe — dizia a mãe. — Eles não gostam de ser vistos. É o segredo deles.",
+"— Mas eu queria tanto ver!",
+"— Não se deve espreitar os segredos dos outros — dizia a mãe. — Eles ajudam-nos. Nós respeitamos.",
+"Mas na aldeia vivia também um senhor muito curioso, ainda mais curioso do que a Agathe. Uma noite, teve uma ideia. Espalhou farinha no chão do celeiro, para ver de manhã as pegadas dos anõezinhos.",
+"De manhã, foi a correr ver.",
+"E as pegadas estavam lá. Pequeninas. Mas não eram pés de gente. Eram pés esquisitos, com a forma de patas de pato.",
+"O senhor riu-se tanto, e contou a toda a aldeia, e toda a aldeia se riu.",
+"E nessa noite, os Gotwergini não vieram.",
+"Nem na noite seguinte. Nem na outra.",
+"Tinham ficado envergonhados. E foram embora para as grutas das montanhas, para sempre.",
+"O feno ficou por cortar. As vacas mugiam de manhã à espera de serem ordenhadas. A aldeia ficou muito triste. E o senhor curioso também, porque percebeu o mal que tinha feito.",
+"A Agathe ficou a pensar nos anõezinhos, sozinhos nas grutas, envergonhados por causa dos pés de pato.",
+"Nessa noite, não conseguia dormir. E na janela do quarto pousou uma luzinha amarela. Era um pirilampo redondinho e azul, com uma barriga que brilhava.",
+"— Olá, Agathe — disse ele. — Eu sou o Kiko. Estás triste por causa dos Gotwergini?",
+"— Estou — disse a Agathe. — Riram-se deles. E eles ajudavam toda a gente.",
+"— E o que é que tu farias? — perguntou o Kiko.",
+"A Agathe pensou muito. Depois foi à cozinha, em bicos de pés. Encheu uma tigela pequenina de papas de leite quentinhas. Pegou num papel e escreveu, com a letra mais bonita que sabia:",
+"«Querido Gotwergini. Desculpa terem-se rido de ti. Os teus pés são bonitos. Obrigada por tudo o que fizeste. Não vou espreitar. Prometo. Agathe.»",
+"E deixou a tigela e o papel à porta de casa. E foi deitar-se, sem espreitar.",
+"De manhã, a tigela estava vazia e lavada. E ao lado, havia uma flor. Uma flor pequenina, branca e peluda, das que só crescem no alto das montanhas, onde quase ninguém chega.",
+"Era um edelvais.",
+"A Agathe guardou-a num livro, entre duas páginas. E todas as noites, durante muitos anos, deixou uma tigela de papas à porta. E nunca espreitou.",
+"Os Gotwergini nunca mais voltaram a cortar o feno da aldeia. Mas de vez em quando, numa manhã de inverno, a Agathe encontrava a lenha da casa dela empilhada à porta. Ou o caminho da neve limpinho. Ou uma florzinha branca no parapeito.",
+"E ela sabia.",
+"O Kiko diz que há segredos que não são para descobrir. São para respeitar. E que um obrigado sincero chega sempre onde tem de chegar, mesmo às grutas mais escondidas das montanhas.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E se esta noite alguém te deixar um sonho bonito, não espreites. Só diz obrigado. Boa noite."
+],
+"audio": null
+},
+{
+"id": 118,
+"col": "lendas",
+"titulo": "O urso de Berna",
+"kikoEm": "urso",
+"cenario": "Berna, junto ao rio Aar",
+"licao": "um bom começo faz uma boa casa",
+"estilo": "lenda da fundação, contada no parque dos ursos",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "urso",
+"de": 5
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "urso",
+"de": 16
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 19
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 707,
+"paragrafos": [
+"O Elio e o pai estavam em Berna, ao pé do rio Aar, numa tarde de outono. E estavam a ver uma coisa muito especial: ursos.",
+"Ursos verdadeiros. Castanhos, grandes, peludos. Viviam num parque na encosta, à beira do rio, com árvores, rochas, uma piscina e tocas para dormir. Um deles estava sentado na água, a apanhar folhas que caíam. Outro estava a coçar as costas num tronco, com cara de quem está muito satisfeito.",
+"— Porque é que há ursos no meio da cidade? — perguntou o Elio.",
+"— Porque Berna é a cidade dos ursos — disse o pai. — O urso está na bandeira, nas fontes, nos chocolates, em todo o lado. Até o nome da cidade vem do urso.",
+"— Como assim?",
+"O pai sorriu e encostou-se ao muro.",
+"— Isso é uma lenda antiga. Senta-te, que eu conto.",
+"O Elio sentou-se no muro. E no ombro dele, sem o pai ver, pousou uma luzinha amarela. Um ursinho pequenino como uma noz, azul, com orelhas redondas e uma barriga que brilhava.",
+"— Psst — sussurrou o ursinho. — Eu sou o Kiko. Hoje sou urso, claro. Esta é uma das minhas lendas preferidas.",
+"E o pai contou.",
+"— Há mais de oitocentos anos, aqui onde estamos, não havia cidade nenhuma. Havia uma floresta enorme, cheia de carvalhos, numa curva do rio. E um duque chamado Bertoldo, que mandava nesta região, decidiu construir ali uma cidade nova. Escolheu o sítio porque o rio dava a volta à colina e a protegia como um braço.",
+"— E o nome? — perguntou o Elio.",
+"— Esse era o problema — disse o pai. — O duque não sabia que nome dar. Os conselheiros dele davam ideias. Nomes compridos. Nomes difíceis. Nenhum lhe agradava. Até que o duque disse: «A cidade vai ter o nome do primeiro animal que encontrarmos nesta floresta.»",
+"O Elio arregalou os olhos.",
+"— E foram procurar?",
+"— Foram. Entraram na floresta, devagar, por entre os carvalhos. Ouviram pássaros. Viram rastos. E de repente, por trás de uma árvore enorme, apareceu…",
+"— Um urso! — disse o Elio.",
+"— Um urso — disse o pai, a rir. — Um urso grande, castanho, a comer amoras de um arbusto. Olhou para eles com a boca toda roxa das amoras. E depois, muito calmo, voltou a comer como se nada fosse.",
+"O Elio riu-se.",
+"— E o duque disse: «Está decidido. A cidade vai chamar-se Bärn.» Que na língua de cá quer dizer urso. E ficou Berna.",
+"O Kiko, no ombro do Elio, fez um «grrr» muito contente.",
+"— E o urso? — perguntou o Elio. — O que é que lhe aconteceu?",
+"O pai pensou um bocadinho.",
+"— A lenda não diz. Mas eu gosto de pensar que ficou ali, na floresta, a comer amoras. E que viu a cidade a crescer. Primeiro uma rua. Depois uma ponte. Depois uma torre com um relógio. Depois as fontes, as arcadas, as casas de pedra.",
+"— E as pessoas, para lhe agradecerem — disse o Elio — começaram a cuidar de ursos.",
+"— Exatamente — disse o pai. — Há mais de quinhentos anos que Berna tem ursos. Antes viviam num fosso, um buraco de pedra. Hoje vivem neste parque grande, com árvores e água, à beira do rio. Bem melhor.",
+"Lá em baixo, um dos ursos saiu da piscina, sacudiu-se, e foi deitar-se ao sol numa rocha, de barriga para cima. Bocejou com a boca toda aberta.",
+"O Elio riu-se.",
+"— Parece o avô depois do almoço.",
+"Ficaram a ver os ursos até o sol se pôr atrás das torres da cidade velha. Os sinos tocaram. O rio Aar ficou dourado.",
+"— Kiko — sussurrou o Elio. — Uma cidade inteira por causa de um urso a comer amoras.",
+"— Os bons começos são assim — disse o Kiko. — Simples. Calmos. Às vezes basta um urso feliz para dar nome a uma casa para milhares de pessoas.",
+"Nessa noite, no hotel, o Elio adormeceu abraçado a um urso de peluche que o pai lhe comprou numa loja das arcadas.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá em Berna, à beira do rio, os ursos já estão nas tocas. Enroscados. Quentinhos. Boa noite."
+],
+"audio": null
 }
 ];
