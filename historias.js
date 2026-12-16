@@ -6326,6 +6326,263 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 103,
+"col": "inverno",
+"titulo": "O dia dos Bärzeli",
+"kikoEm": "pirilampo",
+"cenario": "Hallwil, na Argóvia, no dia 2 de janeiro",
+"licao": "por baixo do que assusta pode estar alguém que gosta de nós",
+"estilo": "contada pela própria criança, do medo à coragem",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 16
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-feliz",
+"de": 23
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 33
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 715,
+"paragrafos": [
+"Eu chamo-me Selina e tenho seis anos. Vou contar-te o dia em que tive mais medo na minha vida inteira. E também o dia em que me ri mais.",
+"Eu moro em Hallwil, uma aldeia pequenina perto de um lago. No inverno, o lago fica cinzento e quieto, e as casas têm fumo a sair das chaminés.",
+"E todos os anos, no dia 2 de janeiro, acontece uma coisa estranha na minha aldeia. Chama-se Bärzelistag. O dia dos Bärzeli.",
+"O meu irmão Dario, que tem nove anos e acha que sabe tudo, disse-me na véspera:",
+"— Amanhã vêm os monstros.",
+"Eu fiquei com a barriga toda apertada.",
+"— Que monstros?",
+"— Uns vestidos de palha. Outros vestidos de ramos de pinheiro. Outros cobertos de aparas de madeira, como caracóis. Andam pelas ruas a fazer barulho e a correr atrás dos meninos.",
+"Nessa noite, não consegui dormir. Puxei o edredão até ao nariz e fiquei a olhar para a janela.",
+"Foi aí que apareceu uma luzinha amarela no vidro. Um pirilampo redondinho e azul, a brilhar no meio do frio.",
+"— Olá, Selina — disse ele. — Eu sou o Kiko. Estás com medo?",
+"Eu disse que sim. Disse que amanhã vinham os monstros.",
+"O Kiko pousou na minha almofada.",
+"— Vou contar-te um segredo — sussurrou. — Os Bärzeli não são monstros. São pessoas da tua aldeia. Vestem-se assim há muitos e muitos anos, para espantar o inverno escuro e chamar a luz do ano novo. Por baixo da palha e dos ramos, há caras que tu conheces.",
+"— Quais caras?",
+"— Isso — disse o Kiko, a piscar a luz — tens de descobrir tu.",
+"No dia seguinte, a aldeia estava cheia de gente. Ouvi primeiro o barulho. Sinos, chocalhos, tambores. Pum, pum, pum. Agarrei-me à mão da minha mãe com tanta força que ela fez «ai».",
+"E depois vi-os.",
+"Eram enormes. Um parecia um monte de palha a andar. Outro era todo verde, cheio de ramos de pinheiro, e cheirava a floresta. Outro estava coberto de aparas de madeira encaracoladas, que faziam tchic-tchic quando ele se mexia. Tinham as caras pintadas de preto e uns chapéus esquisitíssimos.",
+"Eu escondi-me atrás da minha mãe. O meu coração batia como os tambores.",
+"O Kiko estava no meu gorro. Eu sentia a luzinha quente na cabeça.",
+"— Olha bem — sussurrou ele. — Não para a palha. Para os sapatos.",
+"Eu espreitei. O Bärzeli de palha vinha na minha direção. E tinha nos pés umas botas castanhas, velhas, com um atacador vermelho e outro azul.",
+"Eu conhecia aquelas botas.",
+"Só havia uma pessoa no mundo que usava um atacador vermelho e outro azul, porque dizia que assim nunca trocava o pé esquerdo com o direito.",
+"— Avô Ernst? — perguntei, muito baixinho.",
+"O monte de palha parou. Ficou muito quieto. E depois, lá de dentro, saiu uma gargalhada que eu conhecia de cor. Uma gargalhada grossa, que faz sempre tremer a barriga.",
+"— Apanhaste-me, Selina!",
+"Era o meu avô! O meu avô, vestido de palha dos pés à cabeça, com a cara pintada de preto e os olhos a rir.",
+"Eu já não tinha medo nenhum. Larguei a mão da minha mãe e corri para ele. Ele abraçou-me e fiquei com palha no cabelo, no casaco, até dentro das luvas.",
+"Depois disso, passei a tarde toda a tentar adivinhar quem estava dentro dos outros. O Bärzeli de pinheiro era o senhor Widmer, da padaria, descobri pela voz. O das aparas de madeira era a professora Bircher, e isso ninguém esperava!",
+"E o Dario? O Dario, que sabia tudo, fugiu a correr quando o Bärzeli de pinheiro lhe fez «buuu». Eu ri-me tanto que caí na neve.",
+"À noite, já na cama, ainda tinha um bocadinho de palha no cabelo. O Kiko estava na almofada.",
+"— Sabes o que aprendi hoje? — disse eu. — Que as coisas que metem medo às vezes são só pessoas que gostam de nós, vestidas de outra maneira.",
+"— É verdade — disse o Kiko. — E o medo fica muito mais pequenino quando olhamos com atenção.",
+"Eu bocejei. A palha fazia cócegas na orelha.",
+"Fecha os olhos tu também. Lá fora, a neve cai devagar sobre a aldeia, e os Bärzeli já foram dormir, cansados de tanto dançar. Boa noite."
+],
+"audio": null
+},
+{
+"id": 105,
+"col": "primavera",
+"titulo": "A corrida dos ovos",
+"kikoEm": "coelho",
+"cenario": "uma aldeia do norte da Suíça, no domingo depois da Páscoa",
+"licao": "em equipa, até um ovo partido dá vontade de rir",
+"estilo": "divertida, com contagem e ritmo de corrida",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "coelho",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 27
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 42
+}
+],
+"palavras": 684,
+"paragrafos": [
+"Na primavera, quando as cerejeiras já têm flores brancas e os prados ficam verdes outra vez, há aldeias na Suíça que fazem uma corrida muito, muito estranha.",
+"Chama-se Eierläset. A corrida dos ovos.",
+"O Kiko chegou à aldeia nessa manhã transformado num coelho. Um coelho azul, de orelhas compridas, com um laço amarelo ao pescoço. Afinal, a Páscoa tinha sido há poucos dias, e um coelho fica sempre bem nestas coisas.",
+"Na rua principal, alguém tinha posto uma fila comprida de serradura no chão. E em cima da serradura, um a um, muito direitinhos, estavam ovos. Ovos brancos, ovos castanhos, ovos pintados.",
+"O Kiko começou a contar.",
+"— Um, dois, três, quatro…",
+"Contou até vinte e perdeu-se. Recomeçou. Contou até cinquenta e espirrou. Recomeçou outra vez.",
+"Uma menina de tranças pôs-se ao lado dele.",
+"— São cem — disse ela. — São sempre cem. Eu chamo-me Ladina.",
+"— E para que são cem ovos no meio da rua? — perguntou o Kiko, de orelhas no ar.",
+"A Ladina explicou. Há dois corredores. Um tem de apanhar os ovos, um a um, e atirá-los para uma pessoa que está ao fundo com um cesto de palha. Ao mesmo tempo, o outro corredor tem de correr até à aldeia vizinha e voltar. Quem acabar primeiro, ganha.",
+"— E se o ovo cair? — perguntou o Kiko.",
+"— Então parte-se — disse a Ladina, muito séria. — E toda a gente grita «ohhhh!».",
+"Este ano, quem ia segurar o cesto era o pai da Ladina. E quem ia apanhar os ovos era o tio Corsin, que tinha braços compridos e uma pontaria famosa.",
+"Pum! Soou o sinal.",
+"O outro corredor partiu a toda a velocidade pela estrada fora. E o tio Corsin começou.",
+"Correu até ao primeiro ovo, apanhou-o, atirou-o. O ovo voou pelo ar… e caiu no cesto, ploc!",
+"— Um! — gritou a aldeia toda.",
+"Correu ao segundo. Ploc!",
+"— Dois!",
+"Terceiro. Quarto. Quinto. Ploc, ploc, ploc.",
+"O Kiko saltava de entusiasmo, com as orelhas a abanar.",
+"— Seis! Sete! Oito!",
+"Ao vigésimo ovo, o tio Corsin já estava a respirar como um comboio. Ao quadragésimo, tinha a cara vermelha como um tomate. À volta, havia figuras mascaradas, de palha e de folhas, a dançar e a fazer palhaçadas para o distrair.",
+"E ao quadragésimo sétimo ovo…",
+"O ovo voou alto. Muito alto. Mais alto do que devia. O pai da Ladina esticou o cesto, esticou os braços, esticou-se todo…",
+"E o ovo aterrou mesmo em cima da cabeça dele. Splash!",
+"— Ohhhhhh! — gritou a aldeia.",
+"Houve um segundo de silêncio. O pai da Ladina ficou parado, com gema a escorrer pela testa e pelo nariz.",
+"E depois começou a rir. Riu tanto que teve de se sentar no chão. E o tio Corsin riu também. E a Ladina. E a aldeia inteira. E o Kiko riu tanto que caiu para trás, de patas para o ar.",
+"— Não faz mal! — gritou o tio Corsin. — Quarenta e oito!",
+"E continuou. Cinquenta. Sessenta. Setenta. As pessoas batiam palmas a cada ovo. Toda a gente contava em coro.",
+"— Noventa e oito! Noventa e nove!",
+"O último ovo voou pelo ar. A aldeia inteira susteve a respiração. O pai da Ladina, ainda com gema no cabelo, fechou os olhos e estendeu o cesto.",
+"Ploc.",
+"— CEM!",
+"E nesse momento, lá ao fundo da estrada, apareceu o outro corredor, a chegar a correr.",
+"Quem ganhou? Ganhou o tio Corsin, por um bocadinho assim, por um focinho de coelho.",
+"Depois da corrida, há uma festa. E sabes o que se come? Omeletes. Muitas omeletes. Feitas com os ovos que não se partiram.",
+"À noite, a Ladina ainda se ria quando se lembrava do ovo na cabeça do pai.",
+"— Foi a melhor parte — disse ela ao Kiko, já debaixo do edredão.",
+"— Pois foi — disse o Kiko. — Às vezes, o que corre mal é o que nos faz rir mais. Sobretudo quando estamos juntos.",
+"Agora vamos contar ao contrário, devagarinho, para adormecer. Cinco ovos no cesto… quatro… três… dois… um.",
+"Shhh. Boa noite."
+],
+"audio": null
+},
+{
+"id": 106,
+"col": "primavera",
+"titulo": "A vaca que queria ser rainha",
+"kikoEm": "vaca",
+"cenario": "Valais, numa aldeia de montanha e na arena das vacas-rainhas, em maio",
+"licao": "perder não nos faz valer menos para quem nos ama",
+"estilo": "terna, sobre perder e continuar a ser amado",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "vaca",
+"de": 11
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 16
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 34
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 39
+}
+],
+"palavras": 770,
+"paragrafos": [
+"No Valais, lá onde as montanhas são tão altas que têm neve até no verão, vivem umas vacas diferentes de todas as outras.",
+"São pretas, brilhantes como castanhas. Baixinhas e fortes. Têm cornos curtos e um olhar teimoso. Chamam-se vacas de Hérens.",
+"E todas as primaveras, estas vacas fazem uma coisa que nenhuma outra vaca faz. Descobrem qual delas vai ser a rainha.",
+"A Élodie tinha uma vaca chamada Mirabelle. Tinha nascido no mesmo ano que ela, e a Élodie dizia a toda a gente que a Mirabelle era a sua irmã. A Mirabelle não dizia nada, mas lambia-lhe a cara sempre que ela entrava no estábulo, e isso, para a Élodie, era um sim.",
+"Naquele ano, o avô Gilbert disse ao jantar:",
+"— Este ano, a Mirabelle vai ao combate das rainhas.",
+"A Élodie largou a colher.",
+"— Combate? Mas eu não quero que ela se magoe!",
+"O avô sorriu.",
+"— Não te preocupes. As vacas de Hérens não lutam para se magoar. Encostam as cabeças, cornos com cornos, e empurram. Empurram, empurram, até uma delas dar um passo para trás. Essa desiste e vai-se embora, sossegada. É como um jogo de força. A que nunca desiste fica rainha. E no verão, quando as vacas sobem para a montanha, é a rainha que vai à frente.",
+"Nessa noite, a Élodie foi ao estábulo. Estava quente lá dentro, cheirava a feno e a leite. E ao lado da Mirabelle, deitada na palha, havia outra vaca. Uma vaca pequenina, azul, com manchas brancas e um sininho ao pescoço.",
+"— Olá, Élodie — disse a vaca azul. — Eu sou o Kiko. Vim fazer companhia à Mirabelle esta noite. Ela está um bocadinho nervosa.",
+"A Élodie sentou-se na palha entre as duas.",
+"— Eu também estou nervosa — disse. — E se ela perder?",
+"— E se ela perder? — repetiu o Kiko, devagar, como quem pensa. — O que é que muda?",
+"A Élodie não soube responder. Encostou a cabeça ao pescoço quente da Mirabelle e adormeceu ali mesmo.",
+"No dia do combate, a arena estava cheia de gente. Havia bandeiras vermelhas e brancas com estrelas, as do Valais. Havia cheiro a raclette e a pão quente. E havia muitas vacas pretas, todas com sinos, todas com ar de quem não tem medo de nada.",
+"A Mirabelle entrou. O coração da Élodie fazia tum, tum, tum.",
+"A primeira adversária era uma vaca grande chamada Pivoine. As duas olharam uma para a outra. Baixaram a cabeça. E encostaram os cornos, toc.",
+"Empurraram. A Mirabelle firmou as patas no chão e não se mexeu. Empurrou mais. E a Pivoine deu um passo atrás, abanou as orelhas e foi-se embora, muito calma, a mastigar.",
+"— Ganhou! — gritou a Élodie. — Ganhou!",
+"A Mirabelle ganhou a segunda vez também. E a terceira. A Élodie já nem conseguia estar sentada.",
+"E depois veio a Tempête.",
+"A Tempête era a vaca mais forte do vale. Tinha sido rainha dois anos seguidos. Quando entrou, as pessoas fizeram «ohhh».",
+"As duas encostaram os cornos. Empurraram. Empurraram muito. A Mirabelle aguentou. Aguentou mais. As patas dela escorregavam na terra, mas ela não desistia.",
+"Até que deu um passo atrás.",
+"E depois outro.",
+"E depois virou-se e saiu, devagar, a abanar o sino. Tinha perdido.",
+"A Élodie ficou muito quieta. Sentiu os olhos a picar. Correu para a saída da arena, onde o avô estava a prender a Mirabelle.",
+"A vaca estava suada, cansada, com terra nos cornos. Olhou para a Élodie com os seus olhos grandes e castanhos. E fez uma coisa que fazia sempre.",
+"Lambeu-lhe a cara.",
+"E a Élodie, de repente, percebeu a resposta à pergunta do Kiko. O que é que muda, se ela perder?",
+"Nada. Não muda nada.",
+"A Mirabelle continuava a ser a Mirabelle. Continuava a ser a sua irmã. Continuava a ser a vaca mais corajosa que ela conhecia, porque tinha aguentado contra a Tempête mais tempo do que qualquer outra.",
+"A Élodie abraçou-lhe o pescoço.",
+"— Para mim, tu és a rainha — sussurrou. — Sempre.",
+"O Kiko, escondido atrás de um fardo de palha, fez um pequeno «muuu» de contente.",
+"No verão, quando as vacas subiram para a montanha, a Tempête foi à frente, com o sino maior. A Mirabelle foi logo atrás, de cabeça erguida. E a Élodie foi ao lado dela, o caminho todo, a cantar.",
+"Às vezes ganhamos. Às vezes perdemos. Mas quem gosta de nós continua a gostar, exatamente igual.",
+"Agora deita a cabeça na almofada, como a Élodie na palha quentinha. Ouve o sino lá longe, na montanha… dlim… dlim… cada vez mais baixinho.",
+"Boa noite."
+],
+"audio": null
+},
+{
 "id": 113,
 "col": "lendas",
 "titulo": "Guilherme Tell e a maçã",
