@@ -6858,6 +6858,268 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 110,
+"col": "outono",
+"titulo": "As castanhas da nonna Ida",
+"kikoEm": "pirilampo",
+"cenario": "um souto de castanheiros no Ticino e a festa das castanhas na praça da aldeia, em outubro",
+"licao": "o que é simples, partilhado, aquece mais do que tudo",
+"estilo": "memória de avó, quente e saborosa",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 16
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 23
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 27
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 734,
+"paragrafos": [
+"No sul da Suíça, do outro lado das montanhas, há um cantão onde se fala italiano. Chama-se Ticino. Lá, o sol é mais quente, as casas são de pedra, e nas encostas crescem florestas inteiras de castanheiros.",
+"O Gioele foi lá passar as férias de outono, a casa da nonna Ida. Nonna quer dizer avó, em italiano.",
+"Na primeira manhã, a nonna deu-lhe um cesto pequenino e umas luvas grossas.",
+"— Vamos à floresta — disse ela. — As castanhas estão a cair.",
+"A floresta de castanheiros era dourada. As folhas compridas estavam amarelas e castanhas, e faziam crrrr debaixo dos pés. E no chão, por todo o lado, havia ouriços. Bolinhas verdes e castanhas, cheias de picos, como porcos-espinhos pequeninos a dormir.",
+"— Cuidado com os dedos — disse a nonna. — Pisa o ouriço com a bota, assim, e abre-o devagar.",
+"O Gioele pisou. O ouriço abriu-se. E lá dentro, deitadas como três irmãs numa cama, estavam três castanhas lisas e brilhantes.",
+"— Uau — disse ele.",
+"Uma luzinha apareceu em cima de um ouriço aberto. Um pirilampo azul e redondinho, a brilhar mesmo no meio do dia, à sombra das árvores.",
+"— Olá, Gioele — disse ele. — Eu sou o Kiko. Sabias que estas árvores têm centenas de anos?",
+"O Gioele olhou para cima. Os castanheiros eram enormes, com troncos tortos e grossos, cheios de buracos.",
+"— Antigamente — disse o Kiko —, aqui no Ticino, as pessoas eram muito pobres. E houve invernos em que quase não havia nada para comer. Nem pão, nem batatas. Só castanhas. Por isso chamavam ao castanheiro a árvore do pão.",
+"A nonna Ida estava a ouvir. O Gioele achava que ela não conseguia ver o Kiko, mas ela sorriu como se conseguisse.",
+"— É verdade — disse ela, devagar. — A minha avó contava-me isso. Quando era pequena, comia castanhas de manhã, castanhas ao almoço e castanhas ao jantar. Castanhas cozidas no leite. Castanhas secas. Farinha de castanha. E no inverno, à noite, a família toda sentava-se à volta do lume, a assar castanhas e a contar histórias.",
+"— Ela não ficava farta? — perguntou o Gioele.",
+"A nonna riu-se.",
+"— Às vezes. Mas dizia que as melhores noites da vida dela foram essas. Porque estavam todos juntos, e o lume estava quente, e havia castanhas que chegavam para todos.",
+"O Gioele olhou para o cesto cheio. De repente, as castanhas pareciam-lhe mais importantes.",
+"No sábado, havia Castagnata na praça da aldeia. A festa das castanhas.",
+"A praça cheirava a fumo doce. Havia frigideiras enormes, pretas, cheias de buracos, por cima de fogueiras. Lá dentro, as castanhas saltavam e estalavam, toc, toc, pop! Uns senhores de avental mexiam-nas com pás compridas.",
+"Havia música. Havia bancas com doces de castanha, compota de castanha, bolos de castanha. E havia toda a aldeia, sentada em mesas compridas de madeira, a comer, a rir, a falar italiano muito depressa, com as mãos todas no ar.",
+"A nonna comprou um cartucho de papel cheio de castanhas quentes. O Gioele descascou a primeira, a soprar os dedos, ai, ai, ai, quente!",
+"Lá dentro era amarelinha. Fofa. Doce. Sabia a outono.",
+"Ao lado deles, sentou-se um senhor muito velhinho, sozinho, de boina. Olhava para as castanhas dos outros mas não tinha nenhuma.",
+"O Gioele olhou para o cartucho. Olhou para a nonna. A nonna não disse nada. Só levantou as sobrancelhas, como quem pergunta: e então?",
+"O Gioele estendeu o cartucho ao senhor.",
+"— Quer uma?",
+"O velhinho olhou para ele. E depois sorriu, com uma cara cheia de rugas que parecia uma castanha seca, mas muito feliz.",
+"— Grazie, piccolo.",
+"Tirou uma castanha. Depois a nonna deu-lhe outra. Depois ele contou-lhes que tinha nascido naquela aldeia, há quase noventa anos, e que em pequeno também comia castanhas ao pequeno-almoço. E ficaram os três a conversar até o sol desaparecer atrás da montanha.",
+"Nessa noite, o Gioele adormeceu com as mãos ainda a cheirar a castanhas assadas.",
+"— Kiko — murmurou. — Hoje foi como as noites da avó da nonna, não foi?",
+"— Foi — disse o Kiko. — Um lume, umas castanhas, e gente junta. Não é preciso mais nada.",
+"Agora imagina tu também. Uma castanha quentinha nas mãos. O cheiro a fumo doce. Alguém de quem gostas sentado ao teu lado.",
+"Respira devagar. A fogueira estala baixinho… toc… toc… cada vez mais devagar. Buona notte. Boa noite."
+],
+"audio": null
+},
+{
+"id": 111,
+"col": "outono",
+"titulo": "Os três sóis de Lavaux",
+"kikoEm": "pirilampo",
+"cenario": "as vinhas em socalcos de Lavaux, sobre o lago Léman, no fim de setembro",
+"licao": "não há ninguém pequeno demais para ajudar",
+"estilo": "poética e luminosa, com uma descoberta",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 8
+},
+{
+"fundo": "farol",
+"kiko": "com-luz-nas-maos",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 20
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 24
+},
+{
+"fundo": "farol",
+"kiko": "cara-orgulhosa",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 715,
+"paragrafos": [
+"Sabias que há um sítio na Suíça que tem três sóis?",
+"Não é mentira. Fica à beira do lago Léman, entre Lausanne e Vevey. Chama-se Lavaux. É uma encosta enorme, a descer até à água, toda cortada em degraus de pedra. E em cada degrau, há fileiras e fileiras de vinhas.",
+"A Maëlle vivia lá, numa casa de pedra no meio das vinhas, com os pais e o avô Fernand. O avô era vinhateiro, como o pai dele, e o avô do pai dele, e mais avôs para trás do que a Maëlle sabia contar.",
+"No fim de setembro, chegava a vindima. O tempo de apanhar as uvas.",
+"Toda a família ia para as vinhas. Os tios, os primos, os vizinhos. Toda a gente com uma tesoura e um balde. Toda a gente menos a Maëlle.",
+"— Tu és muito pequena — dizia o tio Bernard. — As escadas são altas. Os baldes são pesados. Vai brincar.",
+"A Maëlle sentou-se num muro de pedra, com o queixo nas mãos, a ver toda a gente a trabalhar. Sentia-se inútil. Como uma uva esquecida no cacho.",
+"Uma luzinha veio pousar no muro, ao lado dela. Um pirilampo azul e redondinho.",
+"— Olá, Maëlle — disse ele. — Eu sou o Kiko. Porque estás com essa cara?",
+"— Porque sou pequena demais para tudo — disse ela.",
+"O Kiko olhou à volta. O lago lá em baixo brilhava como um espelho. O sol batia nos muros de pedra.",
+"— Sabes o segredo destas uvas? — perguntou ele. — Porque é que são tão doces?",
+"A Maëlle abanou a cabeça.",
+"— Por causa dos três sóis. O primeiro sol é o do céu, claro. O segundo sol é o lago. Olha para ele. A luz bate na água e salta para cima das vinhas, como um espelho gigante. E o terceiro sol…",
+"O Kiko pousou num dos muros.",
+"— O terceiro sol são estas pedras. Durante o dia, guardam o calor. E à noite, quando fica frio, devolvem-no às uvas, devagarinho, como uma botija de água quente.",
+"A Maëlle pôs a mão no muro. Estava morno. Mesmo morno, como uma coisa viva.",
+"— São três sóis — disse ela, admirada.",
+"— E repara — disse o Kiko. — O lago é grande. As pedras são pequenas. Mas sem as pedras pequenas, faltava um sol inteiro.",
+"A Maëlle ficou a pensar nisso.",
+"Nessa altura, ouviu o avô Fernand a resmungar, lá mais abaixo. Estava agachado ao pé de uma videira muito baixinha, encostada a um muro, com os cachos escondidos lá no fundo, debaixo das folhas.",
+"— Não lhes chego — dizia ele. — As minhas costas já não dobram tanto. E as mãos são grandes demais para este buraco.",
+"A Maëlle saltou do muro. Correu até ele.",
+"— Avô! Eu chego!",
+"Enfiou-se debaixo das folhas, pequenina como era. Os dedos dela passavam por entre os ramos, onde as mãos grossas do avô não cabiam. E um a um, com a tesoura de pontas redondas que o avô lhe deu, foi cortando os cachos escondidos. Uvas escuras, cheias de pó branco, quentinhas do sol.",
+"— Mais um! E mais um!",
+"O avô Fernand ria-se.",
+"— Olhem para isto! Afinal precisávamos de uma vinhateira do tamanho certo!",
+"Daí em diante, a Maëlle foi a especialista dos cachos escondidos. Sempre que havia uma videira baixa, um canto apertado, um cacho entalado entre as pedras, alguém gritava:",
+"— Maëlle!",
+"E ela ia a correr.",
+"Ao fim do dia, toda a gente se sentou à mesa comprida no pátio, a ver o sol a pôr-se no lago. O avô encheu-lhe um copo de sumo de uva acabadinho de espremer, doce como mel.",
+"— Este sumo tem um bocadinho de ti — disse ele.",
+"A Maëlle bebeu devagar. O lago estava cor-de-rosa e dourado. As pedras dos muros ainda estavam mornas.",
+"— Kiko — sussurrou ela, quando foi para a cama. — Eu fui o terceiro sol.",
+"— Foste — disse o Kiko. — Pequenina, mas sem ti faltava qualquer coisa.",
+"Agora fecha os olhos. Imagina que estás deitado num muro de pedra morno, ao fim do dia. O sol do céu já foi dormir. O lago já está escuro. Mas as pedras continuam quentinhas, a guardar-te o calor, devagarinho, a noite inteira.",
+"Boa noite."
+],
+"audio": null
+},
+{
+"id": 112,
+"col": "outono",
+"titulo": "O ratinho e o queijo repartido",
+"kikoEm": "rato",
+"cenario": "o vale de Justistal, perto do lago de Thun, no dia do Chästeilet, em setembro",
+"licao": "repartir com justiça deixa todos contentes",
+"estilo": "divertida e travessa, contada do lado de um ratinho guloso",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "rato",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 6
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 12
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 20
+},
+{
+"fundo": "caminho",
+"kiko": "rato",
+"de": 23
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 774,
+"paragrafos": [
+"Naquela manhã de setembro, o Kiko acordou transformado num ratinho. Um ratinho azul, de orelhas redondas, bigodes compridos e um nariz que não parava quieto.",
+"E o nariz dizia-lhe uma coisa só: queijo.",
+"Muito queijo. Uma quantidade enorme de queijo. Algures ali perto.",
+"O Kiko seguiu o nariz. Atravessou um prado. Passou debaixo de uma cerca. E chegou a um vale estreito, entre duas paredes de rocha altíssimas, com um riacho a correr no meio. Chamava-se Justistal.",
+"E no meio do vale, havia uma casinha de madeira. Lá dentro, em prateleiras do chão ao teto, havia queijos. Rodas e rodas de queijo dourado, cada uma do tamanho de um volante.",
+"— Ohhhh — disse o Kiko, com os bigodes a tremer.",
+"Mas a casinha estava cheia de gente. Agricultores de chapéu, senhoras de avental, crianças a correr. E uma menina de botas de borracha vermelhas, sentada num banco, que olhou mesmo para ele.",
+"— Um rato azul! — disse ela.",
+"— Shhh! — disse o Kiko. — Eu sou o Kiko. E tu?",
+"— Eu sou a Svenja. O que é que estás aqui a fazer?",
+"— Vim comer o queijo todo — disse o Kiko, com toda a sinceridade.",
+"A Svenja riu-se tanto que teve de tapar a boca.",
+"— Não podes! Hoje é o Chästeilet. O dia de repartir o queijo.",
+"E explicou. Durante o verão inteiro, as vacas de muitas famílias diferentes estiveram juntas lá em cima, nas pastagens do vale. Os pastores ordenharam-nas todos os dias e fizeram queijo com o leite de todas. Agora, no fim do verão, era preciso repartir. Mas não à sorte. Cada família recebia queijo conforme o leite que as suas vacas tinham dado.",
+"— A família do senhor Zbinden tinha muitas vacas, recebe muitos queijos — disse a Svenja. — A minha família só tinha três vacas, recebemos menos. A senhora Kunz tinha uma vaca só, a Gretli, recebe um bocadinho.",
+"— Mas isso não é injusto? — perguntou o Kiko. — Uns têm mais e outros menos?",
+"— Não — disse a Svenja. — Injusto era toda a gente receber o mesmo, quando uns deram mais leite e outros deram menos. Assim, cada um recebe o que é seu.",
+"O Kiko coçou as orelhas. Era uma ideia complicada para um ratinho. Mas parecia certa.",
+"Lá à frente, os homens começaram a tirar os queijos das prateleiras e a fazer montes, um monte para cada família. Contavam em voz alta. Escreviam num livro grande. Ninguém se zangava. Ninguém tirava mais do que devia.",
+"Até que o Kiko reparou numa coisa.",
+"A senhora Kunz, a da vaca só, estava ao canto. Era muito velhinha. E o monte dela era tão pequeno, só meia roda de queijo, que ela olhava para ele com um ar um bocadinho triste.",
+"— Kiko — sussurrou a Svenja. — A senhora Kunz vive sozinha. Antigamente tinha muitas vacas. Agora só tem a Gretli.",
+"O Kiko olhou para a meia roda. Depois olhou para as prateleiras cheias. E teve uma ideia de ratinho.",
+"Correu pelo chão de madeira, entre as botas de toda a gente, até ao pé do senhor Zbinden, o dos queijos todos. E puxou-lhe pelo atacador.",
+"O senhor Zbinden olhou para baixo.",
+"— Um rato azul?",
+"O Kiko apontou com o focinho para a senhora Kunz, sozinha no canto.",
+"O senhor Zbinden ficou um momento calado. Depois pegou numa roda de queijo inteira do seu monte. Atravessou a casinha. E pousou-a ao lado da meia roda da senhora Kunz.",
+"— Para o inverno — disse ele, simplesmente.",
+"A senhora Kunz olhou para ele com os olhos a brilhar. E a família da Svenja, que tinha visto tudo, foi lá também, e deixou-lhe um queijo pequeno. E a seguir outra família. E outra.",
+"Quando o Kiko deu por isso, o monte da senhora Kunz já era quase do tamanho dos outros.",
+"— Isso foi tudo por tua causa — disse a Svenja, de olhos muito abertos.",
+"O Kiko encolheu os ombros de rato.",
+"— Repartir com justiça é bom — disse ele. — Mas repartir com o coração é ainda melhor.",
+"No fim do dia, a senhora Kunz chamou a Svenja e deu-lhe uma fatia fininha de queijo.",
+"— E esta é para o teu amigo azul — disse ela, a piscar o olho.",
+"Nessa noite, o Kiko adormeceu enroladinho no bolso do casaco da Svenja, com a barriga cheia e os bigodes a sorrir. Só tinha comido uma fatia de queijo. Uma só.",
+"Mas foi a fatia mais saborosa da vida dele.",
+"Agora enrosca-te como um ratinho no bolso quentinho. Os bigodes sossegam. As orelhas descansam. Boa noite."
+],
+"audio": null
+},
+{
 "id": 113,
 "col": "lendas",
 "titulo": "Guilherme Tell e a maçã",
