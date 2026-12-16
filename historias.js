@@ -2293,6 +2293,181 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 29,
+"col": "c3",
+"titulo": "Os planetas vizinhos",
+"kikoEm": "dinossauro",
+"cenario": "espaço com planetas",
+"licao": "o mundo é grande e cheio de amigos",
+"estilo": "série, episódio 9, humor e descoberta",
+"cenas": [
+{
+"fundo": "espaco",
+"kiko": "dinossauro",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "cara-feliz",
+"de": 7
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 13
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 17
+},
+{
+"fundo": "espaco",
+"kiko": "a-voar",
+"de": 21
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 676,
+"paragrafos": [
+"Na nona noite, a Lua-Clara entrou pela primeira vez no foguetão de madeira. Sentou-se ao lado do Leo, com as orelhas compridas dobradas para caberem debaixo do teto.",
+"— Nunca saí da Lua — disse ela, um bocadinho nervosa.",
+"— Eu nunca tinha saído da Terra — disse o Leo. — E olha.",
+"O Kiko abanou-se e, desta vez, ficou verde, com bossas cor de laranja nas costas e uma cauda comprida que batia nas tábuas do foguetão.",
+"— Um dinossauro? — riu-se o Leo. — Porquê?",
+"— Porque os dinossauros já viram muita coisa — disse o Kiko, muito solene. — E hoje vamos ver muitas.",
+"E partiram.",
+"O primeiro vizinho foi Marte. Era vermelho como um tomate e estava coberto de pó cor de ferrugem. Quando o foguetão passou perto, Marte espirrou.",
+"— ATCHIM! Desculpem — disse ele, com uma voz rouca. — É do pó. Sou alérgico a mim próprio.",
+"O Leo riu-se tanto que quase caiu da almofada.",
+"— Olá, Marte! Eu sou o Leo. Moro ali, na Terra.",
+"— Ah, a Terra! — disse Marte. — A vizinha azul. Sempre a achei muito bonita. Diz-lhe que eu mando cumprimentos. Ah… ah… ATCHIM!",
+"Seguiram em frente. E o espaço foi ficando maior, e mais escuro, e cheio de surpresas.",
+"Passaram por Júpiter, que era enorme, tão enorme que o foguetão parecia uma formiga ao lado dele. Tinha riscas castanhas e cor de creme, como um bolo de camadas, e uma mancha vermelha que parecia um olho.",
+"— Oooolá, pequeninos — disse Júpiter, com uma voz grave que fazia tremer o barril. — Não tenham medo. Sou grande, mas sou meigo. Querem conhecer as minhas luas?",
+"E à volta dele, a girar, a girar, apareceram dezenas de luas. Umas geladas, outras com vulcões, outras redondinhas e caladas. Todas acenaram à Lua-Clara.",
+"— Olá, prima! — gritaram.",
+"A Lua-Clara ficou de boca aberta.",
+"— Eu tenho primas? — sussurrou ela. — Achava que era a única lua do céu.",
+"— Ah, há muitas luas — disse o Kiko. — Tu é que nunca tinhas ido ver.",
+"A Lua-Clara ficou tão contente que lhe saltou uma lágrima de brilho.",
+"Depois passaram por Saturno, o mais elegante de todos, com os seus anéis de gelo a brilhar como colares. Saturno estava a dançar, a rodopiar devagarinho, e deixou o foguetão dar uma volta inteira pelos anéis, como num carrossel.",
+"— Uiiiiii! — gritaram o Leo e a Lua-Clara ao mesmo tempo.",
+"E por fim, lá muito ao longe, viram Neptuno, azul-escuro, sozinho, a cantarolar baixinho para si próprio.",
+"— Ele é tímido — explicou o Kiko. — Mora muito longe. Mas se lhe acenares, ele acena de volta.",
+"O Leo acenou. E Neptuno, devagarinho, acenou também.",
+"No caminho de volta, o Leo ficou calado a olhar pela janela redonda.",
+"— Kiko — disse ele. — Antes de começarmos a viagem, eu achava que o mundo era só a minha rua, a minha escola e a minha casa.",
+"— E agora? — perguntou o Kiko.",
+"— Agora sei que é enorme — disse o Leo. — E está cheio de vizinhos. Uns espirram. Uns são gigantes. Uns dançam. Uns são tímidos. Mas todos foram simpáticos.",
+"— O mundo é assim — disse o Kiko. — Grande e cheio de amigos que ainda não conhecemos. Basta ir dizer olá.",
+"O foguetão pousou na Lua, devagarinho. A Lua-Clara saiu, com as orelhas a abanar de alegria. Mas quando se virou para dizer boa noite, tinha os olhos muito sérios.",
+"— Leo — disse ela. — Amanhã… amanhã é a última noite, não é?",
+"O Leo engoliu em seco. Não tinha pensado nisso.",
+"— Amanhã falamos — disse o Kiko, baixinho. — Hoje é para dormir.",
+"Em casa, o Leo enroscou-se no edredão. Lá fora, a Lua brilhava. E atrás dela, sabia ele agora, havia planetas a espirrar, a dançar e a cantarolar.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"O mundo é grande. E lá fora, algures, há amigos à tua espera. Mas agora, é hora de dormir."
+],
+"audio": null
+},
+{
+"id": 30,
+"col": "c3",
+"titulo": "O regresso a casa",
+"kikoEm": "pirilampo",
+"cenario": "Lua e quarto",
+"licao": "voltar a casa é a melhor viagem",
+"estilo": "série, episódio final, despedida meiga",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 5
+},
+{
+"fundo": "espaco",
+"kiko": "na-lua",
+"de": 7
+},
+{
+"fundo": "espaco",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "espaco",
+"kiko": "adeus",
+"de": 20
+},
+{
+"fundo": "nuvens",
+"kiko": "coracao",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 28
+}
+],
+"palavras": 704,
+"paragrafos": [
+"Na décima noite, o Leo foi para a cama devagar.",
+"Não estava com pressa. Pela primeira vez desde que tudo começara, não queria que a noite chegasse. Porque sabia que era a última viagem.",
+"Toc, toc.",
+"O Kiko estava na janela, com a barriga a brilhar mais baixinho do que o costume.",
+"— Vamos? — disse ele, com um sorriso meigo.",
+"Subiram ao foguetão de madeira, na colina. Contaram de dez até um. E o barril dourado levantou voo pela última vez, por cima da aldeia adormecida, pelas nuvens, pelo caminho das estrelas.",
+"O Leo foi a olhar para tudo com muita atenção. A estrela em forma de peixe. O cometa a dormir enrolado na cauda. As estrelas bebés a brincar às escondidas. Queria guardar tudo na cabeça, para nunca se esquecer.",
+"Na Lua, a Lua-Clara estava à espera, à beira da cratera. Ao lado dela, a Lunária, a flor branca de coração azul, já tinha crescido mais. E à volta dela tinham nascido mais duas flores pequeninas.",
+"— Olha — disse a Lua-Clara. — Já não está sozinha.",
+"Fizeram tudo o que mais gostavam de fazer. Deram três saltos gigantes, só para rir. Beberam leite de estrela na casinha redonda, ao pé da lareira de pedrinhas de luz. E subiram à montanha para ver a Terra, azul e bonita, uma última vez.",
+"E depois chegou a hora.",
+"Ficaram os três à porta do foguetão. Ninguém queria dizer a primeira palavra.",
+"— Vou ter saudades tuas — disse o Leo, por fim, com a voz pequenina.",
+"— Eu também — disse a Lua-Clara. As orelhas compridas estavam caídas. — Antes de vocês chegarem, eu estava sempre sozinha. Agora tenho uma flor, tenho primas em Júpiter e tenho uma canção.",
+"— E tens um amigo na Terra — disse o Leo.",
+"A Lua-Clara sorriu.",
+"— Sabes o que eu vou fazer todas as noites? — disse ela. — Quando a Lua estiver no céu, vou espreitar pela janela da minha casinha e olhar para a tua. E se tu olhares para a Lua ao mesmo tempo, vamos estar a olhar um para o outro.",
+"O Leo abraçou-a com força. Era macia e cheirava a leite de estrela.",
+"— Prometes? — perguntou ele.",
+"— Prometo — disse ela. — E quando a Lua cantar à noite, a canção é para ti.",
+"Entraram no foguetão. A Lua-Clara ficou à beira da cratera, ao lado da Lunária, a acenar com a pata e com as orelhas, até ficar só um pontinho prateado.",
+"A viagem de volta foi muito calma. O Leo ia encostado à janela redonda, calado. O Kiko ia pousado ao lado dele.",
+"— Kiko — disse o Leo. — É triste acabar.",
+"— Um bocadinho — disse o Kiko. — Mas olha lá para baixo.",
+"O Leo olhou. As nuvens abriram-se, e lá estava a aldeia, com as luzinhas das casas. E uma delas era a dele. A janela do quarto estava acesa, porque a mãe tinha deixado a luz de presença ligada, como sempre.",
+"— As viagens mais bonitas — disse o Kiko — são as que acabam em casa.",
+"O foguetão pousou na colina, devagarinho, pof. O Leo desceu. E o barril de madeira ficou ali, parado ao luar, com as asas tortas e a janela pintada de amarelo. Já não era dourado. Era outra vez só um barril velho.",
+"Mas o Leo sabia a verdade.",
+"Entrou em casa em bicos de pés. Passou pelo quarto dos pais e ouviu-os a respirar. Passou pelo quarto do irmão e ouviu-o a ressonar. E deitou-se na cama dele, na almofada com a forma da cabeça dele.",
+"— Obrigado, Kiko — sussurrou.",
+"— Obrigado eu — disse o Kiko. — Foste o melhor astronauta que já conheci.",
+"E a luzinha do Kiko saiu pela janela, devagar, e foi-se apagando no céu.",
+"O Leo olhou para cima. A Lua estava lá, redonda e branca. E jurava que, numa covinha pequenina, havia uma janela acesa.",
+"— Boa noite, Lua-Clara — sussurrou ele.",
+"E muito, muito baixinho, a Lua começou a cantar.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Esta noite, quando fechares os olhos, olha para a Lua. Alguém lá em cima está a olhar para ti também."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
