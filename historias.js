@@ -724,6 +724,170 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 11,
+"col": "c2",
+"titulo": "O elefante que não cabia",
+"kikoEm": "elefante",
+"cenario": "quarto com cabana de lençóis",
+"licao": "há sempre lugar para mais um amigo",
+"estilo": "humor e amizade",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "elefante",
+"de": 11
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 25
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 29
+}
+],
+"palavras": 637,
+"paragrafos": [
+"O Ivo tinha feito uma cabana.",
+"Não era uma cabana qualquer. Tinha quatro cadeiras da cozinha, dois lençóis, uma manta às riscas e três molas da roupa a segurar tudo. Lá dentro havia uma almofada, uma lanterna e todos os bonecos do Ivo, sentados em fila.",
+"O coelho Pompom. A girafa Zita. O dinossauro Rex, que só tinha um dente. E o ursinho Mel, que era o mais velho e tinha uma orelha descosida.",
+"— Esta noite dormimos todos na cabana — anunciou o Ivo.",
+"Mas faltava um.",
+"Ao canto do quarto, em cima do baú, estava o Fridolin. O Fridolin era um elefante de peluche cinzento, enorme, quase tão grande como o Ivo. Tinha sido da mãe do Ivo quando ela era pequena. Tinha uma tromba comprida e mole e uns olhos de botão muito meigos.",
+"O Ivo tentou pô-lo dentro da cabana. Empurrou a cabeça: ficaram as patas de fora. Empurrou as patas: saiu a tromba pela janela de lençol. Empurrou a tromba: caiu uma cadeira.",
+"— Não cabes — disse o Ivo, a suspirar. — És grande demais, Fridolin. Ficas aí no baú, está bem?",
+"E apagou a luz do quarto.",
+"Lá dentro da cabana estava tudo quentinho. Mas o Ivo não conseguia dormir. Pela frestinha do lençol via o Fridolin sozinho no baú, com a tromba pendurada para baixo. Parecia triste. Parecia muito triste.",
+"Foi então que ouviu um barulhinho. Fruuu. Fruuu. Como uma trombeta muito pequenina.",
+"Pela frestinha entrou uma luzinha amarela. Era um pirilampo redondinho, azul, mas nessa noite tinha umas orelhas enormes, cinzentas, e uma tromba pequenina que abanava quando ele falava.",
+"— Fruuu — disse ele. — Desculpa. Ainda estou a aprender a falar com tromba. Eu sou o Kiko. Hoje sou um elefante.",
+"O Ivo riu-se baixinho.",
+"— És o elefante mais pequenino que eu já vi.",
+"— E tu tens um elefante grande que não cabe — disse o Kiko, a espreitar para o baú. — Que problema tão grande.",
+"— Não é culpa minha — disse o Ivo. — A cabana é pequena.",
+"— Pois é — disse o Kiko, a coçar a cabeça com a tromba. — Então o problema não é o elefante. É a cabana.",
+"O Ivo ficou calado a pensar nisso.",
+"— E se… — começou ele. — E se a cabana crescesse?",
+"— Fruuu! — fez o Kiko, tão contente que lhe saiu uma faísca dourada da tromba.",
+"O Ivo saiu da cabana em bicos de pés. Foi buscar mais uma cadeira, a do quarto. Foi buscar o lençol da cama dele, o das estrelas. E então teve a ideia mais brilhante da noite.",
+"Pegou no Fridolin e sentou-o mesmo no meio da cabana. E pendurou o lençol das estrelas na ponta da tromba dele, que ficou esticada para cima, como um pau de tenda.",
+"A cabana ficou o dobro do tamanho. E com um teto alto, em bico, como uma tenda de circo.",
+"— O Fridolin não cabia — disse o Kiko, maravilhado. — E agora é ele que segura a casa toda.",
+"Os bonecos ficaram todos encostados à barriga macia do elefante. O Pompom de um lado, a Zita do outro, o Rex e o Mel aos pés. E o Ivo deitou a cabeça na pata do Fridolin, que era a almofada mais fofa do mundo.",
+"— Kiko — sussurrou o Ivo. — Afinal havia lugar.",
+"— Há sempre lugar para mais um amigo — disse o Kiko. — Às vezes só é preciso mudar um bocadinho as cadeiras.",
+"O Kiko pousou no topo da tenda, mesmo na ponta da tromba do Fridolin, e acendeu a barriga devagarinho, como uma estrela no teto de um circo.",
+"O Ivo respirou fundo uma vez… duas vezes… três vezes.",
+"E jurava, mais tarde, que antes de adormecer tinha visto o Fridolin sorrir."
+],
+"audio": null
+},
+{
+"id": 12,
+"col": "c2",
+"titulo": "O rato e o leão adormecido",
+"kikoEm": "rato",
+"cenario": "floresta à noite",
+"licao": "os pequenos também ajudam os grandes",
+"estilo": "fábula, aventura pequena",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "leao",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "rato",
+"de": 2
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 4
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "rato",
+"de": 22
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-orgulhosa",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"palavras": 654,
+"paragrafos": [
+"Era uma vez, numa floresta muito antiga, um leão chamado Bruno.",
+"O Bruno era grande. Tinha uma juba dourada e uma voz tão forte que, quando bocejava, as folhas das árvores tremiam. Os outros animais tinham-lhe um bocadinho de respeito. E um bocadinho de medo também.",
+"Naquela floresta vivia também um ratinho. Mas não era um ratinho qualquer: era azul, tinha orelhas redondas e uma barriga que brilhava como uma lamparina. Era o Kiko, que nessa semana tinha decidido ser rato, para conhecer a floresta lá de baixo, por entre as raízes.",
+"Uma noite, o Kiko andava à procura de sementes quando tropeçou numa coisa macia e quente. Era a pata do Bruno, que dormia a sesta mais comprida do mundo.",
+"O leão abriu um olho. Depois o outro.",
+"— Quem se atreve a acordar-me? — rugiu ele, e apanhou o Kiko com a pata.",
+"O Kiko ficou tão assustado que a barriga dele piscou três vezes.",
+"— Desculpe, senhor leão — disse, com a voz a tremer. — Foi sem querer. Se me deixar ir, prometo que um dia o ajudo também.",
+"O Bruno riu-se tanto que a juba abanou.",
+"— Tu? Ajudares-me a mim? Um ratinho do tamanho de uma noz?",
+"Mas estava bem disposto, e tinha mais sono do que fome. Abriu a pata.",
+"— Vai lá, pequenino. E não me acordes outra vez.",
+"O Kiko fugiu a correr por entre as raízes. Mas não se esqueceu da promessa.",
+"Passaram umas noites. E uma noite de vento, ouviu-se na floresta um som que ninguém tinha ouvido antes. Não era um rugido. Era um gemido baixinho, triste.",
+"— Socorro…",
+"O Kiko correu na direção do som. E encontrou o Bruno no meio de um silvado enorme, cheio de espinhos. O leão tinha ido atrás de uma borboleta, saltou para o meio das silvas, e agora a juba dourada estava toda presa. Quanto mais ele puxava, mais se enrolava.",
+"Os outros animais tinham ouvido. O veado olhou de longe e disse: «Os meus cascos não servem para isto.» O javali disse: «Eu só pioro as coisas.» E foram-se embora.",
+"O Bruno ficou sozinho, preso, com os olhos molhados.",
+"— Ninguém me pode ajudar — disse ele. — Sou grande demais para ser ajudado.",
+"— Eu posso — disse uma vozinha.",
+"O Bruno olhou para baixo. Lá estava o ratinho azul, com a barriga acesa no escuro.",
+"— Tu? — disse o leão. Mas desta vez não se riu.",
+"O Kiko não respondeu. Subiu pelo silvado, devagar, por entre os espinhos, onde só cabia uma coisa pequenina. E começou a trabalhar. Com os dentes afiados, roeu um raminho. Depois outro. Depois outro. Com as patinhas, desenrolou um caracol da juba. E a barriga dele iluminava cada nó, para ver onde roer a seguir.",
+"Demorou muito tempo. A lua passou por cima das árvores. O Kiko tinha as patinhas cansadas e os dentes a doer.",
+"Mas não parou.",
+"E então, de repente, com um último crec, o último raminho partiu-se. O Bruno sacudiu a juba e saltou cá para fora, livre.",
+"Ficou muito tempo a olhar para o ratinho. Depois baixou a cabeça enorme até ficar à altura do Kiko.",
+"— Desculpa ter-me rido de ti — disse ele. — Afinal, quem me salvou foi o mais pequeno de todos.",
+"— Às vezes é preciso ser pequenino — disse o Kiko — para chegar onde os grandes não chegam.",
+"Desde essa noite, o leão e o ratinho ficaram amigos. O Bruno levava o Kiko às costas para ver a floresta lá de cima. E o Kiko mostrava ao Bruno os caminhos secretos por entre as raízes.",
+"E quando chegava a hora de dormir, o Kiko enroscava-se no meio da juba dourada, que era a cama mais quentinha da floresta.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E ouve, lá longe, um leão a ressonar baixinho, com um ratinho a brilhar no meio da juba."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
