@@ -6243,5 +6243,166 @@ window.KIKO_HISTORIAS=[
 "E deseja tu também uma coisa boa a alguém de quem gostas. Baixinho. Ooo… uuu… boa noite. E bom ano novo."
 ],
 "audio": null
+},
+{
+"id": 113,
+"col": "lendas",
+"titulo": "Guilherme Tell e a maçã",
+"kikoEm": "pirilampo",
+"cenario": "Altdorf, no cantão de Uri, há muito tempo",
+"licao": "a coragem e a confiança andam de mãos dadas",
+"estilo": "lenda contada pelo filho de Tell",
+"cenas": [
+{
+"fundo": "igreja",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "igreja",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "igreja",
+"kiko": "com-luz-nas-maos",
+"de": 18
+},
+{
+"fundo": "igreja",
+"kiko": "cara-surpreendida",
+"de": 24
+},
+{
+"fundo": "igreja",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 687,
+"paragrafos": [
+"Esta é uma das lendas mais antigas da Suíça. E quem ta vai contar é um menino que estava lá. Chamava-se Walter. E o pai dele chamava-se Guilherme Tell.",
+"Eu sou o Walter.",
+"Há muito, muito tempo, quando a Suíça ainda nem tinha esse nome, eu morava com o meu pai numa casa de madeira nas montanhas de Uri. O meu pai era caçador. Era o melhor a disparar com a besta, que é um arco especial, de madeira e de corda. Diziam que conseguia acertar numa folha a cem passos.",
+"Mas o meu pai não gostava de se gabar. Era um homem calado, de mãos grandes e olhos calmos.",
+"Naquele tempo, quem mandava na nossa terra era um senhor muito vaidoso, chamado Gessler. Vinha de longe e queria que toda a gente lhe obedecesse.",
+"Um dia, teve uma ideia esquisita. Mandou pôr um pau muito alto no meio da praça de Altdorf. E em cima do pau pendurou o chapéu dele. E disse:",
+"— Quem passar por aqui tem de fazer uma vénia ao meu chapéu.",
+"Uma vénia a um chapéu! As pessoas achavam aquilo um disparate. Mas tinham medo. E quem passava baixava a cabeça.",
+"Numa manhã de outono, eu e o meu pai fomos à vila. Eu ia de mão dada com ele, a saltitar. E passámos pela praça.",
+"O meu pai olhou para o chapéu. E não se baixou.",
+"Não foi por mal. Ele simplesmente achava que não se deve fazer vénias a chapéus. Só às pessoas que merecem.",
+"Os guardas do Gessler apanharam-nos logo. E o Gessler veio, muito zangado, de capa vermelha.",
+"— Tu és o Tell, o famoso caçador? — disse ele. — Então vamos ver se és tão bom como dizem.",
+"E mandou buscar uma maçã. Uma maçã vermelha, redondinha.",
+"E pô-la… em cima da minha cabeça.",
+"— Se acertares na maçã, ficam livres — disse o Gessler. — Os dois.",
+"Toda a praça ficou em silêncio. As mães taparam os olhos aos filhos. O meu pai ficou muito pálido.",
+"E eu? Eu devia ter tido medo. Mas não tive.",
+"Porque nessa altura, mesmo em cima da maçã, pousou uma luzinha amarela. Pequenina, quentinha. Ninguém mais a viu. Só eu, a olhar para cima com os olhos muito abertos.",
+"— Olá, Walter — sussurrou a luzinha. — Eu sou o Kiko. Não te mexas. E olha para o teu pai.",
+"Olhei. O meu pai estava a cinquenta passos, com a besta nas mãos. E olhava para mim. Não para a maçã. Para mim.",
+"E eu percebi uma coisa. O meu pai nunca me ia falhar. Nunca. Eu conhecia aquelas mãos. Eram as mãos que me pegavam ao colo quando eu caía, que me ensinavam a fazer fogueiras, que me tapavam à noite.",
+"Sorri-lhe. E fiquei quietinho. Quieto como uma pedra.",
+"O Kiko voou para o lado, devagar, para não estorvar.",
+"O meu pai respirou fundo uma vez. Duas vezes. Três vezes.",
+"Ffffft.",
+"E a maçã partiu-se ao meio, por cima da minha cabeça, e caiu no chão em duas metades. Nem um cabelo meu foi tocado.",
+"A praça inteira gritou de alegria. As pessoas atiraram os chapéus ao ar. As mães choraram. E o meu pai largou a besta e correu para mim e abraçou-me com tanta força que me levantou do chão.",
+"— Não tiveste medo? — perguntou ele, com a voz a tremer.",
+"— Não — disse eu. — Eu sabia que tu não falhavas.",
+"Dizem que, depois desse dia, as pessoas das montanhas ganharam coragem. Deixaram de fazer vénias a chapéus. Juntaram-se, os de Uri, os de Schwyz e os de Unterwalden, e prometeram ajudar-se uns aos outros para sempre. E foi assim, contam as avós, que começou a Suíça.",
+"Hoje, em Altdorf, há uma estátua de bronze do meu pai, com a besta ao ombro. E ao lado dele, de mão dada, um menino.",
+"Sou eu.",
+"Agora fecha os olhos. Respira fundo uma vez… duas vezes… três vezes. Como o meu pai antes de disparar.",
+"E dorme descansado, porque há sempre alguém que gosta de ti e que não te deixa ficar mal. Boa noite."
+],
+"audio": null
+},
+{
+"id": 114,
+"col": "lendas",
+"titulo": "A Ponte do Diabo",
+"kikoEm": "pirilampo",
+"cenario": "desfiladeiro de Schöllenen, no cantão de Uri",
+"licao": "a esperteza vale mais do que a força",
+"estilo": "lenda com humor, um diabo resmungão e enganado",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 16
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 22
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 27
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 713,
+"paragrafos": [
+"Nas montanhas de Uri, na Suíça, há um sítio onde o rio Reuss corre muito, muito depressa, entre duas paredes de rocha altíssimas. A água salta, espuma e ruge como um leão. Chama-se desfiladeiro de Schöllenen.",
+"E por cima dele há uma ponte de pedra. Uma ponte muito antiga, a que as pessoas chamam a Ponte do Diabo.",
+"Porquê? Senta-te bem, que eu conto.",
+"Há muitos, muitos anos, as pessoas de Uri queriam atravessar aquele desfiladeiro. Do outro lado ficava o caminho para Itália, por onde passavam mercadores com queijos, tecidos e especiarias. Mas o rio era tão bravo e a rocha tão escarpada que ninguém conseguia fazer uma ponte.",
+"Tentaram com madeira. O rio levou-a.",
+"Tentaram com cordas. O vento partiu-as.",
+"Tentaram com pedra. A pedra caiu ao rio, plof.",
+"Um dia, o chefe da aldeia estava sentado à beira do desfiladeiro, de cabeça entre as mãos, desanimado, quando disse em voz alta:",
+"— Ai, que nem o diabo conseguia fazer aqui uma ponte!",
+"E nesse mesmo instante, puf, apareceu uma nuvem de fumo cor de enxofre. E de dentro dela saiu… o diabo.",
+"Mas não era um diabo assustador. Era um diabo pequeno, magrinho, vermelho, com uns cornos tortos, uma cauda que se enrolava como um saca-rolhas e um ar muito convencido.",
+"— Ouvi o meu nome? — disse ele, a esfregar as mãos. — Uma ponte? Faço-a já. Esta noite. Em troca de uma coisinha de nada.",
+"— Que coisinha? — perguntou o chefe, desconfiado.",
+"— A alma do primeiro que atravessar a ponte — disse o diabo, a sorrir com dentes pontiagudos. — Só uma. É um bom negócio.",
+"O chefe da aldeia pensou. Pensou muito. E depois disse:",
+"— Está combinado.",
+"Nessa noite, o diabo trabalhou como nunca. Carregou pedras gigantes, uma a uma, empilhou-as, colou-as com uma massa misteriosa que fumegava. A aldeia não dormiu com tanto barulho. Pum! Crac! Bum!",
+"E de manhã, lá estava ela. Uma ponte de pedra, linda, firme, a atravessar o desfiladeiro de um lado ao outro.",
+"E do outro lado da ponte estava o diabo, sentado numa pedra, a balançar a cauda, à espera.",
+"— Então? — gritou ele. — Quem é o primeiro?",
+"Toda a aldeia estava reunida. E o chefe sorriu. Porque tinha tido uma ideia.",
+"Foi buscar um bode. Um bode velho, barbudo e muito teimoso, que vivia a comer as flores dos vizinhos. E deu-lhe uma palmadinha no rabo.",
+"O bode, todo contente, atravessou a ponte a trote. Tlac, tlac, tlac. E chegou ao outro lado, mesmo à frente do diabo. E disse:",
+"— Méééé.",
+"O diabo ficou de boca aberta. Ficou vermelho. Depois ficou ainda mais vermelho. Depois ficou roxo.",
+"— UM BODE?! — gritou ele. — Eu trabalhei a noite inteira por um BODE?!",
+"E a aldeia toda desatou a rir.",
+"O diabo ficou tão furioso que foi buscar uma pedra enorme, gigantesca, do tamanho de uma casa, para deitar a ponte abaixo. Pegou nela, pôs às costas e começou a subir a encosta.",
+"Mas pelo caminho apareceu uma velhinha muito pequenina, de lenço na cabeça, a apanhar ervas. Olhou para o diabo, com aquela pedra enorme às costas, a bufar. E com o dedo, desenhou uma cruz pequenina na pedra.",
+"E a pedra ficou tão pesada, tão pesada, que o diabo não aguentou. Deixou-a cair no chão, pum!, e fugiu a resmungar pela montanha acima, com a cauda entre as pernas, e nunca mais ninguém o viu.",
+"A pedra ainda lá está. Chama-se a Pedra do Diabo. É enorme, e fica perto de Göschenen. Quem passa por lá de carro ou de comboio, pode vê-la.",
+"E a ponte? A ponte serviu durante centenas de anos. Hoje há outras mais novas ao lado. Mas a velha Ponte do Diabo continua a ser a mais famosa.",
+"O Kiko, quando passa por lá, gosta de pousar no parapeito de pedra e ouvir o rio a rugir lá em baixo.",
+"— Às vezes — diz ele — a esperteza de uma aldeia vale mais do que a força de um diabo.",
+"E agora, fecha os olhos. Lá longe, nas montanhas, o rio corre. Shhhhh. E um bode velho e barbudo dorme feliz, com a barriga cheia de flores.",
+"Respira fundo uma vez… duas vezes… três vezes. Boa noite."
+],
+"audio": null
 }
 ];
