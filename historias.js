@@ -3708,6 +3708,187 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 43,
+"col": "c5",
+"titulo": "O mocho e a lição das estrelas",
+"kikoEm": "mocho",
+"cenario": "clareira da floresta à noite",
+"licao": "aprender é uma aventura",
+"estilo": "curiosidade, uma aula debaixo das estrelas",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "mocho",
+"de": 4
+},
+{
+"fundo": "caminho",
+"kiko": "mocho",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 22
+},
+{
+"fundo": "espaco",
+"kiko": "a-ler",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 40
+}
+],
+"palavras": 753,
+"paragrafos": [
+"O Oskar não gostava da escola.",
+"Não era por causa da professora, que era simpática. Nem dos colegas, que eram engraçados. Era por causa das perguntas. Na escola havia sempre perguntas, e o Oskar tinha medo de não saber as respostas.",
+"— Aprender é aborrecido — dizia ele à mãe. — E difícil. E eu não sou bom nisso.",
+"Nessa noite, o Oskar estava à janela do quarto, a olhar para a floresta escura atrás de casa, quando ouviu:",
+"— Uuu. Uuu.",
+"Uma luzinha amarela pousou no parapeito. Tinha a forma de um mocho. Pequenino, azul, com olhos enormes e redondos, umas penas espetadas por cima da cabeça como sobrancelhas, e uma barriga que brilhava.",
+"— Uuu — disse ele. — Eu sou o Kiko. Hoje sou mocho. E hoje há aula na floresta. Queres vir?",
+"— Aula? — disse o Oskar, desconfiado. — À noite?",
+"— As melhores aulas são à noite — disse o Kiko. — Anda ver.",
+"O Oskar vestiu o casaco por cima do pijama e seguiu a luzinha pela erva molhada até à floresta. Entraram por entre os pinheiros, devagar, até chegarem a uma clareira redonda, onde as árvores se afastavam e se via o céu inteiro.",
+"E lá, sentados em ramos, em troncos, em pedras, estavam os alunos.",
+"Um ouriço. Três coelhos. Um esquilo de pijama. Uma família de ratinhos. E até um texugo velho, de óculos na ponta do nariz.",
+"No ramo mais alto, à frente de todos, estava a professora. Era um mocho grande, cinzento, de penas fofas e olhos cor de mel. Chamava-se Dona Sabedoria.",
+"— Boa noite, turma — disse ela. — Hoje vamos aprender a ler o céu.",
+"O Oskar sentou-se numa raiz, ao lado do ouriço. O coração estava a bater um bocadinho depressa. E se ela lhe fizesse uma pergunta?",
+"— Olhem para cima — disse a Dona Sabedoria. — O que veem?",
+"— Estrelas — disse um coelho.",
+"— Muito bem. Mas as estrelas não estão espalhadas à sorte. Fazem desenhos. Quem consegue encontrar um desenho?",
+"Ninguém respondeu. O Oskar olhou para cima, com muita atenção. E de repente viu: sete estrelas, quatro em quadrado e três em linha, como uma panela com um cabo comprido.",
+"Quis dizer. Mas teve medo.",
+"O Kiko, pousado no ombro dele, sussurrou:",
+"— Diz. Mesmo que esteja errado, não faz mal. Errar também é aprender.",
+"O Oskar respirou fundo e levantou a mão.",
+"— Ali. Parece… uma panela?",
+"A Dona Sabedoria abriu muito os olhos cor de mel.",
+"— Excelente! — disse ela. — Chama-se Ursa Maior. Há quem lhe chame a Grande Panela. Há milhares de anos que as pessoas olham para ela. E sabes para que serve?",
+"O Oskar abanou a cabeça.",
+"— Se seguires as duas estrelas da ponta da panela — disse a professora, a apontar com a asa — chegas a uma estrela sozinha, que brilha sempre no mesmo sítio. É a Estrela Polar. Mostra sempre o Norte. Os marinheiros e os viajantes usavam-na para nunca se perderem.",
+"O Oskar seguiu as duas estrelas com o dedo. E lá estava ela. Uma estrela quieta, fiel, a brilhar.",
+"— Uau — disse ele, baixinho.",
+"E a aula continuou. Aprenderam que a Lua não tem luz própria e que brilha porque o Sol a ilumina. Que algumas estrelas que vemos já se apagaram há muito tempo, mas a luz delas ainda está a viajar até nós. Que a faixa leitosa e esbranquiçada que atravessa o céu é a Via Láctea, feita de milhões e milhões de estrelas.",
+"O Oskar fazia perguntas atrás de perguntas. Já nem se lembrava de ter medo.",
+"— Porque é que as estrelas piscam?",
+"— Quantas estrelas há?",
+"— Podemos ir lá?",
+"A Dona Sabedoria ria-se e respondia a todas. E às que não sabia, dizia:",
+"— Essa ainda ninguém sabe. Talvez sejas tu a descobrir um dia.",
+"Quando a aula acabou, o Oskar voltou para casa com o Kiko a iluminar o caminho.",
+"— Kiko — disse ele. — Afinal aprender não é aborrecido.",
+"— Não é — disse o Kiko. — Aprender é como explorar uma floresta. Cada coisa nova é um caminho novo. E as perguntas são as lanternas.",
+"O Oskar deitou-se na cama. Pela janela via a Grande Panela e, um bocadinho mais acima, a Estrela Polar, a brilhar no mesmo sítio.",
+"Amanhã ia contar à professora.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E se olhares pela janela, talvez também vejas uma panela de estrelas. A guardar o teu sono."
+],
+"audio": null
+},
+{
+"id": 44,
+"col": "c5",
+"titulo": "A árvore mais velha da floresta",
+"kikoEm": "urso",
+"cenario": "floresta antiga",
+"licao": "os mais velhos sabem muito",
+"estilo": "contada pela própria árvore, contemplativa",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-com-sono",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "ampulheta",
+"de": 3
+},
+{
+"fundo": "caminho",
+"kiko": "urso",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 29
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 668,
+"paragrafos": [
+"Eu sou uma árvore.",
+"Sou uma faia. A mais velha desta floresta. Tenho mais de trezentos anos. O meu tronco é tão largo que são precisas cinco crianças de mãos dadas para me abraçar. E as minhas raízes vão tão fundo na terra que às vezes sinto o coração da montanha a bater.",
+"Não falo muito. As árvores falam devagar. Uma palavra por estação. Mas esta noite tu estás a ouvir, e por isso vou contar-te uma história.",
+"Quando eu era uma semente, pequenina como uma unha, caí do bico de um pássaro em cima de um bocado de musgo. Choveu. Fez sol. E um dia empurrei um raminho verde para fora da terra. Era tão fraquinho que uma lebre quase me comeu.",
+"Cresci devagar. As árvores crescem sempre devagar.",
+"Vi passar muitas coisas.",
+"Vi passar carroças puxadas por cavalos, quando ainda não havia carros. Vi passar caçadores de chapéu de penas. Vi passar crianças descalças a apanhar cogumelos, que depois cresceram e tiveram filhos, que também vieram apanhar cogumelos. E depois os netos. E os bisnetos.",
+"Vi invernos tão frios que a neve chegou aos meus primeiros ramos. E verões tão quentes que os riachos secaram. Vi tempestades que deitaram abaixo as minhas irmãs. Eu fiquei. Dobrei-me ao vento, mas não parti.",
+"E agora, que sou velha, os animais da floresta vêm ter comigo.",
+"Uma noite destas veio um urso. Um urso pequenino, azul, do tamanho de uma noz, com uma barriga que brilhava. Disse que se chamava Kiko.",
+"— Senhora Faia — disse ele, e fez uma vénia muito educada — os animais pequenos da floresta andam preocupados. Dizem que os mais velhos são lentos e não servem para nada.",
+"Eu fiquei calada muito tempo. As árvores pensam devagar.",
+"Depois abanei os meus ramos, só um bocadinho, e as folhas fizeram shhhh.",
+"— Chama-os — disse eu.",
+"E o Kiko chamou-os. Vieram os esquilos novos, a saltar. Vieram os coelhos jovens, impacientes. Veio uma raposinha que não parava quieta.",
+"— Esquilos — disse eu. — Este outono, onde vão guardar as vossas nozes?",
+"Os esquilos olharam uns para os outros.",
+"— Em qualquer lado — disse um.",
+"— Debaixo das folhas — disse outro.",
+"— Hum — disse eu. — Há duzentos anos, vi um inverno em que as nozes debaixo das folhas apodreceram todas com a humidade. Os esquilos que sobreviveram foram os que as guardaram nos buracos secos dos troncos. Como o buraco que eu tenho aqui, do lado do sol.",
+"Os esquilos arregalaram os olhos. E nessa noite guardaram as nozes no meu buraco seco.",
+"— Coelhos — disse eu. — Sabem onde é o sítio mais seguro quando vem a raposa grande?",
+"Os coelhos não sabiam.",
+"— Debaixo das minhas raízes há um túnel que os vossos tetravós escavaram. Nenhuma raposa lá cabe. Vi-os fazê-lo.",
+"E os coelhos foram ver. E lá estava o túnel, escondido, perfeito.",
+"A raposinha impaciente aproximou-se devagar.",
+"— E a mim? — perguntou ela, com as orelhas baixas. — Tem alguma coisa para me ensinar?",
+"— Tenho — disse eu. — Paciência. Olha para mim. Demorei trezentos anos a ficar assim. E todos os dias foram importantes.",
+"A raposinha deitou-se aos meus pés. E pela primeira vez, ficou quieta.",
+"O Kiko pousou num dos meus ramos mais baixos e acendeu a barriga devagarinho.",
+"— Afinal, os mais velhos sabem muito — disse ele.",
+"— Os mais velhos lembram-se — disse eu. — E quem se lembra pode ajudar quem está a começar.",
+"Agora é tarde. Os esquilos dormem no meu tronco. Os coelhos dormem no túnel das raízes. A raposinha dorme aos meus pés, enrolada na cauda.",
+"E tu, que me ouviste até aqui, também tens alguém velho e sábio perto de ti, não tens? Um avô, uma avó, alguém que se lembra de coisas de há muito tempo. Amanhã, pergunta-lhe uma história.",
+"Agora fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Eu fico aqui. A guardar a floresta. Como sempre.",
+"Boa noite, pequenino."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
