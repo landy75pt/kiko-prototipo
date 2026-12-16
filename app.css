@@ -165,3 +165,5 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
   padding:12px 18px;border-radius:18px;opacity:0;pointer-events:none;transition:.4s;z-index:50;max-width:86vw;text-align:center;font-size:15px}
 .aviso.ve{opacity:1;transform:translate(-50%,0)}
 @media (min-width:700px){ .ecra{max-width:480px;margin:0 auto;left:0;right:0} #historia{max-width:none} }
+.texto .pal{color:rgba(244,242,255,.5);transition:color .35s}
+.texto .pal.lida{color:#fff6dc;text-shadow:0 0 10px rgba(255,214,110,.25)}
