@@ -4969,6 +4969,185 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 57,
+"col": "c6",
+"titulo": "A tartaruga sem pressa",
+"kikoEm": "elefante",
+"cenario": "praia em Portugal ao fim do dia",
+"licao": "a pressa estraga as coisas",
+"estilo": "humor e calma",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "farol",
+"kiko": "elefante",
+"de": 14
+},
+{
+"fundo": "farol",
+"kiko": "ampulheta",
+"de": 18
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 25
+},
+{
+"fundo": "farol",
+"kiko": "cara-orgulhosa",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 680,
+"paragrafos": [
+"O Lourenço fazia tudo a correr.",
+"Comia a correr, e ficava com soluços. Vestia-se a correr, e saía de casa com a camisola ao contrário. Lavava os dentes a correr, e ficava com pasta de dentes no nariz. Fazia os trabalhos de casa a correr, e as letras saíam tortas como minhocas.",
+"— Lourenço — dizia a mãe — devagar.",
+"— Não há tempo! — dizia o Lourenço, já a correr para outra coisa.",
+"Nesse verão, estavam de férias numa praia em Portugal, perto de casa dos avós. E o Lourenço queria fazer o maior castelo de areia da praia.",
+"Começou logo de manhã. A correr. Cavou depressa, encheu o balde depressa, virou-o depressa.",
+"E o castelo caiu.",
+"Tentou outra vez. Mais depressa. Caiu outra vez.",
+"Tentou uma terceira vez, a correr como um foguete. E quando ia pôr a última torre, tropeçou no balde e caiu em cima do castelo inteiro.",
+"Ficou sentado na areia, de braços cruzados, com areia no cabelo, zangado com o mundo.",
+"E foi então que viu uma coisa a sair do mar.",
+"Era uma tartaruga. Uma tartaruga marinha enorme, com uma carapaça verde e castanha, coberta de algas pequeninas, como se tivesse um jardim às costas. Saía da água devagar. Muito devagar. Uma pata. Depois outra. Depois outra. A areia molhada fazia «flop» debaixo de cada pata.",
+"O Lourenço ficou a olhar.",
+"— Porque é que ela é tão lenta? — resmungou.",
+"— Fruuu — disse uma vozinha ao pé dele. — Porque tem cem anos e não tem pressa nenhuma.",
+"O Lourenço olhou para baixo. Ao lado do balde estava um elefantezinho. Azul, pequenino como uma noz, com orelhas grandes como folhas e uma tromba pequenina. E uma barriga que brilhava.",
+"— Eu sou o Kiko — disse ele. — Hoje sou elefante. Os elefantes também são devagarinhos. Queres ver uma coisa?",
+"E apontou com a tromba para a tartaruga.",
+"A tartaruga tinha chegado à areia seca, lá em cima, perto das dunas. E estava a fazer uma coisa muito cuidadosa. Com as patas de trás, cavava um buraco. Devagar. Uma pazada de areia. Parava. Respirava. Outra pazada. Parava. Respirava.",
+"— O que é que ela está a fazer? — sussurrou o Lourenço.",
+"— Está a fazer um ninho — disse o Kiko. — Para pôr os ovos. Se fizer à pressa, o buraco cai. A areia tapa os ovos mal. E os bebés não nascem. Por isso faz devagar. Bem feito. Uma vez só.",
+"O Lourenço ficou a ver. Durante muito tempo. A tartaruga cavou, pôs os ovos, tapou-os com cuidado, alisou a areia por cima como quem aconchega um cobertor. E depois, devagarinho, voltou para o mar.",
+"Nunca se tinha apressado. E tinha feito tudo perfeito.",
+"— Kiko — disse o Lourenço. — Achas que eu consigo fazer o castelo devagar?",
+"— Acho que sim — disse o Kiko. — Eu ajudo. Eu tenho uma tromba.",
+"E fizeram. Devagar.",
+"O Lourenço molhou bem a areia. Encheu o balde e calcou-a com as mãos, devagarinho. Virou-o com cuidado. E levantou-o, muito, muito devagar.",
+"E a torre ficou de pé.",
+"Fez outra. Devagar. E outra. O Kiko enchia a tromba de água do mar e regava a areia, «fruuu», para ficar molhadinha e firme. Fizeram muralhas, pontes, um fosso à volta. E no fim, uma bandeira feita com um pauzinho e uma folha.",
+"Quando o sol começou a pôr-se, o castelo do Lourenço era o maior da praia. As pessoas paravam para ver. O avô tirou uma fotografia.",
+"— Como é que fizeste isto? — perguntou a mãe, admirada.",
+"— Devagar — disse o Lourenço, a sorrir. — Como a tartaruga.",
+"Nessa noite, o Lourenço lavou os dentes devagar. Sem pasta no nariz. Vestiu o pijama devagar, do lado certo. E deitou-se devagar na cama, com o corpo cansado do sol.",
+"Lá na praia, debaixo da areia morna, os ovos da tartaruga dormiam. Daqui a umas semanas, iam nascer tartaruguinhas. Sem pressa nenhuma.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Devagar… devagarinho… como uma tartaruga a voltar para o mar. Boa noite."
+],
+"audio": null
+},
+{
+"id": 58,
+"col": "c6",
+"titulo": "A onda que queria dormir",
+"kikoEm": "pirilampo",
+"cenario": "mar de uma aldeia portuguesa à noite",
+"licao": "até o mar descansa",
+"estilo": "muito calma, ritmo de ondas, para adormecer",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-com-sono",
+"de": 5
+},
+{
+"fundo": "farol",
+"kiko": "a-acenar",
+"de": 7
+},
+{
+"fundo": "farol",
+"kiko": "com-luz-nas-maos",
+"de": 11
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 19
+},
+{
+"fundo": "farol",
+"kiko": "a-bocejar",
+"de": 27
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 556,
+"paragrafos": [
+"Numa praia pequenina, ao pé de uma aldeia branca em Portugal, vivia uma onda.",
+"Chamava-se Marola.",
+"Era uma onda pequena, com uma crista de espuma branca, como um chapéu de renda. E durante o dia, a Marola não parava.",
+"Ia até à areia. Voltava para o mar. Ia até à areia. Voltava para o mar. Brincava com as crianças, que fugiam aos gritos quando ela lhes molhava os pés. Empurrava as bolas de praia. Levava as conchas para a frente e para trás. Fazia cócegas aos caranguejos.",
+"Ia e vinha. Ia e vinha. Todo o dia.",
+"E quando chegava a noite, a Marola estava cansadíssima.",
+"— Quero dormir — dizia ela. — Mas as ondas não param. Como é que uma onda dorme?",
+"Uma noite, quando a praia já estava vazia e a Lua estava alta, uma luzinha amarela pousou na espuma da Marola. Era um pirilampo redondinho e azul, com uma barriga que brilhava como uma lamparina.",
+"— Olá, Marola — disse ele, muito baixinho. — Eu sou o Kiko. Estás cansada?",
+"— Muito — disse a Marola. — Mas não sei dormir. Nunca paro.",
+"— Ah — disse o Kiko. — Mas o mar sabe. Vou mostrar-te.",
+"E o Kiko pousou mesmo no meio da Marola, e começou a falar devagar. Muito devagar. Ao ritmo dela.",
+"— Quando vais até à areia… respira para dentro.",
+"A Marola foi até à areia, devagarinho. Shhhhh.",
+"— Quando voltas para o mar… respira para fora.",
+"A Marola voltou para o mar. Haaaaa.",
+"— Outra vez — sussurrou o Kiko. — Mais devagar.",
+"Shhhhhh… vai até à areia.",
+"Haaaaaa… volta para o mar.",
+"E a Marola reparou numa coisa. À volta dela, todas as outras ondas estavam a fazer o mesmo. Mais devagar. Mais baixinho. O mar inteiro estava a abrandar.",
+"— O mar também se cansa — disse o Kiko. — Durante o dia, o vento sopra e as ondas correm. Mas à noite, o vento vai dormir. E o mar fica calmo. As ondas não param, mas ficam pequeninas e lentas. Assim é que o mar descansa. A respirar devagar.",
+"Shhhhhhh…",
+"Haaaaaaa…",
+"A Marola foi ficando mais baixa. A espuma branca ficou mais fininha. Já não ia tão longe na areia. Só um bocadinho. Só até à pontinha da praia, onde a areia é mais macia.",
+"Shhhhhhh…",
+"Lá em cima, na aldeia, as luzes das casas foram-se apagando uma a uma. Um cão ladrou ao longe, uma vez, e calou-se. Um barco de pesca balançava no porto, devagar, para cá e para lá, como um berço.",
+"Haaaaaaa…",
+"A Lua desenhou um caminho de prata em cima da água. E a Marola deitou-se em cima dele, comprida e quieta.",
+"— Kiko — disse ela, com uma voz de quem já está quase a dormir. — Estou a descansar.",
+"— Estás — disse o Kiko. — Estás a respirar como o mar.",
+"Shhhhhhh…",
+"Haaaaaaa…",
+"O Kiko foi apagando a luz da barriga devagarinho. Muito devagarinho. Ao ritmo da onda.",
+"E agora é a tua vez. Imagina que és uma onda pequenina, numa praia calma, à noite.",
+"Respira para dentro… e vai até à areia. Shhhhhhh…",
+"Respira para fora… e volta para o mar. Haaaaaaa…",
+"Outra vez. Mais devagar.",
+"Shhhhhhh…",
+"Haaaaaaa…",
+"O vento foi dormir. O barco balança. A Lua brilha.",
+"Shhhhhhh…",
+"Haaaaaaa…",
+"Até o mar descansa. Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
