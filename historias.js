@@ -2117,6 +2117,182 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 27,
+"col": "c3",
+"titulo": "A flor que cresceu na Lua",
+"kikoEm": "panda",
+"cenario": "superfície da Lua",
+"licao": "cuidar faz crescer",
+"estilo": "série, episódio 7, paciência e cuidado",
+"cenas": [
+{
+"fundo": "espaco",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "panda",
+"de": 5
+},
+{
+"fundo": "espaco",
+"kiko": "com-luz-nas-maos",
+"de": 13
+},
+{
+"fundo": "espaco",
+"kiko": "ampulheta",
+"de": 17
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 23
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 37
+}
+],
+"palavras": 653,
+"paragrafos": [
+"Na sétima noite, a Lua-Clara estava à porta da casinha com uma coisa muito pequenina na pata. Tão pequenina que o Leo teve de se baixar para ver.",
+"Era uma semente. Redonda, escura, do tamanho de uma ervilha.",
+"— Guardo-a há muito tempo — disse a coelhinha. — Caiu do céu numa noite de estrelas cadentes. Mas na Lua nunca cresceu nada. Nem uma erva. Nem um musgo. Achas que ela consegue?",
+"O Leo olhou para o chão prateado e seco. Olhou para a semente.",
+"— Não sei — disse ele, com sinceridade. — Mas podemos tentar.",
+"O Kiko abanou-se e transformou-se. Ficou branco e preto, redondinho, com manchas escuras à volta dos olhos e umas orelhas pretas e fofas.",
+"— Um panda! — riu-se o Leo.",
+"— Os pandas percebem muito de plantas — disse o Kiko, muito sério. — Passam a vida a comer bambu.",
+"Escolheram um sítio abrigado, ao pé da casinha, onde batia a luz da Terra. O Leo cavou um buraquinho com os dedos. A Lua-Clara pôs lá a semente, com muito cuidado. E o Kiko-panda tapou-a com pó prateado, devagarinho.",
+"— E agora? — perguntou o Leo.",
+"— Agora — disse o Kiko — é preciso cuidar.",
+"— Como?",
+"— Uma semente precisa de três coisas — disse o Kiko, a contar pelas patas peludas. — Água. Luz. E alguém que goste dela.",
+"Na Lua não havia água. Mas a Lua-Clara tinha um frasco de orvalho de estrela, que ela apanhava das pétalas das nebulosas. Deitaram três gotinhas, uma de cada vez.",
+"Luz havia pouca. Mas o Kiko pousou ao lado do buraquinho e acendeu a barriga, quentinha, dourada, como um pequeno sol.",
+"E gostar… o Leo sentou-se ao lado da semente e falou com ela. Contou-lhe como era a Terra. Falou-lhe das flores do jardim da avó, das árvores da escola, das papoilas vermelhas que cresciam à beira da estrada.",
+"— Para saberes como é ser uma flor — disse ele.",
+"Esperaram.",
+"Não aconteceu nada.",
+"O Leo ficou impaciente.",
+"— Não está a funcionar.",
+"— As coisas que crescem não têm pressa — disse o Kiko. — Tu também não cresceste numa noite.",
+"E esperaram mais um bocadinho. A Lua-Clara fez leite de estrela. O Leo ficou deitado de barriga para baixo, com o queixo nas mãos, a olhar para o pó prateado.",
+"E então, devagarinho, devagarinho, o pó mexeu-se.",
+"Saiu uma pontinha verde. Pequenina como uma pestana.",
+"— Olha! — sussurrou o Leo, quase sem respirar.",
+"A pontinha verde esticou-se. Abriu duas folhas, finas e brilhantes. Depois um caule. E no cimo do caule, um botão fechado, que começou a abrir-se, pétala a pétala.",
+"Era uma flor. Branca, com o coração azul, e as pétalas brilhavam como se tivessem luar dentro.",
+"A primeira flor que alguma vez tinha crescido na Lua.",
+"A Lua-Clara ficou tão contente que deu um salto gigante e caiu de rabo no pó. O Kiko-panda bateu as patas. E o Leo ficou só a olhar, de olhos muito abertos.",
+"— Fomos nós — disse ele.",
+"— Foram as gotinhas, a luz e as histórias que lhe contaste — disse o Kiko. — Quando se cuida de uma coisa com paciência, ela cresce. Até onde parecia impossível.",
+"— Vou chamar-lhe Lunária — disse a Lua-Clara.",
+"Antes de irem embora, o Leo deu um beijinho na flor. Ela inclinou-se para ele, como quem agradece.",
+"— Amanhã — disse o Kiko, quando já estavam no foguetão — quero mostrar-te uma coisa muito importante. Lá de cima, da montanha mais alta da Lua.",
+"— O quê? — perguntou o Leo.",
+"— A tua casa — disse o Kiko. — Como nunca a viste.",
+"Em casa, o Leo adormeceu a pensar na flor branca de coração azul, sozinha na Lua, a abanar devagar.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Tu também és como uma sementinha. Todos os dias cresces um bocadinho. Até a dormir."
+],
+"audio": null
+},
+{
+"id": 28,
+"col": "c3",
+"titulo": "A Terra vista de longe",
+"kikoEm": "pirilampo",
+"cenario": "montanha da Lua com a Terra no céu",
+"licao": "a nossa casa é preciosa",
+"estilo": "série, episódio 8, contemplação",
+"cenas": [
+{
+"fundo": "espaco",
+"kiko": "cara-com-sono",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 5
+},
+{
+"fundo": "espaco",
+"kiko": "linguas",
+"de": 11
+},
+{
+"fundo": "espaco",
+"kiko": "cara-a-consolar",
+"de": 16
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 20
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 27
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 627,
+"paragrafos": [
+"Na oitava noite, subiram os três à montanha mais alta da Lua.",
+"Foi um caminho comprido. A montanha era íngreme e prateada, e o pó escorregava debaixo dos pés. O Leo cansou-se a meio. A Lua-Clara também. Mas o Kiko ia à frente, a iluminar, e dizia:",
+"— Só mais um bocadinho. Vale a pena.",
+"E lá chegaram ao cimo. Sentaram-se numa pedra lisa, a recuperar o fôlego.",
+"— Agora olha — disse o Kiko, baixinho.",
+"O Leo olhou para cima.",
+"E lá estava ela. A Terra. Maior do que alguma vez a tinha visto. Redonda, azul, com redemoinhos brancos de nuvens. Via-se o verde das florestas, o castanho das montanhas, o azul tão azul dos mares. Brilhava no meio do céu negro como uma pedra preciosa.",
+"O Leo ficou sem palavras.",
+"— É tão bonita — sussurrou ele.",
+"— É — disse o Kiko. — E sabes o que é mais extraordinário? Em todo o céu que conseguimos ver daqui, com todas as estrelas e todos os planetas, só há um sítio assim. Com mar azul. Com árvores. Com pássaros a cantar. Com chuva, com neve, com flores.",
+"O Leo pensou na flor branca de coração azul que tinham plantado, sozinha na Lua. Pensou nos milhões de flores que havia na Terra, sem ninguém reparar.",
+"— Lá em baixo — disse a Lua-Clara, a apontar com a pata — onde está aquele bocadinho verde no meio das montanhas, é a Suíça. É onde tu vives.",
+"O Leo apertou os olhos. Era só um pontinho. Mas lá dentro estava a casa dele. A mãe, o pai, o irmão. O quarto com as estrelas no teto. A colina com o foguetão de madeira. A escola. A professora. O amigo Tiago. A sopa da mãe. Tudo isso, naquele pontinho.",
+"— Daqui parece tudo tão pequenino — disse ele.",
+"— E tão precioso — disse o Kiko.",
+"Ficaram muito tempo calados, a olhar.",
+"Então o Leo reparou numa coisa. Num sítio do planeta azul, havia uma mancha cinzenta, como fumo. E noutro sítio, uma floresta tinha um buraco castanho.",
+"— O que é aquilo? — perguntou.",
+"O Kiko ficou um bocadinho sério.",
+"— São sítios onde as pessoas se esqueceram de cuidar da casa. Às vezes as pessoas esquecem-se de que só temos uma.",
+"O Leo lembrou-se da flor da Lua. Água, luz e alguém que goste dela.",
+"— A Terra também precisa que alguém cuide dela — disse ele.",
+"— Precisa — disse o Kiko. — E começa com coisas pequeninas. Fechar a torneira. Apagar a luz. Não deitar papéis para o chão. Plantar uma semente. Gostar dos animais.",
+"— Eu posso fazer isso — disse o Leo.",
+"— Eu sei que podes — disse o Kiko, a sorrir.",
+"A Lua-Clara encostou-se ao Leo, com as orelhas compridas a fazer cócegas.",
+"— Quando voltares para lá — disse ela, baixinho — lembra-te de como ela é bonita vista daqui. Toda a gente devia ver a Terra de longe, pelo menos uma vez.",
+"Desceram a montanha devagar. A Terra ficou lá em cima, a brilhar, a segui-los com o seu olhar azul.",
+"No foguetão, o Kiko disse:",
+"— Amanhã é a última aventura antes de voltarmos de vez. Vamos visitar os vizinhos.",
+"— Que vizinhos? — perguntou o Leo.",
+"— Os planetas — disse o Kiko, a piscar o olho.",
+"O Leo voltou para a cama. Antes de se deitar, foi à janela e olhou para baixo, para o jardim escuro, para as árvores, para as casas dos vizinhos com as luzes apagadas.",
+"— Boa noite, Terra — disse ele, baixinho.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Estás deitado num planeta azul e bonito, a girar devagar no meio das estrelas. A tua casa. A única que temos."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
