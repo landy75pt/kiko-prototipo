@@ -5518,6 +5518,177 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 63,
+"col": "c7",
+"titulo": "A subida das vacas aos Alpes",
+"kikoEm": "vaca",
+"cenario": "caminho de Appenzell até ao pasto alto",
+"licao": "cada um tem o seu lugar no rebanho",
+"estilo": "tradição suíça (Alpaufzug), viagem com contagem",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "vaca",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "vaca",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 26
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-feliz",
+"de": 29
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 740,
+"paragrafos": [
+"Em Appenzell, quando chega o fim da primavera e a neve derrete nos pastos lá de cima, acontece uma festa. As vacas sobem aos Alpes, onde vão passar o verão a comer erva fresca e flores.",
+"Chama-se Alpaufzug. E é uma festa muito bonita.",
+"Os pastores vestem camisas vermelhas, coletes amarelos e calças curtas de couro. As vacas levam flores na cabeça e sinos enormes ao pescoço. E sobem todos juntos pelo caminho da montanha, em fila, a tocar e a cantar.",
+"Na quinta da família da Seraina havia uma bezerrinha chamada Brünneli. Era castanha clara, com uma estrela branca na testa. Tinha nascido nesse inverno. E era a primeira vez que ia subir aos Alpes.",
+"A Brünneli estava entusiasmadíssima.",
+"— Quero ir à frente! — dizia ela. — Quero ser a primeira!",
+"Mas à frente ia sempre a Bella. A Bella era a vaca mais velha e mais sábia do rebanho. Tinha o sino maior de todos, com uma fita bordada, e conhecia o caminho de olhos fechados.",
+"— Tu vais lá atrás — disse a mãe da Brünneli. — Com as bezerras.",
+"— Lá atrás é aborrecido — disse a Brünneli. — Não se vê nada!",
+"Na noite antes da subida, a Seraina foi ao estábulo dar as boas-noites aos animais. E encontrou a Brünneli acordada, a resmungar.",
+"Em cima da manjedoura estava uma luzinha amarela. Uma vaquinha azul, pequenina como uma noz, com manchas brancas e uma barriga que brilhava.",
+"— Muu — disse ela. — Eu sou o Kiko. Amanhã também vou subir. Porque é que estás zangada, Brünneli?",
+"— Porque vou lá atrás — disse a bezerrinha. — Quero ir à frente, como a Bella.",
+"O Kiko sorriu.",
+"— Amanhã, vamos ver o rebanho todo. E depois falamos.",
+"De manhã cedo, ainda o sol não tinha nascido, a quinta acordou com os sinos. Dlém, dlóm, dlém.",
+"O rebanho pôs-se em fila. E começou a subir.",
+"À frente ia o pastor, a cantar um jodel que ecoava pelas montanhas. «Ho-la-di-ri-ho!» E atrás dele, a Bella, com o sino grande. DLÓM. DLÓM.",
+"O Kiko e a Brünneli iam lá atrás. Mas o Kiko voava de um lado para o outro e ia contando.",
+"— Olha, Brünneli. A primeira é a Bella. Ela conhece o caminho. Sem ela, o rebanho perdia-se.",
+"— A segunda e a terceira são as mais fortes. Abrem caminho quando há neve ou pedras.",
+"— As do meio são as mães. Estão no meio para estarem protegidas e para ficarem perto de todas.",
+"— E as últimas são as bezerras. Vão atrás para aprender o caminho, a ver as mais velhas.",
+"— E atrás das bezerras? — perguntou a Brünneli.",
+"— O cão pastor e a Seraina — disse o Kiko. — Para que nenhuma se perca. Cada uma tem o seu lugar. E todos os lugares são importantes.",
+"A Brünneli ficou calada a pensar.",
+"O caminho subia. E subia. Passaram por bosques de pinheiros. Por riachos geladinhos. Por prados cheios de flores amarelas, azuis e brancas. As pessoas das aldeias saíam à porta para ver e acenar.",
+"A meio da subida, a Brünneli escorregou numa pedra. Mas logo a mãe dela, que ia à frente, parou e esperou. E a Seraina, que vinha atrás, ajudou-a a levantar-se com uma festinha.",
+"— Vês? — disse o Kiko. — Lá atrás nunca estás sozinha. Estás protegida pelas da frente e pelas de trás.",
+"E ao meio-dia, chegaram.",
+"O pasto alto era o sítio mais bonito que a Brünneli já tinha visto. Erva verde e macia até perder de vista. Flores de todas as cores. Uma cabana de madeira com o telhado de pedra. E à volta, as montanhas enormes, ainda com um bocadinho de neve nos picos.",
+"A Bella parou e baixou a cabeça para comer. O rebanho espalhou-se pelo prado. E a Brünneli correu, saltou e rebolou na erva fresca.",
+"À noite, as vacas deitaram-se juntas no prado, debaixo das estrelas. A Bella à frente, as mães no meio, as bezerras encostadas às mães.",
+"— Kiko — disse a Brünneli, a bocejar. — Afinal o meu lugar é bom.",
+"— É o teu lugar — disse o Kiko. — E um dia, quando fores grande e sábia, vais ser tu a ir à frente. Mas agora, és a bezerrinha. E isso também é bom.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Dlém… dlóm… lá no pasto alto, os sinos tocam baixinho. Boa noite."
+],
+"audio": null
+},
+{
+"id": 64,
+"col": "c7",
+"titulo": "O boneco de neve do Sechseläuten",
+"kikoEm": "pinguim",
+"cenario": "Zurique na primavera, à beira do lago",
+"licao": "o inverno também sabe despedir-se",
+"estilo": "tradição suíça (Sechseläuten), despedida meiga",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "pinguim",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 15
+},
+{
+"fundo": "farol",
+"kiko": "adeus",
+"de": 19
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 28
+}
+],
+"palavras": 634,
+"paragrafos": [
+"Em Zurique, na primavera, há uma festa muito antiga. Chama-se Sechseläuten.",
+"Nesse dia, as ruas enchem-se de música e de cavalos. Desfilam pessoas vestidas com roupas de antigamente: padeiros, ferreiros, sapateiros, cada um com a sua bandeira. E ao fim da tarde, numa praça grande ao pé do lago, acende-se uma fogueira enorme.",
+"E no cimo da fogueira está o Böögg.",
+"O Böögg é um boneco de neve. Não é feito de neve a sério, é feito de algodão e papel, branco, com um chapéu alto e um cachimbo. Representa o inverno. E quando a fogueira se acende e o Böögg desaparece no fogo, quer dizer que o inverno acabou e a primavera chegou.",
+"O Livio tinha cinco anos e nunca tinha ido ao Sechseläuten.",
+"E quando o pai lhe explicou, ficou muito sério.",
+"— Mas coitado do boneco de neve — disse ele. — Porque é que o queimam? Ele não fez mal a ninguém.",
+"O pai não soube bem o que dizer. E o Livio foi para a cama a pensar nisso, um bocadinho triste.",
+"Nessa noite, apareceu na janela uma luzinha amarela. Era um pinguim. Pequenino como uma noz, azul e branco, com um cachecolzinho e uma barriga que brilhava.",
+"— Olá, Livio — disse ele. — Eu sou o Kiko. Hoje sou pinguim, porque os pinguins percebem muito de inverno. Estás preocupado com o Böögg?",
+"O Livio fez que sim.",
+"— Não quero que ele fique triste.",
+"O Kiko sentou-se no parapeito, a pensar.",
+"— Sabes, Livio, o Böögg não é um boneco de verdade. É uma maneira de dizer adeus ao inverno. E o inverno não fica triste por ir embora. O inverno sabe que tem de ir. Faz parte.",
+"— Como assim?",
+"— O inverno trabalhou muito este ano — disse o Kiko. — Trouxe a neve para tu andares de trenó. Fez gelo no lago para os patos patinarem. Pôs as árvores a dormir, para descansarem. Tapou as sementes com um cobertor branco, para não terem frio. E agora está cansado. Quer descansar também. E deixar a primavera brincar um bocadinho.",
+"O Livio pensou nisso.",
+"— Então a fogueira é…",
+"— É uma festa de despedida — disse o Kiko. — Como quando alguém de quem gostamos vai de férias. Despedimo-nos com alegria, porque sabemos que volta. O inverno vai voltar em dezembro. Prometido.",
+"No dia seguinte, o Livio foi à festa com o pai. Viu os cavalos a trotar, os músicos a tocar, as bandeiras a abanar. E ao fim da tarde, quando os sinos da igreja tocaram as seis horas, a fogueira acendeu-se.",
+"O Livio olhou para o Böögg, lá em cima, branco e redondo. E em vez de ficar triste, fez uma coisa.",
+"Acenou-lhe.",
+"— Adeus, inverno! — gritou ele. — Obrigado pela neve! Obrigado pelo trenó! Até dezembro!",
+"As pessoas à volta ouviram e sorriram. E uma senhora ao lado deles começou também a acenar. E depois um menino. E depois outro.",
+"— Adeus, inverno!",
+"E o Böögg desapareceu no fumo, devagar, como quem vai embora a acenar também.",
+"Quando a fogueira se apagou, o Livio sentiu uma coisa. O ar estava quente. Cheirava a flores. Nos canteiros do jardim ao pé do lago, as tulipas tinham aberto, vermelhas e amarelas. E um melro estava a cantar.",
+"— A primavera chegou mesmo — disse o Livio.",
+"Nessa noite, o Livio desenhou um boneco de neve com um chapéu alto e pendurou-o na parede do quarto.",
+"— Para não me esquecer dele até dezembro — disse.",
+"O Kiko pousou no desenho e acendeu a barriga devagarinho.",
+"— O inverno vai gostar de saber que alguém se lembra dele — sussurrou.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá longe, nas montanhas, o inverno já está a dormir. E vai sonhar contigo até voltar."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
