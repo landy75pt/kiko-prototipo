@@ -20,8 +20,9 @@ const AMIGOS = [
 const COLECOES = [
   {id:'natal', nome:'Natal com o Kiko', sub:'Só em dezembro'},
   {id:'c1', nome:'Medo do escuro e sentimentos', sub:'Coleção 1'},
+  {id:'c2', nome:'Amizade', sub:'Coleção 2'},
 ];
-const EM_BREVE = [['Amizade','Coleção 2'],['Viagem à Lua','Coleção 3 · série'],['Na quinta','Coleção 4'],['Floresta e natureza','Coleção 5'],
+const EM_BREVE = [['Viagem à Lua','Coleção 3 · série'],['Na quinta','Coleção 4'],['Floresta e natureza','Coleção 5'],
   ['Mar e lagos','Coleção 6'],['Suíça: tradições do ano','Coleção 7'],['Montanhas suíças e Portugal','Coleção 8'],['Rotinas da noite','Coleção 9']];
 const NEVA = {neve:1, lanternas:1, igreja:1};
 const img = n => 'img/kiko/' + n + '.webp';

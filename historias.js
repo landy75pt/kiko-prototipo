@@ -1423,6 +1423,181 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 19,
+"col": "c2",
+"titulo": "O cavalo e a corrida",
+"kikoEm": "cavalo",
+"cenario": "lago gelado nos Alpes",
+"licao": "ganhar não é o mais importante",
+"estilo": "aventura desportiva",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cavalo",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cavalo",
+"de": 4
+},
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 12
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 19
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 23
+},
+{
+"fundo": "neve",
+"kiko": "cara-orgulhosa",
+"de": 28
+},
+{
+"fundo": "neve",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 720,
+"paragrafos": [
+"Lá no alto dos Alpes, num vale rodeado de montanhas brancas, há um lago que no inverno fica tão gelado que se pode andar por cima dele. E uma vez por ano, nesse lago, faz-se uma corrida de cavalos em cima da neve.",
+"O Jonas tinha sete anos e um pónei chamado Relâmpago.",
+"O Relâmpago era pequeno, castanho, com uma estrela branca na testa e uma crina que nunca ficava penteada. Não era o cavalo mais forte do vale. Mas era o mais rápido. E naquele ano, pela primeira vez, ia correr na corrida das crianças.",
+"— Vamos ganhar — dizia o Jonas todas as manhãs, a escovar-lhe o pelo. — Vamos ganhar, vamos ganhar, vamos ganhar.",
+"Na noite antes da corrida, o Jonas estava no estábulo, a dar-lhe uma cenoura, quando uma luzinha amarela pousou no fardo de palha.",
+"Era um cavalo. Um cavalinho pequenino, azul, com uma crina que caía para os olhos e uma barriga que brilhava como uma lamparina.",
+"— Iiiih — relinchou ele. — Desculpa, ainda estou a treinar. Eu sou o Kiko. Ouvi dizer que amanhã há corrida.",
+"— E vamos ganhar — disse o Jonas.",
+"— Ah — disse o Kiko, a abanar a crina. — E se não ganharem?",
+"O Jonas ficou muito sério.",
+"— Temos de ganhar. Senão não vale nada.",
+"O Kiko não disse mais nada. Mas ficou a olhar para o Jonas com os olhos muito meigos.",
+"No dia seguinte, o lago estava cheio de gente. Bandeiras vermelhas com cruzes brancas, cheiro a castanhas assadas, sinos a tocar. Os cavalos alinharam-se na linha de partida, a soltar nuvenzinhas de fumo pelo nariz.",
+"Ao lado do Relâmpago estava uma égua pequenina e cinzenta chamada Nuvem. Montada nela ia uma menina chamada Lea, que tremia como uma folha.",
+"— É a primeira vez que corro — disse a Lea, baixinho. — Tenho medo de cair.",
+"O Jonas nem respondeu. Estava a olhar para a meta.",
+"PUM! A corrida começou.",
+"O Relâmpago disparou como uma flecha. A neve voava atrás dele. Passou um cavalo. Passou outro. Passou outro. A meio do lago já ia em primeiro lugar, com o vento a assobiar nas orelhas do Jonas.",
+"— Vamos ganhar! — gritava o Jonas. — Vamos ganhar!",
+"E foi então que ouviu, lá atrás, um grito pequenino.",
+"Olhou por cima do ombro. A Nuvem tinha escorregado numa placa de gelo e a Lea tinha caído na neve. Estava sentada, sozinha, a chorar, enquanto os outros cavalos passavam a correr ao lado dela sem parar.",
+"O Jonas olhou para a meta, que estava tão perto. Depois olhou para a Lea.",
+"E na crina do Relâmpago, mesmo à frente dele, piscou uma luzinha amarela.",
+"O Jonas puxou as rédeas. O Relâmpago parou. Toda a gente no lago fez «ohhh».",
+"O Jonas deu a volta e voltou para trás, a trote, até à Lea. Saltou do pónei e ajudou-a a levantar-se.",
+"— Magoaste-te? — perguntou.",
+"— Só um bocadinho — disse a Lea, a limpar as lágrimas. — Mas a Nuvem fugiu, e agora não consigo acabar.",
+"— Consegues — disse o Jonas. — Vens comigo.",
+"E acabaram a corrida os dois, no Relâmpago, devagar, a Lea sentada à frente e o Jonas atrás. Foram os últimos a cruzar a meta.",
+"Mas quando cruzaram, aconteceu uma coisa que ninguém esperava. O lago inteiro bateu palmas. Mais palmas do que para o vencedor. As pessoas gritavam o nome do Jonas e tocavam os sinos com toda a força.",
+"Nessa noite, no estábulo, o Jonas estava calado a escovar o Relâmpago.",
+"— Não ganhámos — disse ele ao Kiko, que estava outra vez no fardo de palha.",
+"— Não ganharam a corrida — disse o Kiko. — Mas ganharam uma amiga. Quem é que tu achas que se vai lembrar desta corrida daqui a muitos anos?",
+"O Jonas pensou na Lea, a sorrir, sentada à frente dele no pónei. E sorriu também.",
+"— Amanhã ela vem cá brincar — disse ele. — Com a Nuvem.",
+"O Relâmpago encostou o focinho quente ao ombro do Jonas. O Kiko acendeu a barriga devagarinho.",
+"E agora, fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá no vale, a neve cai devagar sobre o lago gelado. E num estábulo quentinho, um pónei com uma estrela na testa dorme feliz."
+],
+"audio": null
+},
+{
+"id": 20,
+"col": "c2",
+"titulo": "O presente feito à mão",
+"kikoEm": "urso",
+"cenario": "chalé nas montanhas",
+"licao": "o melhor presente é o tempo juntos",
+"estilo": "ternura entre pai e filho",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "urso",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 16
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "beijinho",
+"de": 32
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 686,
+"paragrafos": [
+"O pai do Elias fazia anos no sábado.",
+"O Elias tinha seis anos e um plano. Ia dar ao pai o melhor presente do mundo. Só que não sabia qual era.",
+"Abriu o mealheiro e contou: três moedas de um franco, uma de vinte cêntimos e um botão que lá tinha caído não se sabe como.",
+"— Não chega para nada — suspirou.",
+"Nessa noite, no chalé de madeira onde moravam, no meio das montanhas, o Elias não conseguia dormir. O vento assobiava nas janelas. E de repente ouviu um grunhido pequenino, muito educado, mesmo ao lado da almofada.",
+"— Grrr. Com licença.",
+"Era um urso. Um ursinho do tamanho de uma noz, azul, com orelhas redondas e uma barriga que brilhava como uma lamparina.",
+"— Eu sou o Kiko — disse ele. — Hoje sou urso, porque os ursos são bons a pensar no inverno. Estás preocupado com alguma coisa?",
+"O Elias contou-lhe tudo. O aniversário. As três moedas. O botão.",
+"— Hum — disse o Kiko, a coçar a barriga peluda. — Diz-me uma coisa. O que é que o teu pai gosta mais de fazer?",
+"O Elias pensou.",
+"— Gosta de trabalhar a madeira, na oficina. Mas está sempre ocupado. Quando eu lhe peço para brincar, ele diz: «Agora não, Elias. Mais logo.» E o mais logo nunca chega.",
+"O Kiko ficou calado um bocadinho.",
+"— Então já sei qual é o presente — disse.",
+"— Qual?",
+"— Tu vais fazer-lhe uma caixa — disse o Kiko. — Uma caixa de madeira. Mas não a vais fazer sozinho.",
+"No dia seguinte, o Elias foi à oficina. O pai estava lá, de óculos na ponta do nariz, a lixar uma tábua.",
+"— Pai — disse o Elias. — Preciso de ajuda para fazer uma coisa. É segredo. É um presente para uma pessoa muito importante.",
+"O pai levantou os olhos. Ia dizer «agora não». Mas viu a cara muito séria do Elias. E pousou a lixa.",
+"— Para uma pessoa importante? Então temos de fazer isto bem feito.",
+"E fizeram.",
+"Mediram as tábuas com a fita métrica amarela. O pai serrou e o Elias segurou. O Elias lixou as pontas até ficarem macias como pele de pêssego. O pai mostrou-lhe como se espetam os pregos pequeninos sem martelar os dedos. E o Elias só martelou o dedo uma vez, e nem chorou muito.",
+"Ficaram ali a tarde toda. O pai contou-lhe como o avô lhe tinha ensinado aquilo tudo, quando ele também era pequenino. E o Elias contou ao pai coisas da escola que nunca lhe tinha contado. A oficina cheirava a madeira e a pinho, e lá fora a luz foi ficando cor de laranja.",
+"No fim, a caixa estava pronta. Tinha um canto um bocadinho torto e uma tampa que fechava com força. O Elias pintou-lhe por cima, com tinta azul, um pirilampo.",
+"— Está linda — disse o pai. — A pessoa importante vai gostar muito. Quem é?",
+"O Elias sorriu e não disse nada.",
+"No sábado de manhã, o pai abriu o embrulho e encontrou a caixa. Lá dentro havia um papel dobrado. Com letras grandes e tortas, estava escrito:",
+"«Feliz aniversário, pai. O presente não é a caixa. O presente foi a tarde de quinta-feira. Podemos fazer mais?»",
+"O pai leu duas vezes. Depois tirou os óculos e limpou os olhos, que de repente estavam muito brilhantes.",
+"Abraçou o Elias com tanta força que o levantou do chão.",
+"— Podemos fazer muitas mais — disse ele. — Todos os sábados. Prometo.",
+"E cumpriu.",
+"Nessa noite, a caixa ficou em cima da mesa de cabeceira do pai. E o Kiko, pousado na tampa, mesmo em cima do pirilampo pintado, acendeu a barriga devagarinho.",
+"— Às vezes — sussurrou ele ao Elias — o presente mais bonito não se compra nem se embrulha. É o tempo que passamos juntos.",
+"O Elias aconchegou-se debaixo do edredão. Lá fora, a neve caía sobre o chalé, macia e silenciosa.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E sonha com uma oficina que cheira a pinho, e com uma tarde que não acaba nunca."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
