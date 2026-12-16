@@ -1,7 +1,7 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.0 · 16.12.2026';
+const VERSAO = '2.0.1 · 16.12.2026';
 const H = window.KIKO_HISTORIAS || [];
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -113,7 +113,7 @@ const POS = [[50,27],[30,30],[70,26],[36,24],[64,31]];
 
 function abrirHistoria(id){
   H0 = H.find(h => h.id===id); if(!H0) return;
-  p=0; cenaAtual=-1; modoEu=false; aTocar=true;
+  p=0; cenaAtual=-1; modoEu=false; aTocar=true; acabou=false;
   $('#hTitulo').textContent = H0.titulo;
   $('#boanoite').classList.remove('ativo'); $('#escuro').classList.remove('ativo');
   $$('#letra p').forEach(x=>x.classList.remove('ve'));
@@ -135,8 +135,17 @@ function mostrar(i, primeira){
   if(k!==cenaAtual){ mudarCena(k, primeira); }
   const t = $('#texto');
   t.classList.add('some');
-  setTimeout(() => { t.textContent = H0.paragrafos[p]; t.classList.remove('some'); }, primeira ? 0 : 450);
-  $('#barra').style.width = ((p+1)/H0.paragrafos.length*100)+'%';
+  const par = H0.paragrafos[p];
+  palavrasEl = [];
+  parT = 0; parDur = duracaoPar(H0,p)*1000; lidas = -1;
+  setTimeout(() => {
+    t.innerHTML = '';
+    par.split(/(\s+)/).forEach(w => { if(/^\s+$/.test(w)){ t.appendChild(document.createTextNode(w)); return; }
+      if(!w) return; const sp=document.createElement('span'); sp.textContent=w; sp.className='pal'; t.appendChild(sp); palavrasEl.push(sp); });
+    if(modoEu) palavrasEl.forEach(x=>x.classList.add('lida'));
+    t.classList.remove('some');
+  }, primeira ? 0 : 450);
+  $('#barra').style.width = (p/H0.paragrafos.length*100)+'%';
   atualizarInfo();
 }
 function mudarCena(k, primeira){
@@ -176,26 +185,35 @@ function parAudio(t){
   for(let i=0;i<H0.paragrafos.length;i++){ acc+=palavras(i); if(acc/tot*audio.duration > t) return i; }
   return H0.paragrafos.length-1;
 }
+/* relógio da leitura: as palavras acendem-se ao ritmo de uma narradora calma e a história avança sozinha */
+let palavrasEl=[], parT=0, parDur=1, lidas=-1, ultimo=0, acabou=false;
+function botaoPlay(){ $('#btnPlay').textContent = aTocar ? '❚❚' : '▶'; $('#btnPlay').setAttribute('aria-label', aTocar?'Pausa':'Continuar'); }
 function tocar(){
-  aTocar=true; $('#btnPlay').textContent='❚❚';
-  if(modoEu) return atualizarInfo();
-  if(audio){ audio.play().catch(()=>{}); return atualizarInfo(); }
-  agendar(duracaoPar(H0,p)*1000);
+  aTocar=true; ultimo=performance.now(); botaoPlay();
+  if(audio && !modoEu) audio.play().catch(()=>{});
+  atualizarInfo();
 }
-function agendar(ms){ clearTimeout(temporizador); inicioPar=Date.now(); restante=ms;
-  temporizador=setTimeout(() => { if(p < H0.paragrafos.length-1){ mostrar(p+1); agendar(duracaoPar(H0,p)*1000); } else fimHistoria(); }, ms); }
 function pausar(){
-  aTocar=false; $('#btnPlay').textContent='▶';
+  aTocar=false; botaoPlay();
   if(audio) audio.pause();
-  clearTimeout(temporizador); atualizarInfo();
+  atualizarInfo();
 }
-function pararHistoria(){ clearTimeout(temporizador); if(audio){audio.pause();} pararCancao(); neve(false); aTocar=false; }
+setInterval(() => {
+  const agora=performance.now(), dt=agora-ultimo; ultimo=agora;
+  if(atual!=='historia' || !H0 || !aTocar || modoEu || audio || acabou || document.hidden) return;
+  parT += Math.min(dt, 400);
+  const n = Math.floor(parT/(parDur-1200) * palavrasEl.length);
+  if(n!==lidas){ lidas=n; palavrasEl.forEach((x,i)=>x.classList.toggle('lida', i<n)); }
+  const tot=H0.paragrafos.length;
+  $('#barra').style.width = ((p + Math.min(1,parT/parDur))/tot*100)+'%';
+  if(parT>=parDur){ if(p<tot-1) mostrar(p+1); else fimHistoria(); }
+}, 100);
+function pararHistoria(){ if(audio){audio.pause();} pararCancao(); neve(false); aTocar=false; botaoPlay(); }
 function saltar(d){
   const n = p+d; if(n<0) return;
   if(n>=H0.paragrafos.length) return fimHistoria();
   if(audio && H0.marcas){ audio.currentTime = H0.marcas[n]; }
   mostrar(n);
-  if(aTocar && !modoEu && !audio) agendar(duracaoPar(H0,p)*1000);
 }
 function atualizarInfo(){
   $('#modoInfo').textContent = modoEu ? `Ler eu · ${p+1} de ${H0.paragrafos.length} · toca ⏭ para avançar`
@@ -207,7 +225,7 @@ $('#btnSeg').onclick = () => saltar(1);
 $('#btnFechar').onclick = () => ir('biblioteca');
 $('#btnModo').onclick = () => {
   modoEu = !modoEu; $('#btnModo').classList.toggle('on', modoEu);
-  if(modoEu){ clearTimeout(temporizador); if(audio) audio.pause(); aviso('Modo «Ler eu»: os pais leem, o texto só avança quando tocarem.'); }
+  if(modoEu){ palavrasEl.forEach(x=>x.classList.add('lida')); if(audio) audio.pause(); aviso('Modo «Ler eu»: os pais leem, o texto só avança quando tocarem.'); }
   else { aviso('O Kiko volta a contar.'); if(aTocar) tocar(); }
   atualizarInfo();
 };
@@ -223,7 +241,7 @@ $('#bnVoltar').onclick = () => ir('biblioteca');
 $('#texto').onclick = () => { if(modoEu) saltar(1); };
 
 function fimHistoria(){
-  clearTimeout(temporizador);
+  if(acabou) return; acabou=true;
   S.vistas[H0.id]=true; guardar();
   $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
   $('#bnTitulo').textContent = S.nome ? `Boa noite, ${S.nome}` : 'Boa noite';
