@@ -1,6 +1,6 @@
 // Kiko: funciona sem rede depois da primeira visita. Mudar VERSAO a cada publicação.
-const VERSAO = 'kiko-2.5.1';
-const BASE = ['./','index.html','app.css?v=5','app.js?v=5','historias.js?v=5','manifest.webmanifest','icons/icon-192.png','icons/icon-180.png'];
+const VERSAO = 'kiko-2.5.2';
+const BASE = ['./','index.html','app.css?v=6','app.js?v=6','historias.js?v=6','manifest.webmanifest','icons/icon-192.png','icons/icon-180.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(VERSAO).then(c => c.addAll(BASE))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSAO).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
