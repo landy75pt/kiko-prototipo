@@ -1,7 +1,7 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.0.2 · 16.12.2026';
+const VERSAO = '2.2.1 · 16.12.2026';
 const H = window.KIKO_HISTORIAS || [];
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -18,6 +18,7 @@ const AMIGOS = [
   ['ovelha','Ovelha'],['vaca','Vaca'],['porco','Porquinho'],['pato','Pato'],['dinossauro','Dinossauro'],['unicornio','Unicórnio']
 ];
 const COLECOES = [
+  {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
   {id:'natal', nome:'Natal com o Kiko', sub:'Só em dezembro'},
   {id:'c1', nome:'Medo do escuro e sentimentos', sub:'Coleção 1'},
   {id:'c2', nome:'Amizade', sub:'Coleção 2'},
@@ -91,7 +92,7 @@ function desenharBiblioteca(){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
       html += `<button class="cartao-h" data-h="${h.id}">
-        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img src="${img(pose)}" alt="" loading="lazy"></div>
+        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?'Grátis':h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img src="${img(pose)}" alt="" loading="lazy"></div>
         <div class="info"><b>${h.titulo}</b><p>${minutos(h)} min · ${h.licao}</p></div></button>`;
     }
     html += '</div></div>';
@@ -105,6 +106,7 @@ function minutos(h){ return Math.max(3, Math.round(duracaoTotal(h)/60)); }
 /* ---------- pose do Kiko: nas histórias de pirilampo, aparece como o amigo escolhido ---------- */
 const POSES_AMIGO = {'a-acenar':1,'a-voar':1,'cara-feliz':1,'cara-curiosa':1};
 function poseKiko(h, pose){
+  if(pose==='amigo') return S.amigo;
   if(S.amigoHist && h.kikoEm.startsWith('pirilampo') && POSES_AMIGO[pose]) return S.amigo;
   return pose;
 }

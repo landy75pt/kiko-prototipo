@@ -1,6 +1,123 @@
 // Gerado por tools/montar.py a partir de historias/*.md. Não editar à mão.
 window.KIKO_HISTORIAS=[
 {
+"id": 0,
+"col": "inicio",
+"titulo": "Olá, eu sou o Kiko",
+"kikoEm": "mágico (pirilampo que se transforma)",
+"cenario": "prado, quarto e céu",
+"licao": "por fora mudo um bocadinho, por dentro sou sempre o Kiko",
+"gratis": true,
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "a-acenar",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 2
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "cao",
+"de": 10
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 14
+},
+{
+"fundo": "nuvens",
+"kiko": "gato",
+"de": 15
+},
+{
+"fundo": "espaco",
+"kiko": "coelho",
+"de": 16
+},
+{
+"fundo": "espaco",
+"kiko": "mocho",
+"de": 17
+},
+{
+"fundo": "nuvens",
+"kiko": "leao",
+"de": 18
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-orgulhosa",
+"de": 19
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 20
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "amigo",
+"de": 22
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 24
+}
+],
+"palavras": 608,
+"paragrafos": [
+"Olá. Chega-te para aqui, que eu conto-te um segredo. Está quentinho debaixo do cobertor? Então, vamos começar.",
+"Eu chamo-me Kiko. Sou um pirilampo. Pequenino, redondinho e azul, com duas antenas que brilham na ponta e uma barriga cheia de luz amarela, quentinha como uma caneca de leite morno.",
+"Nasci numa noite de verão, num prado ao pé de um lago, na Suíça, onde a erva é macia e as montanhas dormem ao longe com um chapéu de neve.",
+"Naquele prado viviam muitos pirilampos. Todas as noites acendiam as barrigas e dançavam por cima da erva, plim, plim, plim, como estrelinhas que tinham caído do céu para brincar.",
+"Eu era o mais pequenino de todos. E a minha luz era um bocadinho diferente. Quando eu estava muito contente, ficava cor de mel. Quando estava com sono, ficava cor de lua.",
+"— Porque é que a tua luz muda? — perguntavam os outros pirilampos.",
+"— Não sei — dizia eu, a encolher as asas.",
+"Até que, numa noite, aconteceu uma coisa mágica.",
+"Junto ao lago havia uma casinha com uma janela aberta. Lá dentro, uma menina não conseguia dormir. Tinha saudades do cão da avó, que vivia muito longe, do outro lado das montanhas.",
+"Voei até à janela, devagar, devagarinho, e pousei no parapeito. A menina olhou para mim e pensou no cão de que tinha tantas saudades. E a minha barriga brilhou, brilhou… e senti uma cócega nas orelhas.",
+"Espreitei para o vidro da janela. Tinha umas orelhas compridas e caídas, como as de um cão! E uma cauda pequenina que abanava sozinha.",
+"A menina riu-se baixinho.\n— És um cãozinho pirilampo!",
+"Mas repara: as minhas antenas continuavam lá, a brilhar. E a minha barriga de luz também. Por fora, eu parecia um bocadinho um cão. Por dentro, continuava a ser o Kiko.",
+"Fiquei com ela até adormecer. Quando fechou os olhos, as orelhas de cão desapareceram, plim, e eu voltei a ser só eu.",
+"Foi assim que descobri o meu segredo. A minha luz mágica ouve o coração das crianças. Quando uma criança pensa num animal de que gosta muito, eu transformo-me um bocadinho nesse animal. Só um bocadinho.",
+"Desde essa noite, já fui muitas coisas. Já tive bigodes e cauda de gato, para uma menina que adorava gatinhos.",
+"Já tive orelhas compridas de coelho, para um menino que tinha um coelho chamado Bolacha.",
+"Já tive tufos de penas de mocho, para ver melhor no escuro da floresta.",
+"E até já tive uma juba fofa de leão, para um menino que queria ser corajoso.",
+"Mas nunca me transformo no animal inteiro. As antenas e a barriga de luz ficam sempre comigo, para me reconheceres em todas as histórias.",
+"E há mais uma coisa que deves saber: eu sou pequenino, do tamanho de uma noz. Não consigo carregar coisas grandes nem empurrar portas pesadas. Mas consigo fazer luz. E, às vezes, no escuro, uma luz pequenina é tudo o que é preciso.",
+"Agora é a tua vez. Qual é o animal de que mais gostas? Pensa nele com força, bem lá dentro do coração.",
+"Estás a sentir? A minha barriga já está a brilhar. Esta noite vou ser um bocadinho o teu amigo animal. E amanhã, se quiseres, posso ser outro.",
+"Vamos ter muitas histórias juntos: histórias de estrelas, de neve, de florestas, do mar e das montanhas. Em todas elas eu vou estar lá, com a minha luz.",
+"Mas agora está na hora de descansar. Puxa o cobertor até ao queixo. Eu fico aqui ao pé de ti, a brilhar baixinho, como uma luz de presença.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite. Até amanhã."
+],
+"audio": null
+},
+{
 "id": 1,
 "col": "c1",
 "titulo": "O caminho das estrelas",
