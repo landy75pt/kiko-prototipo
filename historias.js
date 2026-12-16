@@ -6938,7 +6938,7 @@ window.KIKO_HISTORIAS=[
 "de": 0
 },
 {
-"fundo": "lanternas",
+"fundo": "caminho",
 "kiko": "raposa",
 "de": 11
 },
@@ -6960,7 +6960,7 @@ window.KIKO_HISTORIAS=[
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 39
+"de": 42
 }
 ],
 "palavras": 750,
