@@ -8540,5 +8540,331 @@ window.KIKO_HISTORIAS=[
 "Boa noite."
 ],
 "audio": null
+},
+{
+"id": 129,
+"col": "amizade",
+"titulo": "Wotsch mitspile?",
+"kikoEm": "pirilampo",
+"cenario": "uma Kita em Zurique, no primeiro dia de um menino que ainda não fala alemão",
+"licao": "a amizade não precisa de muitas palavras",
+"estilo": "emotiva, do aperto no peito ao primeiro sorriso",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 21
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 28
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 33
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 34
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 41
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 49
+}
+],
+"palavras": 751,
+"paragrafos": [
+"O Rafael tinha quatro anos e meio e tinha chegado à Suíça no verão.",
+"Antes, vivia noutra casa, noutra cidade, onde toda a gente falava como ele. Agora vivia em Zurique, num apartamento com uma varanda pequenina, e lá fora as pessoas falavam uma língua que ele não percebia. Uma língua cheia de «chch» e de «li» no fim das palavras.",
+"E naquela segunda-feira, era o primeiro dia dele na Kita.",
+"À porta, a mãe agachou-se ao pé dele e arranjou-lhe o casaco.",
+"— Vai correr bem, meu amor — disse ela, mas a voz dela tremia um bocadinho.",
+"O Rafael agarrou-se à perna dela. Não queria entrar. Lá dentro havia barulho, meninos a correr, brinquedos que ele não conhecia, e uma senhora alta de óculos coloridos que lhe sorria e dizia coisas que ele não entendia.",
+"— Grüezi, Rafael!",
+"A mãe deu-lhe um beijo, depois outro, depois outro. E foi-se embora.",
+"O Rafael ficou sozinho no meio da sala. Sentiu um nó enorme na garganta. Foi sentar-se num cantinho, ao pé da janela, de joelhos encostados ao peito.",
+"Foi então que sentiu uma coisa quente no bolso do casaco. Espreitou.",
+"Lá dentro estava um pirilampo azul, redondinho, a brilhar.",
+"— Olá, Rafael — sussurrou ele, na língua do Rafael. — Eu sou o Kiko. Vim contigo. Ninguém me vê, só tu.",
+"O Rafael suspirou de alívio. Pelo menos alguém falava como ele.",
+"— Não percebo nada do que eles dizem — disse ele, com os olhos a picar.",
+"— Eu sei — disse o Kiko. — Mas sabes uma coisa? Há uma língua que toda a gente percebe. Em todo o mundo.",
+"— Qual?",
+"— Olha.",
+"Do outro lado da sala, uma menina de cabelo encaracolado estava sozinha numa mesa, a fazer desenhos. Tinha lápis de todas as cores. Estava a tentar desenhar um gato, mas o gato parecia uma batata com orelhas.",
+"O Rafael gostava muito de desenhar gatos.",
+"Levantou-se. Devagarinho. Foi até à mesa. A menina olhou para ele. Ele olhou para ela. Ninguém disse nada.",
+"Então o Rafael pegou num lápis laranja e, numa folha ao lado, desenhou um gato. Um gato redondo, de bigodes compridos e cauda enrolada, como lhe tinha ensinado o avô.",
+"A menina ficou a olhar. Depois apontou para o gato dele. Depois apontou para o dela, a batata com orelhas. E riu-se.",
+"O Rafael riu-se também.",
+"Ela empurrou-lhe a folha dela e o lápis. Ele percebeu. Desenhou-lhe bigodes. Ela bateu palmas.",
+"— Ella — disse ela, a apontar para si.",
+"— Rafael — disse ele, a apontar para si.",
+"E durante a manhã inteira, desenharam juntos. Um gato. Um cão. Uma casa com fumo. Uma montanha com uma vaca. Não disseram quase nada, porque não precisavam. Apontavam, riam, abanavam a cabeça, faziam caretas.",
+"À hora do lanche, a Ella deu-lhe metade da sua maçã.",
+"E no recreio, veio ter com ele e disse uma coisa. Disse-a devagar, a olhar para ele, com os olhos muito abertos:",
+"— Wotsch mitspile?",
+"O Rafael não percebeu. Olhou para o bolso.",
+"— Ela está a perguntar se queres brincar com ela — sussurrou o Kiko.",
+"O Rafael olhou para a Ella. E fez a única coisa que fazia sentido. Disse que sim com a cabeça, com toda a força.",
+"Brincaram na caixa de areia. Fizeram um bolo com pedrinhas por cima. Correram atrás de uma folha que voava. E quando a Ella caiu e esfolou o joelho, o Rafael foi buscar a senhora dos óculos coloridos, a puxar-lhe pela mão, sem uma palavra.",
+"Quando a mãe chegou, ao fim da tarde, o Rafael veio a correr.",
+"— Mãe! Mãe! Tenho uma amiga! Chama-se Ella! Desenha gatos que parecem batatas!",
+"A mãe ficou com os olhos cheios de água. Mas desta vez era de contente.",
+"À porta, a Ella acenou-lhe.",
+"— Tschüss, Rafael!",
+"O Rafael não sabia o que queria dizer. Mas acenou também.",
+"— Tschüss, Ella!",
+"Nessa noite, na cama, o Rafael ainda sorria.",
+"— Kiko — disse ele. — Amanhã vou aprender mais uma palavra.",
+"— Qual? — perguntou o Kiko.",
+"O Rafael pensou.",
+"— Amiga. Como é que se diz amiga?",
+"— Fründin — disse o Kiko.",
+"— Fründin — repetiu o Rafael, devagar, a experimentar a palavra na boca. — A Ella é a minha Fründin.",
+"E adormeceu.",
+"Se um dia estiveres num sítio onde ninguém fala como tu, lembra-te do Rafael. Há sempre uma língua que toda a gente percebe. Um sorriso. Um desenho. Metade de uma maçã.",
+"Boa noite. Guet Nacht."
+],
+"audio": null
+},
+{
+"id": 130,
+"col": "amizade",
+"titulo": "O vizinho do rés-do-chão",
+"kikoEm": "pirilampo",
+"cenario": "um prédio de apartamentos em Winterthur, com escadas, lavandaria comum e um vizinho rabugento",
+"licao": "às vezes, quem resmunga só precisa de companhia",
+"estilo": "começa com humor e acaba com ternura",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 7
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 16
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 25
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 34
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 36
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 46
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 51
+}
+],
+"palavras": 794,
+"paragrafos": [
+"No prédio da Lina, em Winterthur, havia regras para tudo.",
+"Havia um papel pendurado na entrada com a lista. A lavandaria do porão era às terças-feiras para o segundo andar. Depois das dez da noite, silêncio. Ao domingo, nada de berbequins, nada de aspiradores, nada de barulho. Os sacos do lixo eram os sacos certos, com o autocolante certo, no dia certo.",
+"E quem vigiava as regras todas era o senhor Brunner.",
+"O senhor Brunner morava no rés-do-chão. Era velhinho, de bigode branco, sempre de pantufas castanhas. E quando a Lina descia as escadas a correr, a porta dele abria-se logo.",
+"— Pssst! Devagar! Isto não é um campo de futebol!",
+"Quando a Lina ria alto no corredor:",
+"— Pssst! Há gente a descansar!",
+"E uma vez, um domingo, quando a bola dela bateu na janela dele, ele saiu à porta tão zangado que o bigode tremia.",
+"— Domingo! Hoje é domingo!",
+"A Lina tinha medo dele. Chamava-lhe, em segredo, o senhor Pssst.",
+"Uma noite, quando contou isso ao pirilampo azul que às vezes aparecia à janela do quarto dela, o Kiko ficou pensativo.",
+"— Já reparaste que o senhor Brunner nunca recebe visitas? — perguntou ele.",
+"A Lina pensou. Era verdade. Nunca ninguém tocava à campainha dele. Nem no Natal. Nem no aniversário.",
+"— E já reparaste — continuou o Kiko — que ele abre a porta sempre que tu passas? Mesmo quando não fazes barulho?",
+"A Lina ficou calada. Também era verdade.",
+"— Talvez — disse o Kiko, devagarinho — ele não abra a porta por causa do barulho. Talvez abra a porta porque quer ver alguém.",
+"No dia seguinte, a Lina desceu as escadas muito devagar. Pé ante pé. Sem barulho nenhum.",
+"A porta do senhor Brunner abriu-se na mesma.",
+"O senhor Brunner olhou para ela. Abriu a boca para dizer «pssst». Mas não havia barulho nenhum. Ficou ali parado, de boca aberta, sem saber o que dizer.",
+"— Grüezi, senhor Brunner — disse a Lina.",
+"O senhor Brunner piscou os olhos.",
+"— Grüezi — disse ele, baixinho. E fechou a porta.",
+"Mas a Lina reparou que, desta vez, ele quase sorriu.",
+"Nos dias seguintes, a Lina dizia-lhe sempre olá. E ele respondia sempre. Um dia, perguntou-lhe como estava. Ele ficou tão admirado que demorou a responder.",
+"— Estou… bem — disse ele. — Obrigado por perguntares.",
+"Depois, numa tarde de chuva, a Lina viu-o na lavandaria do porão, a tentar dobrar um lençol enorme sozinho. O lençol era grande demais e ele estava atrapalhado.",
+"— Quer ajuda? — perguntou ela.",
+"Ele hesitou. Depois estendeu-lhe duas pontas do lençol.",
+"Dobraram-no juntos. Uma ponta para cá, uma ponta para lá, encontrar no meio. Como uma dança.",
+"— A minha mulher e eu fazíamos sempre assim — disse o senhor Brunner, de repente. — Durante cinquenta anos.",
+"A Lina olhou para ele.",
+"— E onde está ela?",
+"O senhor Brunner olhou para o lençol dobrado.",
+"— Já cá não está — disse ele. — Desde a primavera.",
+"A Lina não sabia o que dizer. Então fez o que lhe apeteceu. Deu-lhe a mão. Uma mão pequenina dentro de uma mão grande e enrugada.",
+"O senhor Brunner apertou-lha devagar. E o bigode tremeu outra vez. Mas desta vez, não era de zangado.",
+"Naquele domingo, a campainha do senhor Brunner tocou pela primeira vez em muito tempo.",
+"Era a Lina, com a mãe, e um tabuleiro de Zopf acabado de fazer.",
+"— Viemos lanchar consigo — disse a Lina. — Se não for barulho a mais.",
+"O senhor Brunner olhou para elas. Depois abriu a porta toda.",
+"— Entrem, entrem — disse ele. — Hoje… hoje o barulho é bem-vindo.",
+"Lá dentro, havia fotografias em todas as paredes. Uma senhora de cabelo branco a sorrir. Montanhas. Um cão. O senhor Brunner mostrou-as todas, uma a uma, e contou histórias de quando era jovem e trabalhava nos comboios. Riu-se. A Lina nunca o tinha ouvido rir. Tinha uma gargalhada enorme, que enchia a sala.",
+"Daí em diante, todos os domingos à tarde, a Lina ia lanchar ao rés-do-chão. Às vezes jogavam às cartas. Às vezes ele ensinava-lhe a fazer barquinhos de papel. Às vezes ficavam só a ver a chuva pela janela.",
+"E quando a Lina descia as escadas a correr, a porta dele ainda se abria.",
+"Mas agora ele dizia:",
+"— Olá, Lina! Hoje vens lanchar?",
+"Nessa noite, o Kiko apareceu à janela.",
+"— Então? — perguntou ele. — Ainda tens medo do senhor Pssst?",
+"A Lina riu-se.",
+"— Ele já não é o senhor Pssst. É o meu amigo Brunner.",
+"Às vezes, quem resmunga muito só está sozinho. E às vezes, um olá todos os dias é suficiente para abrir uma porta.",
+"Fecha os olhos. Pensa em alguém que podias cumprimentar amanhã. Boa noite."
+],
+"audio": null
+},
+{
+"id": 131,
+"col": "amizade",
+"titulo": "A menina limpa e o menino da lama",
+"kikoEm": "raposa",
+"cenario": "uma Waldspielgruppe numa floresta perto de Berna, num dia de chuva de outubro",
+"licao": "amigos diferentes ensinam-nos coisas novas",
+"estilo": "divertida, com dois amigos opostos",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "raposa",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 17
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 26
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 33
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 41
+}
+],
+"palavras": 846,
+"paragrafos": [
+"Na Suíça, há grupos de meninos pequenos que passam a manhã inteira na floresta. Faça sol, faça chuva, faça neve. Chama-se Waldspielgruppe. O grupo de brincar da floresta.",
+"Não há paredes. Não há teto. Há árvores, pedras, folhas, paus, riachos e um grande círculo de troncos à volta de uma fogueira, a que chamam o sofá da floresta.",
+"A Nora tinha quatro anos e gostava de tudo limpo.",
+"As botas limpas. As mãos limpas. O casaco cor-de-rosa sem uma única mancha. Quando havia lama, dava a volta. Quando havia uma poça, saltava por cima. Quando caía uma folha no casaco, sacudia-a logo, com cara de nojo.",
+"O Kilian tinha quatro anos também. E gostava de lama.",
+"Gostava tanto de lama que, ao fim de dez minutos na floresta, já não se sabia de que cor era o fato de chuva dele. Saltava para dentro das poças com os dois pés, splash! Fazia bolos de lama. Pintava a cara com lama, como um guerreiro. Uma vez, deitou-se de barriga numa poça só para ver como era.",
+"A Nora achava o Kilian horrível.",
+"O Kilian achava a Nora aborrecida.",
+"Naquela manhã de outubro, chovia. Uma chuva miudinha e teimosa. A Nora estava sentada no sofá da floresta, muito direita, com o capuz puxado até aos olhos. Não queria brincar. Tudo estava molhado e sujo.",
+"Foi então que viu, atrás de uma árvore, uma raposa. Uma raposa azul, de cauda fofa, a espreitar.",
+"A raposa piscou-lhe o olho e fez sinal com a cabeça: anda.",
+"Os arbustos eram mesmo ali ao lado, onde os educadores a viam bem. A Nora levantou-se e foi atrás da raposa, com cuidado para não pisar a lama.",
+"— Olá, Nora — disse a raposa, quando chegaram atrás dos arbustos. — Eu sou o Kiko. Queres ver uma coisa secreta?",
+"E mostrou-lhe. Lá em baixo, numa pequena cova entre as raízes de uma faia enorme, havia uma toca. A toca de uma família de raposas verdadeiras, com a entrada escondida pelas folhas.",
+"— Uau — disse a Nora.",
+"— Mas para veres bem — disse o Kiko —, tens de te pôr de joelhos. Ali.",
+"Ali era lama. Lama castanha, mole, molhada.",
+"A Nora olhou para a lama. Olhou para as calças limpas.",
+"E nessa altura, ouviu um splash ao lado dela. Era o Kilian, que também tinha visto a raposa azul e vinha atrás.",
+"— O que é que estás a ver? — perguntou ele.",
+"— Uma toca de raposa — disse a Nora. — Mas é preciso pôr os joelhos na lama.",
+"O Kilian ajoelhou-se logo, plof, na lama. E espreitou.",
+"— Uaaau! Anda ver!",
+"A Nora mordeu o lábio. Respirou fundo. E ajoelhou-se. Devagarinho. A lama estava fria e mole e entrou-lhe logo pelas calças.",
+"E foi estranho.",
+"Foi estranho, porque não foi horrível. Foi só… fresquinho. E mole. Como plasticina.",
+"Os dois ficaram ali, lado a lado, de joelhos na lama, a espreitar para dentro da toca. E de repente, lá no escuro, viram dois olhinhos a brilhar. Um focinho pequenino. Uma raposinha bebé a espreitar para eles também!",
+"A Nora e o Kilian agarraram-se um ao outro, sem fazer barulho, com a boca aberta de espanto.",
+"Depois a raposinha desapareceu.",
+"Os dois olharam um para o outro. Estavam ambos cheios de lama. A Nora tinha uma mancha castanha enorme no nariz.",
+"E começaram a rir. Riram tanto que caíram para trás, para dentro da poça.",
+"Depois disso, passaram a manhã juntos. O Kilian ensinou à Nora como se faz um bolo de lama perfeito, com folhas por cima, como decoração. E a Nora ensinou ao Kilian uma coisa que ele nunca tinha feito: olhar com cuidado. Encontraram uma salamandra amarela e preta debaixo de uma pedra, porque a Nora levantou a pedra devagarinho em vez de a atirar. Encontraram uma pena de gaio, azul às riscas, porque a Nora reparou nela. Encontraram cogumelos pequeninos como guarda-chuvas de duendes.",
+"À hora do Znüni, sentaram-se juntos no sofá da floresta, ao pé do lume, a comer pão e maçã. O Kilian tinha lama até às orelhas. A Nora tinha lama até aos joelhos. E estavam os dois felizes.",
+"Quando a mãe da Nora a foi buscar, ficou de boca aberta.",
+"— Nora! O que é que te aconteceu?",
+"A Nora olhou para as calças castanhas. Para as botas cheias de lama. Para o casaco cor-de-rosa, que agora era cor-de-rosa e castanho.",
+"— Fiz um amigo — disse ela, muito contente.",
+"Nessa noite, depois de um banho muito, muito comprido, a Nora estava na cama, a cheirar a sabonete.",
+"— Kiko — sussurrou ela. — O Kilian é muito diferente de mim.",
+"— É — disse o Kiko, enroscado como uma raposa aos pés da cama. — Ele ensinou-te a não ter medo da lama. E tu ensinaste-o a olhar com cuidado. Os amigos diferentes são os que nos ensinam mais.",
+"A Nora sorriu e fechou os olhos.",
+"Lá longe, na floresta, a chuva caía devagar sobre a toca das raposas. E a raposinha bebé dormia, enroscada na mãe, quentinha.",
+"Boa noite."
+],
+"audio": null
 }
 ];
