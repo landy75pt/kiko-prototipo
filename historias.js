@@ -4072,6 +4072,178 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 47,
+"col": "c5",
+"titulo": "A flor que só abria à noite",
+"kikoEm": "gato",
+"cenario": "jardim da avó no Ticino, à noite",
+"licao": "há beleza a todas as horas",
+"estilo": "encanto e descoberta",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "gato",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "gato",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 23
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 38
+}
+],
+"palavras": 722,
+"paragrafos": [
+"A Joana passava as férias de verão em casa da avó, no Ticino, a parte da Suíça onde se fala italiano, onde há palmeiras ao pé dos lagos e as casas são de pedra.",
+"A avó tinha um jardim cheio de flores. Rosas, girassóis, lavanda, malmequeres. E a Joana passava o dia lá fora, a correr entre os canteiros, a cheirar tudo, a apanhar flores para pôr em copos de água.",
+"Mas havia uma planta que a Joana não percebia.",
+"Era um arbusto verde, ao pé do muro, com uns botões compridos e fechados. Fechados de manhã. Fechados à tarde. Fechados sempre.",
+"— Avó, esta planta está estragada — disse a Joana. — Nunca abre.",
+"A avó sorriu.",
+"— Essa abre. Mas não quando tu estás acordada.",
+"A Joana não percebeu. E a avó não explicou. Só piscou o olho.",
+"A avó tinha também uma gata. Chamava-se Notte, que em italiano quer dizer noite. Era preta, com olhos verdes, e passava o dia inteiro a dormir ao sol, em cima do muro, enrolada como um cachecol.",
+"— A Notte é preguiçosa — disse a Joana. — Dorme o dia todo e não vê nada.",
+"— Ou então — disse a avó — vê coisas que tu não vês.",
+"Nessa noite, a Joana não conseguia dormir. Estava calor. Abriu a janela do quarto, que dava para o jardim.",
+"E sentiu um cheiro.",
+"Um cheiro doce, doce, mais doce do que todas as rosas juntas. Um cheiro que entrava pela janela como um abraço.",
+"— O que é isto? — sussurrou a Joana.",
+"— Miau — respondeu uma voz no parapeito.",
+"Era um gatinho. Pequenino como uma noz, azul, com orelhas pontiagudas, bigodes compridos e uma barriga que brilhava como uma lamparina.",
+"— Eu sou o Kiko — disse ele. — Hoje sou gato, porque os gatos conhecem a noite melhor do que ninguém. Queres ver de onde vem o cheiro?",
+"A Joana desceu as escadas em bicos de pés e saiu para o jardim.",
+"E o jardim estava diferente.",
+"As rosas tinham fechado. Os girassóis tinham baixado a cabeça. Mas ao pé do muro, o arbusto dos botões fechados estava aberto. Cheio de flores brancas, em forma de estrela, a brilhar ao luar. E era delas que vinha o cheiro doce.",
+"— Abriu! — sussurrou a Joana.",
+"— Chama-se dama-da-noite — disse o Kiko. — Só abre quando o sol se vai embora. E não está sozinha.",
+"E o Kiko mostrou-lhe.",
+"Na relva, gotinhas de orvalho a brilhar como diamantes. No ar, uma borboleta noturna, enorme e peluda, cor de creme, a beber das flores brancas. Na árvore, um ouriço a passear devagar, a fungar. No lago lá em baixo, a Lua refletida como uma moeda de prata. E no céu, uma estrela cadente, que riscou o escuro e desapareceu.",
+"A Joana ficou de boca aberta.",
+"— Tudo isto acontece todas as noites?",
+"— Todas — disse o Kiko. — Enquanto dormes, o jardim tem outra vida. Há flores que só abrem de dia, e flores que só abrem à noite. Há bichos que acordam com o sol, e bichos que acordam com a Lua. Há beleza a todas as horas.",
+"Foi então que a Joana viu a Notte.",
+"A gata preta estava sentada no muro, bem acordada, de olhos verdes muito abertos, a olhar para a dama-da-noite. Quieta. Feliz.",
+"— Afinal a Notte não é preguiçosa — disse a Joana. — Dorme de dia porque vive à noite.",
+"— Exato — disse o Kiko. — E tu vives de dia. Cada um tem a sua hora.",
+"A Joana sentou-se ao lado da Notte, no muro morno, e ficou um bocadinho a respirar o cheiro doce. A gata encostou-se a ela e ronronou.",
+"Depois a Joana voltou para a cama. Deixou a janela aberta, para o cheiro entrar.",
+"De manhã, a dama-da-noite estava outra vez fechada. A Notte estava outra vez a dormir ao sol. E a avó, a regar as rosas, perguntou:",
+"— Então, Joana? Aquela planta continua estragada?",
+"A Joana sorriu.",
+"— Não, avó. Ela só tem outro horário.",
+"E agora, fecha os olhos. Lá fora, alguma flor está a abrir. Algum bicho está a acordar. A noite também é bonita.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E deixa a beleza da noite tomar conta de ti, enquanto dormes."
+],
+"audio": null
+},
+{
+"id": 48,
+"col": "c5",
+"titulo": "O dinossauro e a floresta antiga",
+"kikoEm": "dinossauro",
+"cenario": "floresta de há muitos milhões de anos e floresta de hoje",
+"licao": "proteger a natureza",
+"estilo": "viagem no tempo, num sonho",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "dinossauro",
+"de": 4
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "dinossauro",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 19
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 26
+}
+],
+"palavras": 666,
+"paragrafos": [
+"O Tiago tinha uma coleção de dinossauros. Vinte e três, de plástico, alinhados na prateleira por tamanho. Sabia o nome de todos. O tiranossauro, o tricerátopo, o braquiossauro de pescoço comprido.",
+"Nessa tarde, tinha ido passear com o pai à floresta ao pé de casa. E tinha ficado triste. Ao lado do caminho havia uma garrafa de plástico, papéis de rebuçado e um saco velho preso num arbusto. E uma árvore tinha sido riscada com uma faca.",
+"— Porque é que as pessoas fazem isto? — perguntou o Tiago.",
+"O pai não soube responder. Apanharam o lixo os dois e levaram-no para o caixote. Mas o Tiago foi para a cama a pensar naquilo.",
+"Nessa noite, quando a luz se apagou, o dinossauro mais pequenino da prateleira começou a brilhar.",
+"O Tiago esfregou os olhos. Não era o dinossauro de plástico. Era uma luzinha amarela, que tinha a forma de um dinossauro. Verde, com bossas cor de laranja nas costas, uma cauda comprida e uma barriga que brilhava.",
+"— Olá, Tiago — disse ele. — Eu sou o Kiko. Hoje sou dinossauro. Queres conhecer a floresta mais antiga do mundo?",
+"— Mais antiga do que a nossa?",
+"— Muito mais — disse o Kiko. — De há cento e cinquenta milhões de anos. Fecha os olhos.",
+"O Tiago fechou os olhos. Sentiu um vento quente, húmido, a cheirar a terra molhada e a folhas.",
+"E quando os abriu, estava noutro sítio.",
+"À volta dele havia fetos enormes, mais altos do que casas, com folhas que pareciam leques gigantes. Havia árvores com troncos cobertos de escamas, como pinhas. O ar estava cheio de libélulas do tamanho de pássaros. E ouvia-se, ao longe, um som grave e comprido.",
+"— Uuuummm…",
+"Pela clareira passou uma família de braquiossauros. Enormes, de pescoço comprido, a comer as folhas do cimo das árvores. Devagar. Com calma. Um bebé braquiossauro ia atrás da mãe, a tropeçar nos próprios pés.",
+"— Uau — sussurrou o Tiago.",
+"O Kiko levou-o a passear pela floresta antiga. Viram um rio de água transparente, cheio de peixes prateados. Viram ovos de dinossauro num ninho de folhas, quentinhos. Viram flores que ainda nenhum ser humano tinha visto. E tudo estava limpo. Inteiro. A brilhar de vida.",
+"— Aqui ninguém deita lixo — disse o Tiago.",
+"— Aqui ainda não há pessoas — disse o Kiko. — Mas sabes uma coisa? Esta floresta não desapareceu toda. Muitas destas plantas ainda existem. Os fetos, por exemplo. Estão na tua floresta, ao pé de casa. São descendentes destes. Têm uma família com cento e cinquenta milhões de anos.",
+"O Tiago ficou muito surpreendido.",
+"— A floresta ao pé de casa é tão antiga como esta?",
+"— As florestas são muito antigas — disse o Kiko. — Passaram por dinossauros, por eras de gelo, por vulcões. Aguentaram tudo. E agora, pela primeira vez, precisam de ajuda. Precisam de pessoas que gostem delas e que cuidem delas.",
+"O Tiago pensou na garrafa de plástico. Nos papéis de rebuçado. Na árvore riscada.",
+"— Eu posso ajudar — disse ele.",
+"— Eu sei que podes — disse o Kiko. — Já ajudaste hoje, quando apanhaste o lixo com o teu pai.",
+"O bebé braquiossauro aproximou-se e cheirou o Tiago com o focinho enorme e quente. Fez cócegas. O Tiago riu-se.",
+"— Adeus, pequenino — disse ele. — Vou cuidar dos teus fetos.",
+"O vento quente soprou outra vez. E quando o Tiago abriu os olhos, estava na cama, com o edredão até ao queixo. Na prateleira, o dinossauro mais pequenino estava quieto. De plástico.",
+"Mas no dia seguinte, quando foi passear com o pai, o Tiago levou um saco. E foi apanhando o lixo pelo caminho. E quando passou pelos fetos, ao pé do riacho, fez-lhes uma festinha nas folhas.",
+"— Olá — disse ele baixinho. — Conheci os vossos antepassados.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"As florestas são muito antigas e muito pacientes. E esta noite, estão a guardar o teu sono."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
