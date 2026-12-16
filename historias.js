@@ -3144,6 +3144,186 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 37,
+"col": "c4",
+"titulo": "O cão pastor",
+"kikoEm": "cão",
+"cenario": "pastagem nos Alpes no verão",
+"licao": "cuidar dos outros é uma tarefa bonita",
+"estilo": "aventura pequena na montanha",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cao",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 5
+},
+{
+"fundo": "nuvens",
+"kiko": "cao",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "nuvens",
+"kiko": "coracao",
+"de": 23
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 26
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 724,
+"paragrafos": [
+"Todos os verões, o senhor Gerber subia com os animais aos Alpes. Lá em cima, nos prados altos, a erva era mais verde e mais doce, e as cabras e as ovelhas passavam o verão a comer flores e a ouvir os sinos.",
+"Naquele verão, a Vreni foi também. E foi também o Bäri.",
+"O Bäri era um cachorro bernês, preto, branco e castanho, com patas enormes e orelhas macias como veludo. Tinha só um ano. E era a primeira vez que ia ser cão pastor.",
+"— O teu trabalho — explicou-lhe o senhor Gerber — é tomar conta do rebanho. Não deixas ninguém ir para longe. Estás sempre atento.",
+"— Sim, senhor! — latiu o Bäri, a abanar o rabo todo.",
+"Mas tomar conta do rebanho era difícil. Muito difícil. Porque nos Alpes havia tantas coisas interessantes!",
+"Havia borboletas azuis, que voavam devagar e se deixavam quase apanhar. Havia marmotas, que assobiavam e desapareciam nas tocas. Havia riachos geladinhos onde se podia molhar o focinho. E havia flores amarelas que cheiravam a mel.",
+"O Bäri corria atrás das borboletas. Escavava as tocas das marmotas. Rebolava nas flores. E quando se lembrava do rebanho, já as cabras estavam espalhadas por todo o lado.",
+"— Bäri! — chamava a Vreni. — Estás a brincar outra vez!",
+"Uma tarde, o Bäri estava deitado ao sol, a ver uma borboleta pousada no nariz dele, quando uma luzinha amarela pousou ao lado da borboleta.",
+"Era um cãozinho. Azul, do tamanho de uma noz, com orelhas caídas e uma barriga que brilhava.",
+"— Ão — disse ele, baixinho. — Eu sou o Kiko. Estás a trabalhar, Bäri?",
+"— Estou a descansar — disse o Bäri. — Ser cão pastor é aborrecido. As cabras só comem. Não acontece nada.",
+"— Hum — disse o Kiko. — Tens a certeza?",
+"E apontou com a pata.",
+"Lá ao longe, na ponta do prado, onde a erva acabava e começava a encosta de pedras, estava uma cabritinha branca chamada Flocos. Era a mais nova do rebanho. E estava a ir atrás de uma flor. E de outra flor. E de outra. Cada vez mais perto da beira da encosta, onde as pedras soltas escorregavam.",
+"O Bäri levantou-se de um salto. O coração começou a bater muito depressa.",
+"— Flocos! — ladrou ele.",
+"Mas a Flocos não ouviu. Deu mais um passo. Uma pedrinha soltou-se debaixo da pata dela e rebolou pela encosta abaixo, toc, toc, toc.",
+"O Bäri correu. Nunca tinha corrido tanto na vida. Esqueceu as borboletas, as marmotas, as flores. Só pensava numa coisa: na Flocos.",
+"Chegou mesmo a tempo. Pôs-se entre a cabritinha e a beira da encosta, com as patas grandes bem firmes no chão. E com muito jeito, sem a assustar, foi-a empurrando devagarinho com o focinho, de volta para a erva segura.",
+"— Flocos — disse ele, baixinho. — Ali não. É perigoso. Anda, que o rebanho está à tua espera.",
+"A Flocos olhou para ele com os olhinhos assustados. Depois encostou a cabeça ao pelo macio do Bäri e seguiu-o, pé ante pé, até junto da mãe.",
+"A Vreni tinha visto tudo. Correu até ao Bäri e abraçou-o pelo pescoço.",
+"— Bäri! Salvaste a Flocos! És o melhor cão pastor dos Alpes!",
+"O Bäri ficou tão orgulhoso que o rabo abanou até lhe doer.",
+"Nessa noite, na cabana de madeira, o senhor Gerber deu-lhe um osso especial. E o Bäri deitou-se à porta da cabana, a olhar para o rebanho a dormir no prado, debaixo das estrelas.",
+"O Kiko pousou ao lado dele.",
+"— Afinal, ser cão pastor não é aborrecido — disse o Bäri.",
+"— Não é — disse o Kiko. — Cuidar dos outros é das coisas mais bonitas que há. Mesmo quando parece que não acontece nada. Às vezes, é precisamente porque alguém está a cuidar que não acontece nada de mal.",
+"O Bäri pousou o focinho nas patas. Mas não fechou logo os olhos. Ficou a contar as cabras uma última vez. A Flocos estava lá, encostada à mãe.",
+"Só então adormeceu.",
+"E tu também tens quem cuide de ti. Alguém que vem ver se estás bem tapado, se estás quentinho, se estás a dormir.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá nos Alpes, um cão grande e meigo dorme à porta de uma cabana. E o rebanho dorme descansado."
+],
+"audio": null
+},
+{
+"id": 38,
+"col": "c4",
+"titulo": "O pato e o ovo surpresa",
+"kikoEm": "pato",
+"cenario": "lago da quinta",
+"licao": "as surpresas boas chegam com paciência",
+"estilo": "mistério engraçado",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 5
+},
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 13
+},
+{
+"fundo": "farol",
+"kiko": "auscultadores",
+"de": 21
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 27
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 34
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 43
+}
+],
+"palavras": 672,
+"paragrafos": [
+"Uma manhã, a pata Dora acordou no ninho dela, à beira do lago da quinta, e encontrou uma coisa que não estava lá na véspera.",
+"Um ovo.",
+"Mas não era um ovo de pato. Era muito maior. Muito mais redondo. E tinha pintinhas castanhas, como sardas.",
+"— De quem é este ovo? — perguntou a Dora, muito espantada.",
+"Ninguém sabia. Tinha aparecido ali durante a noite, como por magia.",
+"E toda a quinta veio ver.",
+"— É um ovo de dinossauro! — disse o Bolota, o porquinho, de olhos arregalados. — Vai sair de lá um dinossauro enorme e vai comer as couves todas!",
+"— Que disparate — disse a Rosa, a vaca. — É um ovo de avestruz. Vi na televisão do senhor Gerber. Os avestruzes têm ovos enormes.",
+"— É um ovo de dragão — disse o Fritz, o ratinho, a tremer. — Vai sair de lá a cuspir fogo.",
+"A Dora ficou muito preocupada. Um dinossauro? Um avestruz? Um dragão?",
+"Mas o ovo estava ali, no ninho dela, sozinho. E as noites à beira do lago eram frias.",
+"— Seja o que for — disse a Dora — não pode ficar ao frio.",
+"E sentou-se em cima dele.",
+"Os dias passaram. A Dora ficava sentada no ovo de manhã à noite. Os outros patos nadavam no lago e chamavam-na:",
+"— Dora! Anda nadar!",
+"— Não posso — dizia ela. — Estou a chocar.",
+"— Mas nem sabes o que é!",
+"— Pois não — dizia a Dora. — Mas um dia vou saber.",
+"Uma noite, já muito cansada, a Dora estava a cabecear em cima do ovo quando uma luzinha amarela pousou na beira do ninho. Era um patinho. Azul, pequenino como uma noz, com uma barriga que brilhava.",
+"— Quá — disse ele. — Eu sou o Kiko. Há muitos dias que estás aqui sentada, Dora.",
+"— Há — disse a Dora. — Às vezes penso em desistir. Não sei se vale a pena. Nem sei o que vai nascer.",
+"O Kiko encostou a orelha ao ovo e ficou a escutar.",
+"— Ouve — disse ele.",
+"A Dora encostou a cabeça ao ovo. E ouviu. Lá dentro, muito baixinho: tum-tum, tum-tum. Um coraçãozinho a bater.",
+"— Está vivo — sussurrou ela.",
+"— Está — disse o Kiko. — E está quase pronto. As melhores surpresas são assim: demoram. Mas quem espera com carinho é sempre o primeiro a vê-las.",
+"A Dora não desistiu.",
+"E na manhã seguinte, quando o sol nasceu por trás das montanhas, ouviu-se:",
+"Crac.",
+"Toda a quinta veio a correr. O Bolota escondeu-se atrás da Rosa. O Fritz tapou os olhos com as patas.",
+"Crac. Crac. CRAC!",
+"E do ovo saiu…",
+"Não era um dinossauro. Nem um avestruz. Nem um dragão.",
+"Era um gansinho. Cinzento e amarelo, fofo como um dente-de-leão, com um bico cor de laranja e uns pés enormes, desajeitados, que tropeçavam um no outro.",
+"O gansinho olhou à volta. Viu a Dora. E disse:",
+"— Mamã!",
+"A Dora ficou muito quieta. Depois encheu-se de uma coisa quentinha, do bico até às penas do rabo.",
+"— Mamã — repetiu ela, baixinho. — Sim. Sou eu.",
+"Mais tarde descobriram tudo. O ovo tinha rolado do ninho dos gansos selvagens, que tinham passado pelo lago numa noite de vento. E tinha ido parar ao ninho da Dora.",
+"Mas isso já não importava. O gansinho chamava-se Pipo, e seguia a Dora para todo o lado. Para o lago, para a erva, para o ninho. E quando cresceu, ficou muito maior do que ela. Mas continuava a dormir encostado à asa da mãe.",
+"— Valeu a pena esperar? — perguntou o Kiko, numa noite de lua.",
+"A Dora olhou para o Pipo, a dormir, enorme e desajeitado, debaixo da asa dela.",
+"— Valeu — disse ela. — Foi a melhor surpresa da minha vida.",
+"E agora, fecha os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá à beira do lago, uma pata pequenina dorme com um ganso grande debaixo da asa. E está muito feliz."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
