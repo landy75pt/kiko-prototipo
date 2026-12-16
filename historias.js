@@ -6049,6 +6049,186 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 69,
+"col": "c7",
+"titulo": "O trenó pela encosta",
+"kikoEm": "urso",
+"cenario": "aldeia suíça com neve",
+"licao": "subir custa, descer é festa",
+"estilo": "aventura com ritmo de subida e descida",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-com-sono",
+"de": 6
+},
+{
+"fundo": "neve",
+"kiko": "urso",
+"de": 11
+},
+{
+"fundo": "neve",
+"kiko": "cara-orgulhosa",
+"de": 23
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 28
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 39
+}
+],
+"palavras": 718,
+"paragrafos": [
+"Nevou toda a noite.",
+"Quando a Malin acordou e abriu as cortinas, a aldeia estava branca. Os telhados, as árvores, os carros, a fonte da praça. Tudo coberto por uma camada grossa e macia de neve, a brilhar ao sol como açúcar.",
+"— TRENÓ! — gritou a Malin, e saltou da cama.",
+"Atrás da aldeia havia uma encosta. A melhor encosta de trenó do vale. Comprida, lisa, com uma curva a meio e um bocadinho plano no fim, onde se parava devagarinho.",
+"A Malin vestiu o fato de neve, as luvas, o gorro, as botas. Foi buscar o trenó de madeira à arrecadação. Era um trenó antigo, com os patins de ferro e um cordel vermelho para puxar. Tinha sido do avô.",
+"E foi para a encosta.",
+"Mas havia um problema. Para descer a encosta, primeiro era preciso subi-la.",
+"E subir custava.",
+"A neve era funda. As botas afundavam-se até aos joelhos. O trenó era pesado e escorregava para trás. A Malin puxava o cordel e avançava um passo. Escorregava meio passo. Puxava outra vez.",
+"A meio da subida, parou, a arfar, com as bochechas vermelhas.",
+"— Isto é muito difícil — disse ela. — Se calhar volto para casa.",
+"E foi então que reparou que havia alguém sentado em cima do trenó. Uma luzinha amarela. Um ursinho pequenino como uma noz, azul, com orelhas redondas, um cachecol vermelho e uma barriga que brilhava.",
+"— Grrr, bom dia — disse ele. — Eu sou o Kiko. Hoje sou urso, porque os ursos adoram a neve. Estás cansada?",
+"— A subida é muito comprida — disse a Malin.",
+"— Pois é — disse o Kiko. — Mas sabes o segredo das subidas? Não se olha lá para cima, que parece que nunca mais acaba. Olha-se só para o próximo passo. E conta-se.",
+"— Conta-se?",
+"— Um passo — disse o Kiko.",
+"A Malin deu um passo.",
+"— Dois passos.",
+"Outro.",
+"— Três. Quatro. Cinco…",
+"E a Malin foi subindo. Um passo de cada vez. A contar. Às vezes parava, respirava, olhava para trás e via a aldeia lá em baixo a ficar mais pequenina. E isso dava-lhe força.",
+"— Trinta e oito… trinta e nove… quarenta!",
+"E chegou lá acima.",
+"Da ponta da encosta via-se o vale inteiro. A aldeia com a igreja de torre pontiaguda. O rio gelado. As montanhas brancas, enormes, contra o céu azul. A Malin ficou um bocadinho a olhar, de boca aberta, com o coração a bater.",
+"— Valeu a pena subir — disse ela.",
+"— Espera — disse o Kiko, com um sorriso. — Ainda não viste nada.",
+"A Malin sentou-se no trenó. O Kiko sentou-se à frente, agarrado ao cordel. E a Malin deu um empurrão com os pés.",
+"E desceram.",
+"ZUUUUUUM!",
+"O trenó voou pela encosta abaixo. A neve saltava dos lados como espuma. O vento frio batia na cara. A Malin gritava e ria ao mesmo tempo. Na curva, inclinaram-se os dois para o lado, e o trenó fez a curva perfeita. E depois, no bocadinho plano lá em baixo, foi abrandando… abrandando… e parou, devagarinho, mesmo ao pé de um monte de neve fofa.",
+"A Malin caiu de costas na neve, a rir. Tinha neve no gorro, nas pestanas, no nariz.",
+"— Outra vez! — gritou ela.",
+"— Então vamos subir — disse o Kiko.",
+"E subiram. A contar os passos. Desta vez, custou menos, porque a Malin sabia o que estava à espera lá em cima.",
+"E desceram outra vez. ZUUUUUM!",
+"E subiram. E desceram. E subiram. E desceram. A tarde inteira. Até o sol começar a ficar cor de laranja por trás das montanhas.",
+"— Kiko — disse a Malin, deitada na neve, a olhar para o céu. — Se não houvesse subida, a descida não era tão boa.",
+"— É isso mesmo — disse o Kiko. — Subir custa. Mas é a subida que faz a descida ser uma festa.",
+"Nessa noite, a Malin bebeu um chocolate quente ao pé do aquecedor, com as meias molhadas a secar. As pernas doíam-lhe, mas era uma dor boa. A dor de quem brincou muito.",
+"E quando se deitou, ainda sentia o trenó a deslizar.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Um passo… dois passos… três… e agora, devagarinho, deixa-te deslizar para dentro do sono. Boa noite."
+],
+"audio": null
+},
+{
+"id": 70,
+"col": "c7",
+"titulo": "O comboio vermelho dos Alpes",
+"kikoEm": "rato",
+"cenario": "viagem no comboio vermelho da Bernina, da neve às palmeiras",
+"licao": "viajar ensina muito",
+"estilo": "viagem de descoberta, final da coleção",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "rato",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 6
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"palavras": 737,
+"paragrafos": [
+"O Timo ia fazer uma viagem de comboio com o avô.",
+"Mas não era um comboio qualquer. Era o comboio vermelho dos Alpes. Um comboio pequenino e vermelho, com janelas enormes até ao teto, que atravessa as montanhas mais altas da Suíça e desce até à Itália.",
+"O Timo levava uma mochila com sanduíches, uma garrafa de água e um caderno para desenhar. E lá dentro, escondido entre as sanduíches, ia mais um passageiro.",
+"Um ratinho. Azul, pequenino como uma noz, com orelhas redondas e uma barriga que brilhava.",
+"— Squeak — disse ele, a espreitar da mochila. — Eu sou o Kiko. Hoje sou rato, porque os ratos viajam sempre escondidos nos comboios. Posso ir contigo?",
+"O Timo riu-se e fechou a mochila só até meio, para o Kiko poder ver.",
+"O comboio partiu de St. Moritz, uma vila com um lago gelado onde as pessoas patinavam. Pi-piiii! E começou a subir.",
+"Subiu por entre pinheiros cobertos de neve. Subiu por cima de pontes de pedra. Subiu tanto que as árvores foram desaparecendo, e lá fora ficou só branco. Neve. Rochas. E um lago enorme, azul-claro, quase branco, gelado por cima.",
+"— Chama-se Lago Bianco — disse o avô. — Lago branco.",
+"E depois, numa curva, o Timo encostou o nariz à janela e ficou sem respirar.",
+"Do outro lado do vale, por cima das montanhas, estava um glaciar. Um rio de gelo gigante, azul e branco, a descer devagar pela encosta. Tão grande que parecia que o mundo tinha parado ali.",
+"— É gelo de há milhares de anos — disse o avô.",
+"O Timo desenhou-o no caderno. Mal. Mas desenhou.",
+"E depois o comboio começou a descer.",
+"Desceu. E desceu. E as coisas lá fora começaram a mudar. A neve foi ficando para trás. Apareceram prados verdes. Depois vacas. Depois casas de pedra com telhados de lajes. Depois um vale estreito, com um rio a correr lá em baixo.",
+"E depois aconteceu uma coisa esquisita.",
+"O comboio começou a andar às voltas.",
+"— Avô! — disse o Timo. — Estamos a andar em círculo!",
+"E estavam. O comboio fazia uma curva em espiral, em cima de uma ponte de pedra redonda, como um caracol. Passava por baixo de si próprio e voltava a passar por cima. O Timo via a ponte lá em baixo e depois estava em cima dela.",
+"— É o viaduto de Brusio — disse o avô. — A montanha é tão inclinada que o comboio tem de dar uma volta inteira, devagarinho, para descer sem escorregar.",
+"— Que esperto — disse o Kiko, da mochila.",
+"E ao fim da tarde, o comboio chegou a Tirano, já do outro lado da fronteira, em Itália.",
+"O Timo saiu do comboio e parou.",
+"Estava calor. O ar cheirava a flores. As pessoas falavam italiano. E na praça da estação havia… palmeiras.",
+"— Palmeiras? — disse o Timo. — De manhã estávamos na neve!",
+"O avô riu-se.",
+"— Numa só viagem passámos pelo inverno e chegámos ao verão. Do gelo às palmeiras. Do alemão ao italiano.",
+"O Timo sentou-se num banco, ao sol, a olhar para tudo. Estava muito calado.",
+"— Kiko — disse ele, baixinho. — Hoje aprendi tantas coisas. Que há lagos brancos. Que o gelo pode ter milhares de anos. Que um comboio pode andar às voltas para descer uma montanha. E que podes estar na neve de manhã e ao pé de palmeiras à tarde.",
+"— É isso que as viagens fazem — disse o Kiko. — Abrem a cabeça. Cada sítio novo é como uma página nova de um livro.",
+"Nessa noite, no hotelzinho de Tirano, o Timo adormeceu com o caderno aberto em cima do peito. Tinha desenhado o comboio vermelho, o lago branco, o glaciar azul, a ponte em espiral e uma palmeira.",
+"E por baixo tinha escrito, com letras grandes: «A melhor viagem do mundo».",
+"O avô tapou-o com cuidado. E o Kiko enroscou-se no bolso da mochila.",
+"Lá fora, ao longe, ouviu-se o apito de um comboio a partir. Pi-piiii.",
+"E agora, esta é a última história da coleção da Suíça. Viajámos pelas lanternas de nabo, pelos sinos do Chalandamarz, pelas vacas nos Alpes, pelo Böögg, pela Fasnacht, pelas fogueiras de agosto, pelo fondue, pelas cebolas de Berna, pelo trenó e pelo comboio vermelho.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Tchu-tchu… tchu-tchu… o comboio do sono está a partir. Boa viagem. Boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
