@@ -888,6 +888,183 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 13,
+"col": "c2",
+"titulo": "A ovelha diferente",
+"kikoEm": "ovelha",
+"cenario": "quinta nos Alpes com neve",
+"licao": "ser diferente é bonito",
+"estilo": "aventura na neve",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "ovelha",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 7
+},
+{
+"fundo": "quarto",
+"kiko": "ovelha",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "lanterna",
+"de": 17
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 21
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 29
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 621,
+"paragrafos": [
+"Numa quinta pequenina, lá no alto das montanhas de Appenzell, vivia uma menina chamada Sofia. E vivia também o rebanho do avô dela: vinte ovelhas brancas, fofas como nuvens.",
+"E uma preta.",
+"Chamava-se Fumo. Era a única ovelha preta da quinta. Quando o rebanho pastava no prado, as ovelhas brancas pareciam flores de algodão. E a Fumo parecia uma mancha de tinta no meio delas.",
+"As outras ovelhas não eram más. Mas às vezes diziam coisas.",
+"— Fumo, sai da fotografia, que estragas o rebanho.",
+"— Fumo, ao pé de ti parecemos ainda mais brancas.",
+"A Fumo não respondia. Afastava-se um bocadinho e ficava sozinha, a mastigar erva devagar.",
+"A Sofia reparava nisso. E nessa noite, ao deitar-se, disse:",
+"— Coitada da Fumo. Ela queria ser branca como as outras.",
+"Foi então que ouviu um «béééé» pequenino na janela.",
+"Era uma luzinha amarela, com um casaco de lã branca, encaracolada, e uma barriga a brilhar por baixo. Era o Kiko, o pirilampo mágico, vestido de ovelha.",
+"— Bééé — disse ele. — Desculpa, ainda estou a aprender. Eu sou o Kiko. Vim conhecer a ovelha preta.",
+"— Porquê? — perguntou a Sofia.",
+"— Porque nunca vi nenhuma — disse o Kiko. — E eu gosto de conhecer coisas que nunca vi.",
+"Mas antes que a Sofia pudesse responder, ouviu-se um barulho lá fora. Vento. Muito vento. E a neve começou a cair, grossa, rápida, a rodopiar.",
+"E da porta da cozinha ouviu-se a voz do avô, aflita:",
+"— O portão do curral abriu-se com o vento! As ovelhas fugiram!",
+"A Sofia vestiu o casaco por cima do pijama e saiu a correr atrás do avô, com uma lanterna. O Kiko foi com eles.",
+"Lá fora estava tudo branco. O chão, o céu, o ar. A neve caía tanto que não se via nada a três passos.",
+"— Não as encontro — disse o avô, a tremer de frio. — As ovelhas são brancas. A neve é branca. Estão aqui algures e não as vejo.",
+"A Sofia apontou a lanterna para todos os lados. Branco. Branco. Branco.",
+"E de repente, lá ao fundo, no meio daquele branco todo, viu uma coisa.",
+"Uma mancha escura.",
+"— Avô! — gritou ela. — A Fumo!",
+"Era a única coisa que se via em toda a encosta. Preta, nítida, como um ponto final numa folha de papel.",
+"Correram até ela. E à volta da Fumo, encolhidinhas, assustadas, tapadas de neve, estavam as outras ovelhas todas. Tinham-se perdido. Mas tinham visto a Fumo no meio da tempestade e tinham ido ter com ela, porque era a única que conseguiam encontrar.",
+"— Conta-as, Sofia — disse o avô.",
+"A Sofia contou. Uma, duas, três… dezanove, vinte. E a Fumo, vinte e uma.",
+"Estavam todas.",
+"O avô pôs a mão na cabeça da Fumo e deixou-a lá ficar muito tempo.",
+"— Se fosses branca — disse ele baixinho — esta noite tínhamos perdido o rebanho inteiro.",
+"Voltaram para o curral devagar. A Fumo à frente, a abrir caminho na neve, e as ovelhas brancas atrás, em fila, todas a seguir a mancha escura.",
+"O Kiko voava ao lado da Fumo, a iluminar o caminho.",
+"— Sabes, Fumo — disse ele —, aquilo que te fazia sentir sozinha foi o que salvou as tuas amigas.",
+"A Fumo não disse nada. Mas pela primeira vez, andou de cabeça levantada.",
+"Nessa noite, no curral quentinho, as ovelhas brancas deitaram-se todas encostadas à Fumo. Ninguém lhe disse para sair da fotografia.",
+"E a Sofia, já na cama, ficou a ouvir a neve a cair lá fora, calma, macia.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu a contar ovelhas. Vinte brancas. E uma preta, que era a mais bonita de todas."
+],
+"audio": null
+},
+{
+"id": 14,
+"col": "c2",
+"titulo": "O pato que partilhou o lago",
+"kikoEm": "pato",
+"cenario": "lago ao entardecer",
+"licao": "partilhar faz o lago maior",
+"estilo": "humor, com uma frase que se repete",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "farol",
+"kiko": "pato",
+"de": 13
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 19
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 30
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 624,
+"paragrafos": [
+"No meio do parque havia um lago pequenino, redondo, com um salgueiro a molhar os ramos na água. E nesse lago vivia um pato chamado Quim.",
+"O Quim era um pato muito bonito. Tinha a cabeça verde e brilhante, o bico amarelo e um rabo que abanava quando ele estava contente.",
+"Mas tinha um defeito. Quando alguém se aproximava do lago, ele esticava o pescoço e gritava:",
+"— Quá! É meu!",
+"Veio um cisne branco, muito elegante.",
+"— Quá! É meu! — gritou o Quim. E o cisne foi-se embora.",
+"Vieram três patinhos castanhos, a fazer fila atrás da mãe.",
+"— Quá! É meu! — E os patinhos foram-se embora.",
+"Veio até uma rã pequenina, que só queria sentar-se numa folha de nenúfar.",
+"— Quá! É MEU! — E a rã saltou para longe, ofendida.",
+"Ao fim do dia, o Quim tinha o lago todo só para ele. Nadou para a esquerda. Nadou para a direita. Deu uma volta. Deu duas voltas.",
+"E aborreceu-se.",
+"O lago, que de manhã parecia tão bom, agora parecia muito pequeno. E muito calado.",
+"Ao entardecer, quando o céu ficou cor de laranja, apareceu uma luzinha amarela por cima da água. Era um pato. Um pato muito pequenino, azul, com um bico amarelo e uma barriga que brilhava.",
+"O Quim esticou o pescoço.",
+"— Quá! É…",
+"— … teu, eu sei — disse o patinho azul. — Eu sou o Kiko. Não venho nadar. Só venho fazer-te uma pergunta.",
+"— Que pergunta? — disse o Quim, desconfiado.",
+"— Estás contente?",
+"O Quim abriu o bico para dizer que sim. E fechou-o outra vez. E abriu-o. E fechou-o.",
+"— Não — disse por fim, baixinho. — O lago é todo meu, mas é aborrecido.",
+"O Kiko pousou numa folha de nenúfar.",
+"— Sabes qual é o segredo dos lagos? — perguntou. — Um lago com um pato só tem um pato. Mas um lago com amigos tem jogos, tem corridas, tem histórias, tem alguém para dizer boa noite. Quando se partilha um lago, ele fica maior.",
+"— Isso não faz sentido — disse o Quim. — A água é a mesma.",
+"— Experimenta — disse o Kiko.",
+"O Quim pensou. Pensou muito. Depois, devagar, nadou até à margem. Lá estavam os três patinhos castanhos, escondidos atrás de uma pedra.",
+"Esticou o pescoço. Encheu o peito de ar. E gritou:",
+"— Quá! É… é… nosso!",
+"Os patinhos olharam uns para os outros. Depois, um a um, entraram na água.",
+"E o Kiko tinha razão. Os patinhos ensinaram ao Quim um jogo de mergulhar e aparecer do outro lado. Voltou o cisne, que sabia dançar na água. Voltou a rã, que contava anedotas tão más que toda a gente se ria. E o lago, que era o mesmo lago pequenino e redondo, de repente parecia o maior lago do mundo.",
+"Quando o sol se pôs, os amigos ficaram todos juntos debaixo do salgueiro, a flutuar devagar. Os patinhos meteram a cabeça debaixo da asa. O cisne dobrou o pescoço. A rã fechou os olhos em cima da folha.",
+"E o Quim, no meio de todos, sentiu uma coisa quentinha no peito.",
+"— Kiko — sussurrou ele. — Este é o melhor lago do mundo.",
+"— É o mesmo de manhã — disse o Kiko, a sorrir.",
+"— Não é nada — disse o Quim. — De manhã era só meu. Agora é nosso.",
+"O Kiko acendeu a barriga devagarinho, e a luz dele ficou a tremer na água escura como uma estrela caída.",
+"E agora, fecha tu também os olhos. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá no lago pequenino, os patos já dormem. E ninguém diz «é meu». Só se ouve, muito baixinho, a água a dizer boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
