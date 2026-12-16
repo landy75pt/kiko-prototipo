@@ -1766,6 +1766,179 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 23,
+"col": "c3",
+"titulo": "A chegada à Lua",
+"kikoEm": "coelho",
+"cenario": "superfície da Lua",
+"licao": "tudo o que é novo merece um olá",
+"estilo": "série, episódio 3",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 4
+},
+{
+"fundo": "espaco",
+"kiko": "na-lua",
+"de": 7
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "espaco",
+"kiko": "coelho",
+"de": 21
+},
+{
+"fundo": "espaco",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 680,
+"paragrafos": [
+"Na terceira noite, o Leo nem precisou que a mãe o mandasse para a cama. Às oito em ponto já estava de pijama, com os dentes lavados e o casaco pendurado na cadeira, pronto.",
+"— Estás doente? — perguntou o irmão, desconfiado.",
+"— Estou com pressa de sonhar — disse o Leo.",
+"Toc, toc. E lá estava o Kiko na janela.",
+"Subiram ao foguetão de madeira na colina. Contaram juntos de dez até um. E o barril dourado levantou voo, passou as nuvens e entrou no caminho das estrelas, mesmo no sítio onde tinham parado na noite anterior.",
+"Desta vez, o Leo não teve pressa. Ia a olhar para as estrelas-peixe e para os cometas a dormir. E a Lua foi ficando maior. E maior. E maior. Até que ocupou a janela redonda inteira, branca e cinzenta, cheia de covinhas, como um queijo enorme.",
+"— Segura-te — disse o Kiko. — Vamos aterrar.",
+"O foguetão desceu devagarinho, devagarinho, e pousou com um «pof» macio numa camada de pó prateado.",
+"O Leo abriu a porta do barril. E pôs um pé de fora.",
+"O chão da Lua era macio como farinha. Quando o Leo deu um passo, o pó levantou-se à volta do pé dele, devagar, e ficou a flutuar no ar a brilhar.",
+"— Estou na Lua — sussurrou o Leo. — Estou mesmo na Lua.",
+"Olhou para trás. E lá ao longe, no céu negro, estava uma bolinha azul e branca, pequenina, bonita como um berlinde.",
+"— O que é aquilo?",
+"— É a Terra — disse o Kiko. — É a tua casa.",
+"O Leo ficou muito tempo a olhar para ela. Depois começou a andar, devagar, a deixar pegadas no pó prateado.",
+"Mas de repente parou.",
+"Atrás de uma pedra, alguma coisa mexeu-se. Duas orelhas compridas, brancas, apareceram. E depois desapareceram outra vez.",
+"O Leo ficou com o coração aos saltos.",
+"— Kiko — sussurrou. — Está ali alguém.",
+"— Hum — disse o Kiko. — E o que é que fazemos quando encontramos alguém novo?",
+"O Leo pensou. Quando tinha medo de uma coisa nova, a vontade era fugir. Ou esconder-se. Ou ficar calado.",
+"Mas o Kiko fez uma coisa engraçada. Abanou-se todo, e de repente a barriga dele ficou branca, e cresceram-lhe duas orelhas compridas, peludas, que caíam para os lados.",
+"— Pronto — disse ele, a mexer o nariz. — Agora sou um coelho. Assim talvez ela tenha menos medo de nós.",
+"E foi devagar, aos saltinhos, até à pedra.",
+"— Olá — disse o Kiko, baixinho. — Eu sou o Kiko. E aquele é o Leo. Vimos da Terra. Não te queremos assustar.",
+"Silêncio.",
+"Depois, devagar, uma coelhinha branca espreitou. Tinha o pelo prateado, os olhos cor de mel e um bigode que tremia.",
+"— Ninguém nunca me disse olá — disse ela. — Toda a gente que passa por cá olha para a Lua de longe. Ninguém desce. Eu sou a Lua-Clara. Moro aqui há muito tempo, sozinha.",
+"O Leo aproximou-se, com cuidado.",
+"— Olá, Lua-Clara — disse ele.",
+"E a coelhinha sorriu. Era o sorriso mais tímido e mais bonito que o Leo já tinha visto.",
+"— Querem ver uma coisa? — perguntou ela. — Ninguém nunca viu.",
+"Levou-os até à beira de uma cratera grande e redonda. E lá em baixo, no fundo, havia uma luzinha acesa. Uma janela. Uma casinha.",
+"— Amanhã — disse a Lua-Clara — se voltarem, mostro-vos a minha casa.",
+"O Leo bocejou. Já estava tarde, mesmo na Lua.",
+"Voltaram para o foguetão, e o foguetão subiu devagarinho e desceu pelo caminho das estrelas, até à colina de casa.",
+"Já na cama, com os olhos meio fechados, o Leo disse:",
+"— Kiko. Ainda bem que eu não fugi.",
+"— Pois é — sussurrou o Kiko. — Tudo o que é novo merece um olá. Às vezes, do outro lado, está alguém à espera de um amigo.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá em cima, na Lua, uma coelhinha prateada está à janela. E pela primeira vez em muito tempo, não se sente sozinha."
+],
+"audio": null
+},
+{
+"id": 24,
+"col": "c3",
+"titulo": "A casinha da cratera",
+"kikoEm": "urso",
+"cenario": "casinha dentro de uma cratera da Lua",
+"licao": "casa é onde nos sentimos seguros",
+"estilo": "série, episódio 4, aconchego",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 3
+},
+{
+"fundo": "espaco",
+"kiko": "urso",
+"de": 6
+},
+{
+"fundo": "espaco",
+"kiko": "cara-feliz",
+"de": 9
+},
+{
+"fundo": "espaco",
+"kiko": "cara-a-consolar",
+"de": 16
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 27
+}
+],
+"palavras": 649,
+"paragrafos": [
+"Na quarta noite, estava frio lá fora. O vento soprava nas janelas e a chuva batia no telhado. O Leo, enrolado no edredão, pensou que talvez o foguetão de madeira não voasse com aquele tempo.",
+"Mas toc, toc. O Kiko estava na janela, com a barriga acesa e as antenas um bocadinho molhadas.",
+"— Por cima das nuvens não chove — disse ele, a piscar o olho.",
+"E tinha razão. O foguetão subiu pela chuva, atravessou as nuvens escuras e, do outro lado, o céu estava limpo e cheio de estrelas, como se nada fosse. Seguiram pelo caminho das estrelas até à Lua e aterraram, pof, no pó prateado.",
+"A Lua-Clara já estava à espera, à beira da cratera, com as orelhas compridas a abanar de alegria.",
+"— Vieram! — disse ela. — Venham, venham, que está frio cá fora.",
+"O Kiko abanou-se e transformou-se outra vez. Mas desta vez não ficou coelho. Ficou redondo, castanho, peludo, com umas orelhas pequeninas e redondas.",
+"— Um urso? — riu-se o Leo.",
+"— Os ursos são os melhores a encontrar sítios quentinhos — disse o Kiko. — Vamos ver a casa da Lua-Clara.",
+"Desceram pela cratera por uma escada feita de luar. E lá em baixo, no fundo, estava a casinha.",
+"Era redonda como um ovo. Tinha uma porta pequenina, uma janela redonda com uma luz cor de laranja e uma chaminé de onde saía um fiozinho de fumo prateado.",
+"Lá dentro era ainda mais bonito. Havia uma lareira pequenina onde ardiam pedrinhas de luz. Havia almofadas por todo o lado, fofas como nuvens. Havia uma estante com livros muito velhos e uma chaleira a assobiar baixinho em cima do lume.",
+"A Lua-Clara serviu três chávenas de leite de estrela, que era morno, doce e brilhava um bocadinho.",
+"O Leo sentou-se numa almofada, com a chávena entre as mãos, e sentiu-se quentinho por dentro e por fora.",
+"— É uma casa muito pequena — disse ele. — Mas parece enorme.",
+"— Pois é — disse a Lua-Clara. — Quando era só eu, era só uma casa. Hoje, com vocês, parece um lar.",
+"O Leo pensou na casa dele, lá longe, na Terra. No cheiro da sopa da mãe. No riso do pai. No irmão que às vezes o chateava mas que lhe emprestava os carrinhos. Na almofada dele, que tinha a forma da cabeça dele.",
+"E sentiu uma coisa no peito. Uma coisa pequenina, que apertava. Era saudade.",
+"— Kiko — disse ele, baixinho. — Eu gosto muito daqui. Mas também gosto muito da minha casa.",
+"O Kiko-urso encostou-se a ele, quentinho e peludo.",
+"— Isso é bom sinal — disse. — Quer dizer que tens uma casa onde te sentes seguro. E uma casa não é só paredes e telhado. É o sítio onde estão as pessoas que nos abraçam.",
+"A Lua-Clara pôs-lhe uma manta prateada por cima dos ombros.",
+"— E agora — disse ela — também tens uma casa na Lua. Sempre que quiseres, a porta está aberta.",
+"Ficaram um bocadinho calados, a olhar para as pedrinhas de luz na lareira. Lá fora, pela janela redonda, via-se a Terra, pequenina e azul, a brilhar no céu escuro.",
+"O Leo começou a ficar com os olhos pesados.",
+"— Lua-Clara — disse ele, a bocejar. — Amanhã podemos brincar lá fora?",
+"— Amanhã — disse ela, com os olhos a brilhar — vou ensinar-vos a saltar como só se salta na Lua.",
+"Voltaram ao foguetão devagarinho. Desceram pelas estrelas, pelas nuvens, pela chuva que já estava a parar. E o Leo enfiou-se na cama dele, na almofada que tinha a forma da cabeça dele.",
+"— Kiko — disse ele, já quase a dormir. — Estou em casa.",
+"— Estás — sussurrou o Kiko.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Estás no teu quarto, na tua cama, com quem gosta de ti. Estás em casa. Estás seguro. Podes dormir."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
