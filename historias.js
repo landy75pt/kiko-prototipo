@@ -1065,6 +1065,174 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 15,
+"col": "c2",
+"titulo": "O cão que esperou",
+"kikoEm": "cão",
+"cenario": "aldeia portuguesa à beira-mar",
+"licao": "os amigos voltam sempre",
+"estilo": "saudade, contada pelas estações do ano",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cao",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 3
+},
+{
+"fundo": "farol",
+"kiko": "cao",
+"de": 6
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 11
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 17
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 21
+},
+{
+"fundo": "farol",
+"kiko": "a-dormir",
+"de": 27
+}
+],
+"palavras": 643,
+"paragrafos": [
+"Numa aldeia branca à beira-mar, em Portugal, vivia um cão chamado Farrusco. Tinha o pelo cor de caramelo, uma orelha em pé e outra caída, e um rabo que nunca parava quieto.",
+"O Farrusco tinha um melhor amigo. Chamava-se Rafael e morava na Suíça.",
+"Todos os anos, em agosto, o Rafael chegava de carro com os pais, depois de uma viagem muito comprida. E durante um mês inteiro, ele e o Farrusco eram inseparáveis. Corriam na praia. Apanhavam conchas. Dormiam a sesta debaixo da figueira do avô. E à noite, o Rafael adormecia na varanda com a mão em cima da cabeça do Farrusco.",
+"Mas em setembro, o Rafael ia-se embora.",
+"E começava a espera.",
+"No outono, as folhas da figueira ficaram amarelas e caíram. O Farrusco ia todos os dias até ao fim da rua, sentava-se ao pé do muro e olhava para a estrada. Nenhum carro parava.",
+"Uma noite de vento, quando o Farrusco estava sozinho à porta, apareceu uma luzinha amarela. Era um cão. Um cão pequenino, azul, de orelhas caídas, com a barriga a brilhar.",
+"— Ão — disse ele, baixinho. — Eu sou o Kiko. Hoje sou cão, para te fazer companhia. Estás à espera de alguém?",
+"O Farrusco abanou o rabo devagar.",
+"— Do Rafael — disse. — Mas ele foi-se embora. E se não voltar?",
+"— Vai voltar — disse o Kiko. — Os amigos voltam sempre. Mas enquanto esperas, vou mostrar-te uma coisa.",
+"No inverno, a chuva bateu nos telhados cor de laranja e o mar ficou cinzento e zangado. O Farrusco tinha saudades. Mas o Kiko levou-o até à cozinha da avó do Rafael. Ela estava a falar ao telefone.",
+"— Sim, meu querido — dizia a avó. — O Farrusco está bem. Está aqui ao meu lado.",
+"E do telefone, pequenina, ouviu-se uma voz que o Farrusco conhecia melhor do que qualquer outra.",
+"— Farrusco! Olá, Farrusco! Tenho saudades tuas!",
+"O Farrusco ladrou tão alto que a avó deixou cair a colher de pau.",
+"— Vês? — disse o Kiko. — Lá longe, na Suíça, o Rafael também se lembra de ti.",
+"Na primavera, a figueira encheu-se de folhas verdes, pequeninas, como mãos a acenar. A avó pendurou na parede da cozinha um desenho que tinha chegado pelo correio. Era um cão cor de caramelo, com uma orelha em pé e outra caída. Por baixo estava escrito, com letras tortas: «O meu melhor amigo.»",
+"O Farrusco ficou muito tempo a olhar para o desenho.",
+"— Kiko — disse ele. — Esperar continua a custar.",
+"— Pois custa — disse o Kiko, encostado a ele. — Mas sabes o que eu acho? Esperar por alguém de quem gostamos é uma maneira de gostar dele. Todos os dias.",
+"E chegou o verão. Os dias ficaram compridos, o mar ficou azul, as cigarras começaram a cantar.",
+"E numa tarde de agosto, ao fim da rua, parou um carro com matrícula suíça.",
+"A porta abriu-se antes de o carro parar bem. E um menino saiu a correr, mais alto do que no ano passado, com o cabelo mais comprido, mas com os mesmos olhos.",
+"— FARRUSCO!",
+"O Farrusco correu tanto, tanto, que as orelhas voavam para trás. E saltou para os braços do Rafael, e os dois caíram no chão, a rir e a lamber e a abraçar, tudo ao mesmo tempo.",
+"Ninguém se lembra de quanto tempo ficaram ali.",
+"Nessa noite, na varanda, o Rafael adormeceu com a mão em cima da cabeça do Farrusco. Como sempre.",
+"E o Kiko, pousado no ramo da figueira, acendeu a barriga devagarinho.",
+"— Eu disse-te — sussurrou ele ao Farrusco. — Os amigos voltam sempre.",
+"O mar fazia shhh, shhh, lá em baixo na praia.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E pensa em alguém de quem tens saudades. Essa pessoa também está a pensar em ti."
+],
+"audio": null
+},
+{
+"id": 16,
+"col": "c2",
+"titulo": "O unicórnio sem cor",
+"kikoEm": "unicórnio",
+"cenario": "nuvens ao luar",
+"licao": "os amigos ajudam-nos a brilhar",
+"estilo": "encanto e cores",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "unicornio",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 2
+},
+{
+"fundo": "nuvens",
+"kiko": "unicornio",
+"de": 6
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 12
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 24
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 28
+}
+],
+"palavras": 629,
+"paragrafos": [
+"Lá em cima, por cima das nuvens, onde os aviões não passam e as estrelas estão tão perto que quase se tocam, há uma terra onde vivem os unicórnios.",
+"São unicórnios de todas as cores. Há um cor-de-rosa como algodão-doce. Há um azul como o mar de verão. Há um amarelo que brilha como um girassol. E quando correm todos juntos pelas nuvens, deixam atrás de si um arco-íris.",
+"Mas havia um unicórnio diferente. Chamava-se Lírio.",
+"O Lírio era branco. Não branco brilhante, como a neve ao sol. Era um branco apagado, cinzentinho, como uma folha de papel que ninguém desenhou. A crina dele não tinha cor nenhuma. E quando corria, não deixava arco-íris nenhum atrás. Só uma risquinha de fumo.",
+"— Porque é que eu não tenho cor? — perguntava o Lírio à lua.",
+"A lua não respondia. As luas são muito caladas.",
+"Uma noite, o Lírio estava sentado sozinho na ponta de uma nuvem quando apareceu uma luzinha amarela. Era um unicórnio. Mas um unicórnio pequenino, azul, com um corno dourado, uma crina de todas as cores e uma barriga que brilhava como uma lamparina.",
+"— Olá — disse ele. — Eu sou o Kiko. Hoje sou unicórnio. Porque é que estás aqui sozinho?",
+"— Porque não tenho cor — disse o Lírio. — E um unicórnio sem cor não serve para nada.",
+"O Kiko pensou um bocadinho. Depois perguntou:",
+"— E o que é que tu sabes fazer?",
+"O Lírio encolheu os ombros.",
+"— Nada de especial. Às vezes oiço os outros quando estão tristes. Às vezes empresto-lhes a minha nuvem para se deitarem. Às vezes conto-lhes histórias quando não conseguem dormir.",
+"— Nada de especial — repetiu o Kiko, a sorrir. — Vamos ver.",
+"E chamou os outros unicórnios.",
+"Veio o cor-de-rosa.",
+"— Lírio — disse ele. — Lembras-te do dia em que eu caí da nuvem e esfolei o joelho? Foste tu que ficaste comigo até deixar de doer.",
+"E do joelho do unicórnio cor-de-rosa saltou uma faísca cor-de-rosa, que voou até à crina do Lírio e ficou lá a brilhar.",
+"Veio o azul.",
+"— Lírio — disse ele. — Quando eu tinha medo das trovoadas, emprestaste-me a tua nuvem, que é a mais fofa de todas.",
+"E uma faísca azul voou até à crina do Lírio.",
+"Veio o amarelo.",
+"— E quando eu não conseguia dormir — disse ele —, contaste-me a história do cometa perdido. Três vezes.",
+"Uma faísca amarela. E depois uma verde, de um unicórnio que ele tinha ajudado a encontrar o caminho. E uma lilás. E uma cor de laranja. E uma vermelha.",
+"E devagar, devagarinho, a crina do Lírio foi-se enchendo de cores. Cada cor era um bocadinho de bondade que ele tinha dado a alguém e que agora voltava para ele.",
+"O Lírio olhou para o reflexo dele num charco de luar. E não se reconheceu.",
+"— Sou eu? — sussurrou.",
+"— Sempre foste tu — disse o Kiko. — As cores estavam lá. Só precisavas que os teus amigos ta mostrassem.",
+"Nessa noite, os unicórnios correram todos juntos pelas nuvens. E pela primeira vez, atrás do Lírio, ficou um arco-íris. Não era o maior. Mas era o mais macio, com cores que pareciam abraços.",
+"Quando se cansaram, deitaram-se todos na nuvem do Lírio, que continuava a ser a mais fofa. O Kiko pousou no meio deles, com a barriga a brilhar baixinho.",
+"— Kiko — disse o Lírio, já com os olhos pesados. — Conto-vos uma história?",
+"— Conta — disseram todos.",
+"E o Lírio contou. Devagar, com voz meiga.",
+"E tu também podes fechar os olhos agora. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá em cima, nas nuvens, um unicórnio de crina às cores está a contar uma história. E é para ti."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
