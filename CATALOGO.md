@@ -31,7 +31,7 @@ O número do ficheiro não muda quando a história muda de coleção (os áudios
 - 067 · O fondue da família · pronta
 - 069 · O trenó pela encosta · pronta
 - 103 · O Bärzelistag (2 de janeiro, Hallwil) · nova
-- 104 · O Vogel Gryff de Basileia (janeiro) · nova
+- 099 · O bolo de Reis da avó (Dia de Reis, 6 de janeiro) · pronta (adaptada pela outra conversa)
 
 ## primavera · Primavera
 - 031 · A vaca que contava estrelas · pronta
@@ -112,4 +112,4 @@ O número do ficheiro não muda quando a história muda de coleção (os áudios
 - 131 · A Spielgruppe da floresta · nova
 
 ## Arquivo (fora da app)
-012 O rato e o leão adormecido · 015 O cão que esperou · 049 O panda e o bambu · 051 O pinguim que nadava devagar · 052 O farol que contava estrelas · 054 A concha que guardava o mar · 056 Os corais que brilhavam · 057 A tartaruga sem pressa · 060 O tesouro da maré baixa · 094 Natal na aldeia do farol · 099 O bolo-rei da avó
+012 O rato e o leão adormecido · 015 O cão que esperou · 049 O panda e o bambu · 051 O pinguim que nadava devagar · 052 O farol que contava estrelas · 054 A concha que guardava o mar · 056 Os corais que brilhavam · 057 A tartaruga sem pressa · 060 O tesouro da maré baixa · 094 Natal na aldeia do farol

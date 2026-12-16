@@ -171,3 +171,13 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .fila.so1 .cartao-h{width:100%;max-width:none}
 .fila.so1 .capa{height:180px}
 .fila.so1 .cartao-h .capa img{height:130px}
+
+/* ecrã do nome */
+#nome{align-items:center;justify-content:center;padding:calc(var(--st) + 24px) 24px calc(var(--sb) + 110px)}
+.nome-meio{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;width:100%;max-width:360px}
+.nome-meio h2{font-family:Fredoka,Nunito;font-weight:600;font-size:28px;margin:14px 0 0;color:var(--ouro2)}
+.nome-meio .nota{font-size:18px;margin:2px 0 14px}
+#nomeCrianca{width:100%;font:600 20px/1.2 Nunito,sans-serif;font-size:max(16px,20px);text-align:center;color:#fff;background:rgba(255,255,255,.08);border:2px solid rgba(245,196,81,.45);border-radius:18px;padding:14px 16px;outline:none}
+#nomeCrianca::placeholder{color:rgba(255,255,255,.45)}
+#nomeCrianca:focus{border-color:var(--ouro);box-shadow:0 0 22px rgba(245,196,81,.25)}
+#btnNomeOk:disabled{opacity:.45}

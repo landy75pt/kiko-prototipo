@@ -62,6 +62,7 @@ function ir(id){
   atual = id;
   if(id==='biblioteca') desenharBiblioteca();
   if(id==='amigo') desenharAmigos();
+  if(id==='nome'){ campoNome.value=S.nome||''; $('#btnNomeOk').disabled=!campoNome.value.trim(); setTimeout(()=>campoNome.focus(),400); }
   if(id==='porta') novaConta();
   if(id==='pais') preencherPais();
   if(id==='planos') marcarPlano();
@@ -70,7 +71,13 @@ function ir(id){
 document.addEventListener('click', e => { const b = e.target.closest('[data-ir]'); if(b){ ir(b.dataset.ir); } });
 function aviso(t){ const a=$('#aviso'); a.textContent=t; a.classList.add('ve'); clearTimeout(aviso.t); aviso.t=setTimeout(()=>a.classList.remove('ve'),2600); }
 
-$('#btnComecar').onclick = () => { desbloquearSom(); ir(S.iniciou ? 'biblioteca' : 'amigo'); };
+$('#btnComecar').onclick = () => { desbloquearSom(); ir(!S.nome ? 'nome' : (S.iniciou ? 'biblioteca' : 'amigo')); };
+
+/* ---------- nome da criança (só o nome, no início) ---------- */
+const campoNome = $('#nomeCrianca');
+campoNome.oninput = () => { $('#btnNomeOk').disabled = !campoNome.value.trim(); };
+campoNome.onkeydown = e => { if(e.key==='Enter' && campoNome.value.trim()) $('#btnNomeOk').click(); };
+$('#btnNomeOk').onclick = () => { S.nome = campoNome.value.trim().slice(0,20); guardar(); campoNome.blur(); ir(S.iniciou ? 'biblioteca' : 'amigo'); };
 
 /* ---------- amigo animal ---------- */
 let escolha = S.amigo;
@@ -93,7 +100,7 @@ $('#btnAmigoOk').onclick = () => { S.amigo=escolha; S.iniciou=true; guardar(); i
 /* ---------- biblioteca ---------- */
 function desenharBiblioteca(){
   $('#amigoMini').src = img(S.amigo);
-  $('#ola').textContent = S.nome ? `Boa noite, ${S.nome}!` : 'Boa noite!';
+  $('#ola').textContent = S.nome ? `Olá, ${S.nome}!` : 'Olá!';
   let html = '';
   const vazias = [];
   for(const c of colecoesOrdenadas()){
