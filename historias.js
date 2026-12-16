@@ -1015,7 +1015,7 @@ window.KIKO_HISTORIAS=[
 "col": "amizade",
 "titulo": "O pato que partilhou o lago",
 "kikoEm": "pato",
-"cenario": "lago ao entardecer",
+"cenario": "lago pequenino num parque de Zurique",
 "licao": "partilhar faz o lago maior",
 "estilo": "humor, com uma frase que se repete",
 "cenas": [
@@ -1055,9 +1055,9 @@ window.KIKO_HISTORIAS=[
 "de": 35
 }
 ],
-"palavras": 624,
+"palavras": 629,
 "paragrafos": [
-"No meio do parque havia um lago pequenino, redondo, com um salgueiro a molhar os ramos na água. E nesse lago vivia um pato chamado Quim.",
+"Num parque de Zurique, ao pé do lago grande, havia um lago pequenino, redondo, com um salgueiro a molhar os ramos na água. E nesse lago vivia um pato chamado Quim.",
 "O Quim era um pato muito bonito. Tinha a cabeça verde e brilhante, o bico amarelo e um rabo que abanava quando ele estava contente.",
 "Mas tinha um defeito. Quando alguém se aproximava do lago, ele esticava o pescoço e gritava:",
 "— Quá! É meu!",
@@ -3352,7 +3352,7 @@ window.KIKO_HISTORIAS=[
 "col": "inverno",
 "titulo": "O urso que não queria hibernar",
 "kikoEm": "urso",
-"cenario": "floresta no fim do outono",
+"cenario": "floresta do Parque Nacional Suíço no fim do outono",
 "licao": "descansar é preciso",
 "estilo": "humor",
 "cenas": [
@@ -3392,9 +3392,9 @@ window.KIKO_HISTORIAS=[
 "de": 38
 }
 ],
-"palavras": 712,
+"palavras": 728,
 "paragrafos": [
-"Na floresta, quando as folhas ficam cor de laranja e o vento começa a cheirar a neve, os ursos fazem uma coisa muito especial.",
+"No Parque Nacional Suíço, na Engadina, onde as florestas sobem pelas montanhas e os animais vivem em liberdade, quando as folhas ficam cor de laranja e o vento começa a cheirar a neve, os ursos fazem uma coisa muito especial.",
 "Vão dormir. E dormem o inverno inteiro.",
 "Chama-se hibernar. Os ursos comem muito no outono, ficam gordinhos e fofos, e depois enfiam-se numa toca quentinha e só acordam na primavera.",
 "Mas o urso Gustavo não queria.",
@@ -4001,7 +4001,7 @@ window.KIKO_HISTORIAS=[
 "col": "animais",
 "titulo": "O dinossauro e a floresta antiga",
 "kikoEm": "dinossauro",
-"cenario": "floresta de há muitos milhões de anos e floresta de hoje",
+"cenario": "floresta do Jura e floresta de há muitos milhões de anos",
 "licao": "proteger a natureza",
 "estilo": "viagem no tempo, num sonho",
 "cenas": [
@@ -4041,9 +4041,10 @@ window.KIKO_HISTORIAS=[
 "de": 26
 }
 ],
-"palavras": 666,
+"palavras": 695,
 "paragrafos": [
 "O Tiago tinha uma coleção de dinossauros. Vinte e três, de plástico, alinhados na prateleira por tamanho. Sabia o nome de todos. O tiranossauro, o tricerátopo, o braquiossauro de pescoço comprido.",
+"O Tiago morava no Jura, onde há uma coisa extraordinária: pegadas de dinossauro verdadeiras, marcadas nas rochas há milhões de anos. Ele já as tinha visto com a escola.",
 "Nessa tarde, tinha ido passear com o pai à floresta ao pé de casa. E tinha ficado triste. Ao lado do caminho havia uma garrafa de plástico, papéis de rebuçado e um saco velho preso num arbusto. E uma árvore tinha sido riscada com uma faca.",
 "— Porque é que as pessoas fazem isto? — perguntou o Tiago.",
 "O pai não soube responder. Apanharam o lixo os dois e levaram-no para o caixote. Mas o Tiago foi para a cama a pensar naquilo.",
@@ -4265,8 +4266,8 @@ window.KIKO_HISTORIAS=[
 "id": 55,
 "col": "amizade",
 "titulo": "O peixinho perdido",
-"kikoEm": "pinguim",
-"cenario": "fundo do mar",
+"kikoEm": "pato",
+"cenario": "fundo do Lago Léman",
 "licao": "pedir ajuda não é vergonha",
 "estilo": "contada pelo peixinho, com uma surpresa",
 "cenas": [
@@ -4277,7 +4278,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "fundo": "farol",
-"kiko": "pinguim",
+"kiko": "pato",
 "de": 5
 },
 {
@@ -4287,7 +4288,7 @@ window.KIKO_HISTORIAS=[
 },
 {
 "fundo": "farol",
-"kiko": "pinguim",
+"kiko": "pato",
 "de": 24
 },
 {
@@ -4306,21 +4307,21 @@ window.KIKO_HISTORIAS=[
 "de": 37
 }
 ],
-"palavras": 717,
+"palavras": 736,
 "paragrafos": [
 "Olá. Eu sou um peixinho.",
-"Chamo-me Bolha. Sou cor de laranja com riscas brancas, tenho barbatanas transparentes e moro numa anémona cor-de-rosa, no fundo do mar, ao pé de umas rochas cheias de algas.",
+"Chamo-me Bolha. Sou uma perca pequenina, prateada com riscas escuras e barbatanas cor de laranja, e moro no fundo do Lago Léman, entre umas pedras redondas e umas plantas compridas que ondulam com a corrente.",
 "Esta é a história do dia em que encontrei uma coisa perdida. E não era um peixe.",
-"Foi numa tarde calma. Eu andava a passear perto da minha anémona quando vi uma luzinha amarela a nadar aos ziguezagues por cima das rochas. Ia para a esquerda. Depois para a direita. Depois para cima. Depois para baixo. Parecia muito atrapalhada.",
+"Foi numa tarde calma. Eu andava a passear perto das minhas pedras quando vi uma luzinha amarela a nadar aos ziguezagues por cima das rochas. Ia para a esquerda. Depois para a direita. Depois para cima. Depois para baixo. Parecia muito atrapalhada.",
 "Aproximei-me.",
-"Era um pinguim. Mas um pinguim muito pequenino, azul e branco, do tamanho de uma noz, com uma barriga que brilhava como uma lamparina.",
+"Era um pato. Mas um pato muito pequenino, azul, com um bico amarelo, do tamanho de uma noz, com uma barriga que brilhava como uma lamparina.",
 "— Olá — disse eu. — Estás bem?",
 "— Estou ótimo! — disse ele, muito depressa. — Estou só a… a passear. Por aqui. Sei muito bem onde estou.",
-"E bateu com a cabeça numa estrela-do-mar.",
-"— Desculpe — disse ele à estrela-do-mar.",
+"E bateu com a cabeça num caracol de água.",
+"— Desculpe — disse ele ao caracol.",
 "Eu fiquei a olhar para ele. Os peixes percebem quando alguém está perdido. Nadam de uma maneira diferente. Mais depressa, sem saber para onde.",
 "— Como te chamas? — perguntei.",
-"— Kiko — disse ele. — Sou um pirilampo mágico. Hoje decidi ser pinguim para conhecer o fundo do mar. Entrei na água ao pé daquela praia ali… ou ali… ou talvez ali…",
+"— Kiko — disse ele. — Sou um pirilampo mágico. Hoje decidi ser pato mergulhador para conhecer o fundo do lago. Entrei na água ao pé daquela praia ali… ou ali… ou talvez ali…",
 "E ficou calado.",
 "— Estás perdido — disse eu, com muito cuidado, para não o envergonhar.",
 "O Kiko baixou a cabeça. A luz da barriga ficou mais fraquinha.",
@@ -4328,27 +4329,27 @@ window.KIKO_HISTORIAS=[
 "— Porquê? — perguntei.",
 "— Porque eu é que costumo ajudar — disse ele. — Tenho vergonha de precisar de ajuda.",
 "Eu pensei nisso. E depois disse uma coisa que a minha avó me ensinou, quando eu era um ovinho:",
-"— No mar, toda a gente se perde. As correntes mudam, as algas crescem, as rochas parecem todas iguais. Os peixes que se safam não são os que nunca se perdem. São os que sabem pedir ajuda.",
+"— No lago, toda a gente se perde. As correntes mudam, as plantas crescem, as rochas parecem todas iguais. Os peixes que se safam não são os que nunca se perdem. São os que sabem pedir ajuda.",
 "O Kiko olhou para mim.",
 "— A sério?",
 "— A sério — disse eu. — E sabes que mais? Eu sei o caminho para a praia. Venho de lá todos os dias. Queres que te leve?",
-"O Kiko ficou calado um bocadinho. Depois endireitou as asinhas de pinguim e disse, devagar, muito claramente:",
+"O Kiko ficou calado um bocadinho. Depois endireitou as asinhas de pato e disse, devagar, muito claramente:",
 "— Bolha. Estou perdido. Podes ajudar-me, por favor?",
 "E a barriga dele brilhou outra vez. Mais forte do que antes.",
 "Fomos juntos. Eu à frente, ele atrás. Mostrei-lhe o caminho.",
-"Passámos pela floresta de algas, que dançam com a corrente como cabelos verdes. Passámos pelo jardim das anémonas, onde moram os meus primos. Passámos por cima de um polvo que estava a dormir, todo enrolado, e fizemos silêncio para não o acordar. Passámos por um cardume de sardinhas prateadas, que se viraram todas ao mesmo tempo, como uma onda de luz.",
+"Passámos pela floresta de plantas de água, que dançam com a corrente como cabelos verdes. Passámos pelas pedras onde moram os meus primos. Passámos por cima de um lagostim que estava a dormir, todo enrolado, e fizemos silêncio para não o acordar. Passámos por um cardume de peixinhos prateados, que se viraram todas ao mesmo tempo, como uma onda de luz.",
 "E o Kiko ia a olhar para tudo.",
-"— Se eu não me tivesse perdido — disse ele — nunca tinha visto isto. E se não tivesse pedido ajuda, ainda andava às voltas a bater em estrelas-do-mar.",
+"— Se eu não me tivesse perdido — disse ele — nunca tinha visto isto. E se não tivesse pedido ajuda, ainda andava às voltas a bater em caracóis.",
 "Eu ri-me. Os peixes riem-se com bolhinhas.",
 "E então a água começou a ficar mais clara. Mais quente. A areia subia. E lá em cima, a brilhar, estava a superfície. E a praia.",
 "— Chegaste — disse eu.",
-"O Kiko deu-me um abraço. Os pinguins abraçam com as asas, e as asas dele eram tão pequenas que só me abraçaram a barbatana.",
+"O Kiko deu-me um abraço. Os patos abraçam com as asas, e as asas dele eram tão pequenas que só me abraçaram a barbatana.",
 "— Obrigado, Bolha — disse ele. — Aprendi uma coisa hoje. Pedir ajuda não é vergonha. É coragem.",
-"E saiu da água, sacudiu-se e voltou a ser uma luzinha amarela, a voar por cima das ondas, em direção à aldeia.",
-"Eu voltei para a minha anémona, devagarinho. Ela fechou-se à minha volta como um cobertor macio.",
+"E saiu da água, sacudiu-se e voltou a ser uma luzinha amarela, a voar por cima das ondas pequeninas do lago, em direção às vinhas e à aldeia.",
+"Eu voltei para as minhas pedras, devagarinho, e escondi-me entre as plantas, que me taparam como um cobertor macio.",
 "E agora é a tua vez. Se algum dia te perderes, ou não souberes fazer uma coisa, ou estiveres triste e não souberes porquê, lembra-te do Kiko. Pede ajuda. Não há vergonha nenhuma nisso.",
 "Respira fundo uma vez… duas vezes… três vezes.",
-"Lá no fundo do mar, um peixinho cor de laranja já está a dormir. E sorri."
+"Lá no fundo do Lago Léman, uma perca pequenina já está a dormir. E sorri."
 ],
 "audio": null
 },
@@ -6072,6 +6073,174 @@ window.KIKO_HISTORIAS=[
 "E agora é a tua vez. Fecha os olhos. Pensa em alguém de quem gostas muito. Está perto ou está longe? Não importa. Estás a olhar para a mesma estrela.",
 "Respira fundo uma vez… duas vezes… três vezes.",
 "Boa noite. Feliz Natal."
+],
+"audio": null
+},
+{
+"id": 101,
+"col": "natal",
+"titulo": "A panela de chocolate da Escalade",
+"kikoEm": "pirilampo",
+"cenario": "Genebra numa noite de dezembro",
+"licao": "a coragem pode ser pequenina e caseira",
+"estilo": "tradição suíça (Escalade), lenda contada pela avó",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "igreja",
+"kiko": "cara-surpreendida",
+"de": 7
+},
+{
+"fundo": "igreja",
+"kiko": "cara-feliz",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 20
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 31
+}
+],
+"palavras": 713,
+"paragrafos": [
+"Em Genebra, em dezembro, as montras das pastelarias enchem-se de panelas.",
+"Mas não são panelas de verdade. São panelas de chocolate. Redondas, castanhas, com duas pegas e um brasão de Genebra pintado à frente. E lá dentro, quando se partem, há legumes de maçapão, cor de laranja, verdes e cor-de-rosa: cenouras, nabos, alhos-franceses, tudo em miniatura.",
+"Chamam-lhes «marmites». E fazem parte de uma festa chamada Escalade.",
+"A Léa tinha seis anos e morava em Genebra, num prédio antigo da cidade velha, com a avó Odile.",
+"Nessa noite, a avó trouxe uma panela de chocolate para casa e pousou-a em cima da mesa da cozinha.",
+"— Antes de a partirmos — disse a avó — tens de ouvir a história. Senão não vale.",
+"A Léa sentou-se, com os olhos postos na panela.",
+"E a avó contou.",
+"— Há muito, muito tempo, há mais de quatrocentos anos, Genebra era uma cidade pequena, rodeada por muralhas altas de pedra. Uma noite de dezembro, uma noite muito escura e muito fria, uns soldados de outro país quiseram entrar na cidade às escondidas. Trouxeram escadas compridas e começaram a subir as muralhas, devagarinho, sem fazer barulho, enquanto toda a gente dormia.",
+"— E ninguém viu? — sussurrou a Léa.",
+"— Quase ninguém — disse a avó. — Mas numa casa mesmo ao pé da muralha vivia uma senhora chamada Mère Royaume. Era uma mãe, como tantas outras. Tinha muitos filhos. E naquela noite estava acordada, na cozinha, a fazer sopa de legumes para o dia seguinte, num grande caldeirão.",
+"A Léa olhou para a panela de chocolate.",
+"— A sopa estava na panela!",
+"— Exatamente — disse a avó, a sorrir. — E a Mère Royaume ouviu um barulho lá fora. Abriu a janela. E viu os soldados a subir. E sabes o que é que ela fez?",
+"A Léa abanou a cabeça, de olhos muito abertos.",
+"— Pegou no caldeirão — disse a avó — e despejou a sopa toda pela janela, por cima deles! Com cenouras, nabos, alhos-franceses e tudo! Os soldados apanharam um banho de sopa, assustaram-se e caíram das escadas, fizeram uma barulheira enorme, e os sinos da cidade começaram a tocar. Toda a gente acordou. E Genebra ficou a salvo.",
+"A Léa riu-se tanto que quase caiu da cadeira.",
+"— Com sopa!",
+"— Com sopa — disse a avó. — Às vezes, a coragem não precisa de espadas. Precisa só de alguém acordado, que vê o perigo e faz o que pode com o que tem à mão. Nem que seja uma panela.",
+"Foi então que uma luzinha amarela pousou na asa da panela de chocolate. Era um pirilampo redondinho e azul, com uma barriga que brilhava como uma lamparina.",
+"— Olá — disse ele. — Eu sou o Kiko. Cheirou-me a chocolate.",
+"A Léa e a avó riram-se.",
+"— Chegaste mesmo a tempo — disse a avó. — Agora vem a parte mais importante. Em Genebra, a panela da Escalade parte-se assim: a pessoa mais nova da casa e a pessoa mais velha seguram a mesma colher, juntas. E dão uma pancada na panela. E dizem uma frase antiga.",
+"A avó Odile pôs a mão enrugada por cima da mão pequenina da Léa, as duas a segurar a colher de pau.",
+"— Um… dois… três!",
+"TOC!",
+"A panela de chocolate partiu-se em bocados. E lá dentro apareceram os legumes de maçapão, coloridos, a brilhar.",
+"E disseram as duas, em francês, a frase antiga que toda a gente diz em Genebra nessa noite: «Ainsi périrent les ennemis de la République!»",
+"Depois comeram o chocolate e os legumes de maçapão. A Léa ficou com uma cenoura de maçapão para o fim, porque era a mais bonita. O Kiko comeu uma migalha de chocolate do tamanho dele.",
+"— Avó — disse a Léa, com a boca cheia. — Se eu tivesse lá estado, também tinha despejado a sopa.",
+"— Eu sei que sim — disse a avó, a dar-lhe um beijo na testa.",
+"Nessa noite, a Léa adormeceu com um bocadinho de chocolate no canto da boca. Lá fora, na cidade velha, as muralhas antigas dormiam também. E os sinos estavam calados.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"A cidade está a salvo. A sopa está na panela. E tu podes dormir descansado."
+],
+"audio": null
+},
+{
+"id": 102,
+"col": "natal",
+"titulo": "Os Silvesterchläuse de Appenzell",
+"kikoEm": "vaca",
+"cenario": "Appenzell na última noite do ano",
+"licao": "desejar coisas boas aos outros traz o ano novo",
+"estilo": "tradição suíça (Silvesterchläuse), música e mistério",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "quarto",
+"kiko": "vaca",
+"de": 16
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 20
+},
+{
+"fundo": "neve",
+"kiko": "auscultadores",
+"de": 25
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 36
+}
+],
+"palavras": 674,
+"paragrafos": [
+"Na última noite do ano, nas colinas de Appenzell, quando ainda está escuro de madrugada, as quintas ouvem um som que vem de longe.",
+"Dlóm. Dlóm. Dlóm.",
+"São sinos. Sinos enormes, pesados, a balançar devagar. E depois, no silêncio, ouve-se outra coisa: um canto sem palavras, só com vozes, ooo-uuu-ooo, que sobe e desce como as colinas.",
+"São os Silvesterchläuse.",
+"Vão em grupos, de quinta em quinta, a pé pela neve. Levam fatos enormes e estranhos. Uns são bonitos, com chapéus gigantes enfeitados com casinhas pequeninas, luzes, vacas e paisagens, tudo em miniatura. Outros são feitos de ramos de pinheiro, de musgo e de folhas, e parecem árvores a andar. E todos levam sinos ao pescoço ou às costas.",
+"Quando chegam a uma quinta, param à porta. Abanam os sinos todos juntos. E depois ficam muito quietos e cantam o canto sem palavras, o Zäuerli. E desejam bom ano novo à família.",
+"A Fiona morava numa quinta pequenina em Urnäsch. E naquele ano, pela primeira vez, ia ficar acordada para os ver.",
+"Mas estava com um bocadinho de medo.",
+"— Avô — disse ela, agarrada ao casaco dele. — E se forem monstros? Têm caras esquisitas. E fazem tanto barulho.",
+"O avô Hansueli sorriu por baixo do bigode branco.",
+"— Não são monstros. São vizinhos. O senhor Fässler, o filho do padeiro, o primo da tua mãe. Passam o ano inteiro a fazer aqueles fatos, à noite, à luz do candeeiro. Peça a peça.",
+"— Para quê?",
+"— Para trazerem o ano novo a toda a gente — disse o avô.",
+"A Fiona não ficou muito convencida.",
+"Nesse momento, uma luzinha amarela pousou na janela embaciada. Era uma vaquinha azul, pequenina como uma noz, com um sininho minúsculo ao pescoço e uma barriga que brilhava.",
+"— Dlim — fez o sininho. — Olá, Fiona. Eu sou o Kiko. Hoje sou vaca, porque as vacas de Appenzell gostam muito de sinos. Queres ver uma coisa?",
+"O Kiko voou até ao vidro e limpou um bocadinho do embaciado com a asa.",
+"Lá fora, na neve azulada da madrugada, vinham a subir o caminho seis figuras enormes. À frente, uma com um chapéu tão alto que parecia uma torre, cheio de luzinhas. E no chapéu havia uma quinta pequenina. Com vacas pequeninas. E uma menina pequenina à porta.",
+"A Fiona encostou o nariz ao vidro.",
+"— Avô! O chapéu tem uma quinta igual à nossa!",
+"— Pois tem — disse o avô. — O senhor Fässler fez a nossa quinta no chapéu dele. Este ano é para nós.",
+"As figuras pararam à porta. E começaram.",
+"DLÓM. DLÓM. DLÓM-DLÓM-DLÓM!",
+"Os sinos abanavam todos ao mesmo tempo, e o som era tão grande que fazia vibrar o vidro da janela e o peito da Fiona. Mas não era assustador. Era como um coração gigante a bater.",
+"E depois, de repente, silêncio.",
+"E começou o Zäuerli.",
+"Ooo… uuu… ooo…",
+"As vozes subiam e desciam, devagar, sem palavras, juntas, como se as colinas estivessem a cantar. A Fiona ficou parada, de boca aberta. Nunca tinha ouvido nada tão bonito.",
+"O avô abriu a porta. E a figura do chapéu da quinta inclinou-se, devagar, e disse com uma voz que a Fiona conhecia:",
+"— Bom ano novo, Fiona.",
+"Era mesmo o senhor Fässler.",
+"A Fiona sorriu. E sem pensar, disse:",
+"— Bom ano novo para vocês também!",
+"O avô deu-lhes vinho quente e bolinhos. E os Silvesterchläuse partiram para a quinta seguinte, a tocar devagar pela neve. Dlóm… dlóm… dlóm… até o som se perder entre as colinas.",
+"— Kiko — disse a Fiona, à janela. — Eles andam a noite toda só para dizer bom ano a toda a gente?",
+"— É isso — disse o Kiko. — Quando alguém nos deseja coisas boas, o ano começa melhor. E quando somos nós a desejar, também.",
+"A Fiona voltou para a cama, quentinha.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E deseja tu também uma coisa boa a alguém de quem gostas. Baixinho. Ooo… uuu… boa noite. E bom ano novo."
 ],
 "audio": null
 }
