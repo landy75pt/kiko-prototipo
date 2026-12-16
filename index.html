@@ -42,10 +42,14 @@ main{position:relative;height:100%}
 .kiko svg{width:100%;height:100%;overflow:visible}
 .float{animation:fl 4s ease-in-out infinite}
 @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.orbit{transform-origin:100px 104px;animation:rot 9s linear infinite}
+.orbit{transform-origin:100px 110px;animation:rot 9s linear infinite}
 .orbit.b{animation-duration:14s;animation-direction:reverse}
 @keyframes rot{to{transform:rotate(360deg)}}
-.blink{transform-origin:center 104px;transform-box:view-box;animation:bl 5s infinite}
+.wing{transform-origin:100px 96px;transform-box:view-box;animation:wg .5s ease-in-out infinite alternate}
+@keyframes wg{to{transform:scaleY(.82)}}
+.belly{animation:gl 3s ease-in-out infinite}
+@keyframes gl{50%{fill:#FFE9A8}}
+.blink{transform-origin:center 94px;transform-box:view-box;animation:bl 5s infinite}
 @keyframes bl{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
 /* start */
 #start{justify-content:space-between;text-align:center}
@@ -178,6 +182,7 @@ main{position:relative;height:100%}
 <linearGradient id="gsp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050f1a"/><stop offset="1" stop-color="#123548"/></linearGradient>
 <linearGradient id="gsn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe3ec"/></linearGradient>
 <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ec"/></linearGradient>
+<radialGradient id="kpg"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".95"/><stop offset="1" stop-color="#FFD36E" stop-opacity="0"/></radialGradient>
 <path id="spk" d="M0-9L2.2-2.2L9 0L2.2 2.2L0 9L-2.2 2.2L-9 0L-2.2-2.2Z"/>
 </defs>
 </svg>
@@ -298,17 +303,22 @@ h+='<i class="shoot" style="top:14%;left:70%"></i><i class="shoot" style="top:30
 
 /* ---------- Kiko orb ---------- */
 const spark=(x,y,s,c='#fff4c2')=>`<use href="#spk" transform="translate(${x} ${y}) scale(${s})" fill="${c}"/>`;
-const orb=()=>`<svg viewBox="0 0 200 200" aria-hidden="true">
-<circle cx="100" cy="104" r="98" fill="url(#kh)"/>
-<g class="orbit">${spark(100,16,.9)}${spark(178,120,.6)}${spark(30,150,.5,'#ffe08a')}</g>
-<g class="orbit b">${spark(40,50,.55,'#ffe08a')}${spark(168,58,.45)}${spark(120,190,.4)}</g>
-<path d="M100 56q-8-16 6-26q-2 10 8 13q-6 2-6 11z" fill="#ffd56a"/>
-<circle cx="100" cy="106" r="50" fill="url(#kb)"/>
-<ellipse cx="80" cy="82" rx="15" ry="9" fill="#fff" opacity=".6" transform="rotate(-32 80 82)"/>
-<circle cx="126" cy="76" r="3.5" fill="#fff" opacity=".7"/>
-<g class="blink"><ellipse cx="84" cy="104" rx="6" ry="7.5" fill="#5a3410"/><ellipse cx="116" cy="104" rx="6" ry="7.5" fill="#5a3410"/><circle cx="86" cy="101" r="2.2" fill="#fff"/><circle cx="118" cy="101" r="2.2" fill="#fff"/></g>
-<ellipse cx="72" cy="120" rx="7" ry="4.5" fill="#ff8a62" opacity=".45"/><ellipse cx="128" cy="120" rx="7" ry="4.5" fill="#ff8a62" opacity=".45"/>
-<path d="M87 121q13 12 26 0" stroke="#5a3410" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+const orb=()=>`<svg viewBox="0 -6 200 216" aria-hidden="true">
+<circle cx="100" cy="128" r="96" fill="url(#kh)"/>
+<g class="orbit">${spark(100,6,.9)}${spark(182,120,.6)}${spark(22,160,.5,'#ffe08a')}</g>
+<g class="orbit b">${spark(30,60,.55,'#ffe08a')}${spark(172,52,.45)}${spark(126,200,.4)}</g>
+<g class="wing"><ellipse cx="62" cy="88" rx="34" ry="21" transform="rotate(-25 62 88)" fill="#DCEBFF" fill-opacity=".75" stroke="#B9D3F5" stroke-width="2"/>
+<ellipse cx="138" cy="88" rx="34" ry="21" transform="rotate(25 138 88)" fill="#DCEBFF" fill-opacity=".75" stroke="#B9D3F5" stroke-width="2"/></g>
+<circle cx="100" cy="150" r="58" fill="url(#kpg)"/>
+<ellipse class="belly" cx="100" cy="150" rx="30" ry="34" fill="#FFD36E"/>
+<ellipse cx="92" cy="140" rx="10" ry="13" fill="#FFF3C4"/>
+<path d="M90 60Q84 36 70 30" stroke="#FFF3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M110 60Q116 36 130 30" stroke="#FFF3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="70" cy="30" r="6" fill="#FFD36E"/><circle cx="130" cy="30" r="6" fill="#FFD36E"/>
+<circle cx="100" cy="94" r="38" fill="#F2B880"/>
+<g class="blink"><ellipse cx="86" cy="94" rx="6" ry="8" fill="#2B2D42"/><ellipse cx="114" cy="94" rx="6" ry="8" fill="#2B2D42"/><circle cx="88" cy="91" r="2.2" fill="#fff"/><circle cx="116" cy="91" r="2.2" fill="#fff"/></g>
+<ellipse cx="76" cy="108" rx="7" ry="4.5" fill="#F28C8C" fill-opacity=".6"/><ellipse cx="124" cy="108" rx="7" ry="4.5" fill="#F28C8C" fill-opacity=".6"/>
+<path d="M92 110Q100 117 108 110" stroke="#2B2D42" stroke-width="3" fill="none" stroke-linecap="round"/>
 </svg>`;
 ['#startKiko','#aKiko','#tfOrb','#nKiko'].forEach(s=>$(s).innerHTML=orb());
 
