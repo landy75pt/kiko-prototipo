@@ -7011,5 +7011,147 @@ window.KIKO_HISTORIAS=[
 "Respira fundo uma vez… duas vezes… três vezes. Boa noite. E não te vires para o lado errado."
 ],
 "audio": null
+},
+{
+"id": 121,
+"col": "lendas",
+"titulo": "Barry, o cão de São Bernardo",
+"kikoEm": "cão",
+"cenario": "Hospício do Grande São Bernardo, na neve, há duzentos anos",
+"licao": "ajudar quem precisa",
+"estilo": "história verdadeira contada como lenda, ternura e coragem",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cao",
+"de": 0
+},
+{
+"fundo": "igreja",
+"kiko": "cara-curiosa",
+"de": 5
+},
+{
+"fundo": "neve",
+"kiko": "cao",
+"de": 10
+},
+{
+"fundo": "igreja",
+"kiko": "cara-a-consolar",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 23
+}
+],
+"palavras": 659,
+"paragrafos": [
+"Esta história é verdadeira. Aconteceu há mais de duzentos anos.",
+"Lá no alto, muito no alto, entre a Suíça e a Itália, há uma passagem nas montanhas chamada Grande São Bernardo. É tão alta que a neve fica lá quase o ano inteiro. No inverno, o vento sopra tão forte que levanta a neve no ar e não se vê nada. Nem o caminho, nem as montanhas, nem as próprias mãos.",
+"Antigamente, quem queria ir da Suíça para Itália tinha de passar por ali. A pé. Viajantes, mercadores, peregrinos. E muitos perdiam-se na neve.",
+"Por isso, lá em cima, há quase mil anos, uns monges construíram uma casa grande de pedra. Chamava-se Hospício. Era um sítio onde os viajantes podiam descansar, aquecer-se e comer uma sopa quente. A porta estava sempre aberta.",
+"E os monges tinham ajudantes. Cães grandes, fortes, de pelo branco e castanho, com patas enormes e um nariz que farejava tudo.",
+"O mais famoso de todos chamava-se Barry.",
+"O Barry não era o cão mais bonito. Nem o maior. Mas tinha um coração enorme e um nariz extraordinário. Conseguia cheirar uma pessoa debaixo da neve. Conseguia encontrar o caminho no meio da tempestade, quando nem os monges o viam. E nunca desistia.",
+"Numa noite de inverno, a tempestade estava terrível. O vento uivava nas janelas do Hospício como um lobo. Os monges estavam à lareira, a rezar para que ninguém estivesse lá fora.",
+"Mas o Barry levantou-se de repente. Espetou as orelhas. Farejou o ar debaixo da porta. E ladrou.",
+"Uma vez. Duas vezes.",
+"Ao pé dele, a brilhar devagarinho no meio do pelo, estava uma luzinha amarela. Um cãozinho azul, pequenino como uma noz, com orelhas caídas.",
+"— Também ouviste, Barry? — sussurrou o Kiko. — Há alguém lá fora.",
+"Os monges abriram a porta. O vento entrou, gelado. E o Barry saiu a correr para a escuridão branca. O Kiko foi agarrado à coleira dele, a iluminar o caminho.",
+"Correram pela neve funda. O Barry parava, farejava, mudava de direção, continuava. As patas grandes afundavam-se até à barriga, mas ele não parava.",
+"E então encontrou.",
+"Encostado a uma rocha, meio tapado pela neve, estava um menino. Pequenino, encolhido, com muito frio e muito medo. Tinha-se perdido da família na tempestade.",
+"O Barry aproximou-se devagar. Deitou-se ao lado dele, encostou o corpo quente e peludo ao menino, para o aquecer. E começou a lamber-lhe a cara, devagarinho, para o acordar.",
+"O menino abriu os olhos. Viu um cão enorme, meigo, com uns olhos castanhos cheios de bondade. E uma luzinha amarela pousada na cabeça do cão.",
+"— Não tenhas medo — sussurrou o Kiko. — O Barry veio buscar-te.",
+"Diz a lenda que o menino conseguiu subir para as costas do Barry. E que o Barry o levou assim, devagar, com cuidado, pela neve fora, até à porta do Hospício, onde os monges o esperavam com mantas e sopa quente.",
+"E na manhã seguinte, quando a tempestade passou, a família do menino, que se tinha abrigado numa cabana mais abaixo, chegou ao Hospício. E o menino correu para os braços da mãe.",
+"Durante doze anos, o Barry ajudou a salvar mais de quarenta pessoas na neve. Quarenta! Viajantes perdidos, crianças, soldados, pastores. Nunca pediu nada em troca. Só uma festinha na cabeça e um lugar ao pé da lareira.",
+"Quando ficou velhinho, os monges levaram-no para Berna, para viver os últimos anos descansado, num sítio quente. Hoje, no Museu de História Natural de Berna, as crianças podem ir conhecer o Barry. E há cães da raça dele, os São Bernardo, que ainda hoje vivem com carinho perto do Hospício.",
+"O Kiko diz que os heróis nem sempre têm capas ou espadas. Às vezes têm quatro patas, um nariz enorme e um coração ainda maior.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Esta noite estás quentinho, na tua cama, em segurança. E se alguma vez precisares de ajuda, há sempre alguém que vem. Boa noite."
+],
+"audio": null
+},
+{
+"id": 122,
+"col": "lendas",
+"titulo": "O lago das fadas",
+"kikoEm": "pirilampo",
+"cenario": "Oeschinensee, perto de Kandersteg, numa noite de verão",
+"licao": "a beleza guarda-se com calma e cuidado",
+"estilo": "lenda inventada, encanto e silêncio",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "a-voar",
+"de": 6
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-feliz",
+"de": 12
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 19
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 25
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 29
+}
+],
+"palavras": 676,
+"paragrafos": [
+"Perto de Kandersteg, no Oberland bernês, há um lago escondido entre montanhas. Para lá chegar, sobe-se por um caminho de pinheiros. E de repente, quando as árvores se abrem, aparece.",
+"O Oeschinensee.",
+"É um lago de uma cor que parece impossível. Não é azul. Não é verde. É turquesa, como uma pedra preciosa, como se alguém tivesse derretido o céu e o mar e os tivesse misturado com leite. À volta, paredes de rocha enormes, cheias de cascatas brancas. E por cima, os glaciares.",
+"As pessoas dizem que a cor vem da água dos glaciares, cheia de pó finíssimo de rocha que brilha ao sol. E é verdade.",
+"Mas os avós de Kandersteg contam outra coisa. Contam uma lenda.",
+"A Ronja tinha ido ao lago com os pais, num dia de verão. E tinham ficado a dormir numa cabana de madeira, à beira da água. À noite, a Ronja não conseguia dormir. Estava tudo tão silencioso. Só se ouviam as cascatas, ao longe, shhhhh.",
+"Foi à janela. E viu, na superfície do lago, uma luzinha amarela a deslizar devagar, a fazer pequenos círculos na água.",
+"A luzinha veio até à janela. Era um pirilampo redondinho e azul.",
+"— Olá, Ronja — sussurrou ele. — Eu sou o Kiko. Queres saber o segredo deste lago?",
+"A Ronja disse que sim, com a cabeça.",
+"— Há muito, muito tempo — começou o Kiko — este lago era um lago normal. Cinzento, frio, como tantos outros nas montanhas. Mas um dia, as fadas das montanhas descobriram-no. Eram fadas pequeninas, do tamanho de flocos de neve, que viviam nos glaciares e só saíam nas noites de lua.",
+"— E o que é que fizeram? — sussurrou a Ronja.",
+"— Apaixonaram-se por ele — disse o Kiko. — Porque era o sítio mais silencioso de todas as montanhas. E as fadas adoram o silêncio. Então decidiram fazer dele o seu salão de baile. E todas as noites de lua cheia, desciam dos glaciares e dançavam por cima da água.",
+"— E a cor?",
+"— Ah — disse o Kiko, a sorrir. — As fadas usam vestidos feitos de gelo. Vestidos tão finos e tão brilhantes que, quando dançam, deixam cair poeira de gelo na água. Poeira azul, verde, prateada. E ao fim de muitos, muitos anos de bailes, o lago ficou desta cor. Turquesa. Cheio do pó dos vestidos das fadas.",
+"A Ronja olhou para o lago. À luz da lua, a água brilhava baixinho.",
+"— Elas ainda vêm?",
+"— Vêm — disse o Kiko. — Mas só quando há silêncio. Se houver barulho, se alguém gritar, se deixarem lixo na margem, elas ficam tristes e não descem. E o lago vai perdendo a cor, devagarinho. Por isso, quem vem cá fala baixo. E leva o lixo para casa. E deixa o lago em paz à noite.",
+"A Ronja ficou muito quieta. Nem respirava alto.",
+"E então, a lua saiu de trás de uma nuvem. E a Ronja jurava que viu. Por cima da água, muito longe, umas luzinhas pequeninas, brancas e azuladas, a rodopiar. Como flocos de neve a dançar no verão.",
+"Podiam ser estrelas refletidas na água. Podiam ser gotas das cascatas a brilhar ao luar.",
+"Ou podiam ser as fadas.",
+"A Ronja não disse nada. Não quis estragar o silêncio.",
+"Ficou a ver até os olhos pesarem. E depois voltou para a cama, devagarinho, em bicos de pés, para não fazer barulho nenhum.",
+"De manhã, o lago estava mais turquesa do que nunca.",
+"Antes de irem embora, a Ronja apanhou um papel de rebuçado que alguém tinha deixado na margem e guardou-o no bolso. E sussurrou para a água:",
+"— Obrigada pelo baile.",
+"O Kiko diz que há sítios no mundo que são tão bonitos que temos de os guardar com cuidado. Com calma. Com silêncio. Para continuarem bonitos para quem vier depois.",
+"Agora faz silêncio tu também. Shhhh.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá longe, nas montanhas, as fadas estão a dançar por cima de um lago turquesa. Muito devagar. Muito baixinho. Boa noite."
+],
+"audio": null
 }
 ];
