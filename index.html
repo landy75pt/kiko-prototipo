@@ -2,636 +2,204 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kiko histórias de embalar</title>
-<meta name="claude:search" content="Protótipo de uma app de histórias de embalar para crianças, em português. A criança escolhe em que animal o pirilampo mágico Kiko se transforma e para onde vão, e a IA escreve e lê uma história nova em voz alta. Ambiente noturno mágico com estrelas, lua e cenários ilustrados, e uma área para pais protegida por uma conta.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Kiko · Histórias para adormecer</title>
+<meta name="theme-color" content="#0b1540">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kiko">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--gold:#ffcf5c;--gold2:#ffb52e;--cream:#fdf3dc;--soft:#b9d3d2;--coral:#ff8a73;--deep:#061a22;--card:rgba(255,255,255,.07)}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;margin:0}
-body{background:linear-gradient(#0d3a48 0%,#0a2a36 45%,#061a22 100%);color:var(--cream);font:17px/1.55 Nunito,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
-button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
-button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.05;margin:0}
-#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-main{z-index:1}
-body:not(.home) .moon{opacity:.25;transform:scale(.6);top:auto;bottom:22vh;right:4%}
-.moon{transition:all .8s}
-.st{position:absolute;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite alternate}
-@keyframes tw{from{opacity:.12}to{opacity:.95}}
-.moon{position:absolute;top:max(70px,9%);right:8%;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 36% 34%,#fffcea,#f6e6b8 58%,#e3cc8e);box-shadow:0 0 50px 14px rgba(255,236,190,.10)}
-.moon::after{content:"";position:absolute;left:30%;top:55%;width:9px;height:9px;border-radius:50%;background:rgba(200,170,110,.35)}
-.shoot{position:absolute;width:90px;height:2px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);border-radius:2px;opacity:0;animation:shoot 9s linear infinite}
-@keyframes shoot{0%,88%{opacity:0;transform:translate(0,0) rotate(-18deg)}90%{opacity:1}100%{opacity:0;transform:translate(-260px,90px) rotate(-18deg)}}
-#hills{position:fixed;left:0;right:0;bottom:0;width:100%;height:26vh;pointer-events:none}
-main{position:relative;height:100%}
-.scr{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow-y:auto;overflow-x:hidden;overscroll-behavior-x:none;-webkit-overflow-scrolling:touch}
-.scr.on{display:flex;animation:fin .6s ease}
-@keyframes fin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.top{width:100%;max-width:760px;display:flex;justify-content:space-between;align-items:center;min-height:48px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;min-height:44px;border-radius:99px;background:rgba(255,255,255,.08);font-weight:700;font-size:15px;color:var(--soft)}
-.pill svg{width:16px;height:16px}
-.big{font-family:Fredoka,sans-serif;font-weight:600;border-radius:99px;padding:14px 26px;min-height:52px;font-size:19px;background:linear-gradient(#ffd977,#ffb52e);color:#4a2a05;box-shadow:0 6px 0 #c9800f,0 10px 30px rgba(255,190,60,.25)}
-.big:active{transform:translateY(4px);box-shadow:0 2px 0 #c9800f}
-.ghost{background:rgba(255,255,255,.09);color:var(--cream);box-shadow:none}
-/* Kiko */
-.kiko{position:relative;display:grid;place-items:center}
-.kiko svg{width:100%;height:100%;overflow:visible}
-.float{animation:fl 4s ease-in-out infinite}
-@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-.orbit{transform-origin:100px 110px;animation:rot 9s linear infinite}
-.orbit.b{animation-duration:14s;animation-direction:reverse}
-@keyframes rot{to{transform:rotate(360deg)}}
-.wing{transform-origin:100px 96px;transform-box:view-box;animation:wg .5s ease-in-out infinite alternate}
-@keyframes wg{to{transform:scaleY(.82)}}
-.belly{animation:gl 3s ease-in-out infinite}
-@keyframes gl{50%{fill:#FFE9A8}}
-.blink{transform-origin:center 94px;transform-box:view-box;animation:bl 5s infinite}
-@keyframes bl{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-/* start */
-#start{justify-content:space-between;text-align:center}
-#start .hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
-#startKiko{width:min(68vw,300px);height:min(68vw,300px)}
-#start h1{font-size:clamp(44px,13vw,64px);color:var(--gold);letter-spacing:.5px}
-#start p{margin:0;color:var(--soft);font-size:18px}
-#hello{font-family:Fredoka,sans-serif;font-size:24px;color:var(--cream)}
-.tap{font-weight:800;color:var(--gold);animation:pul 2s ease-in-out infinite}
-@keyframes pul{50%{opacity:.45}}
-/* choose */
-.ask{display:flex;align-items:center;gap:12px;width:100%;max-width:760px;margin:6px 0 16px}
-.ask .kiko{width:78px;height:78px;flex:none}
-.ask h2{font-size:clamp(26px,7vw,40px)}
-.ask h2 small{display:block;font:700 16px Nunito,sans-serif;color:var(--soft);margin-top:6px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:760px;padding-bottom:28vh}
-@media(min-width:640px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.an{position:relative;border-radius:26px;padding:8px 6px 10px;background:radial-gradient(circle at 50% 42%,rgba(255,207,92,.20),rgba(255,207,92,0) 62%),var(--card);display:flex;flex-direction:column;align-items:center;animation:wob 2.6s ease-in-out infinite;animation-delay:calc(var(--i)*-.37s)}
-.an svg{width:100%;aspect-ratio:1}
-.an span{font:600 16px Fredoka,sans-serif;color:var(--cream)}
-.an:active{transform:scale(.94)}
-@keyframes wob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) translateY(-4px)}}
-.places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%;max-width:760px;padding-bottom:28vh}
-@media(min-width:640px){.places{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.pl{border-radius:24px;overflow:hidden;background:#0b2f3b;display:flex;flex-direction:column;text-align:left;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:wob 3.2s ease-in-out infinite;animation-delay:calc(var(--i)*-.5s)}
-.pl svg{width:100%;aspect-ratio:16/10;display:block}
-.pl span{padding:10px 14px 12px;font:600 18px Fredoka,sans-serif}
-/* transform overlay */
-#tf{position:fixed;inset:0;display:none;place-items:center;background:radial-gradient(circle at 50% 46%,rgba(255,207,92,.18),rgba(6,26,34,.92) 60%);z-index:20}
-#tf.on{display:grid}
-#stage{position:relative;width:min(80vw,340px);height:min(80vw,340px)}
-#stage>*{position:absolute;inset:0}
-#tfOrb.spin{animation:spin 1.3s cubic-bezier(.6,0,.4,1) forwards}
-@keyframes spin{0%{transform:scale(1) rotate(0)}60%{transform:scale(1.25) rotate(540deg)}100%{transform:scale(.1) rotate(900deg);opacity:0}}
-.ring{border-radius:50%;border:4px solid var(--gold);opacity:0}
-.ring.go{animation:ring .9s ease-out forwards}
-@keyframes ring{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.6);opacity:0}}
-.sp{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;opacity:0}
-.sp.go{animation:burst 1.2s ease-out forwards}
-@keyframes burst{0%{transform:translate(0,0) scale(.3) rotate(0);opacity:1}70%{opacity:1}100%{transform:translate(var(--x),var(--y)) scale(1) rotate(200deg);opacity:0}}
-#tfAnimal{opacity:0}
-#tfAnimal.go{animation:pop .8s cubic-bezier(.3,1.6,.5,1) forwards}
-@keyframes pop{0%{transform:scale(.1);opacity:0}100%{transform:scale(1);opacity:1}}
-#tfSay{position:absolute;left:0;right:0;bottom:max(14vh,90px);text-align:center;font:600 clamp(26px,7vw,38px) Fredoka,sans-serif;color:var(--gold);opacity:0;transition:opacity .5s;padding:0 16px}
-#tfSay.on{opacity:1}
-/* animal with glow */
-.halo{position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle,rgba(255,215,106,.55) 0%,rgba(255,190,60,.22) 40%,rgba(255,190,60,0) 68%);animation:hal 3s ease-in-out infinite}
-@keyframes hal{50%{transform:scale(1.08);opacity:.75}}
-.ka{position:relative;display:grid;place-items:center}
-.ka>svg{position:relative;width:100%;height:100%}
-.ka .twk{position:absolute;inset:0;animation:rot 12s linear infinite}
-/* story */
-#story{padding-left:0;padding-right:0;padding-bottom:0;overflow:hidden}
-#scene{position:relative;width:100%;height:36%;flex:none;overflow:hidden}
-#scene>svg.bg{position:absolute;inset:0;width:100%;height:100%}
-#scene::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(rgba(6,26,34,0),#061a22)}
-#sKiko{position:absolute;left:50%;top:50%;width:min(40vw,170px);height:min(40vw,170px);margin:calc(min(40vw,170px)/-2) 0 0 calc(min(40vw,170px)/-2);z-index:2}
-#story .top{position:absolute;top:max(12px,env(safe-area-inset-top));left:0;right:0;margin:auto;padding:0 16px;z-index:3}
-#txt{flex:1;overflow-y:auto;width:100%;padding:4px max(20px,env(safe-area-inset-left)) 24px;background:#061a22}
-#txt .in{max-width:640px;margin:0 auto}
-#txt h2{font-size:clamp(26px,6.5vw,36px);color:var(--gold);margin:4px 0 14px}
-#txt p{margin:0 0 14px;font-size:19px;line-height:1.6;color:rgba(253,243,220,.42);transition:color .6s}
-#txt p.cur{color:var(--cream)}
-#txt.ler p{color:var(--cream);font-size:clamp(24px,6.4vw,30px);line-height:1.55}
-#txt.ler{background:#0a2730}
-#wait{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 0;text-align:center;color:var(--soft)}
-#wait b{font:600 22px Fredoka,sans-serif;color:var(--cream)}
-.dots i{display:inline-block;width:10px;height:10px;margin:0 4px;border-radius:50%;background:var(--gold);animation:dot 1.2s infinite}
-.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
-@keyframes dot{50%{transform:translateY(-8px);opacity:.4}}
-.note{font-size:14px;color:var(--soft);margin-top:18px}
-#bar{flex:none;width:100%;display:flex;justify-content:center;gap:12px;padding:12px 16px max(14px,env(safe-area-inset-bottom));background:#061a22;border-top:1px solid rgba(255,255,255,.06)}
-.cb{flex:1;max-width:180px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;min-height:64px;border-radius:20px;background:rgba(255,255,255,.07);font:600 15px Fredoka,sans-serif}
-.cb svg{width:30px;height:30px}
-.cb.hi{background:rgba(255,207,92,.18);color:var(--gold)}
-/* good night */
-#night{position:fixed;inset:0;z-index:30;display:none;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#020a0e;text-align:center;padding:24px}
-#night.on{display:flex;animation:dark 2.4s ease}
-@keyframes dark{from{background:rgba(2,10,14,0)}to{background:#020a0e}}
-#nKiko{width:120px;height:120px;animation:off 5s ease forwards}
-@keyframes off{0%{transform:scale(1);opacity:1}60%{transform:scale(.55);opacity:.9}100%{transform:scale(.18);opacity:.35}}
-#night h2{font-size:clamp(34px,9vw,52px);color:var(--gold);opacity:0;animation:fin 1.5s ease 1.6s forwards}
-#night button{opacity:0;animation:fin 1s ease 4s forwards}
-/* parents */
-#gate{position:fixed;inset:0;z-index:40;display:none;place-items:center;background:rgba(2,10,14,.85);padding:16px}
-#gate.on{display:grid}
-.panel{width:100%;max-width:380px;background:#0e3442;border-radius:28px;padding:22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.panel h2{font-size:26px;margin-bottom:6px}
-.panel p{margin:0 0 12px;color:var(--soft)}
-#gq{font:700 40px Fredoka,sans-serif;color:var(--gold);margin:6px 0}
-#gd{height:56px;border-radius:16px;background:rgba(255,255,255,.07);font:700 34px Fredoka,sans-serif;display:grid;place-items:center;margin-bottom:12px;letter-spacing:4px}
-#gd.bad{animation:shk .4s}
-@keyframes shk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
-.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.kp button{min-height:56px;border-radius:16px;background:rgba(255,255,255,.09);font:600 24px Fredoka,sans-serif}
-#pais{background:#082631;align-items:stretch}
-#pais .wrap{width:100%;max-width:620px;margin:0 auto;padding-bottom:40px}
-#pais h2{font-size:34px;color:var(--gold);margin:10px 0 6px}
-#pais .lead{color:var(--soft);margin:0 0 18px}
-.f{display:block;margin-bottom:16px}
-.f>span{display:block;font-weight:800;margin-bottom:6px}
-.f>span em{font-style:normal;font-weight:500;color:var(--soft)}
-.f input,.f select,.f textarea{width:100%;font:16px Nunito,sans-serif;color:var(--cream);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;min-height:48px;-webkit-user-select:text;user-select:text}
-.f textarea{min-height:76px;resize:vertical}
-.f select option{color:#111}
-.seg{display:flex;gap:8px}
-.seg label{flex:1}
-.seg label{position:relative}.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0;margin:0;pointer-events:none}
-.seg span{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:rgba(255,255,255,.08);font-weight:700;text-align:center;padding:6px}
-.seg input:checked+span{background:var(--gold);color:#4a2a05}
-.seg input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
-.chk{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px}
-.chk input{width:24px;height:24px;accent-color:#ffb52e;flex:none;margin-top:2px}
-.row{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 26px}
-.hist{list-style:none;padding:0;margin:0 0 14px}
-.hist li{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.06);margin-bottom:8px}
-.hist b{display:block;font-family:Fredoka,sans-serif;font-weight:600}
-.hist small{color:var(--soft);font-size:14px}
-.ok{color:var(--gold);font-weight:800;min-height:24px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=1">
 </head>
-<body class="home">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<radialGradient id="kh"><stop offset="0" stop-color="#ffe08a" stop-opacity=".7"/><stop offset=".42" stop-color="#ffc23d" stop-opacity=".22"/><stop offset="1" stop-color="#ffc23d" stop-opacity="0"/></radialGradient>
-<radialGradient id="kb" cx=".38" cy=".32" r=".78"><stop offset="0" stop-color="#fffdf0"/><stop offset=".3" stop-color="#ffe490"/><stop offset=".78" stop-color="#ffb93a"/><stop offset="1" stop-color="#f0961c"/></radialGradient>
-<linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2c3a"/><stop offset="1" stop-color="#17505c"/></linearGradient>
-<linearGradient id="gsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14586a"/><stop offset="1" stop-color="#0a3240"/></linearGradient>
-<linearGradient id="gsp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050f1a"/><stop offset="1" stop-color="#123548"/></linearGradient>
-<linearGradient id="gsn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfe3ec"/></linearGradient>
-<linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3ec"/></linearGradient>
-<radialGradient id="kpg"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".95"/><stop offset="1" stop-color="#FFD36E" stop-opacity="0"/></radialGradient>
-<path id="spk" d="M0-9L2.2-2.2L9 0L2.2 2.2L0 9L-2.2 2.2L-9 0L-2.2-2.2Z"/>
-</defs>
-</svg>
+<body>
+<div id="ceu" aria-hidden="true"></div>
 
-<div id="sky"><div class="moon"></div></div>
-<svg id="hills" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
-<path d="M0 70Q60 40 130 62T260 56T400 50V120H0Z" fill="#0f3d48" opacity=".7"/>
-<path d="M0 92Q90 60 190 86T400 78V120H0Z" fill="#0a2e38"/>
-<path d="M0 108Q120 88 240 104T400 100V120H0Z" fill="#06202a"/>
-</svg>
-
-<main>
-<section id="start" class="scr on" aria-label="Início">
-  <div class="top"><span></span><button class="pill" data-pais><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pais</button></div>
-  <div class="hero">
-    <button id="startKiko" class="kiko float" aria-label="Tocar no Kiko para começar"></button>
-    <h1>Kiko</h1>
-    <div id="hello">Olá!</div>
-    <p class="tap">Toca no Kiko para começar</p>
+<!-- ABERTURA -->
+<section class="ecra ativo" id="abertura">
+  <div class="abertura-meio">
+    <div class="kiko-flutua grande"><img src="img/kiko/na-lua.webp" alt="O Kiko sentado na lua"></div>
+    <h1 class="logo">Kiko</h1>
+    <p class="sub">Histórias para adormecer</p>
   </div>
-  <p style="font-size:14px;color:var(--soft);margin:0 0 6px"><span id="vst">Voz Gemini</span> · Protótipo para testar em família</p>
+  <button class="btn-ouro" id="btnComecar">Começar</button>
+  <div class="selo-wrap"></div>
 </section>
 
-<section id="animals" class="scr" aria-label="Escolher o animal">
-  <div class="top"><button class="pill" data-go="start">‹ Início</button><button class="pill" data-pais>Pais</button></div>
-  <div class="ask"><div class="kiko float" id="aKiko"></div><h2 id="aQ">Em que é que me transformo hoje?</h2></div>
-  <div class="grid" id="aGrid"></div>
+<!-- AMIGO -->
+<section class="ecra" id="amigo">
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span></span></header>
+  <div class="amigo-head">
+    <div class="kiko-flutua medio"><img id="amigoGrande" src="img/kiko/cao.webp" alt=""></div>
+    <h2>Quem é o teu amigo esta noite?</h2>
+    <p class="nota">O Kiko transforma-se um bocadinho no animal que escolheres.</p>
+  </div>
+  <div class="grelha-amigos" id="grelhaAmigos"></div>
+  <div class="rodape-fixo"><button class="btn-ouro" id="btnAmigoOk">Vamos lá!</button></div>
 </section>
 
-<section id="places" class="scr" aria-label="Escolher o lugar">
-  <div class="top"><button class="pill" data-go="animals">‹ Animais</button><button class="pill" data-pais>Pais</button></div>
-  <div class="ask"><div class="ka float" id="pKiko" style="width:86px;height:86px;flex:none"></div><h2>Para onde vamos hoje?</h2></div>
-  <div class="places" id="pGrid"></div>
+<!-- BIBLIOTECA -->
+<section class="ecra" id="biblioteca">
+  <div class="bib-head">
+    <div>
+      <p class="ola" id="ola">Boa noite!</p>
+      <h2>Que história vamos ouvir?</h2>
+    </div>
+    <button class="amigo-mini" data-ir="amigo" aria-label="Trocar de amigo"><img id="amigoMini" src="img/kiko/cao.webp" alt=""></button>
+  </div>
+  <div id="colecoes"></div>
+  <nav class="tabs">
+    <button class="tab ativo" data-ir="biblioteca"><span>📚</span>Histórias</button>
+    <button class="tab" data-ir="amigo"><span>✨</span>Amigo</button>
+    <button class="tab" data-ir="porta"><span>🔒</span>Pais</button>
+  </nav>
 </section>
 
-<section id="story" class="scr" aria-label="História">
-  <div class="top"><button class="pill" id="sBack">‹ Escolher outra vez</button><button class="pill" data-pais>Pais</button></div>
-  <div id="scene"><div id="sKiko" class="ka float"></div></div>
-  <div id="txt"><div class="in" id="txtIn"></div></div>
-  <div id="bar">
-    <button class="cb" id="bPause"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/></svg><span>Pausa</span></button>
-    <button class="cb" id="bOther"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><span>Outra história</span></button>
-    <button class="cb" id="bRead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1Z"/><path d="M12 6v14"/></svg><span>Ler eu</span></button>
+<!-- HISTÓRIA -->
+<section class="ecra" id="historia">
+  <div class="cena" id="cena">
+    <div class="fundo" id="fundoA"></div>
+    <div class="fundo" id="fundoB"></div>
+    <div class="vinheta"></div>
+    <canvas id="neve"></canvas>
+    <div class="kiko-camada" id="kikoCamada">
+      <div class="kiko-voo" id="kikoVoo">
+        <div class="kiko-brilho"></div>
+        <img id="kikoImg" src="img/kiko/a-acenar.webp" alt="Kiko">
+      </div>
+    </div>
+  </div>
+  <header class="h-topo">
+    <button class="redondo" id="btnFechar" aria-label="Fechar">✕</button>
+    <div class="h-titulo" id="hTitulo"></div>
+    <button class="redondo" id="btnModo" aria-label="Ler eu">📖</button>
+  </header>
+  <div class="painel" id="painel">
+    <p class="texto" id="texto"></p>
+    <div class="progresso"><div id="barra"></div></div>
+    <div class="controlos">
+      <button class="ctl" id="btnAnt" aria-label="Anterior">⏮</button>
+      <button class="ctl grande" id="btnPlay" aria-label="Pausa">❚❚</button>
+      <button class="ctl" id="btnSeg" aria-label="Seguinte">⏭</button>
+      <button class="ctl txt" id="btnOutra">Outra</button>
+    </div>
+    <p class="modo-info" id="modoInfo"></p>
+  </div>
+  <!-- BOA NOITE -->
+  <div class="boanoite" id="boanoite">
+    <div class="kiko-flutua medio"><img src="img/kiko/a-dormir.webp" alt=""></div>
+    <h2 id="bnTitulo">Boa noite</h2>
+    <div class="letra" id="letra">
+      <p>Dorme, dorme, pequenina,</p>
+      <p>que o Kiko vem brilhar,</p>
+      <p>traz a Lua e as estrelas</p>
+      <p>para te ver sonhar.</p>
+    </div>
+    <div class="bn-botoes">
+      <button class="btn-linha" id="bnOutra">Outra história</button>
+      <button class="btn-linha" id="bnVoltar">Biblioteca</button>
+    </div>
+  </div>
+  <div class="escuro" id="escuro"></div>
+</section>
+
+<!-- PORTA DOS PAIS -->
+<section class="ecra" id="porta">
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span>Área dos pais</span></header>
+  <div class="porta-meio">
+    <div class="cadeado">🔒</div>
+    <p>Esta parte é só para os crescidos.</p>
+    <h2 id="conta">7 + 5 = ?</h2>
+    <div class="resposta" id="resposta"></div>
+    <div class="teclado" id="teclado"></div>
   </div>
 </section>
 
-<section id="pais" class="scr" aria-label="Área dos pais">
-  <div class="wrap">
-    <div class="top"><button class="pill" id="pClose">‹ Voltar ao Kiko</button><span></span></div>
-    <h2>Área dos pais</h2>
-    <p class="lead">A ficha da criança. Só o nome é obrigatório; o resto ajuda o Kiko a fazer histórias mais pessoais.</p>
-    <form id="ficha">
-      <label class="f"><span>Nome da criança</span><input id="fNome" required autocomplete="off"></label>
-      <label class="f"><span>Idade</span><select id="fIdade"><option value="">Sem indicar</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option></select></label>
-      <label class="f"><span>Família <em>(quem pode aparecer, com nomes se quiseres)</em></span><textarea id="fFam" placeholder="Ex.: a mãe, o pai, a avó Rosa em Portugal"></textarea></label>
-      <label class="f"><span>Animais lá de casa <em>(espécie e nome)</em></span><input id="fAnim" placeholder="Ex.: uma gata chamada Mimi. Vazio: o Kiko é o animal dela"></label>
-      <label class="f"><span>Tema desta noite <em>(opcional)</em></span><input id="fTema" placeholder="Ex.: amanhã é o primeiro dia na escola nova"></label>
-      <div class="f"><span>Português</span><div class="seg"><label><input type="radio" name="var" id="vPT" value="pt-PT"><span>de Portugal</span></label><label><input type="radio" name="var" id="vBR" value="pt-BR"><span>do Brasil</span></label></div></div>
-      <label class="f"><span>Chave do Gemini <em>(histórias e voz, grátis)</em></span><input id="fGk" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cola aqui a chave"></label>
-      <label class="f"><span>Voz do Kiko</span><select id="fVoz"><option value="Zephyr">Zephyr</option><option value="Aoede">Aoede</option><option value="Kore">Kore</option><option value="Leda">Leda</option><option value="Sulafat">Sulafat</option><option value="Achernar">Achernar</option><option value="Despina">Despina</option><option value="Callirrhoe">Callirrhoe</option><option value="Vindemiatrix">Vindemiatrix</option><option value="Puck">Puck</option><option value="Charon">Charon</option></select></label>
-      <div class="row" style="margin-top:0"><button class="big ghost" type="button" id="vTest">Testar a voz</button></div>
-      <div hidden><input id="fEl"><input id="fCk"><input id="fVid"><button type="button" id="vMake"></button><button type="button" id="vLoad"></button><div id="ptList"></div></div>
-      <label class="chk"><input type="checkbox" id="fSerie"><span><b>Histórias em série</b><br><span style="color:var(--soft)">A história nova continua a anterior.</span></span></label>
-      <div class="row"><button class="big" type="submit">Guardar ficha</button><span class="ok" id="fOk" role="status"></span></div>
-    </form>
-    <h2 style="font-size:26px">Histórias que o Kiko já contou</h2>
-    <p class="lead">O Kiko lembra-se delas para nunca repetir.</p>
-    <ul class="hist" id="hist"></ul>
-    <button class="big ghost" id="hClear" type="button">Apagar memória das histórias</button>
-    <p class="note">Neste protótipo, a ficha e as histórias ficam guardadas só neste telemóvel.</p>
+<!-- PAIS -->
+<section class="ecra" id="pais">
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span>Área dos pais</span></header>
+  <div class="lista">
+    <div class="cartao">
+      <h3>A criança</h3>
+      <label>Nome <input id="pNome" placeholder="Ex.: Vicente" autocomplete="off"></label>
+      <p class="nota">Na biblioteca as histórias não usam nomes reais. O nome aparece na saudação e no «Boa noite». As histórias com o nome, os animais e os avós são do plano Família.</p>
+    </div>
+    <div class="cartao">
+      <h3>Leitura</h3>
+      <label>Língua
+        <select id="pLingua">
+          <option value="pt-PT">Português de Portugal</option>
+          <option value="gsw" disabled>Schweizerdeutsch (em breve)</option>
+          <option value="fr" disabled>Français (em breve)</option>
+          <option value="it" disabled>Italiano (em breve)</option>
+          <option value="en" disabled>English (em breve)</option>
+        </select>
+      </label>
+      <label>Ritmo do texto
+        <select id="pRitmo">
+          <option value="0.8">Muito calmo</option>
+          <option value="1">Calmo</option>
+          <option value="1.3">Normal</option>
+        </select>
+      </label>
+      <label>Tamanho da letra
+        <select id="pLetra">
+          <option value="p">Pequena</option>
+          <option value="m">Média</option>
+          <option value="g">Grande</option>
+        </select>
+      </label>
+      <label class="linha">Canção do Kiko no fim <input type="checkbox" id="pCancao"></label>
+      <label class="linha">O Kiko aparece como o amigo escolhido <input type="checkbox" id="pAmigoHist"></label>
+      <p class="nota">Voz: a narradora ainda está a ser preparada. Quando os áudios estiverem gravados, cada história passa a ser lida em voz alta e o texto acompanha a voz.</p>
+    </div>
+    <div class="cartao">
+      <h3>Plano</h3>
+      <p id="pPlano">Biblioteca (teste)</p>
+      <button class="btn-ouro peq" data-ir="planos">Ver planos</button>
+    </div>
+    <div class="cartao">
+      <h3>Outros</h3>
+      <button class="btn-linha" id="pReset">Apagar histórias vistas</button>
+      <a class="btn-linha" href="antigo/">Abrir a versão anterior</a>
+      <p class="nota" id="versao"></p>
+    </div>
   </div>
 </section>
-</main>
 
-<div id="tf" aria-live="polite">
-  <div id="stage">
-    <div class="ring" id="tfRing"></div>
-    <div id="tfAnimal" class="ka"></div>
-    <div id="tfOrb" class="kiko"></div>
+<!-- PLANOS -->
+<section class="ecra" id="planos">
+  <header class="topo"><button class="voltar" data-ir="pais" aria-label="Voltar">‹</button><span>Planos</span></header>
+  <div class="lista">
+    <p class="planos-intro">Primeira semana grátis. Pode mudar de plano todos os meses.</p>
+    <div class="plano" data-plano="biblioteca">
+      <div class="plano-topo"><h3>Biblioteca</h3><b>7,90 CHF<small>/mês</small></b></div>
+      <ul><li>100 histórias gravadas, 10 coleções</li><li>18 amigos animais</li><li>Várias línguas, incluindo Schweizerdeutsch</li><li>Sem anúncios</li></ul>
+      <button class="btn-ouro peq">Escolher</button>
+    </div>
+    <div class="plano destaque" data-plano="familia">
+      <span class="fita">Mais escolhido</span>
+      <div class="plano-topo"><h3>Família</h3><b>9,90 CHF<small>/mês</small></b></div>
+      <ul><li>Tudo da Biblioteca</li><li>Histórias com o nome da criança, os animais e os avós</li><li>Histórias novas todas as semanas</li></ul>
+      <button class="btn-ouro peq">Escolher</button>
+    </div>
+    <div class="plano" data-plano="voz">
+      <div class="plano-topo"><h3>Voz dos pais</h3><b>14,90 CHF<small>/mês</small></b></div>
+      <ul><li>Tudo do Família</li><li>3 histórias novas por mês lidas na voz do pai ou da mãe</li></ul>
+      <button class="btn-ouro peq">Escolher</button>
+    </div>
+    <div class="selo-wrap estatico"></div>
   </div>
-  <div id="tfSay"></div>
-</div>
+</section>
 
-<div id="night" role="dialog" aria-label="Boa noite">
-  <div id="nKiko" class="kiko"></div>
-  <h2 id="nTxt">Boa noite.</h2>
-  <button class="big ghost" id="nBack">Voltar ao início</button>
-</div>
+<div class="aviso" id="aviso"></div>
 
-<div id="gate" role="dialog" aria-label="Pergunta para adultos">
-  <div class="panel">
-    <h2>Só para adultos</h2>
-    <p>Para entrar, responde à conta:</p>
-    <div id="gq">7 + 5 = ?</div>
-    <div id="gd" aria-live="polite">&nbsp;</div>
-    <div class="kp" id="kp"></div>
-    <button class="pill" id="gX" style="margin-top:14px">Cancelar</button>
-  </div>
-</div>
-
-<script>
-(()=>{
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-/* chave do Gemini: vem no link (#k=...) ou da área Pais */
-const KS={get(){try{return localStorage.getItem('kiko.gk')||''}catch(e){return ''}},set(v){try{localStorage.setItem('kiko.gk',v)}catch(e){}}};
-(()=>{const m=location.hash.match(/^#k=([A-Za-z0-9._\-]+)/);if(m){KS.set(m[1]);try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}})();
-const gk=()=>KS.get();
-const store={get(k,d){try{const v=localStorage.getItem('kiko.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('kiko.'+k,JSON.stringify(v))}catch(e){}}};
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-let prof=Object.assign({nome:'',idade:'',fam:'',anim:'',tema:'',var:'pt-PT',gv:'Zephyr',serie:false},store.get('prof',{}));
-let hist=store.get('hist',[]);
-delete prof.voz;
-
-/* ---------- sky ---------- */
-{const sky=$('#sky');let h='';for(let i=0;i<70;i++){const s=Math.random()*2.2+1;h+=`<i class="st" style="left:${Math.random()*100}%;top:${Math.random()*70}%;width:${s}px;height:${s}px;animation-delay:${-Math.random()*3}s;animation-duration:${2+Math.random()*3}s"></i>`}
-h+='<i class="shoot" style="top:14%;left:70%"></i><i class="shoot" style="top:30%;left:95%;animation-delay:4.5s"></i>';sky.insertAdjacentHTML('beforeend',h)}
-
-/* ---------- Kiko orb ---------- */
-const spark=(x,y,s,c='#fff4c2')=>`<use href="#spk" transform="translate(${x} ${y}) scale(${s})" fill="${c}"/>`;
-const orb=()=>`<svg viewBox="0 -6 200 216" aria-hidden="true">
-<circle cx="100" cy="128" r="96" fill="url(#kh)"/>
-<g class="orbit">${spark(100,6,.9)}${spark(182,120,.6)}${spark(22,160,.5,'#ffe08a')}</g>
-<g class="orbit b">${spark(30,60,.55,'#ffe08a')}${spark(172,52,.45)}${spark(126,200,.4)}</g>
-<g class="wing"><ellipse cx="62" cy="88" rx="34" ry="21" transform="rotate(-25 62 88)" fill="#DCEBFF" fill-opacity=".75" stroke="#B9D3F5" stroke-width="2"/>
-<ellipse cx="138" cy="88" rx="34" ry="21" transform="rotate(25 138 88)" fill="#DCEBFF" fill-opacity=".75" stroke="#B9D3F5" stroke-width="2"/></g>
-<circle cx="100" cy="150" r="58" fill="url(#kpg)"/>
-<ellipse class="belly" cx="100" cy="150" rx="30" ry="34" fill="#FFD36E"/>
-<ellipse cx="92" cy="140" rx="10" ry="13" fill="#FFF3C4"/>
-<path d="M90 60Q84 36 70 30" stroke="#FFF3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
-<path d="M110 60Q116 36 130 30" stroke="#FFF3C4" stroke-width="3" fill="none" stroke-linecap="round"/>
-<circle cx="70" cy="30" r="6" fill="#FFD36E"/><circle cx="130" cy="30" r="6" fill="#FFD36E"/>
-<circle cx="100" cy="94" r="38" fill="#F2B880"/>
-<g class="blink"><ellipse cx="86" cy="94" rx="6" ry="8" fill="#2B2D42"/><ellipse cx="114" cy="94" rx="6" ry="8" fill="#2B2D42"/><circle cx="88" cy="91" r="2.2" fill="#fff"/><circle cx="116" cy="91" r="2.2" fill="#fff"/></g>
-<ellipse cx="76" cy="108" rx="7" ry="4.5" fill="#F28C8C" fill-opacity=".6"/><ellipse cx="124" cy="108" rx="7" ry="4.5" fill="#F28C8C" fill-opacity=".6"/>
-<path d="M92 110Q100 117 108 110" stroke="#2B2D42" stroke-width="3" fill="none" stroke-linecap="round"/>
-</svg>`;
-['#startKiko','#aKiko','#tfOrb','#nKiko'].forEach(s=>$(s).innerHTML=orb());
-
-/* ---------- animals ---------- */
-const E=(x,y,r=4)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#2a1a14"/><circle cx="${x+r*.35}" cy="${y-r*.35}" r="${r*.38}" fill="#fff"/>`;
-const C=(x,y)=>`<ellipse cx="${x}" cy="${y}" rx="5" ry="3" fill="#ff7f7f" opacity=".5"/>`;
-const G=`<ellipse cx="60" cy="114" rx="30" ry="4" fill="#000" opacity=".22"/>`;
-const smile=(x,y,w=6,c='#2a1a14')=>`<path d="M${x-w} ${y}q${w} ${w*.8} ${w*2} 0" stroke="${c}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
-const paws=c=>`<ellipse cx="47" cy="107" rx="9" ry="6" fill="${c}"/><ellipse cx="73" cy="107" rx="9" ry="6" fill="${c}"/>`;
-const mane=()=>{let s='';for(let i=0;i<14;i++){const a=i/14*Math.PI*2;s+=`<circle cx="${(60+Math.cos(a)*25).toFixed(1)}" cy="${(48+Math.sin(a)*25).toFixed(1)}" r="9" fill="${i%2?'#b5591a':'#c96d22'}"/>`}return s};
-const A=[
-{id:'beagle',pt:'Cãozinho',br:'Cachorrinho',say:'um beagle',d:'um cãozinho beagle, castanho-claro com uma mancha preta nas costas, peito e focinho brancos, orelhas compridas castanhas e a ponta da cauda branca',
-s:G+`<path d="M84 88q20-6 15-30" stroke="#c98443" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="99" cy="57" r="5" fill="#fff"/><ellipse cx="60" cy="88" rx="27" ry="21" fill="#c98443"/><ellipse cx="68" cy="76" rx="19" ry="9" fill="#2d2520"/><ellipse cx="60" cy="94" rx="14" ry="15" fill="#fbf6ec"/>`+paws('#fbf6ec')+`<circle cx="60" cy="46" r="24" fill="#c98443"/><path d="M56 22h8l6 29H50z" fill="#fbf6ec"/><ellipse cx="60" cy="58" rx="15" ry="11" fill="#fbf6ec"/><path d="M40 32q-15 3-13 30q2 9 11 4q3-17 6-31z" fill="#8a4f23"/><path d="M80 32q15 3 13 30q-2 9-11 4q-3-17-6-31z" fill="#8a4f23"/>`+E(49,44)+E(71,44)+`<ellipse cx="60" cy="52" rx="5.5" ry="4" fill="#2d2520"/>`+smile(60,58)+C(44,55)+C(76,55)},
-{id:'gato',pt:'Gatinho',br:'Gatinho',say:'um gatinho',d:'um gatinho laranja às riscas, com peito e focinho brancos e bigodes compridos',
-s:G+`<path d="M82 96q24 2 20-24q-2-10 6-14" stroke="#e8913a" stroke-width="8" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="90" rx="25" ry="20" fill="#f0a24a"/><path d="M38 84q5 3 9 0M37 93q5 3 9 0M82 84q-5 3-9 0" stroke="#c96f22" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="60" cy="96" rx="13" ry="13" fill="#fff4e4"/>`+paws('#fff4e4')+`<path d="M37 40L41 13L59 28z" fill="#f0a24a"/><path d="M41 33L43 20L53 28z" fill="#ffb3b3"/><path d="M83 40L79 13L61 28z" fill="#f0a24a"/><path d="M79 33L77 20L67 28z" fill="#ffb3b3"/><ellipse cx="60" cy="46" rx="25" ry="21" fill="#f0a24a"/><path d="M54 27l2 8M60 26v9M66 27l-2 8" stroke="#c96f22" stroke-width="3" stroke-linecap="round"/><ellipse cx="60" cy="56" rx="12" ry="8" fill="#fff4e4"/>`+E(50,45)+E(70,45)+`<path d="M57 51h6l-3 3.5z" fill="#ff8a9a"/><path d="M56 57q2 2.5 4 0q2 2.5 4 0" stroke="#2a1a14" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M47 54H33M47 58l-13 3M73 54h14M73 58l13 3" stroke="#fff4e4" stroke-width="1.6" stroke-linecap="round"/>`+C(43,52)+C(77,52)},
-{id:'coelho',pt:'Coelho',br:'Coelho',say:'um coelhinho',d:'um coelhinho castanho-acinzentado, orelhas compridas cor-de-rosa por dentro, barriga clarinha e cauda de algodão',
-s:G+`<ellipse cx="47" cy="22" rx="7.5" ry="21" fill="#cbb59c" transform="rotate(-10 47 22)"/><ellipse cx="47" cy="23" rx="3.6" ry="15" fill="#ffc0c8" transform="rotate(-10 47 23)"/><ellipse cx="73" cy="22" rx="7.5" ry="21" fill="#cbb59c" transform="rotate(10 73 22)"/><ellipse cx="73" cy="23" rx="3.6" ry="15" fill="#ffc0c8" transform="rotate(10 73 23)"/><circle cx="85" cy="98" r="7" fill="#fff"/><ellipse cx="60" cy="90" rx="24" ry="21" fill="#cbb59c"/><ellipse cx="60" cy="95" rx="13" ry="14" fill="#f6efe6"/>`+paws('#f6efe6')+`<circle cx="60" cy="51" r="21" fill="#cbb59c"/><ellipse cx="55" cy="59" rx="6" ry="4.5" fill="#f6efe6"/><ellipse cx="65" cy="59" rx="6" ry="4.5" fill="#f6efe6"/><rect x="57.5" y="61" width="5" height="5" rx="1" fill="#fff"/><ellipse cx="60" cy="55" rx="3.2" ry="2.3" fill="#ff8fa3"/>`+E(51,47)+E(69,47)+C(46,56)+C(74,56)},
-{id:'peixe',pt:'Peixinho',br:'Peixinho',say:'um peixinho dourado',d:'um peixinho cor de laranja com barbatanas compridas e transparentes',
-s:`<circle cx="22" cy="36" r="4" stroke="#bfe9ff" stroke-width="1.6" fill="none"/><circle cx="15" cy="24" r="2.6" stroke="#bfe9ff" stroke-width="1.4" fill="none"/><circle cx="24" cy="14" r="1.8" stroke="#bfe9ff" stroke-width="1.2" fill="none"/><path d="M84 60L110 38Q103 60 110 82Z" fill="#ffab55"/><path d="M48 39Q62 18 80 41Z" fill="#ffab55"/><ellipse cx="58" cy="60" rx="32" ry="24" fill="#ff7a1f"/><ellipse cx="55" cy="69" rx="24" ry="11" fill="#ffad5c"/><path d="M68 50q4 5 0 10M76 50q4 5 0 10" stroke="#e8650f" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M58 66q10 12 20 5q-7-10-20-5z" fill="#ffd09a"/>`+E(40,55,5)+smile(36,66,4)+C(44,64)+`<path d="M20 98q10-6 20 0t20 0t20 0t20 0" stroke="#5fb3c4" stroke-width="2.5" fill="none" opacity=".7"/>`},
-{id:'leao',pt:'Leão',br:'Leão',say:'um leãozinho',d:'um leãozinho dourado com uma juba farta cor de caramelo',
-s:G+`<path d="M84 96q20 4 21-14" stroke="#e0a64f" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="105" cy="80" r="6" fill="#a8541a"/><ellipse cx="60" cy="92" rx="24" ry="19" fill="#e9b260"/><ellipse cx="60" cy="98" rx="12" ry="12" fill="#f7d89a"/>`+paws('#f0c070')+`<circle cx="60" cy="48" r="27" fill="#c86f22"/>`+mane()+`<circle cx="46" cy="33" r="6" fill="#f0c070"/><circle cx="74" cy="33" r="6" fill="#f0c070"/><circle cx="60" cy="50" r="19" fill="#f0c070"/><ellipse cx="60" cy="58" rx="10" ry="7" fill="#fbe3b0"/><path d="M56 53h8l-4 4z" fill="#6b3a1e"/>`+E(53,46)+E(67,46)+smile(60,60,4)+C(48,55)+C(72,55)},
-{id:'panda',pt:'Panda',br:'Panda',say:'um panda',d:'um panda fofo, branco com orelhas, braços, pernas e manchas dos olhos pretas',
-s:G+`<circle cx="41" cy="29" r="9" fill="#1f1f24"/><circle cx="79" cy="29" r="9" fill="#1f1f24"/><ellipse cx="60" cy="90" rx="25" ry="21" fill="#fafafa"/><ellipse cx="38" cy="88" rx="8" ry="13" fill="#1f1f24" transform="rotate(20 38 88)"/><ellipse cx="82" cy="88" rx="8" ry="13" fill="#1f1f24" transform="rotate(-20 82 88)"/>`+paws('#1f1f24')+`<ellipse cx="60" cy="48" rx="25" ry="22" fill="#fafafa"/><ellipse cx="49" cy="47" rx="7" ry="9" fill="#1f1f24" transform="rotate(-28 49 47)"/><ellipse cx="71" cy="47" rx="7" ry="9" fill="#1f1f24" transform="rotate(28 71 47)"/><circle cx="50" cy="46" r="3.2" fill="#fff"/><circle cx="70" cy="46" r="3.2" fill="#fff"/><circle cx="50.6" cy="46.4" r="1.7" fill="#1f1f24"/><circle cx="70.6" cy="46.4" r="1.7" fill="#1f1f24"/><ellipse cx="60" cy="56" rx="4" ry="3" fill="#1f1f24"/>`+smile(60,60,4)+C(43,57)+C(77,57)},
-{id:'coruja',pt:'Coruja',br:'Coruja',say:'uma coruja',d:'uma corujinha castanha de olhos grandes cor de mel e barriga clarinha às pintas',
-s:G+`<path d="M36 40L33 17L52 32z" fill="#8b5e3c"/><path d="M84 40L87 17L68 32z" fill="#8b5e3c"/><ellipse cx="60" cy="70" rx="30" ry="38" fill="#8b5e3c"/><path d="M31 60q-9 24 8 40q6-20-8-40z" fill="#6e4529"/><path d="M89 60q9 24-8 40q-6-20 8-40z" fill="#6e4529"/><ellipse cx="60" cy="86" rx="18" ry="21" fill="#ead6b4"/><path d="M52 80l3 3l3-3M62 80l3 3l3-3M56 90l3 3l3-3M66 90l3 3l3-3M52 99l3 3l3-3M62 99l3 3l3-3" stroke="#b8936a" stroke-width="1.8" fill="none"/><circle cx="47" cy="54" r="13" fill="#f4e6cc" stroke="#f2a93b" stroke-width="3"/><circle cx="73" cy="54" r="13" fill="#f4e6cc" stroke="#f2a93b" stroke-width="3"/>`+E(47,55,6)+E(73,55,6)+`<path d="M56 64h8l-4 8z" fill="#f2a93b"/><path d="M50 107l-3 5M50 107v6M50 107l3 5M70 107l-3 5M70 107v6M70 107l3 5" stroke="#f2a93b" stroke-width="2.4" stroke-linecap="round"/>`},
-{id:'golfinho',pt:'Golfinho',br:'Golfinho',say:'um golfinho',d:'um golfinho azul-acinzentado com a barriga clarinha e um sorriso',
-s:`<path d="M18 70Q30 40 64 40Q92 40 102 62L114 54Q108 68 112 82L100 74Q86 86 60 84Q38 84 30 74L18 76Z" fill="#6fa3c8"/><path d="M24 73Q42 82 62 80Q84 80 96 70Q80 74 62 72Q42 72 24 73Z" fill="#d7ecf7"/><path d="M58 41Q66 24 82 25Q72 32 74 44Z" fill="#5a8fb5"/><path d="M56 77q-2 14 10 16q-2-8 2-14z" fill="#5a8fb5"/>`+E(37,58,3.6)+`<path d="M20 71q7 4 15 1" stroke="#2a4a63" stroke-width="2.2" fill="none" stroke-linecap="round"/>`+C(40,66)+`<path d="M6 102q10-7 20 0t20 0t20 0t20 0t20 0t20 0" stroke="#8fd3ff" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="30" cy="94" r="2.5" fill="#bfe9ff"/><circle cx="92" cy="92" r="2" fill="#bfe9ff"/>`},
-{id:'dino',pt:'Dinossauro',br:'Dinossauro',say:'um dinossauro',d:'um dinossauro pequenino e simpático, verde, com placas cor de laranja nas costas e barriga amarelo-clara',
-s:G+`<path d="M78 96Q104 100 112 80Q100 92 80 86Z" fill="#5fb565"/><path d="M66 32l9-6l1 10zM76 42l10-4l-2 10zM84 55l10-2l-4 10zM88 70l9 1l-5 9zM96 84l8 3l-6 6z" fill="#ff9f43"/><ellipse cx="64" cy="85" rx="25" ry="22" fill="#6cc070"/><ellipse cx="58" cy="90" rx="13" ry="16" fill="#e8f0a8"/><ellipse cx="60" cy="62" rx="14" ry="16" fill="#6cc070"/><ellipse cx="48" cy="44" rx="23" ry="17" fill="#6cc070"/><circle cx="80" cy="80" r="3" fill="#57a85d"/><circle cx="84" cy="92" r="2.2" fill="#57a85d"/><circle cx="74" cy="70" r="2" fill="#57a85d"/><ellipse cx="44" cy="80" rx="6" ry="3.4" fill="#5fb565"/>`+paws('#5fb565')+E(42,40)+E(57,40)+`<circle cx="30" cy="46" r="1.3" fill="#2a1a14"/><circle cx="35" cy="47" r="1.3" fill="#2a1a14"/><path d="M32 53q12 7 24 0" stroke="#2a1a14" stroke-width="2.4" fill="none" stroke-linecap="round"/>`+C(36,49)+C(62,48)},
-{id:'unicornio',pt:'Unicórnio',br:'Unicórnio',say:'um unicórnio',d:'um unicórnio branco com crina e cauda cor-de-rosa, azul-clara e lilás, e um corno dourado às riscas',
-s:G+`<path d="M84 88q20 0 18 20q-8-5-14 0q2-9-4-20z" fill="#c8b3ff"/><path d="M86 92q12 2 12 12q-5-3-9 0z" fill="#ffb3d1"/><ellipse cx="60" cy="90" rx="25" ry="19" fill="#fdfaff"/>`+paws('#fdfaff')+`<ellipse cx="47" cy="111" rx="7" ry="2.6" fill="#e9c9a3"/><ellipse cx="73" cy="111" rx="7" ry="2.6" fill="#e9c9a3"/><path d="M72 24q20 10 14 36q-3 10-8 18q8-24-6-54z" fill="#b9d8ff"/><path d="M70 26q16 10 10 32q-2 6-6 10q6-22-4-42z" fill="#ffb3d1"/><ellipse cx="58" cy="49" rx="20" ry="22" fill="#fdfaff"/><path d="M44 31L46 15L55 28z" fill="#fdfaff"/><path d="M46 28L47 19L52 27z" fill="#ffc6da"/><path d="M72 31L70 15L61 28z" fill="#fdfaff"/><path d="M53 29L58 3L63 29z" fill="#ffd45c"/><path d="M55 23l6-3M56 16l5-2.5M57 10l3-1.5" stroke="#e8a91c" stroke-width="1.8" stroke-linecap="round"/><path d="M66 27q-14 0-20 12q12-6 20-4z" fill="#c8b3ff"/><ellipse cx="58" cy="62" rx="13" ry="9" fill="#ffe6ef"/><circle cx="54" cy="62" r="1.4" fill="#c58a9b"/><circle cx="62" cy="62" r="1.4" fill="#c58a9b"/>`+E(50,47)+E(66,47)+smile(58,66,4)+C(44,56)+C(72,56)},
-{id:'dragao',pt:'Dragão',br:'Dragão',say:'um dragãozinho',d:'um dragãozinho bebé, vermelho-alaranjado, simpático, com barriga amarela, asinhas cor de laranja e cornitos dourados',
-s:G+`<path d="M40 74L12 44L20 60L8 62L22 72L16 82L40 82z" fill="#f39c3d"/><path d="M80 74L108 44L100 60L112 62L98 72L104 82L80 82z" fill="#f39c3d"/><path d="M80 98q22 4 26-14" stroke="#e8553d" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M100 84l11-9v13z" fill="#ffd479"/><ellipse cx="60" cy="88" rx="24" ry="21" fill="#e8553d"/><ellipse cx="60" cy="94" rx="13" ry="14" fill="#ffd479"/><path d="M50 88h20M49 95h22M51 102h18" stroke="#f0b850" stroke-width="1.6"/>`+paws('#d9452f')+`<path d="M43 33l-5-15l12 10zM77 33l5-15l-12 10z" fill="#ffd479"/><path d="M53 29l3-8l3 8zM59 27l3-9l3 9zM65 29l3-8l2 8z" fill="#ffd479"/><ellipse cx="60" cy="47" rx="23" ry="20" fill="#e8553d"/><ellipse cx="60" cy="58" rx="14" ry="9" fill="#f26c52"/><circle cx="55" cy="56" r="1.5" fill="#7a2516"/><circle cx="65" cy="56" r="1.5" fill="#7a2516"/>`+E(50,44)+E(70,44)+smile(60,61,5)+C(43,53)+C(77,53)},
-{id:'foguetao',pt:'Foguetão',br:'Foguete',say:'um foguetão',d:'um foguetão branco e vermelho com uma janelinha redonda e uma chama dourada suave',
-s:`<path d="M47 92Q60 124 73 92Z" fill="#ffb52e"/><path d="M53 92Q60 114 67 92Z" fill="#fff1a8"/><path d="M42 68L26 96L44 90z" fill="#e8453c"/><path d="M78 68L94 96L76 90z" fill="#e8453c"/><path d="M60 8Q86 30 80 92H40Q34 30 60 8Z" fill="url(#gr)"/><path d="M60 8Q74 20 77.5 34H42.5Q46 20 60 8Z" fill="#e8453c"/><rect x="40" y="82" width="40" height="7" fill="#e8453c"/><path d="M60 82V92" stroke="#c9372f" stroke-width="2"/><circle cx="60" cy="56" r="13" fill="#7fc8e8" stroke="#b9c2d0" stroke-width="4"/>`+E(55,54,2.6)+E(65,54,2.6)+smile(60,60,4)+`<circle cx="45" cy="40" r="1.6" fill="#b9c2d0"/><circle cx="75" cy="40" r="1.6" fill="#b9c2d0"/><circle cx="44" cy="74" r="1.6" fill="#b9c2d0"/><circle cx="76" cy="74" r="1.6" fill="#b9c2d0"/>`}
-];
-const aSvg=a=>`<svg viewBox="0 0 120 120" aria-hidden="true">${a.s}</svg>`;
-const twk=`<svg class="twk" viewBox="0 0 120 120" aria-hidden="true">${spark(14,20,.55)}${spark(108,30,.45,'#ffe08a')}${spark(100,104,.5)}${spark(12,96,.38,'#ffe08a')}</svg>`;
-const kAnimal=a=>`<div class="halo"></div>${twk}${aSvg(a)}`;
-
-/* ---------- places ---------- */
-const pine=(x,b,h,c,top)=>`<path d="M${x} ${b-h}L${x+h*.33} ${b}H${x-h*.33}Z" fill="${c}"/>`+(top?`<path d="M${x} ${b-h}L${x+h*.12} ${b-h*.62}Q${x} ${b-h*.55} ${x-h*.12} ${b-h*.62}Z" fill="#fff"/>`:'');
-const stars=(n,seed,max=120)=>{let s='',r=seed;for(let i=0;i<n;i++){r=(r*9301+49297)%233280;const x=r/233280*320;r=(r*9301+49297)%233280;const y=r/233280*max;s+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(i%3?0.9:1.5)}" fill="#fff" opacity="${i%2?.5:.9}"/>`}return s};
-const P=[
-{id:'mar',n:'O mar',go:'ao mar',d:'o fundo do mar calmo, à noite, com a lua a brilhar na água',
-s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(26,3,100)}<circle cx="236" cy="52" r="20" fill="#fff3cf"/><rect y="112" width="320" height="88" fill="url(#gsea)"/><path d="M222 122h28M214 133h44M226 144h22M218 157h36" stroke="#fff3cf" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M0 128q20-6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0M0 168q20-6 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" stroke="#5fb3c4" stroke-width="2" fill="none" opacity=".5"/><path d="M62 118h52l-9 11H71z" fill="#e8b27a"/><path d="M88 118V84l20 30z" fill="#fdf3dc"/><path d="M86 118V90l-14 24z" fill="#ffd4a3"/>`},
-{id:'floresta',n:'A floresta',go:'à floresta',d:'uma floresta tranquila de pinheiros, cheia de pirilampos dourados',
-s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(20,7,80)}<circle cx="70" cy="40" r="14" fill="#fff3cf"/>`+[20,60,100,150,200,240,290].map((x,i)=>pine(x,150,70+(i%2)*20,'#1d5b5a')).join('')+`<rect y="148" width="320" height="52" fill="#0e3d3e"/>`+[0,50,110,180,250,310].map((x,i)=>pine(x,190,90+(i%3)*14,'#0c3132')).join('')+`<rect y="186" width="320" height="14" fill="#0a2829"/>`+[[60,120],[130,96],[210,130],[260,100],[170,160],[95,165],[290,150]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="5" fill="#ffd56a" opacity=".25"/><circle cx="${x}" cy="${y}" r="2" fill="#fff1a8"/>`).join('')},
-{id:'estrelas',n:'As estrelas',go:'às estrelas',d:'uma viagem lá no alto, entre as estrelas, planetas e a Lua',
-s:`<rect width="320" height="200" fill="url(#gsp)"/>${stars(60,11,200)}<circle cx="96" cy="112" r="36" fill="#ff9f7a"/><path d="M62 104q34 8 68-4" stroke="#ffc4a3" stroke-width="7" fill="none" opacity=".7"/><path d="M64 124q30 6 62-2" stroke="#e97f5e" stroke-width="5" fill="none" opacity=".7"/><ellipse cx="96" cy="112" rx="62" ry="14" stroke="#ffe3b8" stroke-width="5" fill="none" transform="rotate(-14 96 112)"/><circle cx="244" cy="62" r="16" fill="#cfe7ff"/><circle cx="238" cy="58" r="3" fill="#a9c9e8"/><circle cx="250" cy="68" r="2" fill="#a9c9e8"/><path d="M210 150l60-26" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="272" cy="123" r="4" fill="#fff"/>`+spark(200,40,.8)+spark(290,170,.6,'#ffe08a')},
-{id:'castelo',n:'O castelo',go:'ao castelo',d:'um castelo antigo e acolhedor no alto de uma colina, com janelas iluminadas',
-s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(28,5,110)}<circle cx="262" cy="46" r="17" fill="#fff3cf"/><path d="M0 168Q160 116 320 168V200H0Z" fill="#16484f"/><rect x="128" y="92" width="64" height="58" fill="#4b7f89"/><rect x="112" y="70" width="22" height="80" fill="#5a909a"/><rect x="186" y="70" width="22" height="80" fill="#5a909a"/><rect x="150" y="62" width="20" height="40" fill="#5a909a"/><path d="M108 72L123 44L138 72zM182 72L197 44L212 72zM146 64L160 36L174 64z" fill="#ff8a73"/><path d="M160 36V24l12 4l-12 4" stroke="#fdf3dc" stroke-width="1.5" fill="#ffcf5c"/><rect x="118" y="88" width="10" height="14" rx="5" fill="#ffd66b"/><rect x="192" y="88" width="10" height="14" rx="5" fill="#ffd66b"/><rect x="155" y="74" width="10" height="13" rx="5" fill="#ffd66b"/><rect x="138" y="104" width="10" height="12" rx="5" fill="#ffd66b"/><rect x="172" y="104" width="10" height="12" rx="5" fill="#ffd66b"/><path d="M150 150v-20a10 10 0 0 1 20 0v20z" fill="#2c4f57"/><path d="M128 92h64M128 92v-6h8v6M146 92v-6h8v6M164 92v-6h8v6M182 92v-6h10v6" stroke="#4b7f89" stroke-width="0" fill="#4b7f89"/><path d="M0 186Q160 160 320 186V200H0Z" fill="#0d343b"/>`},
-{id:'neve',n:'A neve',go:'à neve',d:'uma montanha coberta de neve fofinha, com flocos a cair devagar',
-s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(22,9,90)}<path d="M0 120L60 70L110 112L170 54L240 116L290 80L320 100V200H0Z" fill="#b8d6e2"/><path d="M60 70L74 82L66 80L58 86L50 80zM170 54L186 70L176 68L168 76L158 68z" fill="#fff"/><path d="M0 150Q80 118 170 146T320 138V200H0Z" fill="url(#gsn)"/>`+[40,70,250,282].map((x,i)=>pine(x,156,46+(i%2)*10,'#1d5b5a',1)).join('')+`<circle cx="160" cy="166" r="16" fill="#fff"/><circle cx="160" cy="140" r="11" fill="#fff"/><circle cx="156" cy="138" r="1.4" fill="#2a1a14"/><circle cx="164" cy="138" r="1.4" fill="#2a1a14"/><path d="M160 141l7 2l-7 1z" fill="#ff9f43"/><path d="M150 148q10 4 20 0" stroke="#ff8a73" stroke-width="4" fill="none" stroke-linecap="round"/>`+[[30,40],[90,30],[140,80],[210,36],[270,60],[300,20],[120,20],[230,90]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.4" fill="#fff" opacity=".9"/>`).join('')},
-{id:'avos',n:'A casa dos avós',go:'à casa dos avós',d:'a casa dos avós em Portugal, branca com telhado de telha e uma laranjeira no quintal',
-s:`<rect width="320" height="200" fill="url(#gs)"/>${stars(24,13,90)}<circle cx="60" cy="44" r="15" fill="#fff3cf"/><path d="M0 160Q160 132 320 158V200H0Z" fill="#1c4d45"/><rect x="104" y="100" width="108" height="66" fill="#f6ead2"/><rect x="104" y="156" width="108" height="8" fill="#3d7cc9"/><path d="M104 160h108" stroke="#fff" stroke-width="1" stroke-dasharray="4 4" opacity=".6"/><rect x="184" y="64" width="12" height="24" fill="#c9552f"/><path d="M190 60q-6-8 2-14q-4 8 4 10" stroke="#e8eef0" stroke-width="2.5" fill="none" opacity=".5"/><path d="M94 104L158 62L222 104z" fill="#d9653b"/><path d="M104 98L158 64L212 98" stroke="#b84d2a" stroke-width="2" fill="none"/><rect x="118" y="114" width="24" height="24" fill="#ffd66b"/><rect x="174" y="114" width="24" height="24" fill="#ffd66b"/><path d="M130 114v24M118 126h24M186 114v24M174 126h24" stroke="#3d7cc9" stroke-width="2.5"/><path d="M148 166v-30a10 10 0 0 1 20 0v30z" fill="#3d7cc9"/><rect x="250" y="120" width="7" height="44" fill="#6b4a2e"/><circle cx="254" cy="112" r="26" fill="#2f7a4c"/><circle cx="244" cy="104" r="3.6" fill="#ff9f2e"/><circle cx="262" cy="112" r="3.6" fill="#ff9f2e"/><circle cx="250" cy="122" r="3.6" fill="#ff9f2e"/><circle cx="268" cy="98" r="3.6" fill="#ff9f2e"/>`}
-];
-const pSvg=(p,bg)=>`<svg ${bg?'class="bg" preserveAspectRatio="xMidYMid slice"':''} viewBox="0 0 320 200" aria-hidden="true">${p.s}</svg>`;
-
-/* ---------- voz: Gemini ---------- */
-const GB='https://generativelanguage.googleapis.com/v1beta/models/';
-const TTSM=['gemini-3.1-flash-tts-preview','gemini-3.8-flash-tts'];
-const TXTM=['gemini-3.5-flash-lite','gemini-3.6-flash'];
-let ttsI=0,txtI=0;
-const AU=new Audio();AU.preload='auto';AU.setAttribute('playsinline','');
-const SIL='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
-let unlocked=false,paused=false,onLineCb=null,endCb=null,playTok=0,storyTok=0,sayTok=0;const cache=new Map();
-let AC=null,CUR=null;const RAWS=new Map();
-function unlock(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state!=='running'&&!paused)AC.resume();const sb=AC.createBufferSource();sb.buffer=AC.createBuffer(1,1,22050);sb.connect(AC.destination);sb.start(0)}catch(e){}
-  if(unlocked)return;unlocked=true;try{AU.src=SIL;const p=AU.play();if(p)p.catch(()=>{unlocked=false})}catch(e){unlocked=false}}
-document.addEventListener('touchend',unlock,{passive:true});document.addEventListener('click',unlock);
-function setVst(t){const v=document.getElementById('vst');if(v)v.textContent=t;const w=document.getElementById('wc');if(w)w.textContent=t}
-function voiceMsg(t){let m=$('#vmsg');if(!m){m=document.createElement('div');m.id='vmsg';m.setAttribute('role','status');m.style.cssText='position:fixed;left:16px;right:16px;top:max(70px,calc(env(safe-area-inset-top) + 60px));z-index:50;margin:auto;max-width:460px;padding:14px 16px;border-radius:18px;background:#ffcf5c;color:#4a2a05;font-weight:800;text-align:center;font-size:15px';m.onclick=()=>m.style.display='none';document.body.appendChild(m)}m.textContent=t;m.style.display=t?'block':'none';clearTimeout(m._t);if(t)m._t=setTimeout(()=>m.style.display='none',8000)}
-function keysOk(){if(!gk()){voiceMsg('Falta a chave do Gemini. Toca em «Pais» para a pôr.');return false}return true}
-async function gem(models,idx,body){
-  let last;for(let n=idx();n<models.length;n++){
-    const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);let r;
-    try{r=await fetch(GB+models[n]+':generateContent?key='+encodeURIComponent(gk()),{method:'POST',signal:ac.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(body,(k,v)=>k==='_w'?undefined:v)})}
-    catch(e){clearTimeout(to);last=new Error(e.name==='AbortError'?'o Gemini demorou demasiado':'sem ligação à internet ('+e.message+')');continue}
-    clearTimeout(to);
-    if(r.ok){const j=await r.json();if(body.generationConfig&&body.generationConfig.responseModalities&&!((j.candidates||[])[0]?.content?.parts||[]).some(x=>x.inlineData)){last=new Error('a Google não devolveu a voz ('+((j.candidates||[])[0]?.finishReason||'?')+')');continue}idx(n);return j}
-    let m='',raw='';try{raw=await r.text();const j=JSON.parse(raw);m=j.error&&j.error.message||''}catch(e){}
-    if(r.status===429&&/PerDay|per.?day|daily/i.test(raw)){last=new Error('acabaram as histórias grátis de hoje, amanhã há mais');continue}
-    if(r.status===429){if(!body._w||body._w<2){const w=Math.min(60,+((m.match(/retry in ([\d.]+)s/i)||[])[1]||20));body._w=(body._w||0)+1;setVst('O Gemini pediu para esperar '+Math.ceil(w)+' segundos…');await new Promise(z=>setTimeout(z,w*1000+500));n--;continue}
-      throw new Error(/per.?day|daily/i.test(m)?'acabaram as histórias grátis de hoje, amanhã há mais':'o Gemini está ocupado, tenta daqui a um minuto')}
-    if(r.status===400&&/API key/i.test(m))throw new Error('a chave do Gemini não é válida');
-    if(r.status===403)throw new Error('a chave do Gemini não tem acesso ('+m.slice(0,80)+')');
-    last=new Error('Gemini '+r.status+(m?': '+m.slice(0,100):''));
-  }throw last||new Error('Gemini sem resposta')}
-function b64u8(b){const s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u}
-function pcmWav(pcm,rate){const h=new ArrayBuffer(44),d=new DataView(h),w=(o,t)=>{for(let i=0;i<t.length;i++)d.setUint8(o+i,t.charCodeAt(i))};
-  w(0,'RIFF');d.setUint32(4,36+pcm.length,true);w(8,'WAVE');w(12,'fmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,rate,true);d.setUint32(28,rate*2,true);d.setUint16(32,2,true);d.setUint16(34,16,true);w(36,'data');d.setUint32(40,pcm.length,true);
-  return new Blob([h,pcm],{type:'audio/wav'})}
-function styleTxt(){return prof.var==='pt-BR'?'Lê em português do Brasil, devagar, com voz calma e carinhosa, como quem conta uma história de embalar a uma criança':'Lê em português de Portugal, com sotaque europeu de Lisboa, nunca brasileiro, devagar, com voz calma e carinhosa, como quem conta uma história de embalar a uma criança'}
-async function ttsUrl(text){const v=prof.gv||'Zephyr',k=v+'|'+prof.var+'|'+text;if(cache.has(k))return cache.get(k);
-  const p=(async()=>{const j=await gem(TTSM,n=>n===undefined?ttsI:(ttsI=n),{contents:[{parts:[{text}]}],generationConfig:{responseModalities:['AUDIO'],speechConfig:{voiceConfig:{prebuiltVoiceConfig:{voiceName:v}}}}});
-    const part=((j.candidates||[])[0]?.content?.parts||[]).find(x=>x.inlineData);if(!part)throw new Error('o Gemini não devolveu áudio');
-    const mt=part.inlineData.mimeType||'',raw=b64u8(part.inlineData.data);
-    const blob=/wav/i.test(mt)?new Blob([raw],{type:'audio/wav'}):/mpeg|mp3/i.test(mt)?new Blob([raw],{type:'audio/mpeg'}):pcmWav(raw,+((mt.match(/rate=(\d+)/)||[])[1]||24000));
-    const url=URL.createObjectURL(blob);RAWS.set(url,{raw,mt});return url})();
-  cache.set(k,p);p.catch(()=>cache.delete(k));return p}
-async function toBuffer(u){const {raw,mt}=RAWS.get(u);const h=String.fromCharCode(...raw.slice(0,4));
-  if(h==='RIFF'||h.startsWith('ID3')||h==='OggS'||(raw[0]===255&&(raw[1]&224)===224))return await AC.decodeAudioData(raw.slice().buffer);
-  const rate=+((mt.match(/rate=(\d+)/)||[])[1]||24000),n=raw.length>>1,dv=new DataView(raw.buffer,raw.byteOffset,n*2),b=AC.createBuffer(1,n,rate),ch=b.getChannelData(0);
-  for(let i=0;i<n;i++)ch[i]=dv.getInt16(i*2,true)/32768;return b}
-function playUrl(u){if(AC&&RAWS.has(u))return playWA(u);return playEl(u)}
-function playWA(u){const tok=++playTok;return new Promise(async(res,rej)=>{try{if(AC.state!=='running'&&!paused)await AC.resume();const buf=await toBuffer(u);if(tok!==playTok)return res();
-  const src=AC.createBufferSource();src.buffer=buf;src.connect(AC.destination);src.onended=()=>{if(tok===playTok){CUR=null;res()}};try{CUR&&CUR.stop()}catch(e){}CUR=src;src.start()}
-  catch(e){if(tok===playTok)rej(new Error('o iPhone não conseguiu ler o áudio ('+(RAWS.get(u)||{}).mt+': '+e.message+')'))}})}
-function playEl(u){const tok=++playTok;return new Promise((res,rej)=>{AU.onended=()=>{if(tok===playTok)res()};AU.onerror=()=>{if(tok===playTok)rej(new Error('o iPhone não conseguiu tocar o áudio ('+((RAWS.get(u)||{}).mt||'?')+')'))};AU.src=u;const p=AU.play();if(p)p.catch(e=>{if(tok===playTok)rej(new Error('toca no ecrã para deixar o Kiko falar'))})})}
-function vErr(e){const t=String(e&&e.message||e);setVst('Voz: '+t);voiceMsg('A voz falhou: '+t);const b=document.getElementById('txtIn');if(b&&document.getElementById('story').classList.contains('on')){let x=document.getElementById('verr');if(!x){x=document.createElement('p');x.id='verr';x.className='note';x.style.cssText='color:#ffcf5c;font-weight:800';b.prepend(x)}x.textContent='A voz falhou: '+t}}
-function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{AU.pause()}catch(e){}try{CUR&&CUR.stop()}catch(e){}CUR=null;paused=false;try{AC&&AC.state==='suspended'&&AC.resume()}catch(e){}}
-async function say(text){/* desligado: a quota grátis fica toda para a história */}
-async function readStory(lines,onLine,onEnd){
-  stopVoice();if(!keysOk())return;const tok=++storyTok;onLineCb=onLine;endCb=onEnd;
-  try{setVst('O Kiko está a preparar a voz… (uns 30 segundos)');
-    /* a história inteira num só pedido falha na voz 3 (SAFETY ao fim de 60 s); em 2 metades pedidas ao mesmo tempo funciona e começa a tocar mais cedo */
-    const h=Math.ceil(lines.length/2),parts=[lines.slice(0,h),lines.slice(h)].filter(x=>x.length).map(x=>ttsUrl(x.join('\n\n')));parts.forEach(p=>p.catch(()=>{}));
-    for(let i=0;i<parts.length;i++){if(i&&!(await Promise.race([parts[i].then(()=>1,()=>1),new Promise(z=>setTimeout(()=>z(0),50))])))setVst('O Kiko está a preparar o resto da história…');
-      const u=await parts[i];if(tok!==storyTok)return;setVst('Voz do Kiko pronta');if(!i)onLine('l0');else onLine('l'+h);await playUrl(u);if(tok!==storyTok)return}
-    if(tok===storyTok){endCb=null;onEnd()}}
-  catch(e){if(tok===storyTok)vErr(e)}
-}
-function pauseVoice(){paused=!paused;try{if(CUR&&AC){paused?AC.suspend():AC.resume()}else{paused?AU.pause():AU.play()}}catch(e){}return paused}
-
-/* ---------- IA: Gemini ---------- */
-async function aiText(text){const j=await gem(TXTM,n=>n===undefined?txtI:(txtI=n),{contents:[{parts:[{text}]}],generationConfig:{temperature:1,responseMimeType:'application/json'}});
-  return ((j.candidates||[])[0]?.content?.parts||[]).map(x=>x.text||'').join('')}
-function prompt(a,p){
-  const br=prof.var==='pt-BR';
-  const prev=hist.slice(-8).map((h,i)=>`${i+1}. «${h.titulo}» (${h.animal}, ${h.lugar}): ${h.resumo}`).join('\n')||'nenhuma ainda';
-  const last=hist[hist.length-1];
-  return `És o Kiko: um pequeno pirilampo mágico, dourado e sorridente, que voa e se transforma em animais. Fala-se sempre do Kiko no masculino («o Kiko», «ele»). Não és uma fada, não tens asas de fada nem varinha. Escreves histórias de embalar para crianças.
-
-Escreve UMA história de embalar nova em ${br?'português do Brasil (vocabulário e gramática do Brasil, tratamento por «você»)':'português de Portugal (português europeu: tratamento por «tu», vocabulário de Portugal, como «pequeno-almoço», «autocarro», «casa de banho», «miúdo»; nunca gerúndio à brasileira)'}.
-
-Criança: ${prof.nome}${prof.idade?', '+prof.idade+' anos':''}.
-Família que pode aparecer (usa só estas pessoas e só estes nomes, não inventes outros familiares nem nomes): ${prof.fam||'não indicada; não metas familiares com nome'}.
-Animais lá de casa: ${prof.anim?prof.anim+' (respeita exatamente a espécie e o nome)':'nenhum; o Kiko é o animal de estimação e o melhor amigo da criança'}.
-Hoje o Kiko transformou-se em ${a.d}, sempre com um brilho dourado suave à volta, para se perceber que é o Kiko.
-Lugar desta noite: ${p.d}.
-${prof.tema?'Tema que os pais pediram para esta noite: '+prof.tema+'.':''}
-${prof.serie&&last?`Esta história é o episódio seguinte de uma série: continua com carinho a partir da última história («${last.titulo}»: ${last.resumo}), lembrando-a numa frase no início.`:''}
-
-Histórias anteriores (não repitas enredos, imagens nem frases destas):
-${prev}
-
-Regras:
-- 350 a 450 palavras, em 7 a 9 parágrafos curtos, com frases simples para uma criança de ${prof.idade||'3 a 9'} anos.
-- Tom calmo, carinhoso e mágico. Nada de medo, perigo, violência, vilões, sustos, doenças ou tristeza.
-- O ritmo vai abrandando: os últimos parágrafos são cada vez mais lentos e sonolentos, com respirações, bocejos e silêncio.
-- O último parágrafo termina com o Kiko a voltar a ser pirilampo, a apagar a sua luzinha devagarinho e a dizer exatamente «Boa noite, ${prof.nome}.» como últimas palavras da história.
-
-Responde só com JSON válido, sem markdown, neste formato:
-{"titulo":"título curto e bonito","resumo":"uma frase que resume a história, para te lembrares dela","paragrafos":["...","..."]}`;
-}
-function parseStory(t){
-  let s=String(t||'').replace(/```json|```/g,'');const i=s.indexOf('{'),j=s.lastIndexOf('}');
-  try{const o=JSON.parse(s.slice(i,j+1));if(Array.isArray(o.paragrafos)&&o.paragrafos.length>2)return o}catch(e){}
-  const ps=s.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);return ps.length>2?{titulo:'Uma história do Kiko',resumo:ps[0].slice(0,140),paragrafos:ps}:null;
-}
-function localStory(a,p){
-  const n=prof.nome,k=a.say,em=k.replace(/^um /,'num ').replace(/^uma /,'numa ');
-  const used=store.get('used',{});const pick=(key,arr)=>{const u=used[key]||[];let c=arr.map((_,i)=>i).filter(i=>!u.includes(i));if(!c.length){c=arr.map((_,i)=>i);used[key]=[]}const i=c[Math.floor(Math.random()*c.length)];used[key]=(used[key]||[]).concat(i).slice(-(arr.length-1));return arr[i]};
-  const O=[
-  `Naquela noite, quando a lua espreitou pela janela, apareceu no quarto de ${n} um pirilampo dourado. Era o Kiko! Deu três voltinhas no ar e — plim! — transformou-se ${em}.`,
-  `${n} já estava de pijama quando ouviu um tlim-tlim baixinho debaixo da almofada. Lá estava o Kiko, a brilhar como um pirilampo. — Hoje vou ser ${k} — sussurrou, e transformou-se num piscar de olhos.`,
-  `O relógio da sala fez tic-tac, tic-tac, e uma faísca dourada saltou da estante dos livros. — Boa noite, ${n}! — disse o Kiko, enquanto se transformava ${em}, todo envolvido em brilho.`,
-  `Lá fora caía uma chuvinha mansa. Dentro do quarto, o Kiko acendeu-se devagar ao pé da cama de ${n} e, a sorrir, transformou-se ${em}, com um brilho dourado à volta.`,
-  `${n} contou até três de olhos fechados. Quando os abriu, o Kiko já estava ali, a flutuar, e transformou-se ${em} tão fofo que ${n} se riu baixinho.`,
-  `Uma estrela pequenina desceu do céu e pousou no parapeito da janela. Não era uma estrela: era o Kiko! Espreguiçou-se, brilhou e transformou-se ${em}.`];
-  const V=[
-  `— Queres vir comigo ${p.go}? — perguntou o Kiko. ${n} disse que sim com a cabeça, e os dois partiram numa bolha de luz quentinha.`,
-  `O Kiko abriu um caminho de pó dourado no ar. ${n} subiu para cima dele e foram deslizando, como num escorrega muito lento, ${p.go}.`,
-  `— Segura-te bem — disse o Kiko. Uma nuvem macia como algodão apareceu à janela e levou-os, sem pressa nenhuma, ${p.go}.`,
-  `O Kiko soprou devagarinho e o quarto encheu-se de bolinhas de sabão brilhantes. ${n} entrou na maior de todas e flutuaram juntos ${p.go}.`,
-  `Um barquinho de papel cresceu, cresceu, até ficar do tamanho de uma cama. ${n} e o Kiko sentaram-se lá dentro e navegaram pelo céu ${p.go}.`];
-  const S={
-  mar:[`No mar, a água estava calma e a lua desenhava um caminho de prata nas ondas. Um cardume de peixinhos coloridos veio dizer olá.`,`Na praia, a areia ainda estava morna do sol. As ondinhas iam e vinham, chuá, chuá, como quem embala um bebé.`,`Uma tartaruga velhinha e simpática apareceu à tona e convidou-os a ver as conchas que brilhavam no fundo do mar.`],
-  floresta:[`Na floresta, os pinheiros cheiravam a resina e os pirilampos acendiam-se um a um, como velinhas pequeninas.`,`Um esquilo de cauda fofa mostrou-lhes a sua casinha num tronco oco, cheia de pinhas e bolotas guardadas para o inverno.`,`No meio da floresta havia um lago tão parado que parecia um espelho, e lá dentro dormia a lua.`],
-  estrelas:[`Lá no alto, as estrelas eram ainda maiores e cantavam uma canção muito baixinha, que só se ouvia de olhos fechados.`,`Passaram ao lado de um planeta cor de laranja com um anel à volta, e o Kiko deixou ${n} tocar-lhe com a pontinha do dedo.`,`A Lua acenou-lhes de longe e deu-lhes uma fatia de queijo de luar, que sabia a leite morno com mel.`],
-  castelo:[`O castelo tinha janelas acesas e torres com bandeirinhas. Lá dentro, a lareira estalava baixinho, crec, crec.`,`Nas escadas em caracol do castelo, cada degrau fazia um som diferente, como as teclas de um piano.`,`Na torre mais alta havia uma biblioteca com livros que se abriam sozinhos e contavam histórias em voz baixa.`],
-  neve:[`A neve era fofa como açúcar em pó e fazia crunch, crunch, a cada passo. Os flocos caíam devagar, cada um diferente do outro.`,`Construíram juntos um boneco de neve com um cachecol vermelho, e ele piscou-lhes o olho, a sorrir.`,`Escorregaram por uma colina branquinha, muito devagar, e no fim havia uma cabana com chocolate quente à espera.`],
-  avos:[`Na casa dos avós, cheirava a bolo acabado de fazer e a laranjas do quintal. Havia uma manta macia em cima do sofá.`,`No quintal dos avós, a laranjeira estava cheia de laranjas que brilhavam ao luar como pequenas lanternas.`,`Na cozinha dos avós, a chaleira cantava baixinho e havia uma caneca de leite morno com o nome de ${n}.`]};
-  const F=prof.fam?[`${n} lembrou-se de ${prof.fam.split(/,| e /)[0].trim()} e sorriu, porque sabia que estava a pensar nele com carinho.`]:[];
-  const D=[
-  `O Kiko encontrou uma pedrinha lisa que brilhava como a lua e deu-a a ${n}. — Guarda-a. É uma pedrinha de sonhos bons.`,
-  `Juntos, contaram as estrelas: uma, duas, três… até perderem a conta, e riram-se tanto que até o vento se riu com eles.`,
-  `O Kiko ensinou a ${n} um segredo: quando se respira devagar, o coração fica calmo e quentinho, como uma chávena de chá.`,
-  `Ajudaram um passarinho perdido a encontrar o ninho. A mãe passarinho agradeceu com uma canção de embalar.`,
-  `${n} fez um desejo baixinho, e o Kiko guardou-o numa caixinha de luz, para ficar a brilhar a noite toda.`,
-  `Apanharam um bocadinho de luar com as mãos e espalharam-no pelo caminho, para nunca se perderem.`].concat(F);
-  const Z=[
-  `Pouco a pouco, os olhos de ${n} foram ficando pesados. O Kiko bocejou também, um bocejo grande e quentinho.`,
-  `O vento cantava baixinho, e ${n} sentiu os braços e as pernas a ficarem leves, leves, como penas.`,
-  `As estrelas começaram a apagar-se uma a uma, porque também elas iam dormir. ${n} deu um bocejo pequenino.`,
-  `Tudo à volta ficou em silêncio, um silêncio bom e macio, e ${n} encostou a cabeça ao Kiko.`];
-  const R=[
-  `Voltaram para casa sem pressa nenhuma. ${n} aconchegou-se debaixo do edredão e o Kiko voltou a ser um pirilampo dourado.`,
-  `A viagem de volta foi tão suave que ${n} quase não deu por ela. Já na cama, o Kiko encolheu-se até ser outra vez um pirilampo.`,
-  `Num instante estavam outra vez no quarto. O Kiko ajeitou a almofada de ${n} e transformou-se de novo num pirilampo pequenino.`];
-  const E=[
-  `A luz do pirilampo foi ficando mais fraca, mais fraca, como uma vela a adormecer. — Boa noite, ${n}.`,
-  `O Kiko deu um último brilho, quentinho como um abraço, e apagou-se devagar. — Boa noite, ${n}.`,
-  `— Até amanhã — sussurrou o Kiko, e a sua luz apagou-se com um sorriso. — Boa noite, ${n}.`];
-  const sc=S[p.id]||S.mar;const s1=pick('s'+p.id,sc);let s2=pick('s'+p.id,sc);
-  const out={titulo:`${a.pt} e ${p.n.toLowerCase()}`,resumo:`O Kiko, transformado em ${k}, levou ${n} ${p.go}.`,local:true,paragrafos:[pick('o',O),pick('v',V),s1,s2!==s1?s2:pick('d',D),pick('d',D),pick('z',Z),pick('r',R),pick('e',E)]};
-  store.set('used',used);return out;
-}
-
-/* ---------- screens ---------- */
-let curA=null,curP=null,story=null,ler=false,gen=0;
-function show(id){document.body.classList.toggle('home',id==='start');$$('.scr').forEach(s=>s.classList.toggle('on',s.id===id));if(id!=='story')stopVoice();}
-function animalName(a){return prof.var==='pt-BR'?a.br:a.pt}
-function renderAnimals(){$('#aGrid').innerHTML=A.map((a,i)=>`<button class="an" style="--i:${i}" data-a="${i}" aria-label="${esc(animalName(a))}">${aSvg(a)}<span>${esc(animalName(a))}</span></button>`).join('')}
-function renderPlaces(){$('#pGrid').innerHTML=P.map((p,i)=>`<button class="pl" style="--i:${i}" data-p="${i}">${pSvg(p)}<span>${esc(p.n)}</span></button>`).join('')}
-renderAnimals();renderPlaces();
-function hello(){$('#hello').textContent=prof.nome?`Olá, ${prof.nome}!`:'Olá!'}
-hello();
-if(!gk())setVst('Falta pôr a chave do Gemini na área Pais');
-
-$('#startKiko').addEventListener('click',()=>{if(!prof.nome){openPais();voiceMsg('Primeiro escreve o nome da criança e guarda a ficha.');return}show('animals');say(`Olá, ${prof.nome}! Em que é que me transformo hoje?`)});
-$$('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
-$('#aKiko').addEventListener('click',()=>say('Em que é que me transformo hoje?'));
-
-$('#aGrid').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;curA=A[+b.dataset.a];transform(curA)});
-function transform(a){
-  const tf=$('#tf'),o=$('#tfOrb'),r=$('#tfRing'),an=$('#tfAnimal'),sy=$('#tfSay'),st=$('#stage');
-  stopVoice();
-  $$('#stage .sp').forEach(x=>x.remove());
-  an.innerHTML=kAnimal(a);an.className='ka';o.className='kiko';r.className='ring';sy.className='';sy.textContent='';
-  tf.classList.add('on');
-  requestAnimationFrame(()=>{o.classList.add('spin')});
-  setTimeout(()=>{
-    r.classList.add('go');
-    let h='';const cs=['#fff4c2','#ffd56a','#ffffff','#ffb93a'];
-    for(let i=0;i<30;i++){const ang=Math.random()*Math.PI*2,d=90+Math.random()*120;h+=`<svg class="sp go" viewBox="-10 -10 20 20" style="--x:${(Math.cos(ang)*d).toFixed(0)}px;--y:${(Math.sin(ang)*d).toFixed(0)}px;animation-delay:${(Math.random()*.15).toFixed(2)}s;width:${10+Math.random()*16}px;height:auto"><use href="#spk" fill="${cs[i%4]}"/></svg>`}
-    st.insertAdjacentHTML('beforeend',h);
-    an.classList.add('go');
-  },1050);
-  setTimeout(()=>{const t=`Tcharan! Agora sou ${a.say}!`;sy.textContent=t;sy.classList.add('on');say(t)},1500);
-  setTimeout(()=>{tf.classList.remove('on');$('#pKiko').innerHTML=kAnimal(a);show('places');setTimeout(()=>say('Para onde vamos hoje?'),150)},3900);
-}
-$('#tf').addEventListener('click',()=>{});
-$('#pKiko').addEventListener('click',()=>say('Para onde vamos hoje?'));
-$('#pGrid').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;curP=P[+b.dataset.p];openStory()});
-
-function openStory(){
-  const sc=$('#scene');sc.querySelectorAll('svg.bg').forEach(x=>x.remove());sc.insertAdjacentHTML('afterbegin',pSvg(curP,true));
-  $('#sKiko').innerHTML=kAnimal(curA);
-  ler=false;$('#txt').classList.remove('ler');setRead();
-  show('story');makeStory();
-}
-async function makeStory(){
-  const my=++gen;story=null;stopVoice();setPause(false);
-  const box=$('#txtIn');
-  box.innerHTML=`<div id="wait"><div class="dots"><i></i><i></i><i></i></div><b>O Kiko está a inventar uma história nova…</b><span id="wc">A pensar…</span></div>`;
-  say(`Vamos ${curP.go}!`);
-  let s=null;
-  if(gk()){
-    const t0=Date.now(),tick=setInterval(()=>{const w=document.getElementById('wc');if(w&&my===gen&&!/esperar/.test(w.textContent))w.textContent='A escrever… '+Math.round((Date.now()-t0)/1000)+' s (pode demorar até um minuto)'},1000);
-    try{s=parseStory(await aiText(prompt(curA,curP)))}catch(e){if(my===gen)voiceMsg('A IA falhou: '+e.message)}finally{clearInterval(tick)}
-  }
-  if(my!==gen)return;
-  if(!s)s=localStory(curA,curP);
-  const end=`Boa noite, ${prof.nome}.`;
-  const lastP=s.paragrafos[s.paragrafos.length-1];
-  if(!lastP.includes(end))s.paragrafos.push(`O Kiko voltou a ser um pirilampo dourado e apagou a sua luzinha devagarinho. ${end}`);
-  story=s;
-  if(!s.local){hist.push({titulo:s.titulo,resumo:s.resumo||'',animal:curA.pt,lugar:curP.n,data:new Date().toLocaleDateString('pt-PT')});hist=hist.slice(-40);store.set('hist',hist)}
-  box.innerHTML=`<h2 id="l0">${esc(s.titulo)}</h2>`+s.paragrafos.map((p,i)=>`<p id="l${i+1}">${esc(p)}</p>`).join('')+(s.local?`<p class="note">História do Kiko sem IA (falta a chave do Gemini na área Pais).</p>`:'');
-  if(!ler){$('#txtIn').insertAdjacentHTML('afterbegin','<button class="big" id="bListen" style="display:flex;align-items:center;gap:10px;margin:6px auto 16px"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M7 5v14l12-7z"/></svg>Ouvir a história</button>');$('#bListen').addEventListener('click',()=>{$('#bListen').remove();startReading()});say(`A história está pronta! Toca no botão para ouvir.`)}
-}
-function startReading(){
-  if(!story)return;const my=gen;setPause(false);
-  readStory([story.titulo,...story.paragrafos],id=>{if(my!==gen)return;$$('#txtIn .cur').forEach(x=>x.classList.remove('cur'));const el=document.getElementById(id);if(el){el.classList.add('cur');el.scrollIntoView({block:'center',behavior:'smooth'})}},()=>{if(my===gen&&!ler)goodNight()});
-}
-function setPause(p){paused=p;const b=$('#bPause');b.querySelector('span').textContent=p?'Continuar':'Pausa';b.querySelector('svg').innerHTML=p?'<path d="M7 5v14l12-7z"/>':'<rect x="6" y="5" width="4" height="14" rx="1.5"/><rect x="14" y="5" width="4" height="14" rx="1.5"/>';b.classList.toggle('hi',p)}
-function setRead(){const b=$('#bRead');b.querySelector('span').textContent=ler?'Ouvir o Kiko':'Ler eu';b.classList.toggle('hi',ler);$('#bPause').disabled=ler;$('#bPause').style.opacity=ler?.35:1}
-$('#bPause').addEventListener('click',()=>{if(!story)return;const bl=$('#bListen');if(bl){bl.click();return}const p=pauseVoice();setPause(p)});
-$('#bOther').addEventListener('click',()=>makeStory());
-$('#bRead').addEventListener('click',()=>{ler=!ler;$('#txt').classList.toggle('ler',ler);setRead();if(ler){stopVoice();$('#txt').scrollTop=0}else startReading()});
-$('#sBack').addEventListener('click',()=>{gen++;show('animals')});
-
-function goodNight(){
-  $('#nTxt').textContent=`Boa noite, ${prof.nome}.`;
-  const n=$('#night');n.classList.remove('on');void n.offsetWidth;n.classList.add('on');
-}
-$('#nBack').addEventListener('click',()=>{$('#night').classList.remove('on');show('start')});
-
-/* ---------- parents ---------- */
-let gv='',back='start';
-$('#kp').innerHTML=[1,2,3,4,5,6,7,8,9,'⌫',0,'OK'].map(k=>`<button type="button" data-k="${k}" aria-label="${k==='⌫'?'Apagar':k}">${k}</button>`).join('');
-function gateShow(){const cur=$$('.scr').find(s=>s.classList.contains('on'));back=cur?cur.id:'start';if(back==='pais')return;stopVoice();gv='';$('#gd').innerHTML='&nbsp;';$('#gate').classList.add('on')}
-$$('[data-pais]').forEach(b=>b.addEventListener('click',gateShow));
-$('#gX').addEventListener('click',()=>$('#gate').classList.remove('on'));
-$('#kp').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;const d=$('#gd');
-  if(k==='⌫')gv=gv.slice(0,-1);else if(k==='OK'){if(gv==='12'){$('#gate').classList.remove('on');openPais();return}d.classList.remove('bad');void d.offsetWidth;d.classList.add('bad');gv=''}else if(gv.length<3)gv+=k;
-  d.textContent=gv||' '});
-function openPais(){
-  $('#fNome').value=prof.nome;$('#fIdade').value=prof.idade||'';$('#fFam').value=prof.fam;$('#fAnim').value=prof.anim;$('#fTema').value=prof.tema;
-  $(prof.var==='pt-BR'?'#vBR':'#vPT').checked=true;$('#fGk').value=gk();$('#fVoz').value=prof.gv||'Zephyr';$('#fSerie').checked=!!prof.serie;$('#fOk').textContent='';
-  renderHist();show('pais');$('#pais').scrollTop=0;
-}
-function renderHist(){$('#hist').innerHTML=hist.length?hist.slice().reverse().map(h=>`<li><b>${esc(h.titulo)}</b><small>${esc(h.data)} · ${esc(h.animal)} · ${esc(h.lugar)}</small><br><small>${esc(h.resumo)}</small></li>`).join(''):'<li><small>Ainda não há histórias. A primeira fica guardada aqui.</small></li>'}
-$('#ficha').addEventListener('submit',e=>{e.preventDefault();const nome=$('#fNome').value.trim();if(!nome){$('#fNome').focus();return}
-  prof={nome,idade:$('#fIdade').value,fam:$('#fFam').value.trim(),anim:$('#fAnim').value.trim(),tema:$('#fTema').value.trim(),var:$('#vBR').checked?'pt-BR':'pt-PT',gv:$('#fVoz').value,serie:$('#fSerie').checked};
-  KS.set($('#fGk').value.trim());if(gk())setVst('Voz Gemini');store.set('prof',prof);hello();renderAnimals();$('#fOk').textContent='Ficha guardada.';voiceMsg('')});
-$('#vTest').addEventListener('click',()=>{const k=$('#fGk').value.trim();if(k)KS.set(k);prof.gv=$('#fVoz').value;prof.var=$('#vBR').checked?'pt-BR':'pt-PT';say(`Olá! Eu sou o Kiko. Estás a ouvir a minha voz?`)});
-let clr=0;
-$('#hClear').addEventListener('click',()=>{const b=$('#hClear');if(!clr){clr=1;b.textContent='Toca outra vez para apagar';setTimeout(()=>{clr=0;b.textContent='Apagar memória das histórias'},4000);return}clr=0;hist=[];store.set('hist',hist);renderHist();b.textContent='Apagar memória das histórias'});
-$('#pClose').addEventListener('click',()=>show(back==='story'||back==='pais'?'start':back));
-})();
-</script>
+<script src="historias.js?v=1"></script>
+<script src="app.js?v=1"></script>
 </body>
 </html>
