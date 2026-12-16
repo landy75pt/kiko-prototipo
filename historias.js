@@ -6583,6 +6583,281 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 107,
+"col": "primavera",
+"titulo": "Todos de mão no ar",
+"kikoEm": "mocho",
+"cenario": "Glarus, na praça da Landsgemeinde, no primeiro domingo de maio; depois, em casa",
+"licao": "cada voz conta, e ouvir os outros também",
+"estilo": "divertida e cheia de diálogo, com uma votação em família",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "mocho",
+"de": 4
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 23
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 45
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 48
+}
+],
+"palavras": 696,
+"paragrafos": [
+"Em Glarus, uma cidade rodeada de montanhas enormes, há um domingo de maio em que acontece uma coisa muito antiga.",
+"As pessoas não vão votar com papelinhos dentro de uma caixa. Não. Juntam-se todas na praça, num grande círculo, ao ar livre. E quando é preciso decidir alguma coisa, levantam a mão.",
+"Chama-se Landsgemeinde. A assembleia de toda a gente.",
+"O Jon tinha sete anos e foi pela primeira vez com a mãe. Ficou de boca aberta. Havia centenas e centenas de pessoas na praça, de pé, apertadinhas. Havia bandeiras. Havia uma banda de música. E havia um senhor lá em cima, num palco de madeira, a falar para todos.",
+"Em cima da fonte da praça, pousado muito direitinho, estava um mocho azul, de olhos amarelos e redondos. O Jon era o único que reparou nele. O mocho piscou-lhe um olho.",
+"— Olá, Jon — disse ele, baixinho. — Eu sou o Kiko. Queres que te explique o que está a acontecer?",
+"O Jon fez que sim com a cabeça.",
+"— Aquele senhor no palco está a perguntar se a cidade deve fazer uma ponte nova sobre o rio — disse o Kiko. — Agora as pessoas vão dizer o que pensam.",
+"E foi isso que aconteceu. Uma senhora subiu ao palco e disse que sim, que a ponte era precisa, porque a velha estava a ficar fraca. Um senhor de barba subiu a seguir e disse que não, que a ponte nova ia custar muito dinheiro. Um rapaz novo disse que se podia fazer uma ponte mais pequena.",
+"E toda a gente ouviu. Ninguém interrompeu. Ninguém gritou.",
+"— Porque é que ninguém grita? — perguntou o Jon.",
+"— Porque aqui cada um tem a sua vez — disse o Kiko. — E para decidir bem, é preciso ouvir todos, até os que pensam diferente de nós.",
+"Depois o senhor do palco perguntou:",
+"— Quem é a favor?",
+"E de repente, uma floresta de mãos subiu no ar. Centenas de mãos, como árvores.",
+"— Quem é contra?",
+"Subiu outra floresta de mãos, mais pequena.",
+"O senhor do palco olhou bem, de um lado e do outro. E disse:",
+"— A ponte vai ser feita!",
+"As pessoas bateram palmas. Até as que tinham levantado a mão contra. O Jon achou isso muito estranho.",
+"— Porque é que eles batem palmas, se perderam?",
+"— Porque foram ouvidos — disse o Kiko. — E porque a decisão foi de todos. Amanhã, vão atravessar a ponte juntos.",
+"Quando o Jon chegou a casa, teve uma ideia.",
+"À hora do jantar, subiu para cima de uma cadeira da cozinha, com o mocho azul pousado no ombro, que ninguém via.",
+"— Atenção! — disse. — Hoje há Landsgemeinde nesta casa!",
+"O pai riu-se. A mãe riu-se. A irmã mais velha, a Nadja, revirou os olhos.",
+"— Primeira pergunta — disse o Jon, muito sério. — O que vamos jantar amanhã? Eu proponho Älplermagronen.",
+"A Nadja levantou-se.",
+"— Eu proponho pizza.",
+"O pai levantou-se.",
+"— Eu proponho sopa de legumes.",
+"Todos olharam para o pai.",
+"— Está bem, está bem — disse ele. — Retiro a proposta.",
+"— Quem é a favor das Älplermagronen? — perguntou o Jon.",
+"O Jon levantou a mão. A mãe levantou a mão.",
+"— Quem é a favor da pizza?",
+"A Nadja levantou a mão. O pai levantou a mão.",
+"Empate! Dois contra dois. Toda a gente olhou para o Jon. O que é que se fazia agora?",
+"O Kiko sussurrou-lhe ao ouvido:",
+"— Lembra-te. O mais importante é ouvir.",
+"O Jon pensou. Pensou muito. E depois disse:",
+"— Proponho Älplermagronen amanhã. E pizza no sábado.",
+"Houve um silêncio. E depois, quatro mãos no ar ao mesmo tempo.",
+"— Aprovado! — gritou o Jon.",
+"A família toda bateu palmas. Até a Nadja.",
+"Nessa noite, na cama, o Jon ainda sorria.",
+"— Kiko — disse ele —, é bom quando todos decidem juntos, não é?",
+"— É muito bom — disse o Kiko, a fechar os olhos amarelos. — Cada voz conta. A tua também.",
+"E agora, a última votação do dia. Quem é a favor de dormir?",
+"Levanta a mão, devagarinho… e pousa-a na almofada.",
+"Aprovado. Boa noite."
+],
+"audio": null
+},
+{
+"id": 108,
+"col": "verao",
+"titulo": "A montanha que responde",
+"kikoEm": "pirilampo",
+"cenario": "um prado alto no Oberland bernês, ao fim da tarde, em julho",
+"licao": "a coragem cresce um bocadinho de cada vez que tentamos",
+"estilo": "musical e lenta, com sons e eco",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 15
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 24
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 34
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 40
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 46
+}
+],
+"palavras": 702,
+"paragrafos": [
+"Tuuuuuu.",
+"Ouviste? É o som de uma trompa dos Alpes. Um Alphorn.",
+"É um instrumento comprido, muito comprido. Mais comprido do que um sofá. Mais comprido do que dois meninos deitados um a seguir ao outro. É feito de madeira de abeto, e a ponta curva-se para cima, como o nariz de um sapato de palhaço.",
+"Antigamente, os pastores tocavam-no nas montanhas para chamar as vacas, ou para dizer bom dia ao vale lá em baixo. Hoje, ainda há quem o toque. Como o avô do Andri.",
+"O Andri tinha oito anos e era muito tímido. Na escola, quando a professora lhe fazia uma pergunta, ele ficava vermelho e a voz desaparecia-lhe algures na garganta. Não gostava que olhassem para ele.",
+"Naquele verão, foi passar as férias com o avô Res, numa cabana de madeira no alto da montanha. E todas as tardes, quando o sol começava a descer, o avô pegava no Alphorn, pousava a ponta na erva e tocava.",
+"Tuuu-tuuuu-tuuuuuu.",
+"O som era grave, redondo e quente. Atravessava o vale inteiro. E depois, alguns segundos mais tarde, a montanha do outro lado respondia.",
+"Tuuu-tuuuu-tuuuuuu. Mais baixinho. Como se a montanha também soubesse tocar.",
+"— É o eco — disse o avô. — A montanha devolve tudo o que lhe damos.",
+"Uma tarde, o avô estendeu o Alphorn ao Andri.",
+"— Queres experimentar?",
+"O Andri abanou a cabeça. E se saísse mal? E se alguém ouvisse?",
+"— Aqui só há vacas — disse o avô, a sorrir. — E as vacas não se riem de ninguém.",
+"Nessa noite, o Andri não conseguia dormir. Saiu da cabana, enrolado na manta, e sentou-se na erva, ao lado do Alphorn deitado no chão.",
+"E foi aí que viu a luzinha. Um pirilampo azul e redondo, a dançar devagar por cima da relva.",
+"— Olá, Andri — disse o pirilampo. — Eu sou o Kiko. Porque é que não estás a dormir?",
+"— Porque amanhã o avô quer que eu toque — sussurrou o Andri. — E eu tenho medo.",
+"— Medo de quê?",
+"O Andri pensou.",
+"— De a minha voz não sair. Como na escola.",
+"O Kiko pousou-lhe no joelho, quentinho.",
+"— Sabes o que é mais bonito no Alphorn? — disse ele. — Ele não precisa da tua voz. Só precisa do teu sopro. E sopro, toda a gente tem. Até os meninos tímidos. Sobretudo os meninos tímidos, que guardam muito ar cá dentro.",
+"O Andri sorriu um bocadinho.",
+"No dia seguinte, ao fim da tarde, pegou no bocal do Alphorn. O avô segurava-lhe o tubo comprido. O Kiko estava escondido num chapéu-de-cobra, a brilhar baixinho.",
+"O Andri encheu o peito de ar. E soprou.",
+"Prrrrrrrt.",
+"Saiu um som esquisitíssimo. Parecia uma vaca com soluços. As vacas do prado levantaram a cabeça e olharam para ele, muito admiradas.",
+"O Andri ficou vermelho como um morango. Mas o avô não se riu. Disse só:",
+"— Outra vez. Mais devagar. Lábios a vibrar, como uma abelha.",
+"O Andri respirou. Soprou outra vez.",
+"Prrruuu.",
+"Já foi melhor. Uma vaca voltou a comer erva.",
+"— Outra vez.",
+"Tuuuuu.",
+"Era um som pequenino. Tremido. Mas era um som de Alphorn. O Andri arregalou os olhos.",
+"E então, do outro lado do vale, alguns segundos depois…",
+"Tuuuuu.",
+"A montanha respondeu. Mais baixinho. Mas respondeu.",
+"O Andri largou o bocal e olhou para o avô.",
+"— Ela ouviu-me! A montanha ouviu-me!",
+"— Claro que ouviu — disse o avô Res, com os olhos a brilhar. — A montanha ouve toda a gente. Só é preciso ter coragem de lhe dizer alguma coisa.",
+"O Andri tocou outra vez. E outra. E outra. Cada som saía um bocadinho mais firme. E cada vez, a montanha respondia.",
+"Quando voltou para a escola, em agosto, a professora fez-lhe uma pergunta. O Andri sentiu as bochechas a aquecer. Mas lembrou-se da montanha. Encheu o peito de ar, devagar, como fazia com o Alphorn.",
+"E respondeu. Com uma voz pequenina, tremida. Mas respondeu.",
+"E a professora sorriu, como a montanha.",
+"Agora vamos fazer como o Andri. Enche o peito de ar, devagarinho… e deixa-o sair. Tuuuu.",
+"Outra vez… tuuuu.",
+"Lá longe, a montanha responde, cada vez mais baixinho, até ficar tudo em silêncio. Boa noite."
+],
+"audio": null
+},
+{
+"id": 109,
+"col": "outono",
+"titulo": "Adeus, montanha",
+"kikoEm": "pirilampo",
+"cenario": "um alpe no cantão de Appenzell e o caminho até à aldeia, num sábado de setembro",
+"licao": "as despedidas custam, mas o que vivemos fica connosco",
+"estilo": "nostálgica e doce, uma viagem a descer a montanha",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 6
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 18
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 708,
+"paragrafos": [
+"A Leandra passou o verão inteiro na montanha.",
+"O pai dela é Senn. Isso quer dizer que, todos os anos, quando chega o verão, ele leva as vacas da aldeia lá para cima, para o alpe, onde a erva é mais verde e mais doce. E fica lá com elas até ao outono, a tratar delas, a ordenhá-las, a fazer queijo.",
+"Este ano, pela primeira vez, a Leandra foi com ele.",
+"Dormiu numa cabana de madeira com um telhado de pedras. Acordou todos os dias com o som dos sinos das vacas. Bebeu leite ainda morno. Aprendeu os nomes das quarenta vacas, uma a uma: a Blüemli, a Stern, a Gämsli, a Fleck, a Rosi… e a sua preferida, a Herzli, que tinha uma mancha branca em forma de coração na testa.",
+"Mas agora era setembro. As noites estavam frias. A erva já não crescia. E o pai disse:",
+"— Amanhã descemos.",
+"A Leandra não respondeu. Foi sentar-se no banco à porta da cabana, a olhar para as montanhas cor-de-laranja do pôr do sol. Tinha um nó na garganta.",
+"Uma luzinha amarela apareceu ao lado dela, por cima do banco. Um pirilampo azul e redondo.",
+"— Olá, Leandra — disse ele. — Eu sou o Kiko. Estás triste?",
+"— Não quero ir embora — disse ela. — Gosto tanto disto. E se eu me esquecer de tudo quando estiver lá em baixo?",
+"O Kiko ficou um bocadinho calado.",
+"— Amanhã vais ver uma coisa — disse ele. — E depois falamos.",
+"Na manhã seguinte, a cabana estava cheia de gente. Tinham subido da aldeia para ajudar. Havia flores por todo o lado. Flores de papel colorido, flores secas, ramos verdes. E as vacas…",
+"As vacas estavam a ser enfeitadas como rainhas.",
+"Na cabeça, entre os cornos, punham-lhes coroas de flores e de fitas. Ao pescoço, sinos enormes, os maiores do ano, presos em coleiras de couro bordado. A Herzli ficou com uma coroa de flores vermelhas e brancas, e a Leandra achou que nunca tinha visto uma vaca tão bonita.",
+"O pai vestiu o colete vermelho com botões de latão, os calções amarelos e o chapéu preto com flores. A Leandra vestiu uma saia comprida e um avental. E então, começou a descida.",
+"Lá à frente ia o pai, a cantar uma melodia sem palavras, que subia e descia como as montanhas. Atrás dele, as cabras. Depois, as vacas, em fila, uma a uma, com os sinos a tocar todos ao mesmo tempo.",
+"Dlong. Dlong. Dlong.",
+"Era um som tão grande que a Leandra o sentia na barriga.",
+"Desceram pelo caminho de pedras. Passaram pelo prado onde a Leandra tinha apanhado mirtilos em julho. Passaram pelo riacho onde tinha molhado os pés em agosto. Passaram pela grande pedra onde se sentava a ver as marmotas.",
+"E a cada sítio, a Leandra lembrava-se. Lembrava-se de tudo. Do sabor dos mirtilos. Da água gelada nos dedos. Do assobio das marmotas.",
+"O Kiko, pousado no chapéu dela, sussurrou:",
+"— Estás a ver? Está tudo aí dentro. Não esqueceste nada.",
+"Quando chegaram à aldeia, as ruas estavam cheias. As pessoas batiam palmas. As crianças acenavam. Havia música e cheiro a salsichas e a castanhas. Toda a gente gritava os nomes das vacas, porque toda a gente as conhecia.",
+"— Olha a Herzli! Que linda que vem a Herzli!",
+"A Leandra ia ao lado da Herzli, de cabeça erguida. Já não estava triste. Estava orgulhosa. Tinha passado um verão inteiro na montanha. E agora vinha a descer com as vacas, como uma verdadeira Sennerin.",
+"Nessa noite, na sua cama de sempre, na aldeia, a Leandra fechou os olhos. Havia um silêncio esquisito. Já não se ouviam os sinos.",
+"— Kiko — sussurrou. — Tenho saudades.",
+"— É normal — disse o Kiko. — As saudades são a forma de o coração dizer que foi bom.",
+"— E vou voltar?",
+"— Para o ano. O verão volta sempre. E a montanha fica lá à tua espera.",
+"A Leandra sorriu. Fechou os olhos com força. E sabes o que ouviu, lá muito ao fundo, na memória?",
+"Dlong. Dlong. Dlong.",
+"Os sinos da Herzli, a descer a montanha.",
+"Fecha os olhos tu também. Ouve os sinos cada vez mais longe, mais longe, mais longe… Boa noite."
+],
+"audio": null
+},
+{
 "id": 113,
 "col": "lendas",
 "titulo": "Guilherme Tell e a maçã",
