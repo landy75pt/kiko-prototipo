@@ -1149,9 +1149,10 @@ window.KIKO_HISTORIAS=[
 "id": 96,
 "col": "natal",
 "titulo": "As velas do Advento",
-"kikoEm": "pirilampo a acender velas",
+"kikoEm": "pirilampo",
 "cenario": "sala com coroa do Advento",
 "licao": "esperar com alegria",
+"estilo": "com rimas que se repetem",
 "cenas": [
 {
 "fundo": "sala",
@@ -1160,59 +1161,70 @@ window.KIKO_HISTORIAS=[
 },
 {
 "fundo": "sala",
-"kiko": "natal-velas",
-"de": 6
+"kiko": "a-acenar",
+"de": 7
 },
 {
 "fundo": "sala",
-"kiko": "cara-curiosa",
-"de": 10
+"kiko": "com-luz-nas-maos",
+"de": 13
 },
 {
 "fundo": "sala",
-"kiko": "natal-velas",
-"de": 14
+"kiko": "presente",
+"de": 16
+},
+{
+"fundo": "sala",
+"kiko": "cara-feliz",
+"de": 19
 },
 {
 "fundo": "sala",
 "kiko": "coracao",
-"de": 17
+"de": 24
 },
 {
-"fundo": "sala",
+"fundo": "quarto",
 "kiko": "a-dormir",
-"de": 21
+"de": 30
 }
 ],
-"palavras": 482,
+"palavras": 568,
 "paragrafos": [
-"A Mia tinha cinco anos e uma pergunta. Fazia-a de manhã, ao pequeno-almoço. Fazia-a à tarde, no caminho da escola. E fazia-a à noite, antes de dormir.",
+"A Clara tinha cinco anos e uma pergunta. Fazia-a ao pequeno-almoço, fazia-a no caminho da escola e fazia-a à noite, antes de dormir.",
 "— Quanto falta para o Natal?",
-"— Muito pouco — dizia a mãe.",
-"— Mas quanto é muito pouco?",
-"Em cima da mesa da sala havia uma coroa feita de ramos verdes, com pinhas e bagas vermelhas. No meio estavam quatro velas brancas, todas apagadas.",
+"— Pouquinho — dizia a mãe.",
+"— Mas quanto é pouquinho?",
+"Na mesa da sala havia uma coroa de ramos verdes, com pinhas e bagas vermelhas. No meio, quatro velas brancas, todas apagadas.",
 "— É a coroa do Advento — explicou a mãe. — Acende-se uma vela em cada domingo. Quando as quatro estiverem acesas, o Natal chega.",
-"— Quatro domingos?! — A Mia caiu no sofá como se tivesse de esperar cem anos.",
-"Nessa noite, quando a casa ficou escura, uma luzinha amarela entrou pela janela. Era o Kiko. Pousou ao lado da coroa e olhou para a Mia, que espreitava da porta do quarto.",
-"— Também não consegues esperar? — perguntou ele.",
-"— Não — disse a Mia. — Esperar é a coisa mais aborrecida do mundo.",
-"O Kiko sorriu.",
-"— Sabias que estas velas têm um segredo? Cada uma acende uma coisa boa dentro de nós. Queres ver?",
-"A Mia sentou-se no chão, ao lado da coroa. O Kiko encostou a barriga à primeira vela, e uma chama pequenina acendeu-se.",
-"— Esta é a vela da paciência — disse ele. — É a que nos ajuda a esperar sem ficarmos zangados. Esta semana, sempre que tiveres vontade de perguntar «quanto falta?», olha para ela e respira fundo.",
-"No domingo seguinte, a Mia acendeu a segunda vela com a mãe. À noite, o Kiko voltou.",
-"— Esta é a vela da paz — disse. — Esta semana, quando te zangares com o teu irmão, faz as pazes antes de ir dormir.",
-"Na terceira semana acenderam a vela da alegria. A Mia fez desenhos de Natal para os avós, cantou canções com a turma e ajudou a fazer bolachas em forma de estrela. Os dias passaram tão depressa que ela quase se esqueceu de perguntar quanto faltava.",
-"E no quarto domingo, a família toda juntou-se à volta da coroa. A Mia acendeu a última vela.",
-"— E esta? — perguntou ela ao Kiko, que espreitava da janela.",
-"— Esta é a mais importante — disse ele, a brilhar. — É a vela do amor. É a que fica acesa depois do Natal passar.",
-"As quatro chamas dançavam juntas. A sala estava quentinha e dourada.",
-"— Sabes uma coisa, Kiko? — disse a Mia. — Afinal esperar não foi aborrecido. Foi bom.",
-"— Porque esperaste com alegria — respondeu o Kiko. — Às vezes a espera é tão bonita como a festa.",
-"Nessa noite, a Mia foi para a cama sem perguntar quanto faltava. Já sabia: faltava só uma noite.",
-"Fechou os olhos e imaginou as quatro velas acesas. Paciência… paz… alegria… amor…",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"— Quatro domingos?! — A Clara deixou-se cair no sofá, como se tivesse de esperar cem anos.",
+"Nessa noite, quando a casa ficou às escuras, uma luzinha amarela entrou pela janela, a cantarolar baixinho:",
+"«Uma vela, duas velas, três e quatro, a brilhar…\nquem espera com alegria tem mil coisas para achar.»",
+"Era o Kiko, o pirilampo mágico. Pousou mesmo ao lado da coroa.",
+"— Olá, Clara. Ouvi dizer que achas que esperar é a coisa mais aborrecida do mundo.",
+"— E é — disse a Clara. — Esperar é não fazer nada.",
+"— Ah — disse o Kiko, com os olhos a brilhar. — Então ainda não conheces o segredo das velas. Cada vela tem uma tarefa. Queres descobrir a primeira?",
+"A Clara chegou-se mais perto. O Kiko tocou com a ponta da asa na primeira vela, e ela acendeu-se sozinha, com uma chama pequenina e dourada.",
+"«A primeira é a da luz,\nacende-se devagarinho:\nolha à volta e vê o mundo\na brilhar pelo caminho.»",
+"E a Clara olhou. Pela janela viu as luzinhas de Natal a acender-se nas varandas dos vizinhos, uma a uma. Nunca tinha reparado.",
+"No segundo domingo, o Kiko voltou.",
+"«A segunda é a das mãos,\nque recortam com cuidado:\num presente feito em casa\nvale mais que um comprado.»",
+"Nessa semana, a Clara fez uma estrela de papel para o avô, com muita cola e um bocadinho de purpurina a mais. Ficou torta. Ficou linda.",
+"No terceiro domingo, o Kiko trouxe a terceira rima:",
+"«A terceira é a do cheiro,\nde canela e de manteiga:\nquem faz bolachas com a mãe\nfica com a casa inteira a cheirar a festa.»",
+"— Essa não rima — disse a Clara, a rir.",
+"— Pois não — disse o Kiko, envergonhado. — Fiquei distraído com o cheiro.",
+"E fizeram bolachas em forma de estrela, de lua e de pirilampo. A da Clara ficou com uma asa queimada. Comeram-na primeiro.",
+"No quarto domingo, as quatro velas estavam acesas. A sala brilhava, quentinha, dourada. A Clara ficou muito tempo a olhar para elas.",
+"— Kiko — disse ela, baixinho. — Já não estou com pressa.",
+"— Porquê? — perguntou o Kiko.",
+"— Porque esperar afinal estava cheio de coisas — disse a Clara. — A luz. A estrela do avô. As bolachas. Se o Natal tivesse chegado logo, eu não tinha feito nada disto.",
+"O Kiko ficou tão contente que a barriga dele brilhou mais do que as quatro velas juntas.",
+"«Quatro velas, quatro passos,\ne o Natal está a chegar:\nquem espera com alegria\nnunca fica sem brilhar.»",
+"Nessa noite, a mãe apagou as velas com cuidado, uma a uma. A Clara foi para a cama sem perguntar quanto faltava.",
+"Puxou o cobertor até ao queixo. Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu a cantarolar baixinho, cada vez mais devagar: uma vela… duas velas… três…"
 ],
 "audio": null
 },
@@ -1220,9 +1232,10 @@ window.KIKO_HISTORIAS=[
 "id": 97,
 "col": "natal",
 "titulo": "O Grittibänz que queria ver a neve",
-"kikoEm": "gatinho (orelhas, bigodes e cauda)",
+"kikoEm": "pirilampo",
 "cenario": "cozinha e aldeia suíça com neve",
 "licao": "partilhar é o melhor presente",
+"estilo": "humor, contada pelo Grittibänz",
 "cenas": [
 {
 "fundo": "sala",
@@ -1230,59 +1243,72 @@ window.KIKO_HISTORIAS=[
 "de": 0
 },
 {
-"fundo": "neve",
-"kiko": "gato",
-"de": 3
+"fundo": "sala",
+"kiko": "cara-surpreendida",
+"de": 8
+},
+{
+"fundo": "sala",
+"kiko": "cara-feliz",
+"de": 15
 },
 {
 "fundo": "neve",
 "kiko": "natal-gritti",
-"de": 8
+"de": 21
 },
 {
-"fundo": "igreja",
-"kiko": "gato",
-"de": 11
+"fundo": "neve",
+"kiko": "coracao",
+"de": 23
 },
 {
 "fundo": "sala",
-"kiko": "coracao",
-"de": 16
+"kiko": "natal-gritti",
+"de": 28
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 20
+"de": 32
 }
 ],
-"palavras": 523,
+"palavras": 650,
 "paragrafos": [
-"No início de dezembro, em muitas casas da Suíça, cheira a pão doce. É a altura de fazer o Grittibänz: um bonequinho de massa, com olhos de passas, botões de açúcar e um cachecol de massa à volta do pescoço.",
-"O Noah e a mãe passaram a tarde a fazer um. O Noah pôs-lhe os olhos de passas, um sorriso de amêndoas e três botões de açúcar. Quando saiu do forno, estava dourado e lindo.",
-"— Amanhã de manhã comemos ao pequeno-almoço — disse a mãe. — Com chocolate quente.",
-"O Grittibänz ficou a arrefecer num prato, em cima da mesa da cozinha.",
-"Nessa noite, o Noah desceu para beber água. E quando acendeu a luz da cozinha, parou de boca aberta. O Grittibänz estava sentado na borda do prato, a olhar pela janela para a neve que caía.",
-"Ao lado dele estava um gatinho azul, com orelhas bicudas, bigodes compridos e uma barriga cheia de luz. Era o Kiko.",
-"— Chiu — disse o Kiko. — Ele acordou e quer pedir-te uma coisa.",
-"O Grittibänz levantou os olhos de passas para o Noah.",
-"— Eu nunca vi a neve — disse ele, com uma voz fofinha de pão. — Nasci no forno, hoje à tarde. Posso ir ver a neve antes de amanhã?",
-"O Noah olhou para o Kiko. O Kiko piscou-lhe o olho.",
-"Vestiram o casaco, puseram o Grittibänz no bolso do Noah, com a cabeça de fora, e saíram os três para o jardim. A neve caía devagar, devagarinho. Os telhados da aldeia estavam brancos e as janelas tinham luzinhas de Natal. Ao longe, o sino da igreja tocou uma vez.",
-"— É tão bonita — sussurrou o Grittibänz, a ver os flocos a pousarem no cachecol de massa. — É fria e macia ao mesmo tempo.",
-"Passearam pelo jardim, viram as pegadas de um coelho, olharam para as montanhas brancas iluminadas pela lua. O Grittibänz não parava de sorrir com o seu sorriso de amêndoas.",
-"Quando voltaram para dentro, o Noah ficou sério.",
-"— Grittibänz… amanhã vamos comer-te. Não ficas triste?",
-"O Grittibänz pensou um bocadinho.",
-"— Sabes para que é que eu nasci? — perguntou. — Para ser partilhado. Um Grittibänz sozinho num prato não serve para nada. Mas um Grittibänz partido em bocadinhos, à mesa, com a família toda a rir e a beber chocolate quente… isso é a melhor coisa que um pão pode ser.",
-"O Kiko ronronou.",
-"— Partilhar é o melhor presente — disse ele. — Faz os bocadinhos pequenos parecerem grandes.",
-"De manhã, a família sentou-se à mesa. O pai, a mãe, a irmã mais velha e o Noah. A mãe partiu o Grittibänz em quatro, e cada um ficou com um bocadinho quente e doce. Ninguém ficou sem nada.",
-"O Noah ficou com a cabeça, com os olhos de passas. Antes de a comer, sussurrou:",
-"— Obrigado por teres vindo.",
-"E juraria que o sorriso de amêndoas ficou ainda maior.",
-"Nessa noite, o Noah deitou-se cedo, de barriga quentinha e coração contente. Lá fora, a neve continuava a cair sobre a aldeia.",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"Olá. Eu sou um Grittibänz.",
+"Se não sabes o que é, eu explico: sou um bonequinho de pão doce. Tenho olhos de passas, um sorriso de amêndoas, três botões de açúcar e um cachecol de massa que, sinceramente, não aquece nada.",
+"Nasci numa tarde de dezembro, na cozinha do Noah. Foi ele que me pôs os olhos. Um ficou um bocadinho mais alto do que o outro, e por isso vejo o mundo sempre meio inclinado. Não me queixo.",
+"Quando saí do forno, estava dourado e lindo. Toda a gente disse «ohhh». Depois a mãe do Noah disse a frase mais assustadora que eu já tinha ouvido:",
+"— Amanhã de manhã comemos ao pequeno-almoço.",
+"Comemos. A MIM.",
+"Fiquei a arrefecer num prato, em cima da mesa, a pensar na minha vida curta. Pela janela via a neve a cair lá fora, branca, macia, a brilhar debaixo dos candeeiros da rua. E pensei: não posso ser comido sem ver a neve. Pelo menos uma vez.",
+"Tentei levantar-me. Caiu-me um botão de açúcar. Tentei outra vez. Caiu-me o segundo.",
+"Foi então que alguém se riu baixinho, mesmo ao pé da minha cabeça.",
+"Era um pirilampo redondinho, azul, com a barriga acesa como uma lamparina.",
+"— Desculpa — disse ele. — Eu sou o Kiko. Nunca tinha visto um pão a tentar fugir.",
+"— Não estou a fugir — disse eu, muito digno. — Estou a ir ver a neve.",
+"— Sem pernas?",
+"Olhei para baixo. Eu tinha pernas. Eram de massa. Não dobravam.",
+"— Detalhes — disse eu.",
+"O Kiko ficou a pensar. Depois disse:",
+"— Eu não te consigo carregar, és muito maior do que eu. Mas conheço alguém que consegue.",
+"E foi buscar o Noah.",
+"O Noah desceu a escada de pijama, a esfregar os olhos, para beber água. Quando acendeu a luz da cozinha e me viu sentado na beira do prato, sem dois botões, com um pirilampo ao lado, parou de boca aberta.",
+"— O Grittibänz quer ver a neve — explicou o Kiko.",
+"O Noah não perguntou nada. As crianças são assim: percebem logo as coisas importantes. Pegou em mim com muito cuidado, vestiu o casaco por cima do pijama e abriu a porta das traseiras.",
+"E eu vi a neve.",
+"Ah, meu amigo. Era fria. Era tão fria que as minhas passas tremeram. Um floco caiu-me mesmo no nariz de amêndoa e derreteu. Foi a coisa mais bonita que me aconteceu na vida toda, que até ali tinha durado umas seis horas.",
+"Foi então que ouvimos um piar fraquinho. Num ramo do pinheiro, todos encolhidos, estavam três passarinhos cheios de frio. Os comedouros da rua estavam tapados de neve. Não tinham nada para comer.",
+"O Noah olhou para eles. Depois olhou para mim. E eu percebi.",
+"— Podes — disse eu. — Mas só um bocadinho do cachecol, que é a parte de que gosto menos.",
+"O Noah partiu uma pontinha do meu cachecol de massa e esfarelou-a em cima do muro. Os passarinhos desceram logo, a saltitar, e comeram tudo. Um deles até me fez uma vénia. Tenho a certeza.",
+"Voltámos para dentro. O Noah pousou-me no prato e foi para a cama.",
+"De manhã, à mesa, havia chocolate quente. E eu fui comido, sim. Mas fui partilhado: um bocadinho para o Noah, um bocadinho para a mãe, um bocadinho para o pai, e as migalhas foram para o muro dos passarinhos.",
+"E sabes que mais? Não me importei nada. Um Grittibänz serve para isso: para ser repartido por quem se gosta.",
+"O Kiko diz que, quando se partilha uma coisa boa, ela não fica mais pequena. Fica maior. Eu sou só um pão, não percebo muito disso.",
+"Mas acho que ele tem razão.",
+"E agora, que já contei a minha história, vou descansar. Fecha os olhos tu também. Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite. Do Grittibänz que viu a neve."
 ],
 "audio": null
 },
