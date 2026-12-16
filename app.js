@@ -1,0 +1,323 @@
+/* Kiko · app de histórias para adormecer (protótipo instalável) */
+(function(){
+'use strict';
+const VERSAO = '2.0 · 16.12.2026';
+const H = window.KIKO_HISTORIAS || [];
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+
+/* ---------- estado guardado só no aparelho ---------- */
+const CHAVE = 'kiko.app.v2';
+const S = Object.assign({amigo:'cao', nome:'', ritmo:'1', letra:'m', cancao:true, amigoHist:true, plano:'biblioteca', vistas:{}, iniciou:false},
+  JSON.parse(localStorage.getItem(CHAVE) || '{}'));
+const guardar = () => localStorage.setItem(CHAVE, JSON.stringify(S));
+
+const AMIGOS = [
+  ['cao','Cão'],['gato','Gato'],['coelho','Coelho'],['rato','Rato'],['cavalo','Cavalo'],['mocho','Mocho'],
+  ['pinguim','Pinguim'],['raposa','Raposa'],['leao','Leão'],['urso','Urso'],['panda','Panda'],['elefante','Elefante'],
+  ['ovelha','Ovelha'],['vaca','Vaca'],['porco','Porquinho'],['pato','Pato'],['dinossauro','Dinossauro'],['unicornio','Unicórnio']
+];
+const COLECOES = [
+  {id:'natal', nome:'Natal com o Kiko', sub:'Só em dezembro'},
+  {id:'c1', nome:'Medo do escuro e sentimentos', sub:'Coleção 1'},
+];
+const EM_BREVE = [['Amizade','Coleção 2'],['Viagem à Lua','Coleção 3 · série'],['Na quinta','Coleção 4'],['Floresta e natureza','Coleção 5'],
+  ['Mar e lagos','Coleção 6'],['Suíça: tradições do ano','Coleção 7'],['Montanhas suíças e Portugal','Coleção 8'],['Rotinas da noite','Coleção 9']];
+const NEVA = {neve:1, lanternas:1, igreja:1};
+const img = n => 'img/kiko/' + n + '.webp';
+const fundo = n => 'img/fundos/' + n + '.webp';
+
+/* ---------- céu estrelado ---------- */
+(function(){ const c=$('#ceu'); for(let i=0;i<70;i++){ const e=document.createElement('i');
+  e.style.left=Math.random()*100+'%'; e.style.top=Math.random()*75+'%'; e.style.animationDelay=(Math.random()*4)+'s';
+  if(Math.random()<.2){e.style.width=e.style.height='3px'} c.appendChild(e);} })();
+
+/* ---------- selo Made in Switzerland ---------- */
+const SELO = `<svg viewBox="0 0 100 100" aria-label="Made in Switzerland · Qualität"><defs><path id="cs" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+<circle cx="50" cy="50" r="47" fill="none" stroke="#f8ecd2" stroke-width="1.6"/><circle cx="50" cy="50" r="29" fill="none" stroke="#f8ecd2" stroke-width="1"/>
+<text font-size="9.2" font-family="Nunito,sans-serif" font-weight="800" fill="#f8ecd2" letter-spacing="1.2"><textPath href="#cs">MADE IN SWITZERLAND · QUALITÄT ·</textPath></text>
+<rect x="38" y="38" width="24" height="24" rx="3" fill="none" stroke="#f8ecd2" stroke-width="1.6"/><path d="M47 42h6v5h5v6h-5v5h-6v-5h-5v-6h5z" fill="#f8ecd2"/></svg>`;
+$$('.selo-wrap').forEach(e => e.innerHTML = SELO);
+
+/* ---------- navegação ---------- */
+let atual = 'abertura';
+function ir(id){
+  if(id===atual) return;
+  if(atual==='historia') pararHistoria();
+  $('#'+atual).classList.remove('ativo');
+  $('#'+id).classList.add('ativo');
+  atual = id;
+  if(id==='biblioteca') desenharBiblioteca();
+  if(id==='amigo') desenharAmigos();
+  if(id==='porta') novaConta();
+  if(id==='pais') preencherPais();
+  if(id==='planos') marcarPlano();
+  $$('.tab').forEach(t => t.classList.toggle('ativo', t.dataset.ir===id));
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-ir]'); if(b){ ir(b.dataset.ir); } });
+function aviso(t){ const a=$('#aviso'); a.textContent=t; a.classList.add('ve'); clearTimeout(aviso.t); aviso.t=setTimeout(()=>a.classList.remove('ve'),2600); }
+
+$('#btnComecar').onclick = () => { desbloquearSom(); ir(S.iniciou ? 'biblioteca' : 'amigo'); };
+
+/* ---------- amigo animal ---------- */
+let escolha = S.amigo;
+function desenharAmigos(){
+  escolha = S.amigo;
+  const g = $('#grelhaAmigos');
+  if(!g.childElementCount){
+    g.innerHTML = AMIGOS.map(([id,n]) => `<button class="amigo-op" data-a="${id}"><img src="${img(id)}" alt="" loading="lazy"><span>${n}</span></button>`).join('');
+    g.onclick = e => { const b=e.target.closest('.amigo-op'); if(!b) return; escolha=b.dataset.a; marcarAmigo(); };
+  }
+  marcarAmigo();
+  $('#amigo .voltar').style.visibility = S.iniciou ? 'visible' : 'hidden';
+}
+function marcarAmigo(){
+  $$('.amigo-op').forEach(b => b.classList.toggle('sel', b.dataset.a===escolha));
+  $('#amigoGrande').src = img(escolha);
+}
+$('#btnAmigoOk').onclick = () => { S.amigo=escolha; S.iniciou=true; guardar(); ir('biblioteca'); };
+
+/* ---------- biblioteca ---------- */
+function desenharBiblioteca(){
+  $('#amigoMini').src = img(S.amigo);
+  $('#ola').textContent = S.nome ? `Boa noite, ${S.nome}!` : 'Boa noite!';
+  let html = '';
+  for(const c of COLECOES){
+    const lista = H.filter(h => h.col===c.id);
+    html += `<div class="col"><div class="col-titulo"><h3>${c.nome}</h3><small>${c.sub}</small></div><div class="fila">`;
+    for(const h of lista){
+      const cena = h.cenas[0];
+      const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
+      html += `<button class="cartao-h" data-h="${h.id}">
+        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img src="${img(pose)}" alt="" loading="lazy"></div>
+        <div class="info"><b>${h.titulo}</b><p>${minutos(h)} min · ${h.licao}</p></div></button>`;
+    }
+    html += '</div></div>';
+  }
+  html += `<div class="col"><div class="col-titulo"><h3>Em breve</h3><small>100 histórias</small></div><div class="embreve">${EM_BREVE.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('')}</div></div>`;
+  $('#colecoes').innerHTML = html;
+}
+$('#colecoes').addEventListener('click', e => { const b=e.target.closest('.cartao-h'); if(b){ desbloquearSom(); abrirHistoria(+b.dataset.h); } });
+function minutos(h){ return Math.max(3, Math.round(duracaoTotal(h)/60)); }
+
+/* ---------- pose do Kiko: nas histórias de pirilampo, aparece como o amigo escolhido ---------- */
+const POSES_AMIGO = {'a-acenar':1,'a-voar':1,'cara-feliz':1,'cara-curiosa':1};
+function poseKiko(h, pose){
+  if(S.amigoHist && h.kikoEm.startsWith('pirilampo') && POSES_AMIGO[pose]) return S.amigo;
+  return pose;
+}
+
+/* ---------- leitor da história ---------- */
+let H0=null, p=0, aTocar=false, modoEu=false, temporizador=null, audio=null, inicioPar=0, restante=0, fundoVez=0, cenaAtual=-1, posVez=0;
+const POS = [[50,27],[30,30],[70,26],[36,24],[64,31]];
+
+function abrirHistoria(id){
+  H0 = H.find(h => h.id===id); if(!H0) return;
+  p=0; cenaAtual=-1; modoEu=false; aTocar=true;
+  $('#hTitulo').textContent = H0.titulo;
+  $('#boanoite').classList.remove('ativo'); $('#escuro').classList.remove('ativo');
+  $$('#letra p').forEach(x=>x.classList.remove('ve'));
+  $('#painel').style.opacity=1; $('.h-topo').style.opacity=1;
+  $$('.fundo').forEach(f=>{f.classList.remove('ativo'); f.style.backgroundImage='';});
+  $('#btnModo').classList.remove('on');
+  document.body.className = 'letra-'+S.letra;
+  // pré-carregar imagens
+  H0.cenas.forEach(c => { new Image().src=fundo(c.fundo); new Image().src=img(poseKiko(H0,c.kiko)); });
+  ir('historia');
+  prepararAudio();
+  mostrar(0, true);
+  tocar();
+}
+function cenaDe(i){ let k=0; H0.cenas.forEach((c,j)=>{ if(c.de<=i) k=j; }); return k; }
+function mostrar(i, primeira){
+  p = Math.max(0, Math.min(H0.paragrafos.length-1, i));
+  const k = cenaDe(p);
+  if(k!==cenaAtual){ mudarCena(k, primeira); }
+  const t = $('#texto');
+  t.classList.add('some');
+  setTimeout(() => { t.textContent = H0.paragrafos[p]; t.classList.remove('some'); }, primeira ? 0 : 450);
+  $('#barra').style.width = ((p+1)/H0.paragrafos.length*100)+'%';
+  atualizarInfo();
+}
+function mudarCena(k, primeira){
+  cenaAtual = k; const c = H0.cenas[k];
+  const [a,b] = fundoVez%2 ? [$('#fundoB'),$('#fundoA')] : [$('#fundoA'),$('#fundoB')];
+  fundoVez++;
+  a.style.backgroundImage = `url(${fundo(c.fundo)})`;
+  a.className = 'fundo ativo ' + (fundoVez%2 ? 'anda1' : 'anda2');
+  b.classList.remove('ativo');
+  neve(!!NEVA[c.fundo]);
+  // o Kiko voa para o novo sítio e muda de pose
+  const voo = $('#kikoVoo'), im = $('#kikoImg'), nova = img(poseKiko(H0, c.kiko));
+  const pos = POS[(posVez++)%POS.length];
+  if(primeira){ im.src = nova; voo.style.left=pos[0]+'%'; voo.style.top=pos[1]+'%'; return; }
+  voo.classList.add('troca');
+  setTimeout(() => { im.src = nova; voo.style.left=pos[0]+'%'; voo.style.top=pos[1]+'%'; }, 650);
+  setTimeout(() => voo.classList.remove('troca'), 1300);
+}
+function palavras(i){ return H0.paragrafos[i].split(/\s+/).length; }
+function duracaoPar(h,i){ // ritmo calmo de narradora (~125 palavras por minuto) + pausa
+  const w = h.paragrafos[i].split(/\s+/).length; return (w/2.1 + 1.4) / parseFloat(S.ritmo||1);
+}
+function duracaoTotal(h){ let s=0; for(let i=0;i<h.paragrafos.length;i++) s+=duracaoPar(h,i); return s; }
+
+/* Áudio gravado: quando existir audio/h<id>.mp3 (e opcionalmente "marcas" com o início de cada parágrafo, em segundos),
+   o leitor toca o ficheiro e o texto acompanha a voz. Sem ficheiro, o texto avança sozinho ao ritmo de uma narradora calma. */
+function prepararAudio(){
+  if(audio){ audio.pause(); audio=null; }
+  if(!H0.audio) return;
+  audio = new Audio(H0.audio); audio.preload='auto';
+  audio.addEventListener('timeupdate', () => { const i = parAudio(audio.currentTime); if(i!==p) mostrar(i); });
+  audio.addEventListener('ended', fimHistoria);
+}
+function parAudio(t){
+  if(H0.marcas){ let k=0; H0.marcas.forEach((m,j)=>{ if(m<=t) k=j; }); return k; }
+  const tot = H0.paragrafos.reduce((s,_,i)=>s+palavras(i),0); let acc=0;
+  for(let i=0;i<H0.paragrafos.length;i++){ acc+=palavras(i); if(acc/tot*audio.duration > t) return i; }
+  return H0.paragrafos.length-1;
+}
+function tocar(){
+  aTocar=true; $('#btnPlay').textContent='❚❚';
+  if(modoEu) return atualizarInfo();
+  if(audio){ audio.play().catch(()=>{}); return atualizarInfo(); }
+  agendar(duracaoPar(H0,p)*1000);
+}
+function agendar(ms){ clearTimeout(temporizador); inicioPar=Date.now(); restante=ms;
+  temporizador=setTimeout(() => { if(p < H0.paragrafos.length-1){ mostrar(p+1); agendar(duracaoPar(H0,p)*1000); } else fimHistoria(); }, ms); }
+function pausar(){
+  aTocar=false; $('#btnPlay').textContent='▶';
+  if(audio) audio.pause();
+  clearTimeout(temporizador); atualizarInfo();
+}
+function pararHistoria(){ clearTimeout(temporizador); if(audio){audio.pause();} pararCancao(); neve(false); aTocar=false; }
+function saltar(d){
+  const n = p+d; if(n<0) return;
+  if(n>=H0.paragrafos.length) return fimHistoria();
+  if(audio && H0.marcas){ audio.currentTime = H0.marcas[n]; }
+  mostrar(n);
+  if(aTocar && !modoEu && !audio) agendar(duracaoPar(H0,p)*1000);
+}
+function atualizarInfo(){
+  $('#modoInfo').textContent = modoEu ? `Ler eu · ${p+1} de ${H0.paragrafos.length} · toca ⏭ para avançar`
+    : (aTocar ? `${p+1} de ${H0.paragrafos.length}` : 'Em pausa');
+}
+$('#btnPlay').onclick = () => aTocar ? pausar() : tocar();
+$('#btnAnt').onclick = () => saltar(-1);
+$('#btnSeg').onclick = () => saltar(1);
+$('#btnFechar').onclick = () => ir('biblioteca');
+$('#btnModo').onclick = () => {
+  modoEu = !modoEu; $('#btnModo').classList.toggle('on', modoEu);
+  if(modoEu){ clearTimeout(temporizador); if(audio) audio.pause(); aviso('Modo «Ler eu»: os pais leem, o texto só avança quando tocarem.'); }
+  else { aviso('O Kiko volta a contar.'); if(aTocar) tocar(); }
+  atualizarInfo();
+};
+function outra(){
+  const vistas = H.filter(h=>!S.vistas[h.id] && h.id!==H0.id);
+  const pool = vistas.length ? vistas : H.filter(h=>h.id!==H0.id);
+  abrirHistoria(pool[Math.floor(Math.random()*pool.length)].id);
+}
+$('#btnOutra').onclick = () => { pararHistoria(); outra(); };
+$('#bnOutra').onclick = () => { pararHistoria(); outra(); };
+$('#bnVoltar').onclick = () => ir('biblioteca');
+// toques no texto: em «Ler eu», tocar avança
+$('#texto').onclick = () => { if(modoEu) saltar(1); };
+
+function fimHistoria(){
+  clearTimeout(temporizador);
+  S.vistas[H0.id]=true; guardar();
+  $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
+  $('#bnTitulo').textContent = S.nome ? `Boa noite, ${S.nome}` : 'Boa noite';
+  setTimeout(()=>{
+    $('#boanoite').classList.add('ativo');
+    const linhas = $$('#letra p');
+    linhas.forEach((l,i)=> setTimeout(()=> atual==='historia' && l.classList.add('ve'), 1500 + i*3200));
+    if(S.cancao) tocarCancao();
+    setTimeout(()=> atual==='historia' && $('#escuro').classList.add('ativo'), 16000);
+  }, 1200);
+}
+$('#escuro').onclick = () => $('#escuro').classList.remove('ativo');
+
+/* ---------- neve ---------- */
+let neveLiga=false, flocos=[], neveRAF=0;
+function neve(on){
+  const cv=$('#neve'), ctx=cv.getContext('2d');
+  if(on===neveLiga) return; neveLiga=on;
+  if(!on){ cancelAnimationFrame(neveRAF); ctx.clearRect(0,0,cv.width,cv.height); return; }
+  const dpr=Math.min(2,window.devicePixelRatio||1);
+  cv.width=innerWidth*dpr; cv.height=innerHeight*dpr;
+  flocos = Array.from({length:70},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:(Math.random()*2.2+.8)*dpr,v:(Math.random()*.5+.25)*dpr,f:Math.random()*6}));
+  (function anda(){
+    ctx.clearRect(0,0,cv.width,cv.height); ctx.fillStyle='rgba(255,255,255,.85)';
+    for(const s of flocos){ s.y+=s.v; s.f+=.01; s.x+=Math.sin(s.f)*.3*dpr; if(s.y>cv.height){s.y=-5;s.x=Math.random()*cv.width}
+      ctx.beginPath(); ctx.arc(s.x,s.y,s.r,0,6.283); ctx.fill(); }
+    neveRAF=requestAnimationFrame(anda);
+  })();
+}
+
+/* ---------- canção do Kiko (caixinha de música, melodia «Schlaf, Chindli, schlaf») ---------- */
+let AC=null, cancaoNos=[];
+function desbloquearSom(){ try{ if(!AC){ AC=new (window.AudioContext||window.webkitAudioContext)(); } if(AC.state==='suspended') AC.resume();
+  const b=AC.createBuffer(1,1,22050), s=AC.createBufferSource(); s.buffer=b; s.connect(AC.destination); s.start(0);}catch(e){} }
+const N = {C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392.00,A4:440.00,C5:523.25};
+const MELODIA = [ // [nota, tempos]
+  ['G4',1],['E4',1],['G4',1],['E4',2], ['G4',1],['G4',1],['F4',1],['E4',1],['F4',1],['G4',1],['E4',2],
+  ['F4',1],['F4',1],['D4',1],['D4',1],['F4',1],['F4',1],['D4',2], ['E4',1],['E4',1],['C4',1],['C4',1],['E4',1],['E4',1],['C4',2],
+  ['G4',1],['E4',1],['G4',1],['E4',2], ['G4',1],['G4',1],['F4',1],['E4',1],['D4',1],['D4',1],['C4',3]
+];
+function tocarCancao(){
+  if(!AC) return; pararCancao();
+  const mestre=AC.createGain(); mestre.gain.value=.22; mestre.connect(AC.destination);
+  const eco=AC.createDelay(); eco.delayTime.value=.32; const fb=AC.createGain(); fb.gain.value=.28;
+  eco.connect(fb); fb.connect(eco); eco.connect(mestre);
+  cancaoNos=[mestre];
+  let t=AC.currentTime+.3; const tempo=.62;
+  for(let rep=0; rep<2; rep++){
+    for(const [n,d] of MELODIA){
+      const f=N[n];
+      [[1,1],[2,.25],[3,.08]].forEach(([m,g])=>{
+        const o=AC.createOscillator(), ga=AC.createGain();
+        o.type='sine'; o.frequency.value=f*m*2; // uma oitava acima: som de caixinha
+        ga.gain.setValueAtTime(0,t); ga.gain.linearRampToValueAtTime(g,t+.01); ga.gain.exponentialRampToValueAtTime(.0008,t+1.8);
+        o.connect(ga); ga.connect(mestre); ga.connect(eco); o.start(t); o.stop(t+1.9);
+      });
+      t+=d*tempo;
+    }
+    t+=tempo*2;
+  }
+  mestre.gain.setValueAtTime(.22, t-6); mestre.gain.linearRampToValueAtTime(.0001, t+1);
+}
+function pararCancao(){ cancaoNos.forEach(n=>{ try{ n.gain.cancelScheduledValues(0); n.gain.value=0; n.disconnect(); }catch(e){} }); cancaoNos=[]; }
+
+/* ---------- porta dos pais ---------- */
+let certo=12, dig='';
+function novaConta(){ const a=4+Math.floor(Math.random()*6), b=3+Math.floor(Math.random()*6); certo=a+b; dig='';
+  $('#conta').textContent=`${a} + ${b} = ?`; $('#resposta').textContent=''; }
+(function(){ const t=$('#teclado'); t.innerHTML=[1,2,3,4,5,6,7,8,9,'⌫',0,'OK'].map(k=>`<button data-k="${k}">${k}</button>`).join('');
+  t.onclick=e=>{ const b=e.target.closest('button'); if(!b) return; const k=b.dataset.k;
+    if(k==='⌫') dig=dig.slice(0,-1); else if(k==='OK'){ if(+dig===certo) return ir('pais'); const r=$('#resposta'); r.classList.remove('erro'); void r.offsetWidth; r.classList.add('erro'); dig=''; }
+    else if(dig.length<2) dig+=k;
+    $('#resposta').textContent=dig; }; })();
+
+/* ---------- pais ---------- */
+function preencherPais(){
+  $('#pNome').value=S.nome; $('#pRitmo').value=S.ritmo; $('#pLetra').value=S.letra; $('#pCancao').checked=S.cancao; $('#pAmigoHist').checked=S.amigoHist;
+  $('#pPlano').textContent = {biblioteca:'Biblioteca (teste grátis)',familia:'Família',voz:'Voz dos pais'}[S.plano];
+  $('#versao').textContent = 'Versão '+VERSAO+' · tudo fica guardado só neste aparelho.';
+}
+$('#pNome').oninput=e=>{ S.nome=e.target.value.trim().slice(0,20); guardar(); };
+$('#pRitmo').onchange=e=>{ S.ritmo=e.target.value; guardar(); };
+$('#pLetra').onchange=e=>{ S.letra=e.target.value; guardar(); };
+$('#pCancao').onchange=e=>{ S.cancao=e.target.checked; guardar(); };
+$('#pAmigoHist').onchange=e=>{ S.amigoHist=e.target.checked; guardar(); };
+$('#pReset').onclick=()=>{ S.vistas={}; guardar(); aviso('Pronto: todas as histórias voltam a ser novas.'); };
+
+/* ---------- planos ---------- */
+function marcarPlano(){ $$('.plano').forEach(p=>p.classList.toggle('atual', p.dataset.plano===S.plano)); }
+$('#planos').addEventListener('click', e=>{ const b=e.target.closest('.plano .btn-ouro'); if(!b) return;
+  aviso('Os pagamentos ainda não estão ligados. Isto é só para ver os planos.'); });
+
+/* ---------- arranque ---------- */
+if(S.iniciou) $('#amigoMini').src=img(S.amigo);
+if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+window.KIKO = {ir, abrirHistoria, fimHistoria, S}; // para testes
+})();

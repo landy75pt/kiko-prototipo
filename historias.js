@@ -1,0 +1,1438 @@
+// Gerado por tools/build_stories.py a partir dos textos aprovados. Não editar à mão.
+window.KIKO_HISTORIAS=[
+{
+"id": 1,
+"col": "c1",
+"titulo": "O caminho das estrelas",
+"kikoEm": "pirilampo",
+"cenario": "quarto, nuvens e caminho de estrelas",
+"licao": "coragem é ir buscar um amigo, mesmo no escuro",
+"palavras": 478,
+"paragrafos": [
+"Era uma vez uma menina chamada Mila, que morava numa casa pequenina perto de Zurique. Tinha o cabelo comprido e escuro e uns olhos que reparavam em tudo.",
+"Nessa noite, a Mila já estava de pijama, enroscada na cama. Aos pés dela dormia a Bela, a cadela das orelhas compridas. Na almofada estava o Tigre, o gato cor de laranja, gordo e preguiçoso.",
+"— Não consigo dormir — sussurrou a Mila. — Está tão escuro…",
+"Foi então que, lá fora, apareceu uma luzinha amarela a dançar no ar. Toc, toc. A janela abriu-se devagar e entrou um pirilampo redondinho e azul, com a barriga cheia de luz.",
+"— Olá, Mila — disse ele, com uma voz suave. — Eu sou o Kiko. Há um caminho de estrelas lá em cima, e algumas apagaram-se. Os meninos já não encontram o caminho para os sonhos. Queres ajudar-me?",
+"A Mila chamou a Bela e acordou o Tigre com uma festinha. A barriga do Kiko brilhou tão forte que ficaram todos levezinhos como penas. E subiram, devagar, devagarinho, pela janela, por cima dos telhados, por cima das árvores, até às nuvens.",
+"Lá em cima, o céu era macio como veludo. Muitas estrelas estavam apagadas, cinzentas e tristes. O Kiko voava de uma para outra e dava a cada uma um bocadinho da sua luz. Plim! Plim! Plim!",
+"Mas, a cada estrela que acendia, a barriga dele ficava mais fraquinha.",
+"— Kiko, estás a ficar sem luz! — disse a Mila.",
+"De repente, a última luzinha do Kiko apagou-se. Pff… E o pequeno pirilampo começou a cair para dentro de uma nuvem escura, tão escura que já não se via nada.",
+"— Kiko! — gritou a Mila. Mas lá de baixo não veio resposta.",
+"A Mila tinha medo do escuro. Muito medo. O coração batia-lhe depressa. Mas então o Tigre encostou-se-lhe ao colo, quentinho, a ronronar. A Bela ladrou para mostrar o caminho.",
+"— Vamos buscá-lo — disse a Mila. — Juntos.",
+"Abraçou o Tigre com força e saltou para dentro da nuvem escura.",
+"Lá no fundo encontrou o Kiko, frio e apagado. Pegou nele com cuidado e encostou-o ao peito.",
+"— Não tenhas medo, Kiko. Eu estou aqui.",
+"E aconteceu uma coisa mágica: o carinho dela aqueceu-o, e a barriga do Kiko voltou a brilhar, mais forte do que nunca. A luz foi tanta que todas as estrelas do caminho se acenderam de uma só vez.",
+"— Obrigado, Mila — disse o Kiko. — A coragem não é não ter medo. É ir buscar um amigo, mesmo no escuro.",
+"Voltaram para casa devagarinho. A Bela enroscou-se aos pés da cama, o Tigre voltou para a almofada, e o Kiko pousou na mesinha, a brilhar como uma luz de presença.",
+"O escuro já não parecia escuro. Parecia só sossegado.",
+"A Mila respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu, a sorrir."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 3
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 5
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 7
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 18
+}
+],
+"audio": null
+},
+{
+"id": 2,
+"col": "c1",
+"titulo": "O mocho que tinha medo da noite",
+"kikoEm": "mocho (tufos de penas e bico)",
+"cenario": "floresta à noite com pirilampos",
+"licao": "o escuro é só o mundo a descansar",
+"palavras": 581,
+"paragrafos": [
+"Numa floresta de faias e pinheiros, perto de um lago da Suíça, vivia um mocho pequenino chamado Olívio. Tinha penas castanhas e fofas, olhos enormes e redondos, e um segredo que não contava a ninguém.",
+"O Olívio tinha medo da noite.",
+"Os outros mochos acordavam quando o sol se punha. Abriam as asas, piavam «huu, huu» e voavam felizes por entre as árvores. Mas o Olívio ficava escondido no buraco do tronco, com as penas encolhidas, a espreitar o escuro.",
+"— Um mocho com medo da noite — suspirava ele. — Onde é que já se viu?",
+"Numa dessas noites, uma luzinha amarela pousou no ramo ao lado do tronco. Era o Kiko. Mas naquela noite tinha dois tufos de penas no alto da cabeça, um bico pequenino e asas fofas como as de um mocho.",
+"— Huu, huu — disse o Kiko, a rir. — Boa noite, Olívio. Não vens voar?",
+"— Não — disse o Olívio, baixinho. — Lá fora está escuro. E no escuro há coisas que não se veem.",
+"— Tens razão — disse o Kiko. — Mas sabes o que é o escuro? É só o mundo a descansar. Anda comigo, que eu mostro-te. Não vamos longe. E eu levo a luz.",
+"O Olívio hesitou. Depois pôs uma pata fora do buraco. Depois a outra. E saltou para o ramo, encostadinho ao Kiko.",
+"— Primeiro, escuta — sussurrou o Kiko.",
+"O Olívio escutou. Ouviu o vento a passar devagar pelas folhas, shhh, shhh. Ouviu a água do lago a bater nas pedras, plim, plim. Ouviu um grilo a cantar, cri, cri.",
+"— Isso são barulhos de medo? — perguntou o Kiko.",
+"— Não — disse o Olívio, surpreendido. — São barulhos de sossego.",
+"— Agora olha para cima.",
+"O Olívio levantou a cabeça. Entre os ramos das árvores, o céu estava cheio de estrelas, e a lua parecia um sorriso amarelo. À volta deles, no meio dos fetos, começaram a acender-se pequenas luzinhas. Primeiro uma, depois três, depois dez. Eram pirilampos, como o Kiko.",
+"— De dia não se veem as estrelas, nem os pirilampos, nem a lua assim tão bonita — disse o Kiko. — Há coisas que só se veem no escuro.",
+"O Olívio abriu muito os olhos redondos. Os olhos dos mochos são feitos para a noite, e de repente ele percebeu que conseguia ver tudo: o caminho de musgo, as pinhas no chão, um ouriço a passear devagar, uma família de coelhos a dormir no tronco de uma árvore.",
+"— Eu vejo! — disse ele. — Kiko, eu vejo no escuro!",
+"— Claro que vês — riu-se o Kiko. — És um mocho. A noite é a tua casa.",
+"E o Olívio abriu as asas e voou. Primeiro baixinho, perto do Kiko. Depois um bocadinho mais alto. Deu uma volta à árvore, outra à clareira, e passou por cima do lago, onde a lua se via refletida como um pãozinho dourado.",
+"— Huu, huu! — piou ele, pela primeira vez.",
+"Quando voltou ao tronco, já estava cansado e feliz. Enroscou-se nas penas fofas e olhou para o Kiko.",
+"— Amanhã voo outra vez — disse. — O escuro afinal é bonito.",
+"— O escuro é só o mundo a descansar — repetiu o Kiko, baixinho. — E tu também podes descansar nele.",
+"E agora fecha os olhos, como o Olívio. Escuta os barulhos de sossego da tua casa. O vento… a respiração… o silêncio.",
+"Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "lanternas",
+"kiko": "mocho",
+"de": 0
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "espaco",
+"kiko": "mocho",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 14
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-orgulhosa",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 3,
+"col": "c1",
+"titulo": "A sombra que era um gato",
+"kikoEm": "gatinho (orelhas, bigodes e cauda)",
+"cenario": "quarto à noite com luar",
+"licao": "olhar com calma tira o medo",
+"palavras": 543,
+"paragrafos": [
+"O Luca tinha seis anos e um quarto novo. A família tinha-se mudado para um apartamento em Winterthur, com uma janela grande que dava para um pátio com uma árvore.",
+"O quarto era bonito. Mas à noite acontecia uma coisa que o Luca não gostava nada.",
+"Quando a mãe apagava a luz, aparecia na parede uma sombra enorme. Tinha duas orelhas bicudas, uma cabeça grande e uns braços compridos que mexiam devagar.",
+"— Mãe, há um monstro na parede — dizia o Luca, todas as noites.",
+"A mãe acendia a luz, e a sombra desaparecia. Apagava a luz, e a sombra voltava.",
+"Numa dessas noites, o Luca puxou o cobertor até aos olhos e ficou a olhar para a sombra, com o coração aos pulos. Foi então que ouviu um «miau» pequenino vindo do parapeito da janela.",
+"Lá estava um gatinho azul, com orelhas bicudas, bigodes compridos e duas antenas com luzinhas. A barriga brilhava, amarela e quentinha.",
+"— Olá, Luca — disse o Kiko. — Estás a olhar para aquela sombra?",
+"— É um monstro — sussurrou o Luca.",
+"— Hum — disse o Kiko, a coçar os bigodes. — Vamos descobrir juntos? O segredo é olhar com calma. Respira fundo primeiro.",
+"O Luca respirou fundo.",
+"— Agora olha bem para as orelhas da sombra. A que é que se parecem?",
+"O Luca olhou. As orelhas eram bicudas. Muito bicudas.",
+"— Parecem… orelhas de gato?",
+"— Parecem, não parecem? — disse o Kiko, e saltou do parapeito para a mesa, mesmo em frente à janela.",
+"E na parede apareceu uma segunda sombra de gato, mais pequenina, com antenas.",
+"— Agora olha pela janela — disse o Kiko.",
+"O Luca sentou-se na cama e espreitou. Lá fora, no pátio, havia um candeeiro aceso. E à frente do candeeiro, num ramo da árvore, estava sentado um gato verdadeiro, gordo e cinzento, a lamber uma pata. Atrás dele, os ramos da árvore balançavam com o vento.",
+"O Luca olhou para o gato. Depois para a parede. Depois outra vez para o gato.",
+"— Os braços compridos são os ramos! — disse ele. — E a cabeça com orelhas é o gato do vizinho!",
+"— Exatamente — ronronou o Kiko. — Muitas vezes, aquilo que nos assusta no escuro é uma coisa simples que ainda não olhámos com calma.",
+"O Luca riu-se. De repente, a sombra já não parecia um monstro. Parecia um gato a fazer companhia.",
+"— Queres brincar com as sombras? — perguntou o Kiko.",
+"O Kiko brilhou mais forte, e o Luca pôs as mãos à frente da luz. Juntou os polegares e abriu os dedos: na parede apareceu um pássaro a voar. Depois fez um cão com as orelhas a mexer. Depois um coelho. O gato do vizinho, lá fora, olhou para a janela muito curioso.",
+"Brincaram até os bocejos chegarem. Primeiro o do Kiko. Depois o do Luca.",
+"— Agora a sombra do gato fica a guardar o teu sono — disse o Kiko, enroscando-se aos pés da cama. — Como um amigo.",
+"O Luca deitou-se e olhou uma última vez para a parede. A sombra do gato balançava devagar, devagarinho, com o vento.",
+"— Boa noite, gato — sussurrou ele.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "gato",
+"de": 5
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "gato",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 24
+}
+],
+"audio": null
+},
+{
+"id": 4,
+"col": "c1",
+"titulo": "O trovão resmungão",
+"kikoEm": "ursinho (orelhas redondas)",
+"cenario": "chuva à janela com candeeiro",
+"licao": "os barulhos grandes passam depressa",
+"palavras": 472,
+"paragrafos": [
+"Naquela noite de verão, em Berna, o céu ficou escuro muito cedo. As nuvens juntaram-se por cima dos telhados, grandes e cinzentas, e a chuva começou a cair. Primeiro devagarinho. Depois com mais força, a bater na janela: tic, tic, tic, tic.",
+"A Nina estava na cama, abraçada ao seu ursinho de pelúcia. Gostava do barulho da chuva. Mas de repente o quarto ficou branco por um segundo.",
+"Flash!",
+"E logo a seguir:",
+"BRRRUUUMMM!",
+"A Nina meteu a cabeça debaixo do cobertor.",
+"— Não gosto de trovoadas — sussurrou ela ao ursinho. — São muito barulhentas.",
+"Debaixo do cobertor, uma luzinha amarela acendeu-se ao lado dela. A Nina espreitou. Era o Kiko. Naquela noite tinha duas orelhinhas redondas, como as de um ursinho, e estava enroscado ao lado do ursinho de pelúcia, como se fossem irmãos.",
+"— Olá, Nina — disse ele. — Também ouviste o trovão resmungão?",
+"— Trovão resmungão?",
+"— É o que eu lhe chamo — disse o Kiko. — As nuvens grandes de verão às vezes chocam umas com as outras, e fazem uma faísca de luz: é o relâmpago. E depois resmungam: BRRRUUUM! É o trovão. Faz muito barulho, mas lá em cima, longe. Não consegue entrar em casa.",
+"A Nina tirou a cabeça de debaixo do cobertor, só um bocadinho.",
+"— Queres aprender um truque? — perguntou o Kiko. — Quando vires o relâmpago, contamos juntos até ouvirmos o trovão. Quanto mais números contarmos, mais longe está a trovoada.",
+"Flash!",
+"— Um… dois… três… — contaram juntos.",
+"BRRUUUM.",
+"— Três — disse o Kiko. — Vamos ver o próximo.",
+"Ficaram à espera, a olhar para a janela. Flash!",
+"— Um… dois… três… quatro… cinco…",
+"Bruuum.",
+"— Cinco! — disse a Nina. — E o barulho foi mais pequenino!",
+"— Está a ir-se embora — disse o Kiko. — O trovão resmungão está a resmungar para outra aldeia.",
+"Flash!",
+"— Um… dois… três… quatro… cinco… seis… sete… oito…",
+"Brum.",
+"A Nina riu-se.",
+"— Agora até parece um gato a ronronar.",
+"— Vês? Os barulhos grandes passam depressa — disse o Kiko. — Fazem muito barulho, mas não ficam. E depois vem sempre o sossego.",
+"Lá fora, a chuva continuava a cair, mas agora devagar, a escorregar pelo vidro em fios brilhantes. O candeeiro da rua fazia as gotas parecerem estrelas pequeninas. Cheirava a terra molhada e a verão.",
+"Tic… tic… tic…",
+"— Agora a chuva está a cantar — disse a Nina, com os olhos a fecharem-se.",
+"— É a canção depois da trovoada — sussurrou o Kiko. — Serve para adormecer.",
+"O Kiko apagou a luz da barriga devagarinho, até ficar só um brilho muito pequeno, como uma brasa.",
+"A Nina abraçou o ursinho e o Kiko ao mesmo tempo. Ouviu a chuva. Tic… tic… tic…",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "urso",
+"de": 6
+},
+{
+"fundo": "nuvens",
+"kiko": "urso",
+"de": 11
+},
+{
+"fundo": "quarto",
+"kiko": "ampulheta",
+"de": 13
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 30
+}
+],
+"audio": null
+},
+{
+"id": 5,
+"col": "c1",
+"titulo": "O coelho zangado",
+"kikoEm": "coelhinho (orelhas compridas e cauda fofa)",
+"cenario": "jardim ao entardecer com lago",
+"licao": "respirar devagar acalma a zanga",
+"palavras": 573,
+"paragrafos": [
+"No fundo de um jardim grande, debaixo de uma sebe de flores, vivia uma família de coelhos. O mais novo chamava-se Pipo. Tinha uma orelha em pé e outra caída, e um focinho que não parava de mexer.",
+"Naquela tarde, o Pipo passou horas a construir uma torre de cenouras. Uma cenoura, duas, três, até sete cenouras, uma em cima da outra. Era a torre mais alta que algum coelho tinha feito.",
+"Mas o irmão dele, o Bolinha, veio a correr, a brincar à apanhada, e… PUM! A torre caiu toda.",
+"O Pipo ficou vermelho até às pontas das orelhas. Bateu com a pata no chão. Bateu outra vez. E gritou:",
+"— Estragaste tudo! Nunca mais brinco contigo!",
+"E fugiu para a toca, com a zanga toda a borbulhar lá dentro, como uma panela ao lume.",
+"À noite, o Pipo não conseguia dormir. A zanga continuava lá, quente e apertada no peito.",
+"Foi então que uma luzinha amarela espreitou pela entrada da toca. Era o Kiko. Mas naquela noite tinha orelhas compridas e uma caudinha redonda e fofa. Parecia um coelhinho azul, com a barriga a brilhar.",
+"— Olá, Pipo — disse ele. — Estás com cara de quem tem uma tempestade cá dentro.",
+"— Estou zangado — disse o Pipo. — Muito zangado. O Bolinha deitou abaixo a minha torre.",
+"— Isso deve ter custado — disse o Kiko, sentando-se ao lado dele. — Trabalhaste muito nela.",
+"O Pipo fungou. Era bom alguém perceber.",
+"— Sabes onde mora a zanga? — perguntou o Kiko.",
+"— Aqui — disse o Pipo, pondo a pata no peito. — Está quente e apertada.",
+"— Então vamos dar-lhe espaço para sair — disse o Kiko. — Conheces a respiração do balão?",
+"O Pipo abanou a cabeça.",
+"— Imagina que tens um balão na barriga. Respiras pelo nariz, devagar, e o balão enche… enche… enche. — O Kiko encheu a barriga e a luz dele ficou mais forte. — E agora deixas o ar sair pela boca, muito devagarinho, e o balão esvazia… esvazia… — A luz do Kiko ficou mais suave.",
+"O Pipo experimentou. Encheu o balão. Esvaziou o balão.",
+"— Outra vez — disse o Kiko.",
+"Enche… esvazia… Enche… esvazia…",
+"A cada vez que o balão esvaziava, a zanga saía um bocadinho. Primeiro ficou menos quente. Depois menos apertada. Depois ficou pequenina, do tamanho de uma ervilha.",
+"— Ainda está cá? — perguntou o Kiko.",
+"— Um bocadinho — disse o Pipo. — Mas agora já consigo pensar.",
+"— E o que é que pensas?",
+"O Pipo pensou. Pensou no Bolinha a correr, a rir, sem querer. Pensou que o Bolinha era mais pequeno e ainda não sabia ter cuidado. E pensou que tinha gritado muito alto.",
+"— Acho que ele não fez de propósito — disse baixinho. — E amanhã podemos fazer uma torre ainda maior. Os dois.",
+"— Isso é uma ideia de coelho muito crescido — sorriu o Kiko. — Estar zangado não é mau. Todos ficamos. O importante é deixar a zanga sair devagar, sem estragar mais nada.",
+"O Pipo saiu da toca em bicos de pés. O Bolinha estava a dormir, todo enroscado. O Pipo deitou-se ao lado dele e encostou-lhe a orelha caída.",
+"Lá fora, o lago do jardim brilhava com a lua, e a luzinha do Kiko foi-se afastando devagar, por entre as flores.",
+"E agora é a tua vez de encher o balão. Enche… esvazia… Enche… esvazia…"
+],
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "coelho",
+"de": 4
+},
+{
+"fundo": "nuvens",
+"kiko": "coelho",
+"de": 9
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 27
+}
+],
+"audio": null
+},
+{
+"id": 6,
+"col": "c1",
+"titulo": "O pinguim com saudades",
+"kikoEm": "pinguim (bico laranja e smoking)",
+"cenario": "fundo do mar com corais que brilham",
+"licao": "quem gosta de nós fica no coração, mesmo longe",
+"palavras": 548,
+"paragrafos": [
+"O Tico era um pinguim pequenino, de barriga branca e bico laranja. Tinha nascido numa ilha de gelo onde vivia toda a família: os pais, os tios, os primos e a avó Pinga, que contava as melhores histórias do mar.",
+"Mas naquele inverno, os pais do Tico tiveram de mudar-se para outra ilha, muito longe, onde havia mais peixe para apanhar. A avó Pinga ficou na ilha antiga. Era velhinha, e a viagem era comprida demais para ela.",
+"Na ilha nova, tudo era diferente. O gelo tinha outra cor, os pinguins falavam com outra pronúncia, e ninguém sabia as histórias da avó Pinga.",
+"Todas as noites, o Tico ficava na beira do gelo, a olhar para o mar.",
+"— Tenho saudades da avó — dizia ele, baixinho, às ondas.",
+"Numa dessas noites, o mar acendeu-se por baixo dele. Uma luzinha amarela subiu do fundo, devagar, por entre bolhas de água. Saiu da água um pinguim azul, com bico laranja, barriga a brilhar e duas antenas com luzinhas.",
+"— Olá, Tico — disse o Kiko, a sacudir as gotas. — Ouvi as tuas saudades. Chegaram ao fundo do mar.",
+"— As saudades fazem barulho? — perguntou o Tico.",
+"— Fazem um barulhinho muito pequeno — disse o Kiko. — Mas os pirilampos ouvem tudo. Anda, quero mostrar-te uma coisa.",
+"Mergulharam os dois. Lá em baixo, o mar era azul-escuro e calmo. Havia corais que brilhavam como lanternas cor-de-rosa e laranja, peixinhos a dormir entre as algas e um caminho de areia que se perdia ao longe.",
+"O Kiko parou ao pé de uma concha grande, branca e cor-de-rosa.",
+"— Esta é uma concha-mensageira — disse ele. — As correntes do mar levam-na para onde quisermos. Queres mandar uma mensagem à avó Pinga?",
+"O Tico pôs o bico dentro da concha e disse, devagarinho:",
+"— Avó, tenho saudades tuas. A ilha nova é grande. Hoje apanhei o meu primeiro peixe sozinho. Gostava que tivesses visto.",
+"O Kiko soprou na concha com a sua luz, e ela começou a brilhar. Depois a corrente do mar levou-a, devagar, devagarinho, pelo caminho de areia, até desaparecer no azul.",
+"— E agora? — perguntou o Tico.",
+"— Agora põe a asa aqui — disse o Kiko, tocando no peito do Tico, mesmo por cima do coração. — Sentes alguma coisa?",
+"O Tico fechou os olhos. Sentiu o coração a bater, tum, tum. E sentiu também um calorzinho, como quando a avó o aconchegava debaixo da asa.",
+"— Está quentinho — disse ele.",
+"— É a avó — disse o Kiko. — Quem gosta de nós não fica numa ilha. Fica aqui dentro. Vai connosco para onde formos.",
+"Voltaram à superfície. O Tico enroscou-se ao lado dos pais, na ilha nova, e adormeceu com a asa no peito.",
+"Na noite seguinte, quando foi à beira do gelo, encontrou uma concha branca e cor-de-rosa pousada na neve. Encostou-a ao ouvido. Lá dentro, muito baixinho, ouviu a voz da avó Pinga:",
+"— Vi, sim, meu pinguinzinho. Estou muito orgulhosa de ti. Boa noite.",
+"O Tico sorriu até o bico tocar nas bochechas.",
+"E agora põe também a mão no peito. Pensa em alguém de quem gostas, que está longe. Sentes o calorzinho? É essa pessoa, a dar-te as boas-noites.",
+"Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "pinguim",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"de": 3
+},
+{
+"fundo": "farol",
+"kiko": "pinguim",
+"de": 7
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"de": 12
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 21
+}
+],
+"audio": null
+},
+{
+"id": 7,
+"col": "c1",
+"titulo": "A raposa envergonhada",
+"kikoEm": "raposinha (orelhas laranja e cauda grande)",
+"cenario": "floresta à noite",
+"licao": "errar faz parte de aprender",
+"palavras": 552,
+"paragrafos": [
+"Na floresta, todos os anos, os animais faziam um concerto de outono. Os pássaros cantavam, os grilos tocavam, e os mais pequenos diziam um poema à frente de todos, em cima de um tronco grande no meio da clareira.",
+"Naquele ano, era a vez da Rubi, uma raposinha de cauda fofa e orelhas cor de laranja.",
+"A Rubi treinou o poema durante dias. Sabia-o de cor. Mas quando subiu ao tronco e viu todos os animais a olhar para ela, as palavras fugiram. Disse a primeira linha. Depois ficou calada. Depois trocou duas palavras, e em vez de «as folhas caem devagar», disse «as folhas comem devagar».",
+"Alguns animais riram-se.",
+"A Rubi ficou vermelha até à ponta da cauda. Saltou do tronco e fugiu a correr para a toca. Escondeu-se lá no fundo, com a cauda por cima da cabeça.",
+"— Nunca mais vou sair daqui — sussurrou. — Toda a gente se riu de mim.",
+"Quando a noite chegou, uma luzinha amarela entrou na toca. Era o Kiko. Mas naquela noite tinha orelhas bicudas cor de laranja e uma cauda enorme e fofa, com a ponta branca.",
+"— Olá, Rubi — disse ele. — Posso esconder-me contigo?",
+"— Tu também te estás a esconder? — perguntou a Rubi, a espreitar por baixo da cauda.",
+"— Hoje não — disse o Kiko, sentando-se ao lado dela. — Mas já me escondi muitas vezes. Queres que te conte a vez mais envergonhada de todas?",
+"A Rubi tirou a cauda de cima da cabeça.",
+"— Quando eu era um pirilampo muito pequenino — começou o Kiko — quis mostrar aos meus primos como brilhava bem. Pus-me no ramo mais alto, respirei fundo, fiz força… e em vez de brilhar, espirrei. Atchim! E caí direitinho para dentro de uma poça de lama.",
+"A Rubi deu uma gargalhada.",
+"— Os meus primos riram-se tanto! — continuou o Kiko. — E eu também fiquei vermelho. Bem, azul-escuro.",
+"— E o que fizeste?",
+"— Primeiro escondi-me. Depois percebi uma coisa: eles não se riram de mim para me magoar. Riram-se porque foi engraçado. E quando eu me ri também, a vergonha foi-se embora.",
+"A Rubi pensou nisso.",
+"— «As folhas comem devagar» — repetiu ela, baixinho. E depois riu-se também. — Foi engraçado, não foi?",
+"— Foi muito engraçado — sorriu o Kiko. — Sabes, toda a gente tem medo de errar. Os pássaros que cantaram hoje também já desafinaram. O grilo mais velho já tocou a música ao contrário. Errar não quer dizer que não sabes. Quer dizer que estiveste lá em cima a tentar.",
+"No dia seguinte, a Rubi saiu da toca. Os animais estavam na clareira, a arrumar as coisas do concerto. Ela subiu outra vez ao tronco grande, respirou fundo e disse:",
+"— Posso tentar outra vez?",
+"Os animais ficaram calados. E depois, um a um, sentaram-se a ouvir.",
+"A Rubi disse o poema todo, do princípio ao fim. E no fim, piscou o olho e acrescentou:",
+"— E as folhas… caem devagar. Não comem.",
+"A clareira inteira riu-se com ela. E desta vez, a Rubi riu-se mais alto do que todos.",
+"Nessa noite, enroscada na toca, com a cauda fofa por cima das patas, a Rubi adormeceu depressa. Lá fora, as folhas caíam devagar, devagarinho.",
+"Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "lanternas",
+"kiko": "raposa",
+"de": 0
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-a-consolar",
+"de": 3
+},
+{
+"fundo": "caminho",
+"kiko": "raposa",
+"de": 7
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-feliz",
+"de": 12
+},
+{
+"fundo": "lanternas",
+"kiko": "cara-orgulhosa",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 8,
+"col": "c1",
+"titulo": "O leão que chorou",
+"kikoEm": "leãozinho (juba fofa)",
+"cenario": "céu por cima das nuvens com a lua",
+"licao": "chorar também é ser forte",
+"palavras": 534,
+"paragrafos": [
+"O Leão Leão — era assim que todos lhe chamavam, porque era o leão mais leão da savana — tinha uma juba dourada enorme e um rugido que fazia tremer as árvores. Era forte, corajoso, e nunca, nunca chorava.",
+"— Os leões não choram — dizia ele, de peito para fora.",
+"O melhor amigo do Leão Leão era um passarinho amarelo chamado Pi. O Pi vivia na juba dele. Acordava-o de manhã a cantar, contava-lhe as novidades da savana e adormecia à noite enroscado nos caracóis dourados.",
+"Mas um dia, o Pi teve de partir. Os passarinhos amarelos voavam todos os anos para outro lugar, muito longe, onde o inverno era mais quentinho.",
+"— Volto na primavera — piou o Pi, e voou para longe.",
+"Nessa noite, a juba do Leão Leão pareceu muito vazia. Sentia um nó na garganta e uma coisa a picar nos olhos. Mas apertou os dentes.",
+"— Os leões não choram — repetiu, com a voz a tremer.",
+"O nó ficou cada vez maior. Tão grande que ele não conseguia dormir.",
+"Foi então que uma luzinha amarela desceu do céu e pousou mesmo no sítio onde o Pi costumava dormir. Era o Kiko, com uma pequena juba laranja e fofa à volta da cara, como um leãozinho.",
+"— Olá, Leão Leão — disse ele. — Estás com cara de quem tem um nó cá dentro.",
+"— Não tenho nada — disse o leão. — Sou forte.",
+"— Eu sei que és — disse o Kiko. — Queres vir ver uma coisa comigo?",
+"O Kiko brilhou, e o Leão Leão ficou levezinho, levezinho. Subiram os dois por cima da savana, por cima das árvores, até às nuvens. Lá em cima, as nuvens eram macias como almofadas, e a lua brilhava redonda e calma.",
+"— Sabes de onde vem a chuva? — perguntou o Kiko.",
+"— Das nuvens.",
+"— Pois. As nuvens vão-se enchendo de água, cada vez mais, até ficarem pesadas. E quando já não aguentam, choram. E sabes o que acontece depois?",
+"O Leão Leão abanou a cabeça.",
+"— Ficam leves outra vez. E lá em baixo, onde a chuva cai, nascem flores e erva nova.",
+"O leão ficou calado muito tempo, a olhar para as nuvens. O nó na garganta apertou mais.",
+"— Tenho saudades do Pi — disse ele, por fim. E uma lágrima grossa escorregou-lhe pelo focinho. Depois outra. E outra.",
+"O Leão Leão chorou. Chorou como uma nuvem de chuva. E o Kiko ficou ao lado dele, quieto, a brilhar baixinho, sem dizer nada.",
+"Quando as lágrimas acabaram, o leão respirou fundo. O nó tinha desaparecido.",
+"— Sinto-me mais leve — disse ele, admirado.",
+"— Como as nuvens — sorriu o Kiko. — Chorar não é ser fraco, Leão Leão. É ser forte o suficiente para mostrar o que sentes. Até os leões mais leões choram.",
+"Voltaram para a savana. E no sítio onde tinham caído as lágrimas do leão, na manhã seguinte, tinha nascido uma flor amarela, da cor do Pi.",
+"O Leão Leão deitou-se ao lado dela.",
+"— Esperas comigo pela primavera? — perguntou-lhe.",
+"E a flor abanou ao vento, como quem diz que sim.",
+"Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "leao",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "espaco",
+"kiko": "leao",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "coracao",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 24
+}
+],
+"audio": null
+},
+{
+"id": 9,
+"col": "c1",
+"titulo": "O panda e o primeiro dia de escola",
+"kikoEm": "panda (orelhas pretas e manchas nos olhos)",
+"cenario": "quarto e aldeia suíça à noite",
+"licao": "o que é novo depressa fica conhecido",
+"palavras": 576,
+"paragrafos": [
+"No dia seguinte, o Jonas ia começar o Kindergarten. Tinha quatro anos e meio, uma mochila nova com um dinossauro verde e uma fita cor de laranja que brilhava no escuro, para os carros o verem no caminho.",
+"Tudo estava pronto. A mochila estava ao pé da porta. A roupa estava na cadeira. Mas o Jonas não conseguia dormir.",
+"— Mãe — chamou ele. — E se eu não conhecer ninguém? E se não souber onde é a casa de banho? E se a professora não gostar de mim?",
+"A mãe deu-lhe um beijinho e disse que ia correr tudo bem. Mas quando ela saiu, as perguntas voltaram todas.",
+"Foi então que, em cima da mochila, se acendeu uma luzinha amarela. O Jonas sentou-se na cama. Lá estava um pirilampo azul, mas com orelhas redondas e pretas e duas manchinhas pretas à volta dos olhos. Parecia um panda pequenino.",
+"— Olá, Jonas — disse o Kiko. — Eu também vou ao Kindergarten amanhã. Escondido na tua mochila. Mas antes quero conhecer o caminho. Mostras-me?",
+"— Agora? — perguntou o Jonas. — É de noite.",
+"— À noite tudo está calmo — disse o Kiko. — É a melhor hora para conhecer coisas novas.",
+"O Kiko brilhou, e o Jonas ficou levezinho. Saíram pela janela e voaram baixinho por cima da aldeia. Os telhados estavam escuros, as ruas vazias, e só os candeeiros acendiam círculos de luz no passeio.",
+"— Olha — disse o Kiko. — Ali é a padaria. Amanhã de manhã vai cheirar a pão quente quando passares.",
+"Voaram mais um bocadinho.",
+"— Ali é a passadeira. Paras, olhas para um lado, olhas para o outro, e a tua fita cor de laranja brilha para os carros te verem.",
+"E depois de uma curva, ao lado de um jardim com um escorrega e uma caixa de areia, apareceu uma casinha de madeira com janelas grandes.",
+"— É o meu Kindergarten? — perguntou o Jonas.",
+"Espreitaram pela janela. Lá dentro, à luz da lua, viam-se mesinhas pequenas e cadeiras coloridas. Havia uma parede cheia de cabides, cada um com um desenho por cima: uma estrela, um barco, uma maçã… e um dinossauro verde.",
+"— É o meu cabide! — disse o Jonas. — Tem o meu dinossauro!",
+"— Vês? — disse o Kiko. — Já há um sítio à tua espera.",
+"Num canto havia uma casa de bonecas, uma pista de comboios e uma prateleira cheia de livros. E na porta, um desenho de uma sanita com uma seta.",
+"— E ali é a casa de banho — riu-se o Kiko.",
+"O Jonas riu-se também.",
+"— E se ninguém quiser brincar comigo?",
+"— Amanhã vão estar lá outros meninos com a mesma pergunta na cabeça — disse o Kiko. — Basta um dizer «olá» primeiro. Podes ser tu.",
+"Voltaram para casa devagarinho, pelo mesmo caminho: o Kindergarten, a curva, a passadeira, a padaria. Agora o Jonas já conhecia tudo.",
+"— O que é novo assusta um bocadinho — disse o Kiko, a meter-se no bolso da mochila. — Mas depressa fica conhecido. E depois passa a ser teu.",
+"No dia seguinte, o Jonas pendurou o casaco no cabide do dinossauro. Viu um menino sozinho ao pé da pista de comboios. Respirou fundo e disse:",
+"— Olá. Queres brincar?",
+"E no bolso da mochila, uma luzinha amarela piscou de contente.",
+"Mas isso foi amanhã. Agora é hora de dormir. Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "panda",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "neve",
+"kiko": "panda",
+"de": 8
+},
+{
+"fundo": "praca",
+"kiko": "cara-surpreendida",
+"de": 12
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 17
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 23
+}
+],
+"audio": null
+},
+{
+"id": 10,
+"col": "c1",
+"titulo": "A noite em que a luz se apagou",
+"kikoEm": "pirilampo",
+"cenario": "quarto e sala à luz de velas, cidade às escuras",
+"licao": "juntos, o escuro é mais pequenino",
+"palavras": 570,
+"paragrafos": [
+"A Anna morava em Lucerna, num prédio de cinco andares perto do lago. Da janela do quarto via a ponte de madeira, as luzes da cidade e as montanhas lá ao fundo.",
+"Naquela noite de inverno, estava a lavar os dentes quando, de repente… clique.",
+"Tudo ficou escuro.",
+"A luz da casa de banho apagou-se. A luz do corredor também. O frigorífico deixou de fazer barulho. E quando a Anna espreitou pela janela, viu que o prédio da frente também estava às escuras. E a rua. E a ponte. A cidade inteira tinha ficado sem luz.",
+"— Pai! Mãe! — chamou a Anna, com a escova de dentes na mão e o coração aos saltos.",
+"— Estamos aqui — disse a voz do pai, calma, lá da sala. — Foi só a eletricidade que se foi. Fica quieta que eu vou buscar uma lanterna.",
+"Mas a Anna não conseguia ficar quieta. O corredor parecia comprido e preto como um túnel.",
+"Foi então que, em cima do lavatório, se acendeu uma luzinha amarela. Pequenina, quentinha, redonda.",
+"— Olá, Anna — disse o Kiko. — Parece que esta noite a cidade precisa de mim.",
+"A Anna suspirou de alívio. O Kiko voou à frente dela pelo corredor, e o túnel escuro passou a ser só um corredor outra vez, com os casacos pendurados e os sapatos arrumados.",
+"Na sala, a mãe tinha acendido três velas em cima da mesa, e o pai trazia uma manta grande. O irmão mais pequeno, o Ben, estava sentado no sofá, de olhos arregalados.",
+"— E agora? — perguntou a Anna. — Não há televisão, nem luz, nem nada.",
+"— Agora — disse a mãe, a sorrir — fazemos como antigamente.",
+"Sentaram-se todos no chão da sala, debaixo da manta grande, à volta das velas. O Kiko pousou no meio, e a luz dele misturou-se com a luz das velas.",
+"O pai contou uma história de quando era pequeno e foi acampar nas montanhas. A mãe ensinou-lhes a fazer sombras com as mãos na parede: um coelho, um pássaro, um cão a ladrar. O Ben riu-se tanto que caiu de lado. E a Anna inventou uma canção sobre uma cidade que ficou sem luz e foi salva por um pirilampo.",
+"Lá fora, a cidade estava às escuras. Mas no céu, sem as luzes das ruas, apareceram mais estrelas do que a Anna alguma vez tinha visto. Milhares delas, por cima do lago e das montanhas.",
+"— Olhem! — sussurrou ela. — O céu acendeu-se todo!",
+"— É sempre assim — disse o Kiko. — As estrelas estiveram sempre lá. Só que às vezes é preciso apagar as outras luzes para as vermos.",
+"A Anna encostou a cabeça ao ombro da mãe. O Ben já dormia no colo do pai. As velas tremiam devagarinho.",
+"— Kiko — disse a Anna, baixinho. — Já não tenho medo.",
+"— Claro que não — sussurrou o Kiko. — Sozinho, o escuro parece enorme. Mas juntos, o escuro é muito mais pequenino.",
+"De repente… clique. As luzes voltaram todas ao mesmo tempo. O frigorífico recomeçou a fazer barulho. Mas ninguém se mexeu. Ficaram mais um bocadinho debaixo da manta, todos juntos, a olhar para as velas.",
+"Nessa noite, a Anna adormeceu com a janela entreaberta, para ver as estrelas. E pediu à mãe para deixar uma vela pequenina acesa no corredor, só até adormecer.",
+"Respira fundo uma vez… duas vezes… três vezes."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "lanterna",
+"de": 4
+},
+{
+"fundo": "neve",
+"kiko": "com-luz-nas-maos",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 14
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 91,
+"col": "natal",
+"titulo": "A estrela no cimo da árvore",
+"kikoEm": "pirilampo",
+"cenario": "sala com árvore de Natal",
+"licao": "a luz junta a família",
+"palavras": 503,
+"paragrafos": [
+"Era a noite antes da véspera de Natal. Na sala, a árvore estava quase pronta: bolas vermelhas, fitas douradas, um pinheirinho de madeira pendurado num ramo. Mas lá no cimo, onde devia estar a estrela, não havia nada.",
+"A estrela tinha-se partido ao tirar da caixa. A família ficou triste. A mãe suspirou, o pai coçou a cabeça e o gato enroscou-se debaixo do sofá. Toda a gente foi deitar-se com o coração um bocadinho apertado.",
+"Quando a casa ficou em silêncio, uma luzinha amarela apareceu à janela. Toc, toc. A janela abriu-se devagar e entrou um pirilampo redondinho, azul, com a barriga cheia de luz.",
+"Era o Kiko.",
+"O Kiko voou à volta da árvore uma vez, duas vezes, três vezes. Olhou para o cimo vazio e pensou.",
+"— Uma árvore de Natal sem estrela é como uma noite sem lua — disse baixinho. — Falta-lhe qualquer coisa.",
+"Tentou pousar lá em cima e brilhar com toda a força. A barriga acendeu-se, quentinha, dourada. Mas era uma luz pequenina, e a sala continuava escura.",
+"— Sozinho não chego — disse o Kiko.",
+"Então teve uma ideia. Voou pelo corredor, devagar, devagarinho, e espreitou para dentro de cada quarto. No primeiro, a menina dormia agarrada a um coelhinho de pano. O Kiko encostou-se ao coelhinho e sussurrou:",
+"— Empresta-me um bocadinho do teu sonho bom?",
+"A menina sorriu a dormir. E do sonho dela saiu uma faísca dourada, pequenina, que ficou a brilhar na barriga do Kiko.",
+"No segundo quarto, o irmão mais velho ressonava baixinho. Sonhava com bolas de neve e trenós. Outra faísca. No quarto dos pais, sonhava-se com a família toda à mesa. Mais uma faísca, desta vez grande e quente.",
+"Até o gato, debaixo do sofá, sonhava com um novelo de lã. Uma faísca cor de laranja.",
+"Com a barriga cheia de sonhos bons, o Kiko voltou à sala. Pousou no cimo da árvore, fechou os olhos e respirou fundo uma vez… duas vezes… três vezes.",
+"E brilhou.",
+"Brilhou tanto que a luz desceu pelos ramos, acendeu as bolas vermelhas, fez as fitas cintilarem e pintou as paredes de dourado. No cimo da árvore estava agora a estrela mais bonita que aquela casa já tinha visto: uma estrela feita dos sonhos de toda a família.",
+"De manhã, a menina foi a primeira a acordar. Correu para a sala e parou de boca aberta.",
+"— Mãe! Pai! A árvore tem estrela!",
+"A família toda veio ver. Ninguém sabia explicar. Mas todos sentiram o mesmo: um calorzinho no peito, como quando se está abraçado a quem se gosta.",
+"O Kiko, escondido entre os ramos, sorriu.",
+"— Uma estrela sozinha brilha pouco — sussurrou ele. — Mas a luz de uma família inteira ilumina o Natal todo.",
+"Nessa noite, quando chegou a hora de dormir, a menina olhou mais uma vez para o cimo da árvore. A estrela piscou-lhe o olho.",
+"Ela puxou o cobertor até ao queixo. Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu a sonhar com estrelas."
+],
+"cenas": [
+{
+"fundo": "sala",
+"kiko": "a-acenar",
+"de": 0
+},
+{
+"fundo": "sala",
+"kiko": "natal-arvore",
+"de": 2
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 6
+},
+{
+"fundo": "quarto",
+"kiko": "beijinho",
+"de": 9
+},
+{
+"fundo": "sala",
+"kiko": "natal-arvore",
+"de": 13
+},
+{
+"fundo": "sala",
+"kiko": "natal-familia",
+"de": 16
+},
+{
+"fundo": "sala",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 92,
+"col": "natal",
+"titulo": "O primeiro floco de neve",
+"kikoEm": "pirilampo de cachecol",
+"cenario": "aldeia suíça com neve",
+"licao": "cada um é único",
+"palavras": 500,
+"paragrafos": [
+"Lá no alto, por cima das montanhas, havia uma nuvem grande e cinzenta, cheia de flocos de neve à espera de cair. Todos tinham pressa de descer até à aldeia, onde as casinhas de madeira já tinham luzes de Natal nas varandas.",
+"Todos menos um.",
+"Era um floco pequenino, com seis braços finos e uma pontinha torta. Escondia-se no canto da nuvem.",
+"— Eu não vou — dizia ele. — Os outros são perfeitos. Eu tenho um braço torto. Lá em baixo, toda a gente vai reparar.",
+"Nessa noite, o Kiko andava a passear pelo céu, com um cachecol vermelho e branco enrolado ao pescoço, porque até os pirilampos mágicos têm frio em dezembro. Ouviu uma vozinha a fungar e parou.",
+"— Quem está aí?",
+"— Sou eu — disse o floco. — Sou o floco mais feio da nuvem.",
+"O Kiko aproximou-se e a luz da barriga iluminou o floquinho. Olhou para ele com muita atenção, de um lado, do outro, de cima, de baixo.",
+"— Sabes uma coisa? — disse o Kiko. — Nunca vi um floco igual a ti.",
+"— Pois não. Porque sou torto.",
+"— Não — riu-se o Kiko. — Porque nenhum floco é igual a outro. Nem um. Cada floco de neve que cai no mundo é diferente de todos os outros. Tu não és torto: és só tu.",
+"O floquinho ficou calado a pensar nisso.",
+"— E se eu cair e ninguém quiser saber de mim?",
+"— Então eu vou contigo — disse o Kiko.",
+"E foram os dois. O Kiko à frente, com a barriga acesa como uma lanterna, e o floquinho atrás, a rodopiar devagar, devagarinho, pelo ar frio da noite. Passaram pelos pinheiros cobertos de branco, pelo campanário da igreja, pelas varandas com luzinhas.",
+"Lá em baixo, numa janela, estava uma menina acordada. Não conseguia dormir de tanta vontade de que nevasse. Tinha a testa encostada ao vidro.",
+"E foi ali, mesmo no vidro, à frente do nariz dela, que o floquinho pousou.",
+"A menina arregalou os olhos.",
+"— Está a nevar! — sussurrou. — É o primeiro floco do ano!",
+"Aproximou-se mais, até o vidro ficar embaciado com o bafo dela. Olhou para os seis braços finos e para a pontinha torta.",
+"— Que lindo — disse ela. — Tem um bracinho diferente. É o meu floco preferido.",
+"O floquinho brilhou de alegria. Atrás dele, a nuvem inteira abriu-se e milhares de flocos começaram a cair sobre a aldeia, a cobrir os telhados, as ruas e os campos de um branco macio e silencioso.",
+"A menina voltou para a cama, feliz. Ia ter neve para brincar de manhã.",
+"O Kiko pousou no parapeito da janela e ajeitou o cachecol.",
+"— Vês? — disse ao floquinho. — O que nos faz diferentes é o que nos faz especiais.",
+"Lá fora, a neve caía devagar, devagarinho, sem fazer barulho nenhum. Dentro de casa, a menina respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu a ouvir o silêncio da neve."
+],
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "natal-cachecol",
+"de": 4
+},
+{
+"fundo": "espaco",
+"kiko": "natal-cachecol",
+"de": 8
+},
+{
+"fundo": "neve",
+"kiko": "a-voar",
+"de": 11
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 15
+},
+{
+"fundo": "neve",
+"kiko": "natal-cachecol",
+"de": 20
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 23
+}
+],
+"audio": null
+},
+{
+"id": 93,
+"col": "natal",
+"titulo": "O presente que ninguém via",
+"kikoEm": "pirilampo com presente",
+"cenario": "aldeia suíça com neve",
+"licao": "os melhores presentes não se embrulham",
+"palavras": 472,
+"paragrafos": [
+"Numa aldeia pequenina, entre montanhas cheias de neve, vivia um menino chamado Tomás. Faltavam três dias para o Natal e o Tomás estava preocupado.",
+"Todos os primos iam dar presentes à avó. Um ia dar-lhe um cachecol. Outro, uma caixa de bombons. Outro ainda, um quadro pintado com muitas cores. O Tomás contou o dinheiro do mealheiro: duas moedas e um botão.",
+"— Não chega para nada — suspirou ele, e foi para a cama com os olhos molhados.",
+"Nessa noite, uma luzinha amarela bateu à janela. Toc, toc. Era o Kiko, com um pequeno embrulho nas mãos, atado com uma fita dourada.",
+"— Olá, Tomás. Ouvi dizer que precisas de um presente.",
+"— Preciso — disse o Tomás. — Mas não tenho dinheiro.",
+"O Kiko pousou o embrulho na cama.",
+"— Abre.",
+"O Tomás desatou a fita com cuidado. Levantou a tampa. E… a caixa estava vazia.",
+"— Não tem nada — disse ele, desiludido.",
+"— Tem, tem — sorriu o Kiko. — Tem tudo o que tu lá quiseres pôr. Só que são coisas que não se veem.",
+"— Como assim?",
+"— Pensa — disse o Kiko, com a barriga a brilhar baixinho. — O que é que a tua avó mais gosta?",
+"O Tomás pensou. A avó gostava de cantar enquanto cozinhava. Gostava de ouvir histórias da escola. Gostava de passear até ao lago, devagar, de braço dado. E gostava, mais do que tudo, de abraços apertados.",
+"— Então já sabes o que pôr na caixa — disse o Kiko.",
+"No dia seguinte, o Tomás pegou num papel e num lápis. Escreveu, com a letra maior e mais bonita que sabia:",
+"Vale um passeio até ao lago.\nVale uma canção cantada juntos.\nVale uma história da escola.\nVale abraços para sempre.",
+"Dobrou os papelinhos, meteu-os na caixa e fechou-a com a fita dourada.",
+"Na noite de Natal, a família juntou-se à volta da árvore. A avó abriu o cachecol e disse obrigada. Abriu os bombons e disse obrigada. Abriu o quadro colorido e disse obrigada.",
+"Depois abriu a caixa do Tomás. Leu os papelinhos, um a um, devagar. E quando chegou ao último, vale abraços para sempre, a avó ficou muito quieta. Tirou os óculos e limpou os olhos.",
+"— Este — disse ela, com a voz a tremer — é o presente mais bonito que já recebi.",
+"E deu ao Tomás o abraço mais apertado do mundo.",
+"Lá fora, encostado ao vidro da janela, o Kiko sorria com a barriga a brilhar.",
+"— Os melhores presentes não se compram nem se embrulham — sussurrou ele. — Dão-se com o coração.",
+"Nessa noite, o Tomás foi para a cama cansado e feliz. Ainda sentia o abraço da avó, quentinho, à volta dele. Puxou o cobertor, fechou os olhos e respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "natal-presente",
+"de": 3
+},
+{
+"fundo": "quarto",
+"kiko": "presente",
+"de": 9
+},
+{
+"fundo": "neve",
+"kiko": "coracao",
+"de": 13
+},
+{
+"fundo": "sala",
+"kiko": "natal-presente",
+"de": 16
+},
+{
+"fundo": "sala",
+"kiko": "beijinho",
+"de": 19
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 23
+}
+],
+"audio": null
+},
+{
+"id": 94,
+"col": "natal",
+"titulo": "Natal na aldeia do farol",
+"kikoEm": "pirilampo de gorro",
+"cenario": "aldeia portuguesa com farol",
+"licao": "o Natal é estar juntos",
+"palavras": 519,
+"paragrafos": [
+"A Leonor morava na Suíça, numa cidade com montanhas e comboios vermelhos. Mas todos os anos, no Natal, fazia uma viagem muito comprida até à aldeia dos avós, em Portugal, onde as casas são brancas, os telhados são cor de laranja e há um farol que olha para o mar.",
+"O avô da Leonor tinha sido guarda do farol durante muitos anos. Todas as noites subia os cento e dez degraus da escada em caracol para acender a luz que guiava os barcos.",
+"Naquele Natal, a viagem correu mal. O avião atrasou-se, e quando o carro da família chegou à estrada da costa, já era noite e um nevoeiro espesso tinha subido do mar. Não se via nada. Nem a estrada, nem as árvores, nem a aldeia.",
+"— Pai, estamos perdidos? — perguntou a Leonor, baixinho.",
+"— Só um bocadinho — disse o pai, a conduzir muito devagar.",
+"Na aldeia, a avó estava à janela, aflita. O bacalhau já estava cozido, as filhós já estavam feitas, mas a mesa continuava com três cadeiras vazias.",
+"Foi então que o Kiko apareceu, com um gorro vermelho de Natal na cabeça. Pousou no ombro do avô.",
+"— Estão no nevoeiro — disse ele. — Precisam de uma luz para encontrar o caminho.",
+"O avô olhou para o farol. Já não era guarda há muito tempo, e os joelhos doíam-lhe. Mas pôs o casaco, pegou na lanterna e disse:",
+"— Então vamos.",
+"Subiram os dois a escada em caracol. Degrau a degrau. Devagar, devagarinho. O avô parava para respirar, e o Kiko iluminava-lhe os pés com a barriga. Cinquenta degraus. Oitenta. Cento e dez.",
+"Lá em cima, o avô rodou a manivela antiga, e o Kiko pousou mesmo no meio da lâmpada grande. Brilhou com toda a força que tinha.",
+"A luz do farol acendeu-se, mais forte do que nunca, e começou a rodar. Um feixe dourado atravessou o nevoeiro e varreu a estrada da costa.",
+"Dentro do carro, a Leonor encostou o nariz ao vidro.",
+"— Olha! O farol do avô!",
+"O pai seguiu a luz. Uma curva, outra curva, e lá estavam as casas brancas, os telhados cor de laranja e a janela da avó acesa.",
+"A Leonor saltou do carro e correu para os braços da avó. Depois subiu a correr até ao farol, onde o avô descia o último degrau, cansado e sorridente.",
+"— Foste tu que acendeste a luz? — perguntou ela.",
+"— Tive uma ajudinha — piscou-lhe o olho o avô.",
+"Nessa noite, a mesa ficou completa. Comeram bacalhau e filhós, contaram histórias da Suíça e de Portugal, e riram até tarde. Não havia muitos presentes. Mas ninguém reparou nisso.",
+"O Kiko, sentado no parapeito, olhava para a família toda junta.",
+"— O Natal não está nos presentes nem na comida — sussurrou ele. — Está em estarmos juntos.",
+"Mais tarde, deitada na cama antiga da casa dos avós, a Leonor ficou a ver a luz do farol a passar pelo teto do quarto. Ia e vinha. Ia e vinha. Como uma canção de embalar.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu em casa."
+],
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "natal-gorro",
+"de": 3
+},
+{
+"fundo": "farol",
+"kiko": "lanterna",
+"de": 6
+},
+{
+"fundo": "praca",
+"kiko": "natal-gorro",
+"de": 11
+},
+{
+"fundo": "praca",
+"kiko": "natal-familia",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 95,
+"col": "natal",
+"titulo": "O burrinho do Samichlaus",
+"kikoEm": "burrinho (orelhas compridas e crina)",
+"cenario": "aldeia suíça com neve e igreja",
+"licao": "a voz dos tímidos também é bonita",
+"palavras": 558,
+"paragrafos": [
+"Na Suíça, no dia 6 de dezembro, há uma visita muito especial. O Samichlaus desce da floresta com a sua barba branca e o seu manto vermelho. Vem acompanhado pelo Schmutzli, de capa escura, e por um burrinho que carrega sacos cheios de nozes, tangerinas e biscoitos de mel.",
+"As crianças esperam-no em casa. E quando ele chega, cada uma diz-lhe um Versli, um pequeno verso decorado, em troca de um saquinho de presentes.",
+"A Lena tinha cinco anos e tinha decorado o seu Versli há uma semana. Sabia-o de cor. Mas tinha um problema: era muito tímida. Só de pensar em falar à frente do Samichlaus, as bochechas ficavam vermelhas e a voz desaparecia.",
+"Na noite anterior, não conseguia dormir.",
+"— E se eu me esquecer? — sussurrava para a almofada. — E se a voz não sair?",
+"Toc, toc. Uma luzinha amarela bateu à janela. Era o Kiko. Mas naquela noite tinha orelhas compridas, uma crina macia e uma caudinha com um tufo na ponta. Parecia um burrinho pequenino, com a barriga a brilhar.",
+"— Olá, Lena. Vim treinar para amanhã — disse ele. — Vou ajudar o burrinho do Samichlaus a carregar os sacos.",
+"— Eu também tenho de treinar — disse a Lena, triste. — Mas tenho vergonha.",
+"O Kiko sentou-se aos pés da cama.",
+"— Sabes um segredo? O burrinho do Samichlaus chama-se Fridolin. E sabes o que ele faz quando fica nervoso? Abana as orelhas, assim. — E o Kiko abanou as orelhas compridas para um lado e para o outro, tão depressa que a Lena se riu. — Depois respira fundo e dá o primeiro passo. Só o primeiro. Os outros vêm sozinhos.",
+"— Só o primeiro? — perguntou a Lena.",
+"— Só o primeiro. Experimenta. Diz-me só a primeira palavra do teu Versli.",
+"A Lena abanou as mãos como se fossem orelhas de burro, respirou fundo e disse, muito baixinho:",
+"— Samichlaus…",
+"— Isso! — disse o Kiko. — E agora a segunda.",
+"E a Lena disse o Versli todo, em sussurro, de olhos fechados:",
+"Samichlaus, i bi no chli,\naber hüt bin i ganz fescht dabi.",
+"— Que lindo — disse o Kiko. — Amanhã não precisas de gritar. Basta dizeres como disseste agora.",
+"No dia seguinte, quando o Samichlaus bateu à porta, a Lena escondeu-se atrás da mãe. Mas depois olhou pela janela e viu, ao lado do burrinho Fridolin, um segundo burrinho mais pequeno, azul, com a barriga a brilhar. Estava a abanar as orelhas para ela.",
+"A Lena sorriu. Abanou as mãos, respirou fundo e deu o primeiro passo.",
+"— Samichlaus, i bi no chli, aber hüt bin i ganz fescht dabi.",
+"A voz saiu pequenina, mas saiu. O Samichlaus inclinou-se, com um sorriso escondido na barba branca.",
+"— Foi o Versli mais corajoso que ouvi este ano — disse ele, e deu-lhe um saquinho cheio de nozes, tangerinas e um biscoito de mel em forma de estrela.",
+"Nessa noite, a Lena adormeceu com o saquinho ao lado da almofada e a cheirar a tangerina. Lá fora, dois burrinhos subiam devagar o caminho da floresta, um grande e um pequenino, deixando pegadas na neve.",
+"— A tua voz é pequenina — sussurrou o Kiko, ao longe. — Mas é bonita. E merece ser ouvida.",
+"A Lena respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "igreja",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "natal-samichlaus",
+"de": 3
+},
+{
+"fundo": "quarto",
+"kiko": "microfone",
+"de": 7
+},
+{
+"fundo": "igreja",
+"kiko": "natal-samichlaus",
+"de": 10
+},
+{
+"fundo": "igreja",
+"kiko": "cara-orgulhosa",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 23
+}
+],
+"audio": null
+},
+{
+"id": 96,
+"col": "natal",
+"titulo": "As velas do Advento",
+"kikoEm": "pirilampo a acender velas",
+"cenario": "sala com coroa do Advento",
+"licao": "esperar com alegria",
+"palavras": 482,
+"paragrafos": [
+"A Mia tinha cinco anos e uma pergunta. Fazia-a de manhã, ao pequeno-almoço. Fazia-a à tarde, no caminho da escola. E fazia-a à noite, antes de dormir.",
+"— Quanto falta para o Natal?",
+"— Muito pouco — dizia a mãe.",
+"— Mas quanto é muito pouco?",
+"Em cima da mesa da sala havia uma coroa feita de ramos verdes, com pinhas e bagas vermelhas. No meio estavam quatro velas brancas, todas apagadas.",
+"— É a coroa do Advento — explicou a mãe. — Acende-se uma vela em cada domingo. Quando as quatro estiverem acesas, o Natal chega.",
+"— Quatro domingos?! — A Mia caiu no sofá como se tivesse de esperar cem anos.",
+"Nessa noite, quando a casa ficou escura, uma luzinha amarela entrou pela janela. Era o Kiko. Pousou ao lado da coroa e olhou para a Mia, que espreitava da porta do quarto.",
+"— Também não consegues esperar? — perguntou ele.",
+"— Não — disse a Mia. — Esperar é a coisa mais aborrecida do mundo.",
+"O Kiko sorriu.",
+"— Sabias que estas velas têm um segredo? Cada uma acende uma coisa boa dentro de nós. Queres ver?",
+"A Mia sentou-se no chão, ao lado da coroa. O Kiko encostou a barriga à primeira vela, e uma chama pequenina acendeu-se.",
+"— Esta é a vela da paciência — disse ele. — É a que nos ajuda a esperar sem ficarmos zangados. Esta semana, sempre que tiveres vontade de perguntar «quanto falta?», olha para ela e respira fundo.",
+"No domingo seguinte, a Mia acendeu a segunda vela com a mãe. À noite, o Kiko voltou.",
+"— Esta é a vela da paz — disse. — Esta semana, quando te zangares com o teu irmão, faz as pazes antes de ir dormir.",
+"Na terceira semana acenderam a vela da alegria. A Mia fez desenhos de Natal para os avós, cantou canções com a turma e ajudou a fazer bolachas em forma de estrela. Os dias passaram tão depressa que ela quase se esqueceu de perguntar quanto faltava.",
+"E no quarto domingo, a família toda juntou-se à volta da coroa. A Mia acendeu a última vela.",
+"— E esta? — perguntou ela ao Kiko, que espreitava da janela.",
+"— Esta é a mais importante — disse ele, a brilhar. — É a vela do amor. É a que fica acesa depois do Natal passar.",
+"As quatro chamas dançavam juntas. A sala estava quentinha e dourada.",
+"— Sabes uma coisa, Kiko? — disse a Mia. — Afinal esperar não foi aborrecido. Foi bom.",
+"— Porque esperaste com alegria — respondeu o Kiko. — Às vezes a espera é tão bonita como a festa.",
+"Nessa noite, a Mia foi para a cama sem perguntar quanto faltava. Já sabia: faltava só uma noite.",
+"Fechou os olhos e imaginou as quatro velas acesas. Paciência… paz… alegria… amor…",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "sala",
+"kiko": "ampulheta",
+"de": 0
+},
+{
+"fundo": "sala",
+"kiko": "natal-velas",
+"de": 6
+},
+{
+"fundo": "sala",
+"kiko": "cara-curiosa",
+"de": 10
+},
+{
+"fundo": "sala",
+"kiko": "natal-velas",
+"de": 14
+},
+{
+"fundo": "sala",
+"kiko": "coracao",
+"de": 17
+},
+{
+"fundo": "sala",
+"kiko": "a-dormir",
+"de": 21
+}
+],
+"audio": null
+},
+{
+"id": 97,
+"col": "natal",
+"titulo": "O Grittibänz que queria ver a neve",
+"kikoEm": "gatinho (orelhas, bigodes e cauda)",
+"cenario": "cozinha e aldeia suíça com neve",
+"licao": "partilhar é o melhor presente",
+"palavras": 523,
+"paragrafos": [
+"No início de dezembro, em muitas casas da Suíça, cheira a pão doce. É a altura de fazer o Grittibänz: um bonequinho de massa, com olhos de passas, botões de açúcar e um cachecol de massa à volta do pescoço.",
+"O Noah e a mãe passaram a tarde a fazer um. O Noah pôs-lhe os olhos de passas, um sorriso de amêndoas e três botões de açúcar. Quando saiu do forno, estava dourado e lindo.",
+"— Amanhã de manhã comemos ao pequeno-almoço — disse a mãe. — Com chocolate quente.",
+"O Grittibänz ficou a arrefecer num prato, em cima da mesa da cozinha.",
+"Nessa noite, o Noah desceu para beber água. E quando acendeu a luz da cozinha, parou de boca aberta. O Grittibänz estava sentado na borda do prato, a olhar pela janela para a neve que caía.",
+"Ao lado dele estava um gatinho azul, com orelhas bicudas, bigodes compridos e uma barriga cheia de luz. Era o Kiko.",
+"— Chiu — disse o Kiko. — Ele acordou e quer pedir-te uma coisa.",
+"O Grittibänz levantou os olhos de passas para o Noah.",
+"— Eu nunca vi a neve — disse ele, com uma voz fofinha de pão. — Nasci no forno, hoje à tarde. Posso ir ver a neve antes de amanhã?",
+"O Noah olhou para o Kiko. O Kiko piscou-lhe o olho.",
+"Vestiram o casaco, puseram o Grittibänz no bolso do Noah, com a cabeça de fora, e saíram os três para o jardim. A neve caía devagar, devagarinho. Os telhados da aldeia estavam brancos e as janelas tinham luzinhas de Natal. Ao longe, o sino da igreja tocou uma vez.",
+"— É tão bonita — sussurrou o Grittibänz, a ver os flocos a pousarem no cachecol de massa. — É fria e macia ao mesmo tempo.",
+"Passearam pelo jardim, viram as pegadas de um coelho, olharam para as montanhas brancas iluminadas pela lua. O Grittibänz não parava de sorrir com o seu sorriso de amêndoas.",
+"Quando voltaram para dentro, o Noah ficou sério.",
+"— Grittibänz… amanhã vamos comer-te. Não ficas triste?",
+"O Grittibänz pensou um bocadinho.",
+"— Sabes para que é que eu nasci? — perguntou. — Para ser partilhado. Um Grittibänz sozinho num prato não serve para nada. Mas um Grittibänz partido em bocadinhos, à mesa, com a família toda a rir e a beber chocolate quente… isso é a melhor coisa que um pão pode ser.",
+"O Kiko ronronou.",
+"— Partilhar é o melhor presente — disse ele. — Faz os bocadinhos pequenos parecerem grandes.",
+"De manhã, a família sentou-se à mesa. O pai, a mãe, a irmã mais velha e o Noah. A mãe partiu o Grittibänz em quatro, e cada um ficou com um bocadinho quente e doce. Ninguém ficou sem nada.",
+"O Noah ficou com a cabeça, com os olhos de passas. Antes de a comer, sussurrou:",
+"— Obrigado por teres vindo.",
+"E juraria que o sorriso de amêndoas ficou ainda maior.",
+"Nessa noite, o Noah deitou-se cedo, de barriga quentinha e coração contente. Lá fora, a neve continuava a cair sobre a aldeia.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "sala",
+"kiko": "natal-gritti",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "gato",
+"de": 3
+},
+{
+"fundo": "neve",
+"kiko": "natal-gritti",
+"de": 8
+},
+{
+"fundo": "igreja",
+"kiko": "gato",
+"de": 11
+},
+{
+"fundo": "sala",
+"kiko": "coracao",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 20
+}
+],
+"audio": null
+},
+{
+"id": 98,
+"col": "natal",
+"titulo": "O Christkind perdido na neve",
+"kikoEm": "cãozinho de montanha (orelhas caídas e cauda)",
+"cenario": "floresta com neve e lanternas",
+"licao": "ajudar quem se perde",
+"palavras": 564,
+"paragrafos": [
+"Na Suíça, na noite de 24 de dezembro, quem traz os presentes é o Christkind. É uma criança de luz, com cabelo dourado e um vestido branco que brilha como a neve ao luar. Ninguém o vê. Mas quando a família volta à sala, a árvore está acesa e os presentes estão lá debaixo. E às vezes ouve-se um sininho ao longe.",
+"Naquela noite nevava muito sobre as montanhas. Os flocos caíam tão grossos e tão juntos que pareciam uma cortina branca.",
+"O Christkind voava de aldeia em aldeia com o seu saco de presentes. Mas por cima de uma floresta de pinheiros, o vento soprou mais forte, a neve ficou mais espessa, e ele deixou de ver as luzes das casas. Pousou devagarinho no meio da neve fofa, entre as árvores.",
+"— Onde estou eu? — perguntou, baixinho.",
+"Não se via nenhuma casa. Não se via nenhum caminho. Só pinheiros brancos e neve, muita neve.",
+"Numa casinha no fundo do vale, uma menina chamada Elin estava à janela com o irmão. Os pais tinham-nos levado para a cozinha, como todos os anos, enquanto o Christkind passava pela sala.",
+"— Está a demorar — disse a Elin. — Será que se perdeu na neve?",
+"Uma luzinha amarela respondeu do outro lado do vidro. Era o Kiko, mas transformado num cãozinho de orelhas caídas e cauda a abanar, como os cães das montanhas suíças que encontram quem se perde na neve.",
+"— Vou procurá-lo — disse o Kiko. — Os cães das montanhas têm bom nariz. E eu tenho uma luz.",
+"E partiu pela neve, aos saltinhos, com a barriga acesa a abrir caminho. Cheirou o ar. Cheirava a pinheiro. Cheirava a lenha a arder nas lareiras. E, lá muito ao fundo, cheirava a canela, a laranja e a biscoitos de Natal acabados de fazer.",
+"— É por ali! — disse o Kiko.",
+"Subiu a colina, passou entre os pinheiros, saltou por cima de um tronco caído. E lá estava o Christkind, sentado na neve, com o saco ao colo e a luz do vestido muito fraquinha.",
+"— Boa noite — disse o Kiko, a abanar a cauda. — Perdeste-te?",
+"— Um bocadinho — disse o Christkind, aliviado. — E há tantas crianças à minha espera.",
+"— Então segue a minha luz.",
+"O Kiko pôs-se à frente e o Christkind foi atrás dele. Pelo caminho, o Kiko foi acendendo as lanternas antigas penduradas nos pinheiros, uma a uma, para que o caminho ficasse marcado para quem viesse depois.",
+"Quando chegaram ao fundo do vale, a neve parou de cair. O céu abriu-se e apareceram as estrelas. E o vestido do Christkind voltou a brilhar, forte e dourado.",
+"— Obrigado, amiguinho — disse ele. — Sem ti, muitas árvores tinham ficado apagadas esta noite.",
+"Antes de partir, tirou do saco um pequeno sino dourado e pendurou-o ao pescoço do Kiko.",
+"— Para te lembrares que ajudar quem se perde é o presente mais bonito de todos.",
+"Na casinha do vale, a Elin e o irmão ouviram um sininho a tocar. Pling, pling. A mãe abriu a porta da sala: a árvore estava acesa e havia presentes lá debaixo.",
+"Lá fora, na floresta, as lanternas continuavam acesas, a brilhar baixinho na neve.",
+"Mais tarde, já na cama, a Elin ouviu outra vez o sininho, muito longe. Sorriu.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu."
+],
+"cenas": [
+{
+"fundo": "lanternas",
+"kiko": "natal-christkind",
+"de": 0
+},
+{
+"fundo": "lanternas",
+"kiko": "cao",
+"de": 3
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"de": 6
+},
+{
+"fundo": "lanternas",
+"kiko": "natal-christkind",
+"de": 10
+},
+{
+"fundo": "neve",
+"kiko": "natal-treno",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 19
+}
+],
+"audio": null
+},
+{
+"id": 99,
+"col": "natal",
+"titulo": "O bolo-rei da avó",
+"kikoEm": "ratinho (orelhas redondas e cauda)",
+"cenario": "cozinha à noite e aldeia portuguesa",
+"licao": "as tradições unem a família, mesmo longe",
+"palavras": 520,
+"paragrafos": [
+"A Beatriz morava na Suíça com os pais. A avó dela morava em Portugal, numa aldeia pequenina onde, todos os anos no Natal, a cozinha cheirava a canela, a laranja e a massa acabada de sair do forno.",
+"Cheirava a bolo-rei.",
+"Mas naquele ano a Beatriz não podia ir a Portugal. E estava triste.",
+"— Este Natal não vai saber a Natal — disse ela, com o queixo apoiado nas mãos. — Sem o bolo-rei da avó.",
+"Nessa noite, quando toda a gente dormia, a Beatriz ouviu um barulhinho na cozinha. Tic, tic, tic. Desceu em bicos de pés e acendeu a luz.",
+"Em cima da bancada estava um ratinho azul, com orelhas grandes e redondas, uma cauda comprida e duas antenas com luzinhas nas pontas. A barriga brilhava, amarela e quentinha. Estava sentado ao lado de um saco de farinha, com o focinho todo branco.",
+"— Kiko?",
+"— Boa noite, Beatriz — disse o Kiko, a espirrar farinha. — Ouvi dizer que falta aqui um bolo-rei.",
+"— Falta, mas eu não sei fazer. Só a avó sabe.",
+"O Kiko apontou para o tablet em cima da mesa.",
+"— Então pergunta-lhe.",
+"Na manhã seguinte, a Beatriz ligou à avó. A avó apareceu no ecrã, de avental, na cozinha da aldeia. Quando percebeu o que a neta queria, abriu um sorriso enorme.",
+"— Então vamos fazer juntas — disse ela. — Eu aqui, tu aí.",
+"E fizeram. A avó em Portugal e a Beatriz na Suíça, cada uma na sua cozinha, com o ecrã encostado ao frasco do açúcar.",
+"— Primeiro a farinha — dizia a avó. — Agora os ovos. Agora a raspa de laranja. Amassa com força, mas com carinho.",
+"A Beatriz amassava, e escondido atrás do saco de farinha, o Kiko ajudava a empurrar a massa com as patinhas.",
+"— E agora o mais importante — disse a avó, com ar misterioso. — A fava e o brinde. Escondem-se lá dentro. Quem encontrar o brinde tem sorte o ano inteiro. Quem encontrar a fava paga o bolo-rei do ano que vem!",
+"A Beatriz riu-se às gargalhadas.",
+"No fim, a massa ficou redonda como uma coroa. Puseram-lhe frutas coloridas por cima, como se fossem pedras preciosas, e meteram-na no forno. A cozinha começou a cheirar a canela, a laranja e a massa quentinha.",
+"Cheirava a casa da avó.",
+"Na noite de Natal, a família sentou-se à mesa. O tablet estava em cima da toalha, com a avó e o avô a acenar do outro lado. O pai cortou o bolo-rei, e cada um tirou a sua fatia.",
+"— Encontrei o brinde! — gritou a Beatriz.",
+"Era um ratinho pequenino de porcelana, azul, com uma barriguinha amarela.",
+"A Beatriz olhou para a janela. Lá fora, uma luzinha amarela piscou-lhe o olho e desapareceu na neve.",
+"— Vês, Beatriz? — disse a avó pelo ecrã. — O Natal não fica numa aldeia. Vai connosco para onde formos.",
+"Nessa noite, a Beatriz adormeceu com o ratinho de porcelana na mão e o cheiro a canela no cabelo.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E sonhou com a cozinha da avó."
+],
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 0
+},
+{
+"fundo": "sala",
+"kiko": "rato",
+"de": 5
+},
+{
+"fundo": "sala",
+"kiko": "com-luz-nas-maos",
+"de": 9
+},
+{
+"fundo": "praca",
+"kiko": "rato",
+"de": 15
+},
+{
+"fundo": "sala",
+"kiko": "natal-familia",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 22
+}
+],
+"audio": null
+},
+{
+"id": 100,
+"col": "natal",
+"titulo": "A noite mais luminosa do ano",
+"kikoEm": "pirilampo com a família de pirilampos",
+"cenario": "céu de Natal sobre o mundo",
+"licao": "o amor é a luz mais forte",
+"palavras": 527,
+"paragrafos": [
+"Foi uma noite de Natal muito cheia para o Kiko. Ajudou a acender a estrela de uma árvore. Acompanhou um floco de neve até à janela de uma menina. Guiou o Christkind pela floresta. Ajudou uma menina tímida a dizer o seu Versli ao Samichlaus.",
+"Quando acabou, já era muito tarde. A barriga dele brilhava baixinho, cansada.",
+"— Agora vou para casa — disse ele.",
+"E voou até à sua casa, que ficava num ramo alto de uma árvore antiga, no meio da floresta. Lá dentro, à volta de uma mesa pequenina com uma toalha vermelha, estava a família toda dele: a mãe pirilampo, o pai pirilampo, a avó, o avô e os primos. Todos com a barriga acesa, todos a rir.",
+"— Kiko! — gritaram. — Chegaste a tempo!",
+"Sentaram-se juntos, beberam chocolate quente em dedéis e contaram histórias do ano. A casa ficou tão quentinha que até a neve lá fora parecia mais macia.",
+"Mas, a meio do jantar, o Kiko ficou calado.",
+"— O que se passa? — perguntou a avó pirilampo.",
+"— Estou a pensar nos meninos que estão longe das famílias — disse o Kiko. — Os que vivem noutro país e têm os avós do outro lado do mar. Os que têm o pai ou a mãe a trabalhar esta noite. Os que olham pela janela e sentem saudades.",
+"A família ficou em silêncio. Depois a avó levantou-se, devagar, e abriu a janela.",
+"— Então vamos mostrar-lhes que não estão sozinhos — disse ela.",
+"E saíram todos. A mãe, o pai, os avós, os primos e o Kiko. Voaram para cima, cada vez mais alto, por cima das árvores, por cima das nuvens. E lá em cima, no meio do céu escuro, juntaram-se uns aos outros, muito perto, até as luzes de todos formarem uma só.",
+"Uma estrela enorme, dourada e quentinha.",
+"A estrela brilhou por cima da Suíça, onde uma menina olhava pela janela de um quarto com vista para as montanhas. Brilhou por cima de Portugal, onde uma avó olhava para o mar ao lado do farol. Brilhou por cima de cidades e aldeias, de casas grandes e casas pequeninas.",
+"E cada pessoa que olhou para o céu nessa noite sentiu a mesma coisa: um calorzinho no peito, como um abraço de quem está longe.",
+"A menina na Suíça sorriu e pensou na avó. A avó em Portugal sorriu e pensou na neta. Estavam a olhar para a mesma estrela.",
+"— Vês, Kiko? — disse a mãe pirilampo, a brilhar ao lado dele. — Uma luz sozinha é pequenina. Mas quando nos juntamos com amor, iluminamos o mundo inteiro.",
+"— O amor é a luz mais forte — disse o Kiko.",
+"Quando o céu começou a clarear, os pirilampos voltaram para casa, devagar, devagarinho, cansados e felizes. O Kiko enroscou-se na sua caminha de folhas, com a barriga a brilhar muito baixinho, como uma luz de presença.",
+"E agora é a tua vez. Fecha os olhos. Pensa em alguém de quem gostas muito. Está perto ou está longe? Não importa. Estás a olhar para a mesma estrela.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite. Feliz Natal."
+],
+"cenas": [
+{
+"fundo": "sala",
+"kiko": "natal-familia",
+"de": 0
+},
+{
+"fundo": "espaco",
+"kiko": "a-voar",
+"de": 4
+},
+{
+"fundo": "nuvens",
+"kiko": "natal-treno",
+"de": 9
+},
+{
+"fundo": "espaco",
+"kiko": "com-luz-nas-maos",
+"de": 12
+},
+{
+"fundo": "praca",
+"kiko": "coracao",
+"de": 14
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 18
+}
+],
+"audio": null
+}
+];
