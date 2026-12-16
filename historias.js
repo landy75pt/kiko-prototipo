@@ -1598,6 +1598,174 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 21,
+"col": "c3",
+"titulo": "O foguetão de madeira",
+"kikoEm": "pirilampo",
+"cenario": "quarto e colina do foguetão",
+"licao": "os sonhos começam com um pequeno passo",
+"estilo": "série, episódio 1",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "na-lua",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 13
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 19
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 31
+}
+],
+"palavras": 619,
+"paragrafos": [
+"O Leo tinha um sonho. Queria ir à Lua.",
+"Não era um sonho de vez em quando. Era um sonho de todos os dias. Tinha um livro sobre planetas que já tinha as páginas moles de tanto ser lido. Tinha estrelas que brilhavam no escuro coladas no teto do quarto. E todas as noites, antes de dormir, abria a janela e dizia baixinho:",
+"— Boa noite, Lua. Um dia vou visitar-te.",
+"A Lua nunca respondia. Mas o Leo tinha a certeza de que ouvia.",
+"Atrás da casa do Leo, no fundo do quintal, havia uma colina pequenina. E em cima da colina, o avô tinha deixado, há muitos anos, um monte de tábuas velhas, uma roda de bicicleta e um barril de madeira.",
+"Numa tarde de sábado, o Leo olhou para aquilo tudo e teve uma ideia.",
+"— Vou fazer um foguetão — disse.",
+"O irmão mais velho riu-se.",
+"— Um foguetão de madeira? Isso não voa, Leo.",
+"O Leo não respondeu. Mas nessa tarde começou.",
+"Pôs o barril de pé, que era o corpo do foguetão. Pregou-lhe três tábuas à volta, que eram as asas. Fez um bico com um balde virado ao contrário. Pintou uma janela redonda com tinta amarela. E por dentro pôs uma almofada, um cobertor e uma lanterna.",
+"Demorou a tarde toda. Ficou torto. Ficou com uma asa mais comprida do que as outras. Mas era o foguetão mais bonito do mundo.",
+"Nessa noite, o Leo não conseguia dormir. Estava sempre a espreitar pela janela para o foguetão, lá em cima na colina, parado ao luar.",
+"E foi então que viu uma luzinha amarela a voar à volta dele. Uma vez. Duas vezes. Três vezes. Depois a luzinha veio até à janela do Leo.",
+"Toc, toc.",
+"Era um pirilampo redondinho e azul, com antenas que acabavam em bolinhas de luz e uma barriga que brilhava como uma lamparina.",
+"— Olá, Leo — disse ele. — Eu sou o Kiko. Estive a ver o teu foguetão. Está muito bem feito.",
+"— Está torto — disse o Leo. — E o meu irmão diz que não voa.",
+"O Kiko riu-se baixinho.",
+"— Os foguetões de verdade também começam assim. Primeiro alguém sonha. Depois alguém pega numa tábua. E depois, um passo de cada vez, o sonho começa a ganhar asas.",
+"— Mas este não voa mesmo — disse o Leo.",
+"— Ainda não — disse o Kiko, com os olhos a brilhar. — Falta-lhe uma coisa.",
+"— O quê?",
+"— Um motor de luz — disse o Kiko. — E eu sou um pirilampo.",
+"O Leo ficou de boca aberta.",
+"— Queres dizer que…",
+"— Quero dizer que amanhã à noite, se fores para a cama a horas, se lavares os dentes e se fechares os olhos com muita vontade, talvez o teu foguetão de madeira descubra que afinal sabe voar.",
+"O Leo deu um salto na cama.",
+"— Vamos à Lua?",
+"— Vamos começar a viagem — disse o Kiko. — A Lua fica longe. Vamos devagarinho, uma noite de cada vez. Mas uma viagem grande começa sempre com um passo pequenino. E tu já deste o teu: construíste o foguetão.",
+"O Kiko voou até à colina e pousou mesmo no bico do foguetão de madeira. A barriga dele acendeu-se, e por um segundo o foguetão inteiro ficou dourado, como se estivesse a respirar.",
+"O Leo deitou-se, com o coração a bater depressa. Mas depois, devagar, foi acalmando.",
+"— Boa noite, Lua — sussurrou ele. — Já não falta muito.",
+"E lá em cima, no céu, a Lua pareceu sorrir.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Amanhã à noite, o foguetão de madeira vai voar. Mas agora, é hora de sonhar com ele."
+],
+"audio": null
+},
+{
+"id": 22,
+"col": "c3",
+"titulo": "Pelo caminho das estrelas",
+"kikoEm": "pirilampo",
+"cenario": "caminho de estrelas no céu",
+"licao": "a paciência leva longe",
+"estilo": "série, episódio 2",
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 8
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 17
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 22
+},
+{
+"fundo": "caminho",
+"kiko": "cara-com-sono",
+"de": 27
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 31
+}
+],
+"palavras": 621,
+"paragrafos": [
+"Na noite seguinte, o Leo foi para a cama tão depressa que a mãe ficou desconfiada.",
+"— Já lavaste os dentes?",
+"— Já! Duas vezes!",
+"— E o pijama?",
+"— Já! Ao contrário, mas já!",
+"A mãe riu-se, deu-lhe um beijinho e apagou a luz. E o Leo ficou à espera, de olhos muito abertos, a olhar para a janela.",
+"Toc, toc.",
+"— Pronto? — perguntou o Kiko, com a barriga já acesa.",
+"O Leo saltou da cama, vestiu o casaco por cima do pijama e saíram os dois pela janela, devagarinho, até ao fundo do quintal. Lá em cima na colina estava o foguetão de madeira, à espera, com a janela amarela a brilhar ao luar.",
+"O Leo entrou e sentou-se na almofada. O Kiko pousou no bico do foguetão.",
+"— Agora fecha os olhos — disse o Kiko. — E conta comigo. Dez… nove… oito…",
+"— Sete… seis… cinco… — contou o Leo, com o coração aos saltos.",
+"— Quatro… três… dois… um…",
+"E o foguetão de madeira começou a tremer. A luz do Kiko desceu pelo bico, passou pelas tábuas, chegou às asas tortas. O barril inteiro ficou dourado.",
+"E levantou voo.",
+"Devagar, sem barulho nenhum, como uma bola de sabão. Subiu por cima do quintal, por cima do telhado da casa, por cima da torre da igreja. O Leo encostou o nariz à janela redonda e viu a aldeia a ficar pequenina, pequenina, com as luzes das casas a parecerem migalhas de ouro.",
+"E depois entraram nas nuvens. Eram frias e macias, como algodão molhado. E quando saíram do outro lado…",
+"— Oh — disse o Leo.",
+"À frente deles estendia-se um caminho. Um caminho feito de estrelas, pequeninas e brilhantes, a subir pelo céu às curvas, como uma escada de luz. E lá ao fundo, muito, muito longe, redonda e branca, estava a Lua.",
+"— Vamos depressa! — disse o Leo.",
+"— Ah — disse o Kiko. — Não se pode ir depressa no caminho das estrelas. Se fores depressa, elas apagam-se. Elas só brilham para quem vai devagar.",
+"O Leo não gostou nada daquilo. Queria lá chegar já. Mas o Kiko voou à frente, devagarinho, e o foguetão seguiu-o, estrela a estrela.",
+"E então o Leo começou a reparar nas coisas.",
+"Uma estrela tinha a forma de um peixe. Outra parecia um chapéu. Havia um cometa pequenino a dormir enroscado numa nuvem, com a cauda a fazer de cobertor. E num cantinho do céu, três estrelas bebés brincavam às escondidas atrás de um planeta cor-de-rosa.",
+"— Se tivéssemos ido depressa — disse o Leo baixinho — eu não tinha visto nada disto.",
+"— Pois não — disse o Kiko. — A paciência é como uma lanterna. Mostra-nos coisas que a pressa não vê.",
+"Andaram assim muito tempo. A Lua foi ficando um bocadinho maior. Mas só um bocadinho. Ainda estava muito longe.",
+"E o Leo começou a bocejar.",
+"— Kiko — disse ele. — Ainda não chegámos.",
+"— Ainda não — disse o Kiko. — Mas hoje andámos muito. Amanhã continuamos. O caminho das estrelas guarda o sítio onde parámos.",
+"O foguetão deu meia volta, devagarinho, e desceu outra vez pelas nuvens, pelo céu escuro, por cima da torre da igreja, até à colina do quintal.",
+"O Leo voltou para a cama em bicos de pés. Já tinha os olhos a fechar.",
+"— Amanhã chegamos à Lua? — perguntou.",
+"— Amanhã — sussurrou o Kiko, a apagar a luz devagar — vais pôr o pé numa coisa que nunca ninguém da tua aldeia tocou.",
+"O Leo sorriu, com os olhos fechados.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá em cima, o caminho das estrelas brilha baixinho, à espera. E não tem pressa nenhuma."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
