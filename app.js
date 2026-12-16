@@ -1,7 +1,7 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.0.1 · 16.12.2026';
+const VERSAO = '2.0.2 · 16.12.2026';
 const H = window.KIKO_HISTORIAS || [];
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -113,7 +113,7 @@ const POS = [[50,27],[30,30],[70,26],[36,24],[64,31]];
 
 function abrirHistoria(id){
   H0 = H.find(h => h.id===id); if(!H0) return;
-  p=0; cenaAtual=-1; modoEu=false; aTocar=true; acabou=false;
+  p=0; cenaAtual=-1; modoEu=false; aTocar=false; acabou=false;
   $('#hTitulo').textContent = H0.titulo;
   $('#boanoite').classList.remove('ativo'); $('#escuro').classList.remove('ativo');
   $$('#letra p').forEach(x=>x.classList.remove('ve'));
@@ -126,7 +126,7 @@ function abrirHistoria(id){
   ir('historia');
   prepararAudio();
   mostrar(0, true);
-  tocar();
+  botaoPlay(); atualizarInfo();
 }
 function cenaDe(i){ let k=0; H0.cenas.forEach((c,j)=>{ if(c.de<=i) k=j; }); return k; }
 function mostrar(i, primeira){
@@ -217,9 +217,9 @@ function saltar(d){
 }
 function atualizarInfo(){
   $('#modoInfo').textContent = modoEu ? `Ler eu · ${p+1} de ${H0.paragrafos.length} · toca ⏭ para avançar`
-    : (aTocar ? `${p+1} de ${H0.paragrafos.length}` : 'Em pausa');
+    : (aTocar ? `${p+1} de ${H0.paragrafos.length}` : (p===0 && parT===0 ? 'Carrega no ▶ para começar' : 'Em pausa'));
 }
-$('#btnPlay').onclick = () => aTocar ? pausar() : tocar();
+$('#btnPlay').onclick = () => { desbloquearSom(); aTocar ? pausar() : tocar(); };
 $('#btnAnt').onclick = () => saltar(-1);
 $('#btnSeg').onclick = () => saltar(1);
 $('#btnFechar').onclick = () => ir('biblioteca');
