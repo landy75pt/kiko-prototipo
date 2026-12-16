@@ -6404,5 +6404,180 @@ window.KIKO_HISTORIAS=[
 "Respira fundo uma vez… duas vezes… três vezes. Boa noite."
 ],
 "audio": null
+},
+{
+"id": 115,
+"col": "lendas",
+"titulo": "O dragão do Pilatus",
+"kikoEm": "dinossauro",
+"cenario": "monte Pilatus, perto de Lucerna",
+"licao": "quem parece assustador pode ser o melhor amigo",
+"estilo": "lenda meiga, aventura numa gruta",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 5
+},
+{
+"fundo": "quarto",
+"kiko": "dinossauro",
+"de": 9
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"de": 14
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 19
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 22
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 29
+}
+],
+"palavras": 701,
+"paragrafos": [
+"Perto de Lucerna há uma montanha muito alta, com o cume cheio de picos, como uma coroa. Chama-se Pilatus. E há muitos, muitos anos, as pessoas diziam que lá em cima, em grutas escondidas, viviam dragões.",
+"Esta é a história de um homem que os conheceu.",
+"Chamava-se Ruedi. Era tanoeiro, quer dizer que fazia barris de madeira. Era um homem simples, de barba ruiva e mãos cheias de calos. Um dia de outono, subiu ao Pilatus para cortar madeira boa para os barris.",
+"Mas o caminho estava escorregadio. E de repente, crac, o chão desfez-se debaixo dos pés dele. O Ruedi caiu. Escorregou por uma fenda comprida, para baixo, para baixo, e foi parar ao fundo de uma gruta enorme, escura e fria.",
+"Não se magoou. Mas quando olhou para cima, viu que a fenda era muito alta. Não havia maneira de sair.",
+"E então, no escuro, ouviu uma respiração. Grande. Lenta. Hummm… hummm…",
+"E duas luzes acenderam-se. Amarelas. Redondas.",
+"Eram olhos.",
+"Eram os olhos de um dragão.",
+"O Ruedi ficou quieto como uma pedra. O dragão aproximou-se, devagar. Era enorme, verde-escuro, com escamas brilhantes como pedras molhadas, umas asas dobradas às costas e uma cauda comprida enrolada no chão. E atrás dele apareceu outro, um bocadinho mais pequeno.",
+"O Ruedi fechou os olhos e esperou o pior.",
+"Mas o pior não veio.",
+"O dragão grande baixou a cabeça até ao Ruedi e cheirou-o. Fuuuu. O hálito dele era quente, como o ar ao pé de uma lareira. E depois, com muito cuidado, empurrou-o com o focinho para um canto da gruta onde fazia menos frio.",
+"O Ruedi abriu os olhos, espantado.",
+"Nessa noite, apareceu uma luzinha amarela na gruta. Um dinossaurozinho pequenino como uma noz, azul, com bossas verdes nas costas e uma barriga que brilhava.",
+"— Olá, Ruedi — disse ele, baixinho. — Eu sou o Kiko. Hoje pareço um dragão pequenino, para os teus vizinhos não estranharem. Não tenhas medo deles. Estes dragões são meigos. Vão passar o inverno a dormir aqui, e tu podes ficar com eles até à primavera.",
+"E assim foi.",
+"O inverno inteiro, o Ruedi viveu na gruta com os dois dragões. Quando tinha frio, encostava-se à barriga quente do dragão grande, que subia e descia devagar, como uma onda. Quando tinha sede, bebia das gotas de água que pingavam das rochas. Quando tinha fome, fazia como os dragões: lambia umas pedras salgadas que brilhavam nas paredes, e que estranhamente lhe tiravam a fome.",
+"À noite, o Kiko acendia a barriga, e o Ruedi contava histórias aos dragões. Histórias de Lucerna, do lago, das pontes de madeira, dos barcos. Os dragões ouviam de olhos semicerrados, a ronronar como gatos enormes. Hummm… hummm…",
+"O Ruedi deixou de ter medo. Começou a gostar deles. Deu-lhes nomes: o grande era o Grande Verde, e o pequeno era o Brasinha.",
+"E um dia, na gruta, sentiu-se um cheiro diferente. Cheiro a erva. A flores. A sol.",
+"Era a primavera.",
+"Os dragões acordaram, espreguiçaram-se e abriram as asas. Iam sair da gruta, voar para o céu, como faziam todos os anos.",
+"— Agarra-te à cauda do Grande Verde — disse o Kiko. — E não largues.",
+"O Ruedi agarrou-se com as duas mãos. O dragão abriu as asas enormes, deu um salto, e… fuuuuuu… voou pela fenda acima, para fora da gruta, para o céu azul.",
+"O Ruedi ia pendurado na cauda, a ver o Pilatus lá em baixo, o lago de Lucerna a brilhar, as casinhas pequeninas. E quando o dragão passou rente a um prado verde, o Ruedi largou-se e caiu, fofo, na erva macia.",
+"O Grande Verde deu uma volta no céu, como quem diz adeus. E desapareceu atrás das montanhas.",
+"O Ruedi voltou para casa. A família, que o julgava perdido, chorou de alegria. E ele contou a toda a gente que os dragões do Pilatus eram meigos.",
+"Diz-se que, ao cair do céu, um dos dragões deixou cair uma pedra redonda e brilhante. A pedra do dragão. Ainda hoje se pode ver num museu de Lucerna.",
+"E agora fecha os olhos. Imagina uma barriga enorme e quentinha a subir e a descer. Hummm… hummm…",
+"Respira fundo uma vez… duas vezes… três vezes. Boa noite."
+],
+"audio": null
+},
+{
+"id": 116,
+"col": "lendas",
+"titulo": "O basilisco de Basileia",
+"kikoEm": "pirilampo",
+"cenario": "fontes de Basileia à noite",
+"licao": "não se julga ninguém pela fama",
+"estilo": "lenda meiga, ternura e mistério",
+"cenas": [
+{
+"fundo": "igreja",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 10
+},
+{
+"fundo": "igreja",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "igreja",
+"kiko": "cara-a-consolar",
+"de": 22
+},
+{
+"fundo": "igreja",
+"kiko": "coracao",
+"de": 31
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 40
+}
+],
+"palavras": 714,
+"paragrafos": [
+"Em Basileia, a cidade grande à beira do rio Reno, há fontes por todo o lado. Fontes pequeninas, de pedra ou de ferro verde, nas esquinas das ruas, onde as pessoas enchem garrafas e os cães bebem água fresca.",
+"E muitas dessas fontes têm, lá em cima, uma estátua pequenina de um bicho muito estranho.",
+"Tem cabeça de galo, com uma crista. Asas de morcego. Uma cauda comprida de lagarto. E patas com garras, a segurar um escudo com o símbolo da cidade.",
+"Chama-se basilisco. E é o guardião de Basileia.",
+"As histórias antigas diziam que os basiliscos eram bichos terríveis. Que bastava olharem para alguém para essa pessoa ficar de pedra. Por isso, durante muito tempo, toda a gente tinha medo deles.",
+"Mas a Lou, que tinha seis anos e morava numa rua estreita da cidade velha, ao pé de uma dessas fontes, não acreditava nisso.",
+"Todas as tardes, quando voltava da escola, parava à fonte. Olhava para o basilisco de ferro verde lá em cima. E dizia:",
+"— Olá, basilisco.",
+"E uma noite de verão, quando não conseguia dormir com o calor, a Lou espreitou pela janela e viu uma coisa.",
+"Na fonte, à luz do candeeiro, o basilisco mexeu-se.",
+"Esticou as asas de morcego, devagar. Sacudiu a crista. Desceu do topo da fonte, com cuidado, e foi beber água da bica. Glup, glup.",
+"A Lou ficou de boca aberta.",
+"Ao lado da janela dela pousou uma luzinha amarela. Era um pirilampo redondinho e azul, com uma barriga que brilhava.",
+"— Shhh — sussurrou ele. — Eu sou o Kiko. Também vieste ver o basilisco?",
+"— Ele mexe-se! — sussurrou a Lou.",
+"— Todas as noites — disse o Kiko. — Quando a cidade dorme. Queres ir dizer-lhe olá? Ele não morde.",
+"— Mas… e se eu ficar de pedra?",
+"O Kiko riu-se baixinho.",
+"— Isso são histórias antigas. Anda ver.",
+"A Lou desceu as escadas em bicos de pés, de pijama e chinelos, e saiu para a rua. A noite estava morna. A fonte fazia plim, plim, plim.",
+"O basilisco estava a beber. Quando ouviu os passos, levantou a cabeça de galo, assustado, e escondeu a cara atrás da asa.",
+"— Não olhes para mim! — disse ele, com uma voz pequenina e rouca. — Senão ficas de pedra!",
+"A Lou ficou parada. O basilisco estava a tremer. Tinha mais medo dela do que ela dele.",
+"— Eu não tenho medo — disse a Lou, baixinho. — Tu és o basilisco da minha fonte. Digo-te olá todos os dias.",
+"O basilisco espreitou por cima da asa.",
+"— És a menina do olá?",
+"— Sou.",
+"Devagar, devagarinho, o basilisco baixou a asa. E olhou para a Lou. Com uns olhos verdes, redondos, um bocadinho tristes.",
+"E a Lou não ficou de pedra.",
+"— Vês? — disse o Kiko. — As histórias antigas estavam enganadas.",
+"O basilisco suspirou.",
+"— Há quinhentos anos que toda a gente foge de mim — disse ele. — Por causa de uma história que nem é verdade. Eu só guardo as fontes. Vejo se a água está limpa. Afasto os ratos. Fico acordado a noite inteira para a cidade estar segura. E ninguém me diz olá. Só tu.",
+"A Lou sentou-se na beira da fonte, ao lado dele.",
+"— Então vou dizer-te olá todos os dias — disse ela. — E vou dizer aos meus amigos que tu és simpático.",
+"O basilisco ficou tão contente que a crista dele ficou vermelha como um tomate. E deu um pequeno «cocorocó» rouco, baixinho, para não acordar a rua.",
+"Ficaram os três ali um bocadinho, a ouvir a fonte. Plim, plim, plim.",
+"Depois o basilisco subiu outra vez para o topo da fonte, devagar, e ficou quieto, de ferro verde, a guardar a rua.",
+"A Lou voltou para a cama.",
+"No dia seguinte, quando passou pela fonte com a mãe, a Lou disse:",
+"— Olá, basilisco.",
+"E jurava que o basilisco lhe tinha piscado o olho.",
+"O Kiko diz que não se deve julgar ninguém pelo que as histórias contam. Às vezes, quem tem fama de assustador só está à espera de alguém que lhe diga olá.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá em Basileia, nas fontes, os basiliscos estão acordados. A guardar o teu sono. Boa noite."
+],
+"audio": null
 }
 ];
