@@ -1316,9 +1316,10 @@ window.KIKO_HISTORIAS=[
 "id": 98,
 "col": "natal",
 "titulo": "O Christkind perdido na neve",
-"kikoEm": "cãozinho de montanha (orelhas caídas e cauda)",
+"kikoEm": "pirilampo",
 "cenario": "floresta com neve e lanternas",
-"licao": "ajudar quem se perde",
+"licao": "pedir ajuda também é ser corajoso",
+"estilo": "aventura e amizade",
 "cenas": [
 {
 "fundo": "lanternas",
@@ -1326,58 +1327,68 @@ window.KIKO_HISTORIAS=[
 "de": 0
 },
 {
-"fundo": "lanternas",
-"kiko": "cao",
+"fundo": "neve",
+"kiko": "cara-a-consolar",
 "de": 3
+},
+{
+"fundo": "neve",
+"kiko": "cara-com-sono",
+"de": 7
+},
+{
+"fundo": "neve",
+"kiko": "mocho",
+"de": 12
 },
 {
 "fundo": "caminho",
 "kiko": "lanterna",
-"de": 6
+"de": 18
 },
 {
 "fundo": "lanternas",
 "kiko": "natal-christkind",
-"de": 10
-},
-{
-"fundo": "neve",
-"kiko": "natal-treno",
-"de": 15
+"de": 21
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 19
+"de": 27
 }
 ],
-"palavras": 564,
+"palavras": 668,
 "paragrafos": [
-"Na Suíça, na noite de 24 de dezembro, quem traz os presentes é o Christkind. É uma criança de luz, com cabelo dourado e um vestido branco que brilha como a neve ao luar. Ninguém o vê. Mas quando a família volta à sala, a árvore está acesa e os presentes estão lá debaixo. E às vezes ouve-se um sininho ao longe.",
-"Naquela noite nevava muito sobre as montanhas. Os flocos caíam tão grossos e tão juntos que pareciam uma cortina branca.",
-"O Christkind voava de aldeia em aldeia com o seu saco de presentes. Mas por cima de uma floresta de pinheiros, o vento soprou mais forte, a neve ficou mais espessa, e ele deixou de ver as luzes das casas. Pousou devagarinho no meio da neve fofa, entre as árvores.",
-"— Onde estou eu? — perguntou, baixinho.",
-"Não se via nenhuma casa. Não se via nenhum caminho. Só pinheiros brancos e neve, muita neve.",
-"Numa casinha no fundo do vale, uma menina chamada Elin estava à janela com o irmão. Os pais tinham-nos levado para a cozinha, como todos os anos, enquanto o Christkind passava pela sala.",
-"— Está a demorar — disse a Elin. — Será que se perdeu na neve?",
-"Uma luzinha amarela respondeu do outro lado do vidro. Era o Kiko, mas transformado num cãozinho de orelhas caídas e cauda a abanar, como os cães das montanhas suíças que encontram quem se perde na neve.",
-"— Vou procurá-lo — disse o Kiko. — Os cães das montanhas têm bom nariz. E eu tenho uma luz.",
-"E partiu pela neve, aos saltinhos, com a barriga acesa a abrir caminho. Cheirou o ar. Cheirava a pinheiro. Cheirava a lenha a arder nas lareiras. E, lá muito ao fundo, cheirava a canela, a laranja e a biscoitos de Natal acabados de fazer.",
-"— É por ali! — disse o Kiko.",
-"Subiu a colina, passou entre os pinheiros, saltou por cima de um tronco caído. E lá estava o Christkind, sentado na neve, com o saco ao colo e a luz do vestido muito fraquinha.",
-"— Boa noite — disse o Kiko, a abanar a cauda. — Perdeste-te?",
-"— Um bocadinho — disse o Christkind, aliviado. — E há tantas crianças à minha espera.",
-"— Então segue a minha luz.",
-"O Kiko pôs-se à frente e o Christkind foi atrás dele. Pelo caminho, o Kiko foi acendendo as lanternas antigas penduradas nos pinheiros, uma a uma, para que o caminho ficasse marcado para quem viesse depois.",
-"Quando chegaram ao fundo do vale, a neve parou de cair. O céu abriu-se e apareceram as estrelas. E o vestido do Christkind voltou a brilhar, forte e dourado.",
-"— Obrigado, amiguinho — disse ele. — Sem ti, muitas árvores tinham ficado apagadas esta noite.",
-"Antes de partir, tirou do saco um pequeno sino dourado e pendurou-o ao pescoço do Kiko.",
-"— Para te lembrares que ajudar quem se perde é o presente mais bonito de todos.",
-"Na casinha do vale, a Elin e o irmão ouviram um sininho a tocar. Pling, pling. A mãe abriu a porta da sala: a árvore estava acesa e havia presentes lá debaixo.",
-"Lá fora, na floresta, as lanternas continuavam acesas, a brilhar baixinho na neve.",
-"Mais tarde, já na cama, a Elin ouviu outra vez o sininho, muito longe. Sorriu.",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"Na Suíça, na noite de 24 de dezembro, quem traz os presentes é o Christkind. É uma criança feita de luz, com cabelo dourado e um vestido branco que brilha como a neve ao luar. Ninguém o vê. Mas quando a família volta à sala, a árvore está acesa e os presentes estão lá debaixo. E às vezes ouve-se um sininho ao longe.",
+"Naquela noite nevava tanto sobre as montanhas que os flocos pareciam uma cortina branca.",
+"O Kiko andava a voar por cima da floresta quando ouviu um sininho. Mas não era um sininho alegre. Tocava devagar, aflito, sempre no mesmo sítio.",
+"Desceu entre os pinheiros, com a barriga acesa. E lá em baixo, sentado num tronco caído, com o saco de presentes ao colo, estava o Christkind. A chorar.",
+"— Perdi-me — disse ele. — O vento empurrou-me, a neve tapou o caminho, e agora não sei onde é a aldeia. Há crianças à minha espera. E eu não consigo ver nada.",
+"— Eu ajudo-te — disse o Kiko logo. — Eu sou o Kiko. A minha luz mostra o caminho.",
+"E partiram os dois pela floresta, o Kiko à frente, o Christkind atrás.",
+"Mas a neve não parava. Cada vez mais grossa. Cada vez mais fria. E a luz do Kiko, que nunca tinha estado tanto tempo no gelo, começou a ficar mais pequenina. Mais pequenina. Mais fraca.",
+"— Kiko — disse o Christkind. — A tua luz está a apagar-se.",
+"O Kiko não respondeu. Tinha vergonha. Ele era o pirilampo que ajudava toda a gente. Não podia ser ele a precisar de ajuda.",
+"Mas as asinhas já tremiam de frio, e de repente o Kiko caiu na neve macia, como uma folha.",
+"Ficou tudo escuro.",
+"Foi então que, num ramo por cima deles, duas luas amarelas se abriram. Não eram luas. Eram olhos. Os olhos enormes de um mocho, todo fofo, cheio de penas cinzentas.",
+"— Uuu — disse o mocho. — Quem anda a fazer barulho na minha floresta a esta hora?",
+"O Kiko, deitado na neve, quase não tinha voz. Mas respirou fundo e fez uma coisa difícil. Mais difícil do que voar contra o vento.",
+"— Senhor mocho — disse ele. — Estamos perdidos. E eu estou com muito frio. Pode ajudar-nos, por favor?",
+"O mocho desceu do ramo, devagar. Abriu uma asa grande, quentinha, e tapou o Kiko com ela, como um cobertor de penas.",
+"— Claro que posso — disse. — Os mochos não precisam de luz para ver no escuro. E eu conheço esta floresta pena a pena.",
+"Debaixo da asa do mocho, a luz do Kiko foi voltando, primeiro cor de laranja, depois amarela, depois dourada.",
+"E assim seguiram os três. O mocho à frente, a ver no escuro. O Kiko no meio, a iluminar a neve. E o Christkind atrás, a tocar o sininho, agora alegre.",
+"Passaram pelo riacho gelado, pelo pinheiro torto, pela cabana do lenhador. Até que, por entre os ramos, apareceram as luzes da aldeia: janelas amarelas, lanternas nas portas, uma igreja com a torre coberta de neve.",
+"— Chegámos — disse o Christkind, com os olhos a brilhar.",
+"Nessa noite, em todas as casas da aldeia, as crianças encontraram os presentes debaixo da árvore. E muitas juraram que, lá fora, tinham visto três luzes no meio da neve: uma dourada e grande, uma amarela e pequenina, e duas redondas, que piscavam devagar como olhos de mocho.",
+"Antes de ir embora, o Christkind deu um abraço aos dois.",
+"— Obrigado — disse ele ao mocho.",
+"— Obrigado — disse o Kiko também. — Eu achava que pedir ajuda era ser fraco.",
+"— Uuu — disse o mocho. — É ao contrário. É preciso muita coragem para dizer: não consigo sozinho.",
+"O Kiko voltou para casa devagar, com a barriga quentinha.",
+"E tu também. Aconchega-te bem. Respira fundo uma vez… duas vezes… três vezes.",
+"Lá na floresta, debaixo da neve calma, um mocho e um pirilampo já dormem, lado a lado, num ramo alto."
 ],
 "audio": null
 },
@@ -1385,71 +1396,80 @@ window.KIKO_HISTORIAS=[
 "id": 99,
 "col": "natal",
 "titulo": "O bolo-rei da avó",
-"kikoEm": "ratinho (orelhas redondas e cauda)",
+"kikoEm": "pirilampo ratinho",
 "cenario": "cozinha à noite e aldeia portuguesa",
 "licao": "as tradições unem a família, mesmo longe",
+"estilo": "saudade e família",
 "cenas": [
 {
-"fundo": "quarto",
-"kiko": "cara-a-consolar",
+"fundo": "praca",
+"kiko": "cara-com-sono",
 "de": 0
 },
 {
 "fundo": "sala",
 "kiko": "rato",
-"de": 5
+"de": 6
+},
+{
+"fundo": "sala",
+"kiko": "cara-curiosa",
+"de": 12
+},
+{
+"fundo": "sala",
+"kiko": "cara-feliz",
+"de": 17
 },
 {
 "fundo": "sala",
 "kiko": "com-luz-nas-maos",
-"de": 9
-},
-{
-"fundo": "praca",
-"kiko": "rato",
-"de": 15
+"de": 21
 },
 {
 "fundo": "sala",
-"kiko": "natal-familia",
-"de": 18
+"kiko": "coracao",
+"de": 26
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 22
+"de": 29
 }
 ],
-"palavras": 520,
+"palavras": 634,
 "paragrafos": [
-"A Beatriz morava na Suíça com os pais. A avó dela morava em Portugal, numa aldeia pequenina onde, todos os anos no Natal, a cozinha cheirava a canela, a laranja e a massa acabada de sair do forno.",
+"A Beatriz morava na Suíça com os pais. A avó Lurdes morava em Portugal, numa aldeia pequenina onde, todos os anos no Natal, a cozinha cheirava a canela, a laranja e a massa acabada de sair do forno.",
 "Cheirava a bolo-rei.",
-"Mas naquele ano a Beatriz não podia ir a Portugal. E estava triste.",
-"— Este Natal não vai saber a Natal — disse ela, com o queixo apoiado nas mãos. — Sem o bolo-rei da avó.",
-"Nessa noite, quando toda a gente dormia, a Beatriz ouviu um barulhinho na cozinha. Tic, tic, tic. Desceu em bicos de pés e acendeu a luz.",
-"Em cima da bancada estava um ratinho azul, com orelhas grandes e redondas, uma cauda comprida e duas antenas com luzinhas nas pontas. A barriga brilhava, amarela e quentinha. Estava sentado ao lado de um saco de farinha, com o focinho todo branco.",
-"— Kiko?",
-"— Boa noite, Beatriz — disse o Kiko, a espirrar farinha. — Ouvi dizer que falta aqui um bolo-rei.",
-"— Falta, mas eu não sei fazer. Só a avó sabe.",
-"O Kiko apontou para o tablet em cima da mesa.",
-"— Então pergunta-lhe.",
-"Na manhã seguinte, a Beatriz ligou à avó. A avó apareceu no ecrã, de avental, na cozinha da aldeia. Quando percebeu o que a neta queria, abriu um sorriso enorme.",
-"— Então vamos fazer juntas — disse ela. — Eu aqui, tu aí.",
-"E fizeram. A avó em Portugal e a Beatriz na Suíça, cada uma na sua cozinha, com o ecrã encostado ao frasco do açúcar.",
-"— Primeiro a farinha — dizia a avó. — Agora os ovos. Agora a raspa de laranja. Amassa com força, mas com carinho.",
-"A Beatriz amassava, e escondido atrás do saco de farinha, o Kiko ajudava a empurrar a massa com as patinhas.",
-"— E agora o mais importante — disse a avó, com ar misterioso. — A fava e o brinde. Escondem-se lá dentro. Quem encontrar o brinde tem sorte o ano inteiro. Quem encontrar a fava paga o bolo-rei do ano que vem!",
-"A Beatriz riu-se às gargalhadas.",
-"No fim, a massa ficou redonda como uma coroa. Puseram-lhe frutas coloridas por cima, como se fossem pedras preciosas, e meteram-na no forno. A cozinha começou a cheirar a canela, a laranja e a massa quentinha.",
-"Cheirava a casa da avó.",
-"Na noite de Natal, a família sentou-se à mesa. O tablet estava em cima da toalha, com a avó e o avô a acenar do outro lado. O pai cortou o bolo-rei, e cada um tirou a sua fatia.",
-"— Encontrei o brinde! — gritou a Beatriz.",
-"Era um ratinho pequenino de porcelana, azul, com uma barriguinha amarela.",
-"A Beatriz olhou para a janela. Lá fora, uma luzinha amarela piscou-lhe o olho e desapareceu na neve.",
-"— Vês, Beatriz? — disse a avó pelo ecrã. — O Natal não fica numa aldeia. Vai connosco para onde formos.",
-"Nessa noite, a Beatriz adormeceu com o ratinho de porcelana na mão e o cheiro a canela no cabelo.",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E sonhou com a cozinha da avó."
+"A Beatriz ia sempre lá passar o Natal. Ajudava a avó a pôr as frutas cristalizadas por cima do bolo, umas verdes, umas vermelhas, como pedras preciosas. E escondia a fava lá dentro, que era o segredo das duas.",
+"Mas naquele ano não podia ir. O pai tinha de trabalhar e a viagem era longa demais.",
+"— Este Natal não vai saber a Natal — disse a Beatriz, com o queixo apoiado nas mãos.",
+"Nessa noite, não conseguia adormecer. Tinha saudades. Saudades é uma palavra portuguesa, e a Beatriz achava que era a mais pesada de todas. Pesava no peito como uma pedra.",
+"Então ouviu um barulhinho na cozinha. Tic, tic, tic.",
+"Desceu em bicos de pés e acendeu a luz. Em cima da bancada estava um ratinho. Mas era um ratinho muito esquisito: azul, de orelhas redondas, com a barriga a brilhar como uma lamparina.",
+"— Ups — disse o ratinho. — Fui apanhado. Eu sou o Kiko. Hoje estou vestido de rato, porque os ratos sabem sempre onde é a cozinha.",
+"— O que é que estás a fazer? — perguntou a Beatriz.",
+"— A cheirar — disse o Kiko. — Esta cozinha não cheira a Natal. Porquê?",
+"E a Beatriz contou-lhe. A avó longe. A viagem que não se fazia. O bolo-rei que este ano não ia haver.",
+"O Kiko ficou a pensar, com uma orelha redonda inclinada para o lado.",
+"— E se o bolo-rei viesse ter contigo? — disse ele.",
+"— Os bolos não viajam sozinhos.",
+"— Os bolos não. Mas as receitas sim — disse o Kiko. — Vivem na cabeça das avós. E as avós têm telefone.",
+"No dia seguinte, a Beatriz pediu à mãe para ligar à avó Lurdes. Pousaram o telemóvel encostado à fruteira, em cima da bancada.",
+"E do outro lado, na cozinha de Portugal, apareceu a avó, de avental, com as mãos já cheias de farinha.",
+"— Então, minha querida? Vamos a isto?",
+"Foi a tarde mais engraçada do ano. A avó dizia «agora a manteiga» e a Beatriz punha a manteiga. A avó dizia «agora amassas com força» e a Beatriz amassava tanto que ficou com farinha no nariz. A avó ria-se do outro lado do ecrã e dizia: — Estás igualzinha à tua mãe quando era pequena!",
+"Às vezes a imagem ficava parada, e a avó ficava com uma cara muito engraçada, de boca aberta. A Beatriz ria-se tanto que tinha de se sentar no chão.",
+"Quando chegou a hora das frutas, a avó pôs as dela, lá em Portugal, e a Beatriz pôs as suas, na Suíça. Verde, vermelha, verde, vermelha. Ao mesmo tempo, cada uma no seu bolo.",
+"— E a fava? — perguntou a Beatriz baixinho.",
+"— A fava escondes tu, como sempre — disse a avó. — É o nosso segredo.",
+"Os dois bolos foram ao forno à mesma hora. E nessa noite, a casa da Beatriz cheirou a canela, a laranja e a massa acabada de sair do forno.",
+"Cheirou a Natal.",
+"O Kiko, escondido atrás da fruteira, encheu o peito daquele cheirinho.",
+"— Vês? — sussurrou ele à Beatriz, quando ela se foi deitar. — A distância é grande. Mas uma receita feita com amor é como uma ponte. Liga uma cozinha à outra.",
+"A Beatriz sorriu. A pedra das saudades já não pesava tanto.",
+"Puxou o cobertor até ao queixo. Respirou fundo uma vez… duas vezes… três vezes.",
+"E adormeceu a sonhar com duas cozinhas, uma na Suíça e outra em Portugal, com a mesma luz acesa e o mesmo cheiro no ar."
 ],
 "audio": null
 },
@@ -1462,19 +1482,24 @@ window.KIKO_HISTORIAS=[
 "licao": "o amor é a luz mais forte",
 "cenas": [
 {
-"fundo": "sala",
-"kiko": "natal-familia",
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
 "de": 0
 },
 {
-"fundo": "espaco",
-"kiko": "a-voar",
+"fundo": "nuvens",
+"kiko": "cara-feliz",
 "de": 4
 },
 {
 "fundo": "nuvens",
-"kiko": "natal-treno",
-"de": 9
+"kiko": "cara-a-consolar",
+"de": 6
+},
+{
+"fundo": "espaco",
+"kiko": "a-voar",
+"de": 11
 },
 {
 "fundo": "espaco",
@@ -1492,14 +1517,14 @@ window.KIKO_HISTORIAS=[
 "de": 18
 }
 ],
-"palavras": 527,
+"palavras": 544,
 "paragrafos": [
-"Foi uma noite de Natal muito cheia para o Kiko. Ajudou a acender a estrela de uma árvore. Acompanhou um floco de neve até à janela de uma menina. Guiou o Christkind pela floresta. Ajudou uma menina tímida a dizer o seu Versli ao Samichlaus.",
+"Foi um Natal muito cheio para o Kiko. Ajudou a Lena a curar uma estrela rasgada. Caiu ao lado de um floco de neve com um braço torto. Acendeu o farol da Leonor no meio do nevoeiro. Aprendeu um Versli com a Nina, mesmo sem orelhas que servissem. E perdeu-se na neve com o Christkind, até um mocho os levar para casa.",
 "Quando acabou, já era muito tarde. A barriga dele brilhava baixinho, cansada.",
 "— Agora vou para casa — disse ele.",
 "E voou até à sua casa, que ficava num ramo alto de uma árvore antiga, no meio da floresta. Lá dentro, à volta de uma mesa pequenina com uma toalha vermelha, estava a família toda dele: a mãe pirilampo, o pai pirilampo, a avó, o avô e os primos. Todos com a barriga acesa, todos a rir.",
 "— Kiko! — gritaram. — Chegaste a tempo!",
-"Sentaram-se juntos, beberam chocolate quente em dedéis e contaram histórias do ano. A casa ficou tão quentinha que até a neve lá fora parecia mais macia.",
+"Sentaram-se juntos, beberam chocolate quente em dedais e contaram histórias do ano. A casa ficou tão quentinha que até a neve lá fora parecia mais macia.",
 "Mas, a meio do jantar, o Kiko ficou calado.",
 "— O que se passa? — perguntou a avó pirilampo.",
 "— Estou a pensar nos meninos que estão longe das famílias — disse o Kiko. — Os que vivem noutro país e têm os avós do outro lado do mar. Os que têm o pai ou a mãe a trabalhar esta noite. Os que olham pela janela e sentem saudades.",
