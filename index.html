@@ -424,7 +424,11 @@ function stopVoice(){playTok++;storyTok++;sayTok++;onLineCb=null;endCb=null;try{
 async function say(text){/* desligado: a quota grátis fica toda para a história */}
 async function readStory(lines,onLine,onEnd){
   stopVoice();if(!keysOk())return;const tok=++storyTok;onLineCb=onLine;endCb=onEnd;
-  try{setVst('O Kiko está a preparar a voz… (uns 20 segundos)');const u=await ttsUrl(lines.join('\n\n'));if(tok!==storyTok)return;setVst('Voz do Kiko pronta');onLine('l0');await playUrl(u);
+  try{setVst('O Kiko está a preparar a voz… (uns 30 segundos)');
+    /* a história inteira num só pedido falha na voz 3 (SAFETY ao fim de 60 s); em 2 metades pedidas ao mesmo tempo funciona e começa a tocar mais cedo */
+    const h=Math.ceil(lines.length/2),parts=[lines.slice(0,h),lines.slice(h)].filter(x=>x.length).map(x=>ttsUrl(x.join('\n\n')));parts.forEach(p=>p.catch(()=>{}));
+    for(let i=0;i<parts.length;i++){if(i&&!(await Promise.race([parts[i].then(()=>1,()=>1),new Promise(z=>setTimeout(()=>z(0),50))])))setVst('O Kiko está a preparar o resto da história…');
+      const u=await parts[i];if(tok!==storyTok)return;setVst('Voz do Kiko pronta');if(!i)onLine('l0');else onLine('l'+h);await playUrl(u);if(tok!==storyTok)return}
     if(tok===storyTok){endCb=null;onEnd()}}
   catch(e){if(tok===storyTok)vErr(e)}
 }
