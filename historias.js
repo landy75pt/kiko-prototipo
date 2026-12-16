@@ -977,66 +977,87 @@ window.KIKO_HISTORIAS=[
 "titulo": "Natal na aldeia do farol",
 "kikoEm": "pirilampo de gorro",
 "cenario": "aldeia portuguesa com farol",
-"licao": "o Natal é estar juntos",
+"licao": "uma luz pequenina, com ajuda, chega muito longe",
+"estilo": "aventura pequena",
 "cenas": [
 {
-"fundo": "farol",
-"kiko": "cara-curiosa",
+"fundo": "praca",
+"kiko": "cara-a-consolar",
 "de": 0
 },
 {
 "fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 5
+},
+{
+"fundo": "quarto",
 "kiko": "natal-gorro",
-"de": 3
+"de": 10
 },
 {
 "fundo": "farol",
 "kiko": "lanterna",
-"de": 6
-},
-{
-"fundo": "praca",
-"kiko": "natal-gorro",
-"de": 11
-},
-{
-"fundo": "praca",
-"kiko": "natal-familia",
 "de": 16
+},
+{
+"fundo": "farol",
+"kiko": "com-luz-nas-maos",
+"de": 24
+},
+{
+"fundo": "farol",
+"kiko": "cara-orgulhosa",
+"de": 28
+},
+{
+"fundo": "praca",
+"kiko": "coracao",
+"de": 30
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 20
+"de": 32
 }
 ],
-"palavras": 519,
+"palavras": 677,
 "paragrafos": [
-"A Leonor morava na Suíça, numa cidade com montanhas e comboios vermelhos. Mas todos os anos, no Natal, fazia uma viagem muito comprida até à aldeia dos avós, em Portugal, onde as casas são brancas, os telhados são cor de laranja e há um farol que olha para o mar.",
-"O avô da Leonor tinha sido guarda do farol durante muitos anos. Todas as noites subia os cento e dez degraus da escada em caracol para acender a luz que guiava os barcos.",
-"Naquele Natal, a viagem correu mal. O avião atrasou-se, e quando o carro da família chegou à estrada da costa, já era noite e um nevoeiro espesso tinha subido do mar. Não se via nada. Nem a estrada, nem as árvores, nem a aldeia.",
-"— Pai, estamos perdidos? — perguntou a Leonor, baixinho.",
-"— Só um bocadinho — disse o pai, a conduzir muito devagar.",
-"Na aldeia, a avó estava à janela, aflita. O bacalhau já estava cozido, as filhós já estavam feitas, mas a mesa continuava com três cadeiras vazias.",
-"Foi então que o Kiko apareceu, com um gorro vermelho de Natal na cabeça. Pousou no ombro do avô.",
-"— Estão no nevoeiro — disse ele. — Precisam de uma luz para encontrar o caminho.",
-"O avô olhou para o farol. Já não era guarda há muito tempo, e os joelhos doíam-lhe. Mas pôs o casaco, pegou na lanterna e disse:",
-"— Então vamos.",
-"Subiram os dois a escada em caracol. Degrau a degrau. Devagar, devagarinho. O avô parava para respirar, e o Kiko iluminava-lhe os pés com a barriga. Cinquenta degraus. Oitenta. Cento e dez.",
-"Lá em cima, o avô rodou a manivela antiga, e o Kiko pousou mesmo no meio da lâmpada grande. Brilhou com toda a força que tinha.",
-"A luz do farol acendeu-se, mais forte do que nunca, e começou a rodar. Um feixe dourado atravessou o nevoeiro e varreu a estrada da costa.",
-"Dentro do carro, a Leonor encostou o nariz ao vidro.",
-"— Olha! O farol do avô!",
-"O pai seguiu a luz. Uma curva, outra curva, e lá estavam as casas brancas, os telhados cor de laranja e a janela da avó acesa.",
-"A Leonor saltou do carro e correu para os braços da avó. Depois subiu a correr até ao farol, onde o avô descia o último degrau, cansado e sorridente.",
-"— Foste tu que acendeste a luz? — perguntou ela.",
-"— Tive uma ajudinha — piscou-lhe o olho o avô.",
-"Nessa noite, a mesa ficou completa. Comeram bacalhau e filhós, contaram histórias da Suíça e de Portugal, e riram até tarde. Não havia muitos presentes. Mas ninguém reparou nisso.",
-"O Kiko, sentado no parapeito, olhava para a família toda junta.",
-"— O Natal não está nos presentes nem na comida — sussurrou ele. — Está em estarmos juntos.",
-"Mais tarde, deitada na cama antiga da casa dos avós, a Leonor ficou a ver a luz do farol a passar pelo teto do quarto. Ia e vinha. Ia e vinha. Como uma canção de embalar.",
+"A Leonor morava na Suíça, numa cidade com montanhas e comboios vermelhos. Mas no Natal ia sempre para a aldeia dos avós, em Portugal, onde as casas são brancas, os telhados cor de laranja, e há um farol velhinho que olha para o mar.",
+"O avô Joaquim tinha sido o guarda do farol durante quarenta anos. Agora a luz acendia-se sozinha, com um botão, e o avô já não subia os cento e dez degraus da escada em caracol. Os joelhos não deixavam.",
+"Na véspera de Natal, a mesa estava posta. Bacalhau, couves, filhós a cheirar a canela. Só faltava uma pessoa: o tio Zé, que tinha ido ao mar de manhã no barco azul e ainda não tinha voltado.",
+"E então veio o nevoeiro.",
+"Subiu do mar devagar, branco e espesso como algodão. Engoliu a praia, engoliu as casas, engoliu as luzes da rua.",
+"E de repente, com um estalido, a luz do farol apagou-se.",
+"— A tempestade de ontem estragou-a — disse o avô, a olhar pela janela, muito sério. — Sem farol, o Zé não encontra a entrada do porto.",
+"A avó apertou as mãos uma na outra. Ninguém disse mais nada.",
+"A Leonor foi para o quarto com um nó na garganta. Encostou a testa ao vidro frio.",
+"— Por favor — sussurrou. — Alguém ajude o tio Zé.",
+"Toc, toc.",
+"Do outro lado do vidro apareceu uma luzinha amarela. Era um pirilampo redondinho e azul, com um gorro vermelho de Natal na cabeça.",
+"— Olá, Leonor. Eu sou o Kiko. Ouvi alguém pedir ajuda.",
+"— O farol apagou-se — disse a Leonor, quase a chorar. — E o meu tio está no mar.",
+"O Kiko olhou para a barriga dele, que brilhava como uma lamparina pequenina.",
+"— A minha luz não chega ao mar — disse ele. — É pequenina demais. Mas tenho uma ideia. Vens comigo?",
+"A Leonor vestiu o casaco, calçou as botas e saiu pela porta das traseiras, sem fazer barulho. O Kiko ia à frente, a iluminar o caminho de pedras molhadas.",
+"A porta do farol estava aberta. Lá dentro, a escada em caracol subia, subia, e perdia-se no escuro.",
+"— Cento e dez degraus — disse a Leonor.",
+"— Vamos contá-los juntos — disse o Kiko.",
+"Um, dois, três… As pernas da Leonor começaram a doer ao degrau trinta. Ao degrau sessenta, quis parar. Ao degrau noventa, sentou-se, sem fôlego.",
+"— Não consigo — disse ela.",
+"— Consegues — disse o Kiko, baixinho. — Pensa no tio Zé. Só mais vinte.",
+"E a Leonor levantou-se. Noventa e um. Noventa e dois. Cento e nove. Cento e dez.",
+"Lá em cima estava a lanterna do farol. Uma lente enorme, de vidro grosso, cheia de anéis, como um olho gigante a dormir.",
+"— Esta lente foi feita para uma coisa — disse o Kiko. — Para pegar numa luz pequenina e fazê-la chegar muito longe.",
+"O Kiko voou para dentro da lente e pousou mesmo no meio. Respirou fundo e brilhou com toda a força que tinha.",
+"E a lente fez o resto.",
+"A luzinha do Kiko atravessou o vidro e saiu do outro lado transformada num raio enorme, dourado, que furou o nevoeiro e se estendeu por cima do mar escuro.",
+"Lá longe, muito longe, ouviu-se uma buzina. Uma vez. Duas vezes. Era o barco azul.",
+"Quando a Leonor desceu os cento e dez degraus, o tio Zé já estava à porta, molhado e a rir, com a avó pendurada ao pescoço dele. O avô olhou para a Leonor e para o farol aceso, e não perguntou nada. Só lhe piscou o olho.",
+"Nessa noite, comeram filhós até tarde. E o tio Zé contou a toda a gente que tinha sido guiado por uma luz mais dourada do que alguma vez tinha visto.",
+"Quando a Leonor se deitou, o nevoeiro já tinha ido embora. Pela janela via-se o farol, outra vez quietinho, e o mar calmo por baixo das estrelas.",
 "Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu em casa."
+"E adormeceu a contar degraus, devagarinho, até cento e dez."
 ],
 "audio": null
 },
@@ -1044,9 +1065,10 @@ window.KIKO_HISTORIAS=[
 "id": 95,
 "col": "natal",
 "titulo": "O burrinho do Samichlaus",
-"kikoEm": "burrinho (orelhas compridas e crina)",
+"kikoEm": "pirilampo de orelhas compridas",
 "cenario": "aldeia suíça com neve e igreja",
 "licao": "a voz dos tímidos também é bonita",
+"estilo": "humor e coragem",
 "cenas": [
 {
 "fundo": "igreja",
@@ -1055,59 +1077,71 @@ window.KIKO_HISTORIAS=[
 },
 {
 "fundo": "quarto",
-"kiko": "natal-samichlaus",
-"de": 3
+"kiko": "cavalo",
+"de": 5
 },
 {
 "fundo": "quarto",
-"kiko": "microfone",
-"de": 7
+"kiko": "cara-feliz",
+"de": 12
 },
 {
-"fundo": "igreja",
-"kiko": "natal-samichlaus",
-"de": 10
-},
-{
-"fundo": "igreja",
-"kiko": "cara-orgulhosa",
+"fundo": "quarto",
+"kiko": "coracao",
 "de": 18
+},
+{
+"fundo": "sala",
+"kiko": "natal-samichlaus",
+"de": 20
+},
+{
+"fundo": "sala",
+"kiko": "cara-orgulhosa",
+"de": 28
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 23
+"de": 31
 }
 ],
-"palavras": 558,
+"palavras": 604,
 "paragrafos": [
-"Na Suíça, no dia 6 de dezembro, há uma visita muito especial. O Samichlaus desce da floresta com a sua barba branca e o seu manto vermelho. Vem acompanhado pelo Schmutzli, de capa escura, e por um burrinho que carrega sacos cheios de nozes, tangerinas e biscoitos de mel.",
-"As crianças esperam-no em casa. E quando ele chega, cada uma diz-lhe um Versli, um pequeno verso decorado, em troca de um saquinho de presentes.",
-"A Lena tinha cinco anos e tinha decorado o seu Versli há uma semana. Sabia-o de cor. Mas tinha um problema: era muito tímida. Só de pensar em falar à frente do Samichlaus, as bochechas ficavam vermelhas e a voz desaparecia.",
-"Na noite anterior, não conseguia dormir.",
-"— E se eu me esquecer? — sussurrava para a almofada. — E se a voz não sair?",
-"Toc, toc. Uma luzinha amarela bateu à janela. Era o Kiko. Mas naquela noite tinha orelhas compridas, uma crina macia e uma caudinha com um tufo na ponta. Parecia um burrinho pequenino, com a barriga a brilhar.",
-"— Olá, Lena. Vim treinar para amanhã — disse ele. — Vou ajudar o burrinho do Samichlaus a carregar os sacos.",
-"— Eu também tenho de treinar — disse a Lena, triste. — Mas tenho vergonha.",
-"O Kiko sentou-se aos pés da cama.",
-"— Sabes um segredo? O burrinho do Samichlaus chama-se Fridolin. E sabes o que ele faz quando fica nervoso? Abana as orelhas, assim. — E o Kiko abanou as orelhas compridas para um lado e para o outro, tão depressa que a Lena se riu. — Depois respira fundo e dá o primeiro passo. Só o primeiro. Os outros vêm sozinhos.",
-"— Só o primeiro? — perguntou a Lena.",
-"— Só o primeiro. Experimenta. Diz-me só a primeira palavra do teu Versli.",
-"A Lena abanou as mãos como se fossem orelhas de burro, respirou fundo e disse, muito baixinho:",
-"— Samichlaus…",
-"— Isso! — disse o Kiko. — E agora a segunda.",
-"E a Lena disse o Versli todo, em sussurro, de olhos fechados:",
-"Samichlaus, i bi no chli,\naber hüt bin i ganz fescht dabi.",
-"— Que lindo — disse o Kiko. — Amanhã não precisas de gritar. Basta dizeres como disseste agora.",
-"No dia seguinte, quando o Samichlaus bateu à porta, a Lena escondeu-se atrás da mãe. Mas depois olhou pela janela e viu, ao lado do burrinho Fridolin, um segundo burrinho mais pequeno, azul, com a barriga a brilhar. Estava a abanar as orelhas para ela.",
-"A Lena sorriu. Abanou as mãos, respirou fundo e deu o primeiro passo.",
-"— Samichlaus, i bi no chli, aber hüt bin i ganz fescht dabi.",
-"A voz saiu pequenina, mas saiu. O Samichlaus inclinou-se, com um sorriso escondido na barba branca.",
-"— Foi o Versli mais corajoso que ouvi este ano — disse ele, e deu-lhe um saquinho cheio de nozes, tangerinas e um biscoito de mel em forma de estrela.",
-"Nessa noite, a Lena adormeceu com o saquinho ao lado da almofada e a cheirar a tangerina. Lá fora, dois burrinhos subiam devagar o caminho da floresta, um grande e um pequenino, deixando pegadas na neve.",
-"— A tua voz é pequenina — sussurrou o Kiko, ao longe. — Mas é bonita. E merece ser ouvida.",
-"A Lena respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"Na Suíça, no dia 6 de dezembro, há uma visita muito especial. O Samichlaus desce da floresta com a barba branca e o manto vermelho. Vem com o Schmutzli, de capa escura, e com um burrinho cinzento que carrega sacos de nozes, tangerinas e biscoitos de mel.",
+"As crianças esperam-no em casa. E quando ele chega, cada uma diz-lhe um Versli, um versinho decorado, em troca de um saquinho de presentes.",
+"A Nina tinha cinco anos e sabia o Versli de cor. Mas tinha um problema. Era tão tímida, tão tímida, que só de pensar em falar à frente do Samichlaus as bochechas ficavam vermelhas como tomates e a voz fugia, ninguém sabia para onde.",
+"Na noite de 5 de dezembro, a Nina não conseguia dormir.",
+"— E se a voz não sair? — sussurrou ela para a almofada.",
+"Toc, toc. Uma luzinha bateu à janela. Era o Kiko, o pirilampo mágico. Mas naquela noite tinha umas orelhas compridas, peludas, e uma crina que lhe caía para os olhos.",
+"— Hiii-ó! — disse ele. — Desculpa. Hoje decidi ser um burrinho. Para treinar.",
+"A Nina riu-se, sem querer.",
+"— Treinar o quê?",
+"— O meu Versli — disse o Kiko, muito sério. — Também tenho de dizer um ao Samichlaus. Ouve.",
+"Endireitou-se, tossiu duas vezes e começou:",
+"— Samichlaus, du guete Ma… tens… tens uma barba muito… comprida… e… cheira a… tangerinas?",
+"A Nina tapou a boca para não se rir alto.",
+"— Não é assim!",
+"— Ah, não? — O Kiko coçou uma orelha comprida. — Então como é?",
+"— Samichlaus, du guete Ma — disse a Nina, baixinho — gib mer öppis, wenn i cha.",
+"— Uau — disse o Kiko, de olhos muito abertos. — Que bonito. Diz outra vez, que eu não apanhei bem.",
+"E a Nina disse outra vez. E outra. Cada vez um bocadinho mais alto, para o Kiko ouvir bem, porque as orelhas de burro, afinal, não serviam para nada.",
+"Quando ela acabou, o Kiko bateu as asinhas como quem aplaude.",
+"— Tens uma voz bonita — disse ele. — Pequenina, mas bonita. Sabes que as vozes pequeninas também se ouvem? Só precisam de alguém que esteja a escutar.",
+"No dia seguinte, ao fim da tarde, ouviram-se sinos lá fora. O Samichlaus entrou em casa, enorme, com a barba branca a brilhar. O Schmutzli ficou à porta. E o burrinho cinzento espreitou lá para dentro.",
+"A Nina escondeu-se atrás da mãe. As bochechas ficaram vermelhas. A voz fugiu.",
+"O Samichlaus esperou, com paciência. O silêncio ficou tão grande que se ouvia o relógio da cozinha.",
+"E foi então que a Nina viu uma coisa. Entre as orelhas do burrinho, mesmo escondida na crina, havia uma luzinha amarela, pequenina, a piscar.",
+"O Kiko.",
+"A Nina lembrou-se da noite anterior. Das orelhas compridas. Do Versli todo trocado. E sorriu.",
+"Deu um passo em frente. Olhou para o burrinho, só para o burrinho, como se estivesse outra vez no quarto, a ensinar o Kiko. E disse:",
+"— Samichlaus, du guete Ma, gib mer öppis, wenn i cha.",
+"A voz saiu pequenina. Mas saiu inteira.",
+"— Que lindo Versli — disse o Samichlaus, e a barba dele tremeu de tanto sorrir. Deu-lhe um saquinho cheio de nozes, tangerinas e um biscoito de mel em forma de estrela.",
+"E o burrinho, ao sair, fez «hiii-ó!», como quem diz muito bem.",
+"Nessa noite, a Nina adormeceu com o saquinho ao lado da almofada e o cheiro a tangerina no quarto.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E sonhou com um burrinho de orelhas compridas a tentar, outra vez, aprender um Versli."
 ],
 "audio": null
 },
