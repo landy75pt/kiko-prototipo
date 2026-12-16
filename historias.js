@@ -120,71 +120,106 @@ window.KIKO_HISTORIAS=[
 {
 "id": 1,
 "col": "c1",
-"titulo": "O caminho das estrelas",
+"titulo": "Os sons da noite",
 "kikoEm": "pirilampo",
-"cenario": "quarto, nuvens e caminho de estrelas",
-"licao": "coragem é ir buscar um amigo, mesmo no escuro",
+"cenario": "o quarto da Mila, num apartamento em Zurique, de noite, com a luz apagada",
+"licao": "o escuro está cheio de coisas que conhecemos",
+"estilo": "jogo de escutar, calmo e com sons",
 "cenas": [
 {
 "fundo": "quarto",
-"kiko": "a-acenar",
+"kiko": "cara-curiosa",
 "de": 0
 },
 {
 "fundo": "quarto",
-"kiko": "com-luz-nas-maos",
-"de": 3
-},
-{
-"fundo": "nuvens",
-"kiko": "a-voar",
-"de": 5
-},
-{
-"fundo": "caminho",
-"kiko": "lanterna",
-"de": 7
-},
-{
-"fundo": "nuvens",
 "kiko": "cara-a-consolar",
-"de": 10
+"de": 11
 },
 {
-"fundo": "caminho",
-"kiko": "coracao",
-"de": 15
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 19
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 23
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 31
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 42
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 18
+"de": 49
 }
 ],
-"palavras": 478,
+"palavras": 779,
 "paragrafos": [
-"Era uma vez uma menina chamada Mila, que morava numa casa pequenina perto de Zurique. Tinha o cabelo comprido e escuro e uns olhos que reparavam em tudo.",
-"Nessa noite, a Mila já estava de pijama, enroscada na cama. Aos pés dela dormia a Bela, a cadela das orelhas compridas. Na almofada estava o Tigre, o gato cor de laranja, gordo e preguiçoso.",
-"— Não consigo dormir — sussurrou a Mila. — Está tão escuro…",
-"Foi então que, lá fora, apareceu uma luzinha amarela a dançar no ar. Toc, toc. A janela abriu-se devagar e entrou um pirilampo redondinho e azul, com a barriga cheia de luz.",
-"— Olá, Mila — disse ele, com uma voz suave. — Eu sou o Kiko. Há um caminho de estrelas lá em cima, e algumas apagaram-se. Os meninos já não encontram o caminho para os sonhos. Queres ajudar-me?",
-"A Mila chamou a Bela e acordou o Tigre com uma festinha. A barriga do Kiko brilhou tão forte que ficaram todos levezinhos como penas. E subiram, devagar, devagarinho, pela janela, por cima dos telhados, por cima das árvores, até às nuvens.",
-"Lá em cima, o céu era macio como veludo. Muitas estrelas estavam apagadas, cinzentas e tristes. O Kiko voava de uma para outra e dava a cada uma um bocadinho da sua luz. Plim! Plim! Plim!",
-"Mas, a cada estrela que acendia, a barriga dele ficava mais fraquinha.",
-"— Kiko, estás a ficar sem luz! — disse a Mila.",
-"De repente, a última luzinha do Kiko apagou-se. Pff… E o pequeno pirilampo começou a cair para dentro de uma nuvem escura, tão escura que já não se via nada.",
-"— Kiko! — gritou a Mila. Mas lá de baixo não veio resposta.",
-"A Mila tinha medo do escuro. Muito medo. O coração batia-lhe depressa. Mas então o Tigre encostou-se-lhe ao colo, quentinho, a ronronar. A Bela ladrou para mostrar o caminho.",
-"— Vamos buscá-lo — disse a Mila. — Juntos.",
-"Abraçou o Tigre com força e saltou para dentro da nuvem escura.",
-"Lá no fundo encontrou o Kiko, frio e apagado. Pegou nele com cuidado e encostou-o ao peito.",
-"— Não tenhas medo, Kiko. Eu estou aqui.",
-"E aconteceu uma coisa mágica: o carinho dela aqueceu-o, e a barriga do Kiko voltou a brilhar, mais forte do que nunca. A luz foi tanta que todas as estrelas do caminho se acenderam de uma só vez.",
-"— Obrigado, Mila — disse o Kiko. — A coragem não é não ter medo. É ir buscar um amigo, mesmo no escuro.",
-"Voltaram para casa devagarinho. A Bela enroscou-se aos pés da cama, o Tigre voltou para a almofada, e o Kiko pousou na mesinha, a brilhar como uma luz de presença.",
-"O escuro já não parecia escuro. Parecia só sossegado.",
-"A Mila respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu, a sorrir."
+"A Mila tinha cinco anos e tinha medo do escuro.",
+"Não era um medo pequenino. Era um medo grande, que lhe subia pela barriga e lhe apertava o peito. Durante o dia, o quarto dela era o sítio mais bonito do mundo. Tinha estrelas coladas no teto, uma estante cheia de livros e uma girafa de peluche chamada Gertrudes.",
+"Mas quando a mãe apagava a luz, tudo mudava.",
+"A estante parecia um gigante. A cadeira com a roupa parecia um bicho encolhido. E sobretudo, havia os sons. Sons que a Mila não sabia de onde vinham.",
+"Naquela noite, a mãe deu-lhe um beijo, disse «dorme bem, minha estrelinha» e apagou a luz.",
+"A Mila puxou o edredão até aos olhos. E ficou à escuta.",
+"Tlim-tlim-tlim. Um som lá fora, metálico.",
+"Ffffffff. Um sopro na janela.",
+"Toc. Um estalo no chão.",
+"A Mila não aguentou mais.",
+"— Mãe! — chamou ela. — Há coisas no escuro!",
+"Mas antes de a mãe chegar, apareceu uma luzinha. Pequenina, amarela, por cima da almofada. Era um pirilampo azul e redondinho.",
+"— Olá, Mila — disse ele, muito baixinho. — Eu sou o Kiko. Ouvi-te chamar. Queres jogar a um jogo?",
+"A Mila espreitou por cima do edredão.",
+"— Que jogo?",
+"— O jogo dos sons da noite — disse o Kiko. — Eu ilumino, tu escutas. E vamos descobrir, um a um, de onde vêm os sons. Combinado?",
+"A Mila não tinha a certeza. Mas a luzinha do Kiko era quente e simpática. Disse que sim.",
+"— Primeiro som — disse o Kiko. — Escuta.",
+"Tlim-tlim-tlim.",
+"O Kiko voou até à janela. A Mila levantou-se, embrulhada no edredão, e foi atrás dele. Espreitou pela cortina.",
+"Lá em baixo, na rua, passava um elétrico azul e branco, todo iluminado por dentro, a fazer tlim-tlim-tlim com a campainha. Lá dentro, havia um senhor a ler o jornal e uma senhora com um cão pequenino ao colo.",
+"— É o elétrico! — disse a Mila. — O número 6!",
+"— O elétrico que te leva ao jardim zoológico ao domingo — disse o Kiko. — Está a levar pessoas para casa, para dormirem como tu.",
+"A Mila sorriu um bocadinho.",
+"— Segundo som — disse o Kiko.",
+"Ffffffff.",
+"O Kiko pousou no vidro da janela. A Mila encostou a mão. Estava fresco. Lá fora, os ramos da tília do pátio abanavam devagar.",
+"— É o vento — disse a Mila. — A falar com a árvore.",
+"— O vento do lago — disse o Kiko. — Vem lá de baixo, passa pela cidade inteira, e vem dizer-te boa noite à janela.",
+"— Terceiro som.",
+"Toc.",
+"Este era o mais assustador. A Mila apertou o edredão. O Kiko voou até ao chão de madeira, ao pé da porta.",
+"— É o soalho — disse ele. — A madeira, de noite, fica mais fresca e encolhe um bocadinho. E quando encolhe, faz toc. É a casa a espreguiçar-se, como tu antes de dormir.",
+"A Mila riu-se. Uma casa a espreguiçar-se!",
+"E então, ao longe, ouviu-se outro som. Um som grave, redondo, que vinha de longe.",
+"Dong… dong… dong…",
+"— Esse eu sei! — disse a Mila, antes de o Kiko perguntar. — É o sino da igreja grande! A contar as horas!",
+"— Muito bem! — disse o Kiko, a fazer uma pirueta de contente. — Quantas badaladas?",
+"A Mila contou com os dedos. Oito. Eram oito horas.",
+"— Hora de dormir — disse o Kiko.",
+"Ficaram os dois à escuta mais um bocadinho. Agora a Mila conhecia os sons todos. O elétrico a levar as pessoas a casa. O vento a dizer boa noite. A casa a espreguiçar-se. O sino a contar as horas. E lá do quarto ao lado, um som novo: o pai a ressonar baixinho, rrrr… rrrr…",
+"A Mila tapou a boca para não se rir alto.",
+"Quando a mãe chegou à porta, encontrou a Mila já deitada, calminha, com a Gertrudes debaixo do braço.",
+"— Está tudo bem, estrelinha? Chamaste-me?",
+"— Está tudo bem, mãe — disse a Mila. — Era só o elétrico. E o vento. E a casa. E o pai.",
+"A mãe riu-se, deu-lhe outro beijo e saiu.",
+"O escuro voltou. Mas já não era o mesmo escuro. Era um escuro cheio de coisas conhecidas.",
+"— Kiko — sussurrou a Mila. — Ficas até eu adormecer?",
+"— Fico — disse o Kiko, pousado na almofada.",
+"Agora é a tua vez. Fecha os olhos e escuta. O que é que ouves aí, no teu quarto? Um carro lá longe? O vento? Alguém da tua família a falar baixinho?",
+"São os sons da tua casa. A tomar conta de ti. Boa noite."
 ],
 "audio": null
 },
@@ -192,69 +227,105 @@ window.KIKO_HISTORIAS=[
 "id": 2,
 "col": "c1",
 "titulo": "O mocho que tinha medo da noite",
-"kikoEm": "mocho (tufos de penas e bico)",
-"cenario": "floresta à noite com pirilampos",
-"licao": "o escuro é só o mundo a descansar",
+"kikoEm": "pirilampo",
+"cenario": "a floresta do Sihlwald, perto de Zurique, numa noite de junho",
+"licao": "toda a gente tem medo de alguma coisa, e não faz mal",
+"estilo": "fábula ternurenta, com uma descoberta da noite",
 "cenas": [
 {
-"fundo": "lanternas",
-"kiko": "mocho",
+"fundo": "caminho",
+"kiko": "cara-curiosa",
 "de": 0
 },
 {
-"fundo": "lanternas",
-"kiko": "cara-curiosa",
-"de": 4
-},
-{
-"fundo": "espaco",
-"kiko": "mocho",
-"de": 8
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 12
 },
 {
 "fundo": "caminho",
-"kiko": "lanterna",
-"de": 14
+"kiko": "com-luz-nas-maos",
+"de": 22
 },
 {
-"fundo": "lanternas",
-"kiko": "cara-orgulhosa",
-"de": 17
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 35
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 46
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 49
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 20
+"de": 55
 }
 ],
-"palavras": 581,
+"palavras": 901,
 "paragrafos": [
-"Numa floresta de faias e pinheiros, perto de um lago da Suíça, vivia um mocho pequenino chamado Olívio. Tinha penas castanhas e fofas, olhos enormes e redondos, e um segredo que não contava a ninguém.",
+"Na floresta do Sihlwald, perto de Zurique, há faias tão altas que parecem chegar ao céu. E num buraco de uma dessas faias, lá no alto, vivia um mocho pequenino chamado Olívio.",
+"O Olívio tinha penas castanhas e fofas, dois tufos na cabeça que pareciam orelhas, e uns olhos enormes, cor de laranja, redondos como duas luas.",
+"E tinha um segredo. Um segredo terrível, que nunca tinha contado a ninguém.",
 "O Olívio tinha medo da noite.",
-"Os outros mochos acordavam quando o sol se punha. Abriam as asas, piavam «huu, huu» e voavam felizes por entre as árvores. Mas o Olívio ficava escondido no buraco do tronco, com as penas encolhidas, a espreitar o escuro.",
-"— Um mocho com medo da noite — suspirava ele. — Onde é que já se viu?",
-"Numa dessas noites, uma luzinha amarela pousou no ramo ao lado do tronco. Era o Kiko. Mas naquela noite tinha dois tufos de penas no alto da cabeça, um bico pequenino e asas fofas como as de um mocho.",
-"— Huu, huu — disse o Kiko, a rir. — Boa noite, Olívio. Não vens voar?",
-"— Não — disse o Olívio, baixinho. — Lá fora está escuro. E no escuro há coisas que não se veem.",
-"— Tens razão — disse o Kiko. — Mas sabes o que é o escuro? É só o mundo a descansar. Anda comigo, que eu mostro-te. Não vamos longe. E eu levo a luz.",
-"O Olívio hesitou. Depois pôs uma pata fora do buraco. Depois a outra. E saltou para o ramo, encostadinho ao Kiko.",
-"— Primeiro, escuta — sussurrou o Kiko.",
-"O Olívio escutou. Ouviu o vento a passar devagar pelas folhas, shhh, shhh. Ouviu a água do lago a bater nas pedras, plim, plim. Ouviu um grilo a cantar, cri, cri.",
-"— Isso são barulhos de medo? — perguntou o Kiko.",
-"— Não — disse o Olívio, surpreendido. — São barulhos de sossego.",
-"— Agora olha para cima.",
-"O Olívio levantou a cabeça. Entre os ramos das árvores, o céu estava cheio de estrelas, e a lua parecia um sorriso amarelo. À volta deles, no meio dos fetos, começaram a acender-se pequenas luzinhas. Primeiro uma, depois três, depois dez. Eram pirilampos, como o Kiko.",
-"— De dia não se veem as estrelas, nem os pirilampos, nem a lua assim tão bonita — disse o Kiko. — Há coisas que só se veem no escuro.",
-"O Olívio abriu muito os olhos redondos. Os olhos dos mochos são feitos para a noite, e de repente ele percebeu que conseguia ver tudo: o caminho de musgo, as pinhas no chão, um ouriço a passear devagar, uma família de coelhos a dormir no tronco de uma árvore.",
-"— Eu vejo! — disse ele. — Kiko, eu vejo no escuro!",
-"— Claro que vês — riu-se o Kiko. — És um mocho. A noite é a tua casa.",
-"E o Olívio abriu as asas e voou. Primeiro baixinho, perto do Kiko. Depois um bocadinho mais alto. Deu uma volta à árvore, outra à clareira, e passou por cima do lago, onde a lua se via refletida como um pãozinho dourado.",
-"— Huu, huu! — piou ele, pela primeira vez.",
-"Quando voltou ao tronco, já estava cansado e feliz. Enroscou-se nas penas fofas e olhou para o Kiko.",
-"— Amanhã voo outra vez — disse. — O escuro afinal é bonito.",
-"— O escuro é só o mundo a descansar — repetiu o Kiko, baixinho. — E tu também podes descansar nele.",
-"E agora fecha os olhos, como o Olívio. Escuta os barulhos de sossego da tua casa. O vento… a respiração… o silêncio.",
-"Respira fundo uma vez… duas vezes… três vezes."
+"Já viste? Um mocho. Com medo da noite. Os mochos são os animais da noite! Dormem de dia e acordam quando o sol se põe. Caçam no escuro. Voam no escuro. Vivem no escuro.",
+"Mas o Olívio, quando o sol se punha, metia-se no fundo do buraco da árvore e tapava os olhos com as asas.",
+"— Olívio! — chamava a mãe mocho. — Anda, filho. Está na hora de voar!",
+"— Já vou, mãe — dizia ele. — Só um bocadinho.",
+"E não ia.",
+"Os irmãos dele, a Ofélia e o Otto, riam-se.",
+"— Um mocho com medo do escuro! Que vergonha!",
+"O Olívio encolhia-se ainda mais. Sentia-se o mocho mais esquisito do mundo.",
+"Numa noite de junho, quando todos já tinham saído a voar, o Olívio estava sozinho no fundo da árvore, a tremer. E de repente, viu uma luzinha à entrada do buraco. Uma luzinha amarela, quente, a piscar.",
+"Espreitou entre as penas.",
+"Era um pirilampo. Um pirilampo azul e redondinho.",
+"— Olá, Olívio — disse o pirilampo. — Eu sou o Kiko. Posso entrar?",
+"O Olívio fez que sim, devagarinho.",
+"O Kiko entrou e pousou ao lado dele. O buraco da árvore ficou iluminado por uma luz suave e dourada.",
+"— Estás com medo — disse o Kiko. Não era uma pergunta.",
+"O Olívio baixou a cabeça.",
+"— Sou um mocho com medo da noite — disse ele, com a voz a tremer. — É a coisa mais ridícula do mundo.",
+"O Kiko ficou calado um bocadinho. Depois disse:",
+"— Sabes do que é que eu tenho medo?",
+"O Olívio levantou os olhos, admirado.",
+"— Tu? Tu tens medo de alguma coisa?",
+"— Tenho medo de chuva forte — disse o Kiko. — Quando as gotas são grandes, parecem pedras a cair. E eu sou tão pequenino. E sabes do que é que a tua mãe tem medo?",
+"— A minha mãe não tem medo de nada!",
+"— A tua mãe tem medo de que tu não sejas feliz — disse o Kiko. — É o maior medo de todas as mães.",
+"O Olívio ficou muito quieto.",
+"— Toda a gente tem medo de alguma coisa, Olívio — disse o Kiko. — Os grandes e os pequenos. Os fortes e os fracos. Não é ridículo. É só ser vivo.",
+"O Olívio sentiu o peito um bocadinho mais leve.",
+"— Queres vir ver a noite comigo? — perguntou o Kiko. — Só até à entrada. Só espreitar.",
+"O Olívio respirou fundo. E foi.",
+"Arrastou-se até à boca do buraco. E espreitou.",
+"E viu.",
+"Lá em baixo, entre as faias, o chão da floresta estava cheio de luzinhas. Dezenas. Centenas. Pequeninas luzes verdes e douradas, a brilhar entre as ervas, como se as estrelas tivessem caído na floresta.",
+"— O que é aquilo? — sussurrou o Olívio.",
+"— São os meus primos — disse o Kiko, orgulhoso. — Os pirilampos da floresta. Em junho, acendem-se todos ao mesmo tempo. É a festa deles. E só se vê de noite.",
+"O Olívio olhou mais longe. Por entre as árvores, viu um texugo de cara às riscas, a passear devagar com os filhotes atrás. Viu uma raposa a beber num riacho, com a água a brilhar ao luar. Lá em cima, entre os ramos, viu as estrelas. Milhares de estrelas.",
+"E lá ao fundo, ao longe, por entre os troncos, viu o lago de Zurique, prateado pela lua.",
+"O Olívio ficou de bico aberto.",
+"— A noite é… é bonita — disse ele.",
+"— É muito bonita — disse o Kiko. — E tu tens os melhores olhos da floresta para a ver. Os teus olhos foram feitos para isto.",
+"O Olívio olhou para as asas. Abriu-as, devagarinho. Eram largas e macias.",
+"— Vens comigo? — perguntou ele ao Kiko.",
+"— Vou ao teu lado — disse o Kiko.",
+"E o Olívio saltou.",
+"Durante um segundo, sentiu a barriga a cair. E depois o ar agarrou-lhe as asas, e ele voou. Silencioso, como todos os mochos. Por cima dos pirilampos. Por cima do texugo. Por entre as faias. Com o Kiko a brilhar ao lado dele.",
+"Lá em cima, num ramo, a mãe mocho viu-o passar. E os olhos dela ficaram cheios de lágrimas. Mas eram lágrimas boas.",
+"Quando o sol nasceu, o Olívio voltou para a árvore, cansado e feliz. Os irmãos já lá estavam.",
+"— Onde é que estiveste? — perguntou o Otto.",
+"— A ver a noite — disse o Olívio. — Ainda tenho um bocadinho de medo. Mas agora sei que ela é bonita.",
+"E a Ofélia, a irmã que se tinha rido, disse baixinho:",
+"— Eu também tenho medo de uma coisa. Tenho medo de trovões.",
+"O Olívio sorriu, e encostou-se a ela.",
+"Agora fecha os olhos. Se tiveres medo de alguma coisa, não faz mal. Toda a gente tem. Até os mochos. E lá fora, enquanto dormes, a noite está cheia de coisas bonitas, a brilhar baixinho. Boa noite."
 ],
 "audio": null
 },
@@ -262,9 +333,10 @@ window.KIKO_HISTORIAS=[
 "id": 3,
 "col": "c1",
 "titulo": "A sombra que era um gato",
-"kikoEm": "gatinho (orelhas, bigodes e cauda)",
-"cenario": "quarto à noite com luar",
+"kikoEm": "gato",
+"cenario": "um quarto novo num apartamento em Basileia, na primeira semana depois da mudança",
 "licao": "olhar com calma tira o medo",
+"estilo": "pequeno mistério, com teatro de sombras no fim",
 "cenas": [
 {
 "fundo": "quarto",
@@ -274,61 +346,85 @@ window.KIKO_HISTORIAS=[
 {
 "fundo": "quarto",
 "kiko": "gato",
-"de": 5
+"de": 9
 },
 {
 "fundo": "quarto",
-"kiko": "cara-surpreendida",
-"de": 10
-},
-{
-"fundo": "caminho",
-"kiko": "gato",
+"kiko": "cara-curiosa",
 "de": 17
 },
 {
 "fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 26
+},
+{
+"fundo": "quarto",
 "kiko": "cara-feliz",
-"de": 21
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "lanterna",
+"de": 33
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 37
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 24
+"de": 43
 }
 ],
-"palavras": 543,
+"palavras": 853,
 "paragrafos": [
-"O Luca tinha seis anos e um quarto novo. A família tinha-se mudado para um apartamento em Winterthur, com uma janela grande que dava para um pátio com uma árvore.",
-"O quarto era bonito. Mas à noite acontecia uma coisa que o Luca não gostava nada.",
-"Quando a mãe apagava a luz, aparecia na parede uma sombra enorme. Tinha duas orelhas bicudas, uma cabeça grande e uns braços compridos que mexiam devagar.",
-"— Mãe, há um monstro na parede — dizia o Luca, todas as noites.",
-"A mãe acendia a luz, e a sombra desaparecia. Apagava a luz, e a sombra voltava.",
-"Numa dessas noites, o Luca puxou o cobertor até aos olhos e ficou a olhar para a sombra, com o coração aos pulos. Foi então que ouviu um «miau» pequenino vindo do parapeito da janela.",
-"Lá estava um gatinho azul, com orelhas bicudas, bigodes compridos e duas antenas com luzinhas. A barriga brilhava, amarela e quentinha.",
-"— Olá, Luca — disse o Kiko. — Estás a olhar para aquela sombra?",
-"— É um monstro — sussurrou o Luca.",
-"— Hum — disse o Kiko, a coçar os bigodes. — Vamos descobrir juntos? O segredo é olhar com calma. Respira fundo primeiro.",
-"O Luca respirou fundo.",
-"— Agora olha bem para as orelhas da sombra. A que é que se parecem?",
-"O Luca olhou. As orelhas eram bicudas. Muito bicudas.",
-"— Parecem… orelhas de gato?",
-"— Parecem, não parecem? — disse o Kiko, e saltou do parapeito para a mesa, mesmo em frente à janela.",
-"E na parede apareceu uma segunda sombra de gato, mais pequenina, com antenas.",
-"— Agora olha pela janela — disse o Kiko.",
-"O Luca sentou-se na cama e espreitou. Lá fora, no pátio, havia um candeeiro aceso. E à frente do candeeiro, num ramo da árvore, estava sentado um gato verdadeiro, gordo e cinzento, a lamber uma pata. Atrás dele, os ramos da árvore balançavam com o vento.",
-"O Luca olhou para o gato. Depois para a parede. Depois outra vez para o gato.",
-"— Os braços compridos são os ramos! — disse ele. — E a cabeça com orelhas é o gato do vizinho!",
-"— Exatamente — ronronou o Kiko. — Muitas vezes, aquilo que nos assusta no escuro é uma coisa simples que ainda não olhámos com calma.",
-"O Luca riu-se. De repente, a sombra já não parecia um monstro. Parecia um gato a fazer companhia.",
-"— Queres brincar com as sombras? — perguntou o Kiko.",
-"O Kiko brilhou mais forte, e o Luca pôs as mãos à frente da luz. Juntou os polegares e abriu os dedos: na parede apareceu um pássaro a voar. Depois fez um cão com as orelhas a mexer. Depois um coelho. O gato do vizinho, lá fora, olhou para a janela muito curioso.",
-"Brincaram até os bocejos chegarem. Primeiro o do Kiko. Depois o do Luca.",
-"— Agora a sombra do gato fica a guardar o teu sono — disse o Kiko, enroscando-se aos pés da cama. — Como um amigo.",
-"O Luca deitou-se e olhou uma última vez para a parede. A sombra do gato balançava devagar, devagarinho, com o vento.",
-"— Boa noite, gato — sussurrou ele.",
-"Respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"O Yannick tinha seis anos e um quarto novo.",
+"A família tinha-se mudado para Basileia, para um apartamento num terceiro andar, perto do rio Reno. O quarto novo era maior do que o antigo. Tinha uma janela alta e um candeeiro em forma de foguetão.",
+"Mas o Yannick não gostava dele.",
+"Não gostava porque não era o quarto dele. O quarto dele era o antigo, o pequenino, com a mancha no teto que parecia um coelho e a porta que rangia daquela maneira que ele conhecia. Este quarto novo cheirava a tinta. E de noite, tinha sombras que ele não conhecia.",
+"Sobretudo uma.",
+"Todas as noites, quando a mãe apagava a luz, aparecia na parede, por cima da cómoda, uma sombra enorme. Tinha uma cabeça redonda. Tinha duas pontas em cima, como cornos. E às vezes mexia-se. Devagar. Para um lado e para o outro.",
+"O Yannick não dizia nada aos pais. Tinha vergonha. Já tinha seis anos. Mas todas as noites puxava o edredão por cima da cabeça e ficava assim até adormecer, a suar.",
+"Na quinta noite, ouviu um barulhinho aos pés da cama. Plof. Como se alguém tivesse saltado para cima do edredão.",
+"Espreitou.",
+"Era um gato. Um gato azul, de olhos amarelos, a lamber uma pata com toda a calma do mundo.",
+"— Olá, Yannick — disse o gato. — Eu sou o Kiko. Estás aí escondido há muito tempo?",
+"— Há ali um monstro — sussurrou o Yannick, a apontar para a parede sem olhar.",
+"O Kiko olhou para a parede. Viu a sombra grande, de cabeça redonda e dois cornos, a mexer-se devagar.",
+"— Hmmm — disse o Kiko. — Interessante. Vamos investigar?",
+"— Investigar?",
+"— Como detetives. Os detetives não fogem dos mistérios. Olham para eles com calma, até perceberem o que são.",
+"O Yannick não tinha a certeza. Mas um detetive parecia muito mais corajoso do que um menino debaixo do edredão.",
+"— Primeira pista — disse o Kiko. — As sombras precisam de luz. Sem luz não há sombra. De onde vem a luz?",
+"O Yannick olhou à volta. O quarto estava escuro. Mas havia uma luz amarelada a entrar pela janela.",
+"— Do candeeiro da rua — disse ele.",
+"— Muito bem, detetive. Segunda pista. Uma sombra é a forma de uma coisa que está entre a luz e a parede. O que é que está entre o candeeiro e a tua parede?",
+"O Yannick saiu de debaixo do edredão. Devagarinho. Foi até à janela, com o Kiko ao lado. E espreitou.",
+"Lá fora, no pátio, havia um plátano velho com ramos compridos. Os ramos abanavam ao vento, para um lado e para o outro.",
+"— A árvore! — disse o Yannick. — A sombra mexe-se porque a árvore se mexe!",
+"— Excelente — disse o Kiko. — Mas falta uma coisa. A cabeça redonda. E os dois cornos.",
+"O Yannick olhou com mais atenção. E então viu.",
+"No parapeito da janela, do lado de fora, sentado muito direitinho entre dois vasos de gerânios, estava um gato. Um gato verdadeiro, gordo, cinzento, de orelhas espetadas. Estava a olhar para a rua, todo encolhido, com a cauda enrolada à volta das patas.",
+"Cabeça redonda. Duas orelhas em bico.",
+"— É um gato! — disse o Yannick. — O monstro é um gato!",
+"O gato cinzento ouviu-o, virou a cabeça e olhou para ele através do vidro. Depois fez um miau mudo, de boca aberta, como quem diz «boa noite».",
+"O Yannick riu-se. Riu-se tanto que teve de se sentar no chão.",
+"— Mistério resolvido, detetive — disse o Kiko, a abanar a cauda azul.",
+"No dia seguinte, o Yannick descobriu que o gato cinzento se chamava Brösmeli e era da senhora do quarto andar. Todas as noites descia pelo telhado da varanda e ia sentar-se no parapeito do Yannick, porque era o sítio mais quentinho do prédio.",
+"E nessa noite, quando a mãe apagou a luz, o Yannick não se escondeu. Pegou na lanterna que tinha guardado na caixa das mudanças e acendeu-a contra a parede.",
+"— Kiko — disse ele. — Vamos fazer sombras nós?",
+"Juntou as mãos e fez um coelho. As orelhas mexiam-se. Depois fez um pássaro, com as asas a bater. Depois fez um crocodilo que abria e fechava a boca. O Kiko, ao lado, fez a sombra de um gato a sério, a mais perfeita de todas.",
+"E lá fora, no parapeito, o Brösmeli olhava para tudo com os olhos muito abertos.",
+"Quando o Yannick se deitou, a sombra grande estava outra vez na parede. A cabeça redonda. As orelhas. Os ramos a abanar.",
+"Mas agora já não era um monstro. Era o Brösmeli, a fazer-lhe companhia.",
+"— Sabes, Kiko — disse o Yannick, a bocejar. — Acho que este quarto afinal é bom.",
+"— Porquê? — perguntou o Kiko.",
+"— Porque tem um gato na janela.",
+"Às vezes, as coisas que nos assustam no escuro são só coisas que ainda não conhecemos. Basta olhar com calma.",
+"Fecha os olhos. Se vires alguma sombra esta noite, já sabes. Pode ser só um gato, a guardar-te o sono. Boa noite."
 ],
 "audio": null
 },
