@@ -3889,6 +3889,189 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 45,
+"col": "c5",
+"titulo": "Os pirilampos da floresta",
+"kikoEm": "pirilampo",
+"cenario": "floresta numa noite de verão",
+"licao": "cada luz pequenina conta",
+"estilo": "encanto e ternura",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "com-luz-nas-maos",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"de": 15
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"de": 17
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 20
+},
+{
+"fundo": "nuvens",
+"kiko": "coracao",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 35
+}
+],
+"palavras": 695,
+"paragrafos": [
+"Nas noites quentes de verão, na floresta, acontece uma coisa mágica. Quando o sol se põe e o céu fica azul-escuro, os pirilampos acordam. E acendem-se. Um aqui, outro ali, outro acolá. Até a floresta inteira parecer cheia de estrelas pequeninas a dançar entre as árvores.",
+"Nessa floresta vivia uma pirilampa muito pequenina chamada Faísca.",
+"A Faísca era prima do Kiko. E tinha um problema: a luz dela era a mais fraquinha de todas. Quando os outros pirilampos se acendiam, brilhavam como lanternas. Ela brilhava como… como uma migalha de luz. Às vezes nem se via.",
+"— Para que é que serve uma luz tão pequenina? — perguntava ela, triste.",
+"Nesse verão, os pirilampos estavam a preparar uma coisa especial.",
+"Na orla da floresta, numa casa de madeira, vivia uma menina chamada Ilse. E a Ilse ia mudar de casa. Ia morar para uma cidade grande, longe, muito longe. E estava muito triste. Todas as noites, os pirilampos viam-na à janela, a olhar para a floresta, com os olhos molhados.",
+"— Na última noite — disse o avô dos pirilampos — vamos dar-lhe uma despedida. Vamos desenhar um coração no céu. O maior coração de luz que alguém já viu.",
+"Todos os pirilampos ficaram entusiasmados. Treinaram noites seguidas. Cada um tinha o seu lugar no desenho. Uns faziam a curva de cima. Outros faziam o bico de baixo. Outros faziam o meio.",
+"Mas ninguém deu um lugar à Faísca.",
+"— A tua luz é tão pequenina — disseram-lhe, sem maldade. — Nem se vai notar. Podes ficar a ver.",
+"A Faísca ficou num ramo, sozinha, a ver os outros a treinar. E o coração dela, por dentro, ficou um bocadinho mais escuro.",
+"Foi o Kiko que a encontrou.",
+"— Faísca — disse ele, a pousar ao lado dela. — Estás triste.",
+"— Não sirvo para nada — disse ela. — A minha luz é tão pequena que ninguém precisa dela.",
+"O Kiko não disse nada. Ficou só ao lado dela, a ver o treino.",
+"E então chegou a última noite.",
+"A Ilse estava à janela, de pijama, com as malas já feitas no chão do quarto. Olhava para a floresta pela última vez.",
+"E os pirilampos levantaram voo.",
+"Subiram devagar, centenas deles, e começaram a formar o desenho. A curva da esquerda. A curva da direita. O bico de baixo. O coração foi aparecendo no céu escuro, enorme, dourado, a brilhar por cima das árvores.",
+"A Ilse abriu a boca de espanto.",
+"Mas de repente, o avô dos pirilampos reparou numa coisa.",
+"No meio do coração, mesmo no centro, havia um buraco. Um pontinho escuro. Um pirilampo tinha adormecido e não tinha vindo. E sem ele, o coração parecia partido.",
+"— Falta um! — disse o avô, aflito. — Não há tempo!",
+"E o Kiko olhou para a Faísca.",
+"A Faísca hesitou. A luz dela era tão pequena…",
+"— Vai — sussurrou o Kiko.",
+"E a Faísca voou. Voou mais depressa do que alguma vez tinha voado. E pousou mesmo no centro do coração, no buraquinho escuro.",
+"E acendeu-se.",
+"A luz dela era pequenina. Mas era exatamente do tamanho certo para tapar aquele buraco. E o coração ficou completo. Inteiro. Perfeito.",
+"Lá em baixo, à janela, a Ilse pôs as mãos no peito. E sorriu pela primeira vez em muitos dias.",
+"— Obrigada, floresta — sussurrou ela. — Nunca me vou esquecer de ti.",
+"Quando o desenho se desfez e os pirilampos voltaram para as árvores, o avô dos pirilampos foi ter com a Faísca.",
+"— Sem ti, o coração tinha um buraco — disse ele. — Desculpa não te termos dado um lugar.",
+"A Faísca brilhou. Pequenina, como sempre. Mas muito, muito feliz.",
+"— Vês? — disse o Kiko, baixinho. — Não existem luzes pequenas demais. Cada luz pequenina conta. Às vezes, é precisamente a que faltava.",
+"E na cidade grande, longe, muito longe, uma menina adormeceu nessa semana numa cama nova. E quando teve saudades, fechou os olhos e viu outra vez um coração de luz, com um pontinho pequenino no meio.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Tu também és uma luz. Mesmo quando te sentes pequenino. E fazes falta."
+],
+"audio": null
+},
+{
+"id": 46,
+"col": "c5",
+"titulo": "O coelho e a cenoura gigante",
+"kikoEm": "coelho",
+"cenario": "horta à beira da floresta",
+"licao": "juntos conseguimos mais",
+"estilo": "conto acumulativo, com humor e repetição",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "coelho",
+"de": 0
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 5
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 12
+},
+{
+"fundo": "nuvens",
+"kiko": "coelho",
+"de": 24
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-surpreendida",
+"de": 34
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-feliz",
+"de": 38
+},
+{
+"fundo": "caminho",
+"kiko": "a-dormir",
+"de": 42
+}
+],
+"palavras": 666,
+"paragrafos": [
+"Era uma vez um coelho chamado Tufo, que tinha uma horta pequenina à beira da floresta.",
+"Na primavera, o Tufo plantou uma cenoura. Só uma. E disse-lhe:",
+"— Cresce, cenourinha. Cresce doce e grande.",
+"E a cenoura cresceu.",
+"Cresceu. E cresceu. E cresceu. E cresceu tanto que as folhas verdes ficaram mais altas do que o Tufo.",
+"No outono, o Tufo foi apanhá-la. Agarrou nas folhas com as duas patas e puxou.",
+"Puxa que puxa, puxa que puxa.",
+"E a cenoura não saiu.",
+"— Uf — disse o Tufo. — Vou chamar o ouriço.",
+"Veio o ouriço. O ouriço agarrou o Tufo pela cintura, o Tufo agarrou a cenoura, e puxaram.",
+"Puxa que puxa, puxa que puxa.",
+"E a cenoura não saiu.",
+"— Uf — disse o ouriço. — Vou chamar o texugo.",
+"Veio o texugo, que era gordo e forte. O texugo agarrou o ouriço — com muito cuidado, por causa dos picos —, o ouriço agarrou o Tufo, o Tufo agarrou a cenoura, e puxaram.",
+"Puxa que puxa, puxa que puxa.",
+"E a cenoura não saiu.",
+"— Uf — disse o texugo. — Vou chamar o javali.",
+"Veio o javali, que era ainda mais forte. O javali agarrou o texugo, o texugo agarrou o ouriço, o ouriço agarrou o Tufo, o Tufo agarrou a cenoura, e puxaram.",
+"Puxa que puxa, puxa que puxa.",
+"E a cenoura… mexeu-se um bocadinho. Mas não saiu.",
+"— Uf — disse o javali. — Vou chamar o veado.",
+"Veio o veado, alto e elegante. O veado agarrou o javali, o javali agarrou o texugo, o texugo agarrou o ouriço, o ouriço agarrou o Tufo, o Tufo agarrou a cenoura, e puxaram.",
+"Puxa que puxa, puxa que puxa.",
+"E a cenoura… quase saiu. Mas não saiu.",
+"Estavam todos sentados no chão, cansados, a arfar, quando apareceu uma luzinha amarela. Era um coelhinho. Pequenino como uma noz, azul, com orelhas compridas e uma barriga que brilhava.",
+"— Olá — disse ele. — Eu sou o Kiko. Precisam de ajuda?",
+"Os animais olharam para ele. E desataram a rir.",
+"— Tu? — disse o javali. — És mais pequeno do que uma ervilha!",
+"— Pois sou — disse o Kiko. — Mas tenho duas patas. E toda a ajuda conta.",
+"O Tufo encolheu os ombros.",
+"— Está bem. Experimenta.",
+"E puseram-se outra vez em fila.",
+"O Kiko agarrou o veado — só pela ponta do rabo, porque era o que cabia nas patas dele —, o veado agarrou o javali, o javali agarrou o texugo, o texugo agarrou o ouriço, o ouriço agarrou o Tufo, o Tufo agarrou a cenoura, e puxaram.",
+"Puxa que puxa, puxa que puxa…",
+"E…",
+"PLOP!",
+"A cenoura saiu da terra de repente. E os animais caíram todos de costas, uns em cima dos outros, num monte de patas, picos, cornos e orelhas. O Kiko foi parar ao cimo do monte, em cima do nariz do veado.",
+"E ali, no meio da horta, estava a cenoura. A maior cenoura do mundo. Cor de laranja, brilhante, tão grande como um tronco de árvore.",
+"Os animais ficaram a olhar uns para os outros. E riram-se. Riram-se tanto que a floresta inteira acordou.",
+"— Foi o Kiko! — disse o javali. — Foi o puxão dele que fez a diferença!",
+"— Não — disse o Kiko, a rir. — Foi o puxão de todos. Sozinho, eu não arrancava nem um rabanete. Mas cada um deu um bocadinho de força. E o meu bocadinho foi o último que faltava.",
+"Nessa noite, fizeram uma festa na horta. O Tufo cortou a cenoura em fatias, e chegou para todos: para o ouriço, para o texugo, para o javali, para o veado, para os passarinhos que vieram ver e para o Kiko, que comeu uma migalhinha do tamanho dele.",
+"E quando a Lua nasceu, adormeceram ali mesmo, encostados uns aos outros, com a barriga cheia de cenoura doce.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Puxa que puxa… puxa que puxa… e boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
