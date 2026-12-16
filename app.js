@@ -90,7 +90,7 @@ function desenharBiblioteca(){
   let html = '';
   for(const c of COLECOES){
     const lista = H.filter(h => h.col===c.id);
-    html += `<div class="col"><div class="col-titulo"><h3>${c.nome}</h3><small>${c.sub}</small></div><div class="fila">`;
+    html += `<div class="col"><div class="col-titulo"><h3>${c.nome}</h3><small>${c.sub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
