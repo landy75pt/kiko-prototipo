@@ -5148,6 +5148,197 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 59,
+"col": "c6",
+"titulo": "O cão que tinha medo da água",
+"kikoEm": "cão",
+"cenario": "lago suíço no verão",
+"licao": "experimentar com cuidado",
+"estilo": "coragem aos bocadinhos",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cao",
+"de": 0
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "farol",
+"kiko": "cao",
+"de": 9
+},
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 15
+},
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 27
+},
+{
+"fundo": "farol",
+"kiko": "cara-feliz",
+"de": 31
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 34
+}
+],
+"palavras": 739,
+"paragrafos": [
+"O Brutus era um cão enorme. Um terra-nova preto, peludo, com patas do tamanho de pratos e uma cabeça tão grande que parecia um urso.",
+"E o Brutus tinha medo da água.",
+"Era esquisito, porque os terra-nova são cães de água. Nadam como peixes. Há terra-novas que salvam pessoas no mar. Mas o Brutus não. Quando via um lago, uma piscina ou até uma poça grande, encolhia-se todo, metia o rabo entre as pernas e ia esconder-se atrás da dona.",
+"A dona dele era uma menina chamada Zoé.",
+"Nesse verão, a família da Zoé foi passar uns dias à beira do lago de Thun, um lago azul-turquesa rodeado de montanhas. Toda a gente ia nadar. Os meninos saltavam do pontão. Os cães corriam pela margem e mergulhavam atrás de paus.",
+"E o Brutus ficava sentado na relva, longe da água, a tremer.",
+"— Brutus — dizia a Zoé, a fazer-lhe festas. — Não faz mal. Não precisas de ir.",
+"Mas o Brutus olhava para os outros cães a brincar, e via-se nos olhos dele que tinha vontade. Muita vontade. Só que o medo era maior.",
+"Nessa noite, à beira do lago, quando todos já dormiam na casinha de madeira, o Brutus estava sentado no pontão, sozinho, a olhar para a água escura.",
+"Uma luzinha amarela pousou ao lado dele. Era um cão. Um cãozinho azul, pequenino como uma noz, com orelhas caídas e uma barriga que brilhava como uma lamparina.",
+"— Ão — disse ele, baixinho. — Eu sou o Kiko. Hoje sou cão. Estás a olhar muito para a água, Brutus.",
+"— Quero ir — disse o Brutus. — Mas tenho medo. É fundo. É frio. E se eu me afundar?",
+"— Ninguém disse que tinhas de saltar do pontão — disse o Kiko. — Sabes como é que se vence um medo grande?",
+"— Como?",
+"— Aos bocadinhos — disse o Kiko. — Um bocadinho de cada vez. Com cuidado.",
+"No dia seguinte, a Zoé e o Kiko fizeram um plano.",
+"Primeiro bocadinho: o Brutus só ia pôr uma pata na água. Uma. Na beira, onde a água era baixinha e a areia era firme.",
+"O Brutus foi até à beira. Olhou para a água. Respirou fundo. E pôs a pata.",
+"Estava fresca. Não estava gelada. Estava só fresquinha, boa, num dia de calor.",
+"— Muito bem, Brutus! — disse a Zoé.",
+"Segundo bocadinho: as quatro patas. Na água baixinha, até aos tornozelos.",
+"O Brutus pôs uma pata. Depois outra. Depois outra. Depois a última. E ficou ali parado, de pé dentro do lago, com as patas molhadas.",
+"Não aconteceu nada de mal. Os peixinhos pequeninos vieram espreitar e fizeram-lhe cócegas nos dedos.",
+"O Brutus abanou o rabo. Só um bocadinho.",
+"Terceiro bocadinho: até à barriga. A Zoé entrou com ele, ao lado dele, de mão no pelo.",
+"A água subiu. Subiu. Chegou à barriga peluda do Brutus. Ele tremeu um bocadinho. Mas a Zoé estava lá. E o Kiko estava pousado na cabeça dele, a brilhar.",
+"— Estás a ir muito bem — disse o Kiko.",
+"E então, o quarto bocadinho aconteceu sozinho.",
+"Um pau passou a boiar mesmo à frente do Brutus. E sem pensar, sem decidir, o Brutus esticou o pescoço para o apanhar. Deu um passo. Outro. E de repente, as patas já não tocavam no fundo.",
+"E o Brutus estava a nadar.",
+"As patas enormes mexiam-se sozinhas, como se sempre tivessem sabido. A cabeça ficava de fora. O corpo boiava, leve como uma bóia.",
+"— ESTÁ A NADAR! — gritou a Zoé. — O BRUTUS ESTÁ A NADAR!",
+"O Brutus nadou até ao pau, apanhou-o com a boca e voltou para a margem, todo orgulhoso. Sacudiu-se e molhou toda a gente. E depois foi a correr para a água outra vez.",
+"Passou a tarde inteira no lago. Não queria sair.",
+"Nessa noite, deitou-se na casinha de madeira, ao pé da cama da Zoé, com o pelo ainda húmido e um sorriso de cão.",
+"— Kiko — disse ele, a bocejar. — Afinal, eu sou mesmo um cão de água.",
+"— Sempre foste — disse o Kiko. — Só precisavas de experimentar. Com cuidado. Aos bocadinhos.",
+"E tu? Há alguma coisa que tens medo de experimentar? Não tens de fazer tudo de uma vez. Um bocadinho de cada vez.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Lá no lago, a água está calma. E um cão enorme dorme, a sonhar que nada."
+],
+"audio": null
+},
+{
+"id": 60,
+"col": "c6",
+"titulo": "O tesouro da maré baixa",
+"kikoEm": "raposa",
+"cenario": "praia de uma aldeia portuguesa na maré baixa",
+"licao": "o verdadeiro tesouro são os amigos",
+"estilo": "mistério e caça ao tesouro",
+"cenas": [
+{
+"fundo": "farol",
+"kiko": "cara-surpreendida",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "raposa",
+"de": 9
+},
+{
+"fundo": "farol",
+"kiko": "cara-curiosa",
+"de": 13
+},
+{
+"fundo": "farol",
+"kiko": "raposa",
+"de": 16
+},
+{
+"fundo": "farol",
+"kiko": "cara-a-consolar",
+"de": 28
+},
+{
+"fundo": "farol",
+"kiko": "presente",
+"de": 32
+},
+{
+"fundo": "farol",
+"kiko": "coracao",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 40
+}
+],
+"palavras": 768,
+"paragrafos": [
+"O Gaspar encontrou o mapa numa garrafa.",
+"Estava presa entre as rochas, na ponta da praia da aldeia do avô, em Portugal. Uma garrafa de vidro verde, velha, com uma rolha de cortiça. E lá dentro, enrolado, um papel amarelado.",
+"O Gaspar abriu-a com o coração aos saltos. Desenrolou o papel.",
+"Era um mapa.",
+"Tinha a praia desenhada, com o farol e as rochas. Tinha setas, números e um X vermelho. E por baixo, uma frase escrita com letra antiga:",
+"«Na maré baixa, segue a raposa. O tesouro está onde o mar dorme.»",
+"— Um mapa do tesouro! — gritou o Gaspar.",
+"Mas havia um problema. O mapa estava rasgado. Faltava um bocado, mesmo ao pé do X.",
+"E o Gaspar estava sozinho. Os primos ainda não tinham chegado à aldeia. E os meninos da praia… bem, o Gaspar não os conhecia. Era tímido. Passava os dias sozinho, a fazer castelos.",
+"Nessa noite, não conseguia dormir a olhar para o mapa. Foi quando uma luzinha amarela pousou na janela.",
+"Era uma raposinha. Azul, pequenina como uma noz, com uma cauda fofa de ponta dourada e uma barriga que brilhava.",
+"— Segue a raposa — leu o Gaspar, de olhos arregalados. — És tu?",
+"— Talvez — disse o Kiko, a piscar o olho. — Eu sou o Kiko. Amanhã a maré baixa é às dez da manhã. Mas sabes uma coisa? Um mapa rasgado sozinho não chega. Vais precisar de ajuda.",
+"No dia seguinte, às dez, o mar tinha recuado muito. A praia estava enorme. Apareciam rochas, poças, algas, caminhos de areia molhada que de manhã estavam debaixo de água.",
+"O Gaspar foi com o mapa. E o Kiko ao ombro.",
+"A primeira seta mandava ir até à rocha grande em forma de baleia. O Gaspar encontrou-a. Mas depois o mapa dizia «20 passos de pirata para o lado do sol», e o Gaspar não sabia quanto era um passo de pirata.",
+"Ao pé da rocha estava uma menina a apanhar conchas. Tinha tranças e um balde azul.",
+"O Gaspar ficou vermelho. Mas o Kiko deu-lhe um empurrãozinho com a cauda.",
+"— Olá — disse o Gaspar, baixinho. — Sabes quanto é um passo de pirata?",
+"A menina chamava-se Benedita. E sabia. O avô dela era pescador e tinha-lhe ensinado.",
+"— É um passo grande, assim — disse ela, e saltou. — Porquê?",
+"O Gaspar mostrou-lhe o mapa.",
+"Os olhos da Benedita brilharam.",
+"— Posso ir contigo?",
+"E foram os dois. Vinte passos de pirata. Depois «até à poça onde mora o polvo». Mas havia muitas poças.",
+"Ao pé delas estava um menino com uma rede de pesca e óculos de mergulho. Chamava-se Rui.",
+"— A poça do polvo? — disse o Rui. — É aquela ali, a funda. Eu vejo-o todos os dias. Chama-se Senhor Bigodes.",
+"E foram os três.",
+"Até que chegaram ao bocado onde o mapa estava rasgado.",
+"— E agora? — disse o Gaspar, desanimado. — Falta o fim.",
+"Os três ficaram calados. E foi o Rui que disse:",
+"— «Onde o mar dorme.» O meu avô diz que o mar dorme na enseada pequena, atrás das rochas. É o sítio mais calmo da praia. Nunca há ondas.",
+"Correram para lá. E na enseada, encostada a uma rocha, meio enterrada na areia, estava uma caixa de madeira pequenina, com um cadeado ferrugento que se abriu logo.",
+"Os três olharam uns para os outros. Depois abriram-na juntos.",
+"Lá dentro havia… conchas. Conchas bonitas, coloridas. Um búzio. Uma pedrinha em forma de coração. E um papel dobrado.",
+"O Gaspar leu em voz alta:",
+"«Se chegaste até aqui, não vieste sozinho. Este é o verdadeiro tesouro: os amigos que encontraste pelo caminho. Guarda-os bem. Assinado: um menino que também já foi tímido.»",
+"Os três ficaram muito tempo calados.",
+"Depois a Benedita riu-se. E o Rui riu-se. E o Gaspar riu-se também. Era a primeira vez, naquelas férias, que se ria com alguém.",
+"Dividiram as conchas. E nessa tarde, construíram juntos o maior castelo da praia.",
+"Nessa noite, o Gaspar pôs a pedrinha em forma de coração em cima da mesinha de cabeceira. E o Kiko pousou ao lado.",
+"— Afinal o tesouro existia — disse o Gaspar.",
+"— Existia — disse o Kiko. — E amanhã de manhã vais vê-lo outra vez. Na praia. Com um balde azul e uns óculos de mergulho.",
+"O Gaspar sorriu e fechou os olhos. Lá fora, a maré estava a subir, devagarinho, a tapar a enseada onde o mar dorme.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"O teu tesouro também tem nome. Pensa nos teus amigos. E dorme bem."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
