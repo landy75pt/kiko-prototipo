@@ -811,7 +811,8 @@ window.KIKO_HISTORIAS=[
 "titulo": "O primeiro floco de neve",
 "kikoEm": "pirilampo de cachecol",
 "cenario": "aldeia suíça com neve",
-"licao": "cada um é único",
+"licao": "cada um é único, e é por isso que faz falta",
+"estilo": "contada pelo floco de neve, poética",
 "cenas": [
 {
 "fundo": "nuvens",
@@ -821,63 +822,69 @@ window.KIKO_HISTORIAS=[
 {
 "fundo": "nuvens",
 "kiko": "natal-cachecol",
-"de": 4
+"de": 6
 },
 {
 "fundo": "espaco",
-"kiko": "natal-cachecol",
-"de": 8
+"kiko": "a-voar",
+"de": 16
 },
 {
 "fundo": "neve",
-"kiko": "a-voar",
-"de": 11
+"kiko": "cara-a-consolar",
+"de": 19
 },
 {
 "fundo": "neve",
 "kiko": "cara-feliz",
-"de": 15
+"de": 24
 },
 {
 "fundo": "neve",
-"kiko": "natal-cachecol",
-"de": 20
+"kiko": "beijinho",
+"de": 29
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 23
+"de": 30
 }
 ],
-"palavras": 500,
+"palavras": 605,
 "paragrafos": [
-"Lá no alto, por cima das montanhas, havia uma nuvem grande e cinzenta, cheia de flocos de neve à espera de cair. Todos tinham pressa de descer até à aldeia, onde as casinhas de madeira já tinham luzes de Natal nas varandas.",
-"Todos menos um.",
-"Era um floco pequenino, com seis braços finos e uma pontinha torta. Escondia-se no canto da nuvem.",
-"— Eu não vou — dizia ele. — Os outros são perfeitos. Eu tenho um braço torto. Lá em baixo, toda a gente vai reparar.",
-"Nessa noite, o Kiko andava a passear pelo céu, com um cachecol vermelho e branco enrolado ao pescoço, porque até os pirilampos mágicos têm frio em dezembro. Ouviu uma vozinha a fungar e parou.",
-"— Quem está aí?",
-"— Sou eu — disse o floco. — Sou o floco mais feio da nuvem.",
-"O Kiko aproximou-se e a luz da barriga iluminou o floquinho. Olhou para ele com muita atenção, de um lado, do outro, de cima, de baixo.",
-"— Sabes uma coisa? — disse o Kiko. — Nunca vi um floco igual a ti.",
-"— Pois não. Porque sou torto.",
-"— Não — riu-se o Kiko. — Porque nenhum floco é igual a outro. Nem um. Cada floco de neve que cai no mundo é diferente de todos os outros. Tu não és torto: és só tu.",
-"O floquinho ficou calado a pensar nisso.",
-"— E se eu cair e ninguém quiser saber de mim?",
-"— Então eu vou contigo — disse o Kiko.",
-"E foram os dois. O Kiko à frente, com a barriga acesa como uma lanterna, e o floquinho atrás, a rodopiar devagar, devagarinho, pelo ar frio da noite. Passaram pelos pinheiros cobertos de branco, pelo campanário da igreja, pelas varandas com luzinhas.",
-"Lá em baixo, numa janela, estava uma menina acordada. Não conseguia dormir de tanta vontade de que nevasse. Tinha a testa encostada ao vidro.",
-"E foi ali, mesmo no vidro, à frente do nariz dela, que o floquinho pousou.",
-"A menina arregalou os olhos.",
-"— Está a nevar! — sussurrou. — É o primeiro floco do ano!",
-"Aproximou-se mais, até o vidro ficar embaciado com o bafo dela. Olhou para os seis braços finos e para a pontinha torta.",
-"— Que lindo — disse ela. — Tem um bracinho diferente. É o meu floco preferido.",
-"O floquinho brilhou de alegria. Atrás dele, a nuvem inteira abriu-se e milhares de flocos começaram a cair sobre a aldeia, a cobrir os telhados, as ruas e os campos de um branco macio e silencioso.",
-"A menina voltou para a cama, feliz. Ia ter neve para brincar de manhã.",
-"O Kiko pousou no parapeito da janela e ajeitou o cachecol.",
-"— Vês? — disse ao floquinho. — O que nos faz diferentes é o que nos faz especiais.",
-"Lá fora, a neve caía devagar, devagarinho, sem fazer barulho nenhum. Dentro de casa, a menina respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu a ouvir o silêncio da neve."
+"Eu sou um floco de neve. Vou contar-te a minha história, mas tens de ouvir com muita atenção, porque os flocos de neve falam muito baixinho.",
+"Nasci numa nuvem grande e cinzenta, lá no alto, por cima das montanhas. Éramos milhares. Talvez milhões. Todos brancos, todos com seis braços, todos à espera do momento de cair.",
+"Os meus irmãos eram perfeitos. Tinham braços direitinhos, iguais, como estrelas desenhadas com régua.",
+"Eu não. Eu tinha um braço torto. Um bocadinho mais curto, um bocadinho dobrado, como quem acena.",
+"— Vais estragar a neve — disse-me um floco muito brilhante. — Lá em baixo querem neve bonita.",
+"Encolhi-me no canto mais escuro da nuvem. E decidi que não ia cair. Nunca.",
+"Foi então que vi uma luzinha a subir pelo céu. Amarela, quentinha, a tremer um bocadinho com o vento. Era um pirilampo redondinho, azul, com um cachecol vermelho e branco enrolado ao pescoço.",
+"— Brrr — disse ele. — Até os pirilampos mágicos têm frio em dezembro. Olá. Eu sou o Kiko. E tu, porque é que estás aí escondido?",
+"Mostrei-lhe o meu braço torto. Esperei que ele se risse.",
+"Mas o Kiko aproximou-se tanto que a luz da barriga dele me fez brilhar por dentro. Olhou para mim de um lado. Do outro. De cima. De baixo.",
+"— Sabes o que eu vejo? — disse ele. — Vejo um floco que nunca existiu antes. E que nunca mais vai existir depois.",
+"— Porque sou torto — disse eu.",
+"— Não — sussurrou o Kiko. — Porque nenhum floco de neve é igual a outro. Nenhum. Nem um só, em toda a história do mundo. Tu não és torto. És tu.",
+"Fiquei muito quieto. Nunca ninguém me tinha dito aquilo.",
+"— E se eu cair e ninguém reparar em mim? — perguntei.",
+"— Então eu caio contigo — disse o Kiko.",
+"E caímos.",
+"Que viagem, meu amigo. Que viagem. O vento pegou em mim e fez-me dançar. Rodopiei por cima dos pinheiros escuros, por cima do campanário da igreja, por cima dos telhados de madeira com luzinhas nas varandas. O Kiko ia ao meu lado, a iluminar o caminho, e de vez em quando dizia:",
+"— Mais devagar. Aproveita.",
+"Lá em baixo, a aldeia dormia. Todas as janelas estavam escuras. Todas menos uma.",
+"Numa janela pequenina, no primeiro andar, estava uma menina de pijama, com o nariz encostado ao vidro. Chamava-se Anna. Tinha estado doente a semana toda e não tinha podido brincar na neve.",
+"— Só quero ver um floco — tinha ela pedido. — Só um, a cair.",
+"E eu caí.",
+"Caí devagar, devagarinho, e pousei mesmo no vidro da janela dela, à altura dos olhos.",
+"A Anna arregalou os olhos. Encostou o dedo ao vidro, do lado de dentro, mesmo por baixo do meu braço torto.",
+"— Mãe! — chamou ela. — Este floco está a acenar-me!",
+"E estava. Era o meu braço torto, dobrado como quem diz olá.",
+"A Anna sorriu como não sorria há uma semana inteira. E eu percebi uma coisa: se eu fosse igual aos outros, ela nunca teria reparado em mim.",
+"O Kiko pousou ao meu lado, no parapeito, e piscou-me o olho.",
+"— Vês? — disse ele. — Às vezes, aquilo que nos faz diferentes é exatamente aquilo de que alguém precisava.",
+"A Anna voltou para a cama. Puxou o cobertor até ao queixo e ficou a olhar para a janela até os olhos ficarem pesados.",
+"Lá fora, a neve continuava a cair, branca e calma, a cobrir a aldeia inteira.",
+"E no vidro, um floco pequenino com um braço torto ficou a acenar-lhe até ela adormecer."
 ],
 "audio": null
 },
@@ -885,74 +892,82 @@ window.KIKO_HISTORIAS=[
 "id": 93,
 "col": "natal",
 "titulo": "O presente que ninguém via",
-"kikoEm": "pirilampo com presente",
+"kikoEm": "pirilampo com lanterna",
 "cenario": "aldeia suíça com neve",
 "licao": "os melhores presentes não se embrulham",
+"estilo": "mistério",
 "cenas": [
 {
 "fundo": "neve",
-"kiko": "cara-a-consolar",
+"kiko": "cara-curiosa",
 "de": 0
 },
 {
 "fundo": "quarto",
-"kiko": "natal-presente",
-"de": 3
-},
-{
-"fundo": "quarto",
-"kiko": "presente",
-"de": 9
+"kiko": "a-acenar",
+"de": 6
 },
 {
 "fundo": "neve",
+"kiko": "lanterna",
+"de": 11
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 15
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 20
+},
+{
+"fundo": "sala",
 "kiko": "coracao",
-"de": 13
-},
-{
-"fundo": "sala",
-"kiko": "natal-presente",
-"de": 16
-},
-{
-"fundo": "sala",
-"kiko": "beijinho",
-"de": 19
+"de": 24
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 23
+"de": 30
 }
 ],
-"palavras": 472,
+"palavras": 636,
 "paragrafos": [
-"Numa aldeia pequenina, entre montanhas cheias de neve, vivia um menino chamado Tomás. Faltavam três dias para o Natal e o Tomás estava preocupado.",
-"Todos os primos iam dar presentes à avó. Um ia dar-lhe um cachecol. Outro, uma caixa de bombons. Outro ainda, um quadro pintado com muitas cores. O Tomás contou o dinheiro do mealheiro: duas moedas e um botão.",
-"— Não chega para nada — suspirou ele, e foi para a cama com os olhos molhados.",
-"Nessa noite, uma luzinha amarela bateu à janela. Toc, toc. Era o Kiko, com um pequeno embrulho nas mãos, atado com uma fita dourada.",
-"— Olá, Tomás. Ouvi dizer que precisas de um presente.",
-"— Preciso — disse o Tomás. — Mas não tenho dinheiro.",
-"O Kiko pousou o embrulho na cama.",
-"— Abre.",
-"O Tomás desatou a fita com cuidado. Levantou a tampa. E… a caixa estava vazia.",
-"— Não tem nada — disse ele, desiludido.",
-"— Tem, tem — sorriu o Kiko. — Tem tudo o que tu lá quiseres pôr. Só que são coisas que não se veem.",
-"— Como assim?",
-"— Pensa — disse o Kiko, com a barriga a brilhar baixinho. — O que é que a tua avó mais gosta?",
-"O Tomás pensou. A avó gostava de cantar enquanto cozinhava. Gostava de ouvir histórias da escola. Gostava de passear até ao lago, devagar, de braço dado. E gostava, mais do que tudo, de abraços apertados.",
-"— Então já sabes o que pôr na caixa — disse o Kiko.",
-"No dia seguinte, o Tomás pegou num papel e num lápis. Escreveu, com a letra maior e mais bonita que sabia:",
-"Vale um passeio até ao lago.\nVale uma canção cantada juntos.\nVale uma história da escola.\nVale abraços para sempre.",
-"Dobrou os papelinhos, meteu-os na caixa e fechou-a com a fita dourada.",
-"Na noite de Natal, a família juntou-se à volta da árvore. A avó abriu o cachecol e disse obrigada. Abriu os bombons e disse obrigada. Abriu o quadro colorido e disse obrigada.",
-"Depois abriu a caixa do Tomás. Leu os papelinhos, um a um, devagar. E quando chegou ao último, vale abraços para sempre, a avó ficou muito quieta. Tirou os óculos e limpou os olhos.",
-"— Este — disse ela, com a voz a tremer — é o presente mais bonito que já recebi.",
-"E deu ao Tomás o abraço mais apertado do mundo.",
-"Lá fora, encostado ao vidro da janela, o Kiko sorria com a barriga a brilhar.",
-"— Os melhores presentes não se compram nem se embrulham — sussurrou ele. — Dão-se com o coração.",
-"Nessa noite, o Tomás foi para a cama cansado e feliz. Ainda sentia o abraço da avó, quentinho, à volta dele. Puxou o cobertor, fechou os olhos e respirou fundo uma vez… duas vezes… três vezes.",
-"E adormeceu."
+"Na aldeia do Tomás estavam a acontecer coisas estranhas.",
+"Na segunda-feira de manhã, o caminho até à porta de casa apareceu limpinho, sem um floco de neve. Ninguém da família o tinha varrido.",
+"Na terça-feira, o comedouro dos passarinhos, que estava vazio, apareceu cheio de sementes. Os pardais faziam uma festa.",
+"Na quarta-feira, no vidro gelado da janela da cozinha, alguém tinha desenhado com o dedo um coração e uma estrela.",
+"— Quem é que anda a fazer isto? — perguntou o Tomás ao jantar.",
+"O pai encolheu os ombros. A mãe abanou a cabeça. A irmã pequenina, a Mia, só disse: — Um duende!",
+"Nessa noite, o Tomás não conseguia dormir. Estava a pensar no mistério. Foi então que ouviu: toc, toc, na janela.",
+"Era uma luzinha amarela. Um pirilampo redondinho e azul, com uma lanterna pequenina na mão.",
+"— Olá, Tomás. Eu sou o Kiko. Parece que tens um mistério para resolver.",
+"— Tenho! — sussurrou o Tomás. — Alguém anda a deixar presentes. Mas não são presentes a sério. Não têm papel nem laço.",
+"— Hum — disse o Kiko. — Esses são os mais difíceis de apanhar. Vamos ficar de vigia?",
+"O Tomás vestiu o casaco por cima do pijama, calçou as botas e abriu a porta com muito cuidado, para não fazer barulho.",
+"Lá fora estava tudo branco e silencioso. A lua brilhava por cima das montanhas. O Kiko voava à frente, devagar, com a lanterna a fazer um círculo dourado na neve.",
+"— Olha — disse o Kiko, a apontar para o chão. — Pegadas.",
+"Eram pegadas grandes, de botas pesadas. Iam do portão até à casa do Tomás e voltavam para trás. O Tomás e o Kiko seguiram-nas, passo a passo, a passar pelo poço, pelo pinheiro grande, pela cerca de madeira…",
+"As pegadas acabavam numa casinha pequena e velha, no fim da rua. A casa do senhor Huber.",
+"O senhor Huber vivia sozinho. Era muito alto e muito calado, e as crianças tinham um bocadinho de medo dele, porque nunca sorria.",
+"— Não pode ser ele — sussurrou o Tomás.",
+"Mas pela janela viram o senhor Huber sentado à mesa, com uma vela acesa. À frente dele estava um saquinho de sementes para pássaros. E ao lado, uma fotografia antiga: uma senhora a rir, com uma criança ao colo.",
+"O senhor Huber olhava para a fotografia e não dizia nada.",
+"— Ele está sozinho no Natal — disse o Kiko baixinho. — E não tem a quem dar presentes. Por isso dá-os assim, sem ninguém ver.",
+"O Tomás sentiu um aperto no peito. Afinal, o senhor Huber não era assustador. Era só triste.",
+"— Kiko — disse o Tomás. — E se eu lhe desse um presente de volta? Um presente que também não se embrulha?",
+"O Kiko sorriu e a barriga dele brilhou mais forte.",
+"Na véspera de Natal, alguém bateu à porta do senhor Huber. Ele abriu, desconfiado. Era o Tomás, com a Mia pela mão.",
+"— Senhor Huber — disse o Tomás, um bocadinho envergonhado. — A minha mãe pergunta se quer vir jantar connosco. Há lugar à mesa.",
+"O senhor Huber ficou muito tempo calado. Depois, devagar, devagarinho, fez uma coisa que ninguém na aldeia o tinha visto fazer.",
+"Sorriu.",
+"Nessa noite, à mesa, o senhor Huber contou histórias de quando era pequeno, e a Mia riu-se tanto que até soluçou. E quando ele se foi embora, disse só uma coisa, muito baixinho, à porta:",
+"— Foi o melhor presente que recebi em muitos anos.",
+"O Tomás foi para a cama cansado e feliz. Lá fora, na neve, havia agora dois caminhos de pegadas: umas grandes e umas pequenas, lado a lado.",
+"Respirou fundo uma vez… duas vezes… três vezes.",
+"E na janela, a luzinha do Kiko apagou-se devagar, como quem diz boa noite."
 ],
 "audio": null
 },
