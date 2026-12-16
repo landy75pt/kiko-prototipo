@@ -5864,6 +5864,191 @@ window.KIKO_HISTORIAS=[
 "audio": null
 },
 {
+"id": 67,
+"col": "c7",
+"titulo": "O fondue da família",
+"kikoEm": "rato",
+"cenario": "chalé numa noite de inverno",
+"licao": "à mesa cabem todos",
+"estilo": "humor à mesa, tradição suíça (fondue)",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 5
+},
+{
+"fundo": "quarto",
+"kiko": "rato",
+"de": 10
+},
+{
+"fundo": "neve",
+"kiko": "a-acenar",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "microfone",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"de": 35
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 39
+}
+],
+"palavras": 768,
+"paragrafos": [
+"Na casa do Nils, todos os sábados de inverno havia fondue.",
+"O fondue é um tacho grande de queijo derretido, quentinho e cheiroso, que se põe no meio da mesa em cima de uma chama pequenina. Cada pessoa tem um garfo comprido e fino. Espeta-se um quadradinho de pão, mergulha-se no queijo, dá-se uma voltinha… e come-se. Hmmm.",
+"E há uma regra. Uma regra muito antiga, que toda a gente conhece.",
+"Quem deixar cair o pão dentro do queijo tem de pagar uma prenda. Pode ser cantar uma canção. Ou contar uma anedota. Ou dar um beijinho a quem está ao lado.",
+"Naquele sábado, a mesa estava posta. O pai, a mãe, o Nils, a irmã pequenina e o avô. Cinco pratos. Cinco garfos.",
+"Mas antes de começarem, o Nils olhou pela janela e viu uma coisa.",
+"Na casa em frente, do outro lado da rua coberta de neve, havia uma janela acesa. E lá dentro, sentado sozinho a uma mesa, estava o vizinho novo. Um senhor que tinha chegado há pouco tempo, vindo de muito longe. Ninguém sabia bem o nome dele. Estava a comer uma sopa, sozinho, a olhar para a parede.",
+"— Pai — disse o Nils. — O vizinho está a jantar sozinho.",
+"O pai olhou. A mãe olhou. O avô coçou o bigode.",
+"— Mas a mesa só tem cinco lugares — disse a irmã.",
+"E foi nessa altura que, debaixo da mesa, alguém fez «squeak».",
+"O Nils espreitou. Era um ratinho. Um ratinho azul, pequenino como uma noz, com orelhas redondas e uma barriga que brilhava.",
+"— Squeak — disse ele outra vez. — Eu sou o Kiko. Hoje sou rato, porque os ratos sabem muito de queijo. E sabem outra coisa também.",
+"— O quê? — sussurrou o Nils.",
+"— Que à volta de um fondue cabe sempre mais um — disse o Kiko. — É só chegar as cadeiras um bocadinho.",
+"O Nils saiu de debaixo da mesa e disse:",
+"— Podemos convidar o vizinho? Cabemos todos se chegarmos as cadeiras.",
+"E foram buscá-lo.",
+"O senhor ficou muito espantado quando o Nils e o pai lhe bateram à porta. Disse que não queria incomodar. Mas o Nils pegou-lhe na mão e disse:",
+"— Há fondue. E há regras. Tem de vir aprender.",
+"E o senhor veio. Chamava-se senhor Amadou. Era alto, tinha uma voz grave e muito simpática e nunca tinha comido fondue na vida.",
+"Chegaram as cadeiras. Agora eram seis, mais apertados, cotovelo com cotovelo. E o tacho de queijo fumegava no meio.",
+"— A regra é esta — explicou o Nils, muito sério. — Se o pão cair no queijo, paga-se uma prenda.",
+"— Uma prenda? — disse o senhor Amadou.",
+"E nesse preciso momento, o pão do avô caiu no queijo. Plop!",
+"— Avô! — gritaram todos. — Prenda!",
+"O avô, muito vermelho, levantou-se e cantou uma canção dos Alpes. Mal. Muito mal. Toda a gente se riu.",
+"Depois caiu o pão da mãe. Plop! E a mãe teve de contar uma anedota. Era tão má que o Nils se engasgou de tanto rir.",
+"Depois, plop!, caiu o pão do senhor Amadou.",
+"Ficaram todos calados, à espera.",
+"O senhor Amadou sorriu. Levantou-se. E cantou uma canção da terra dele. Uma canção bonita, numa língua que ninguém conhecia, com uma melodia que parecia o mar. E batia palmas devagarinho, a marcar o ritmo.",
+"Quando acabou, ninguém disse nada durante um bocadinho. E depois bateram todos palmas, com muita força.",
+"— Outra vez! — pediu a irmã pequenina.",
+"E o senhor Amadou cantou outra vez. E desta vez, o Nils e a irmã tentaram cantar também, mesmo sem saber as palavras.",
+"E o Kiko, debaixo da mesa, comeu uma migalha de pão com queijo que caiu ao chão, muito contente.",
+"No fim do jantar, raspou-se o fundo do tacho, onde fica uma crosta de queijo torradinha, que é a melhor parte. E deram-na ao senhor Amadou, porque era a primeira vez dele.",
+"— Obrigado — disse ele, com os olhos a brilhar. — Na minha terra, dizemos que uma refeição partilhada sabe sempre melhor.",
+"— Na nossa também — disse o avô.",
+"Desde esse sábado, havia sempre seis cadeiras à volta do fondue.",
+"Nessa noite, o Nils foi para a cama com a barriga cheia e a casa a cheirar a queijo.",
+"— Kiko — disse ele. — Afinal cabíamos todos.",
+"— À mesa cabem sempre todos — sussurrou o Kiko. — É só chegar as cadeiras.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"E sonha com uma mesa cheia, quentinha, onde há sempre lugar para mais um."
+],
+"audio": null
+},
+{
+"id": 68,
+"col": "c7",
+"titulo": "O mercado das cebolas",
+"kikoEm": "coelho",
+"cenario": "Berna no Zibelemärit, em novembro",
+"licao": "o trabalho bem feito alegra",
+"estilo": "tradição suíça (Zibelemärit), paciência e orgulho",
+"cenas": [
+{
+"fundo": "igreja",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "coelho",
+"de": 12
+},
+{
+"fundo": "quarto",
+"kiko": "ampulheta",
+"de": 19
+},
+{
+"fundo": "igreja",
+"kiko": "cara-orgulhosa",
+"de": 25
+},
+{
+"fundo": "igreja",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 32
+}
+],
+"palavras": 688,
+"paragrafos": [
+"Em Berna, a capital da Suíça, na quarta segunda-feira de novembro, acontece uma festa muito cheirosa.",
+"Chama-se Zibelemärit. Quer dizer mercado das cebolas.",
+"Nesse dia, logo de madrugada, as ruas antigas de Berna enchem-se de bancas. E nas bancas há cebolas. Muitas cebolas. Toneladas de cebolas. Mas não são cebolas quaisquer. São cebolas entrançadas, presas umas às outras pelas folhas secas, em tranças compridas, douradas e vermelhas, enfeitadas com flores secas. Há tranças em forma de coroa, de coração, de boneco.",
+"E há tarte de cebola, e sopa de cebola, e o ar cheira a cebola por toda a cidade. E as crianças correm pelas ruas a atirar confetti umas às outras e a bater com martelinhos de plástico na cabeça das pessoas. Pim! É uma festa muito barulhenta.",
+"A Anouk morava numa quinta perto de Berna. E todos os anos, a avó dela vendia tranças de cebola no Zibelemärit.",
+"Nesse outono, pela primeira vez, a Anouk ia ajudar a fazê-las.",
+"— É fácil — disse ela. — Pego nas cebolas e ato.",
+"A avó sorriu.",
+"— Experimenta.",
+"A Anouk pegou em três cebolas e tentou entrançar as folhas secas. Mas as folhas partiam-se. As cebolas escorregavam. A trança ficava torta, com cebolas penduradas de lado, como brincos tortos.",
+"Tentou outra vez. Mais depressa. Pior.",
+"— Isto é impossível! — disse a Anouk, e atirou as cebolas para o cesto. — Vou só vender, não vou fazer.",
+"Nessa noite, na cozinha, a Anouk estava sentada a olhar para o monte de cebolas, de braços cruzados, quando uma luzinha amarela pousou em cima de uma cebola vermelha.",
+"Era um coelhinho. Pequenino como uma noz, azul, com orelhas compridas e uma barriga que brilhava.",
+"— Olá — disse ele. — Eu sou o Kiko. Hoje sou coelho, porque os coelhos gostam muito de hortas. Estás zangada com as cebolas?",
+"— Elas não me obedecem — disse a Anouk.",
+"O Kiko riu-se.",
+"— As cebolas não obedecem. As cebolas precisam de tempo. Viste como é que a tua avó faz?",
+"A Anouk pensou. Na verdade, não tinha visto. Tinha estado com tanta pressa que nem tinha olhado.",
+"No dia seguinte, ficou a ver a avó. Com muita atenção.",
+"A avó primeiro escolhia as cebolas, uma a uma, e via se as folhas estavam bem secas. Depois molhava as folhas num balde de água, só um bocadinho, para ficarem macias e não partirem. Depois entrançava devagar. Uma folha por cima. Outra por baixo. Outra por cima. E ia acrescentando cebolas, uma de cada vez, sempre do mesmo tamanho.",
+"— É como fazer uma trança no cabelo — disse a avó. — Com calma. Com carinho.",
+"A Anouk experimentou outra vez. Molhou as folhas. Escolheu cebolas iguais. Entrançou devagar.",
+"A primeira trança ficou… melhorzinha. A segunda ficou melhor. A terceira ficou direita. E a décima ficou tão bonita que a avó chamou o avô para ver.",
+"A Anouk passou o outono inteiro a fazer tranças. À tarde, depois da escola. Aos sábados. Ao princípio custava. Depois começou a gostar. Havia uma coisa calma em entrançar, uma folha por cima, outra por baixo, enquanto a avó contava histórias.",
+"E na quarta segunda-feira de novembro, de madrugada, foram para Berna com a carrinha cheia.",
+"Na banca da avó, ao lado das tranças dela, estavam as tranças da Anouk. Com um papelinho escrito à mão: «Feitas pela Anouk, 7 anos».",
+"E as pessoas paravam. Olhavam. E compravam.",
+"— Que tranças tão bem feitas! — disse uma senhora. — Foste tu?",
+"A Anouk ficou vermelha. Mas por dentro estava a brilhar.",
+"Ao fim do dia tinham vendido tudo. A Anouk estava coberta de confetti dos pés à cabeça e tinha levado três marteladas de plástico na cabeça, pim, pim, pim. Estava cansadíssima.",
+"E nunca tinha estado tão contente.",
+"No carro, de volta a casa, adormeceu encostada à avó. O Kiko estava pousado no casaco dela, em cima de um confetti amarelo.",
+"— O trabalho bem feito — sussurrou ele — dá uma alegria que não cabe no peito.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Uma folha por cima… outra por baixo… devagar, devagarinho… boa noite."
+],
+"audio": null
+},
+{
 "id": 91,
 "col": "natal",
 "titulo": "A estrela no cimo da árvore",
