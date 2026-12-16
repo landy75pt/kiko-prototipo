@@ -8227,5 +8227,318 @@ window.KIKO_HISTORIAS=[
 "E tu, agora, que já é de noite, podes fazer como o Pirmin ao amanhecer. Fecha os olhos. Uma respiração de cada vez. Mais uma. E mais uma. Boa noite."
 ],
 "audio": null
+},
+{
+"id": 126,
+"col": "animais",
+"titulo": "A cegonha que volta sempre",
+"kikoEm": "pirilampo",
+"cenario": "a aldeia de Altreu, junto ao rio Aar, com ninhos de cegonha nos telhados",
+"licao": "quem gosta de nós volta, mesmo quando vai para longe",
+"estilo": "terna, sobre saudades de quem viaja",
+"cenas": [
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"de": 6
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "coracao",
+"de": 21
+},
+{
+"fundo": "neve",
+"kiko": "cara-a-consolar",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"de": 30
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 35
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 38
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 41
+}
+],
+"palavras": 750,
+"paragrafos": [
+"Em Altreu, uma aldeia pequenina à beira do rio Aar, as cegonhas fazem os ninhos em cima dos telhados.",
+"Ninhos enormes, redondos, feitos de paus e ramos, tão grandes como uma banheira. E lá em cima, de pé numa perna só, com o bico vermelho comprido e as asas brancas e pretas, estão as cegonhas a olhar para a aldeia, como se fossem as donas de tudo.",
+"A Tamara morava numa casa mesmo em frente a um desses ninhos. Da janela do quarto dela, via tudo. Via a cegonha mãe e a cegonha pai. Via-os a trazer comida. Via, em junho, três cabecinhas cinzentas a espreitar pela borda do ninho. As cegonhas bebés.",
+"A Tamara deu-lhes nomes. Pim, Pam e Pum.",
+"Mas naquele agosto, a Tamara andava triste. O pai dela ia trabalhar para longe. Para outro país, durante três meses. Era um trabalho importante, numa obra muito grande, e ele não podia dizer que não.",
+"Na noite antes de ele partir, a Tamara não conseguia dormir. Estava à janela, a olhar para o ninho, onde as cegonhas dormiam de pé.",
+"Uma luzinha veio pousar no parapeito. Um pirilampo azul e redondo.",
+"— Olá, Tamara — disse ele. — Eu sou o Kiko. Estás a pensar no teu pai?",
+"A Tamara fez que sim. Uma lágrima escorregou-lhe pela bochecha.",
+"— E se ele não voltar? — sussurrou ela. — E se se esquecer de mim?",
+"O Kiko olhou para o ninho das cegonhas.",
+"— Sabes um segredo sobre elas? — perguntou. — Daqui a uns dias, as cegonhas vão-se embora.",
+"— Embora? Para onde?",
+"— Para muito, muito longe. Vão voar por cima das montanhas, por cima de França, de Espanha, por cima do mar, até África, onde faz calor no inverno. São milhares de quilómetros. Semanas inteiras a voar.",
+"A Tamara ficou de boca aberta.",
+"— E depois?",
+"— E depois — disse o Kiko, a sorrir —, quando chega a primavera, voltam. Voam milhares de quilómetros outra vez, de volta. E sabes para onde?",
+"A Tamara abanou a cabeça.",
+"— Para este ninho. Exatamente este. Em cima deste telhado. Em frente à tua janela. Lembram-se do caminho todo, por cima do mar e das montanhas, e voltam sempre para casa.",
+"A Tamara olhou para o ninho com outros olhos.",
+"— Como é que se lembram?",
+"— Ninguém sabe bem — disse o Kiko. — Talvez pelo sol. Talvez pelas estrelas. Talvez porque têm o caminho de casa guardado no coração.",
+"No dia seguinte, a Tamara abraçou o pai muito, muito tempo, à porta de casa. E disse-lhe:",
+"— Pai, tu és como as cegonhas. Vais para longe. Mas voltas para o ninho.",
+"O pai ficou com os olhos a brilhar.",
+"— Volto sempre — disse ele. — O caminho de casa está aqui dentro.",
+"E bateu com a mão no peito.",
+"Uns dias depois, numa manhã de vento, as cegonhas abriram as asas enormes. A Tamara viu-as subir, a dar voltas no céu, cada vez mais alto, até serem só pontinhos brancos. E depois desapareceram para sul.",
+"O ninho ficou vazio.",
+"O outono passou. As folhas caíram. Chegou o inverno, e a neve tapou o ninho vazio. Todas as noites, o pai telefonava. Às vezes, a Tamara estava triste. Às vezes, estava contente. Desenhou o pai como uma cegonha, com um capacete de obras, e mandou-lhe o desenho.",
+"E um dia, no fim de novembro, a campainha tocou.",
+"A Tamara correu à porta.",
+"Era o pai. Com a mala na mão, e o sorriso maior do mundo.",
+"— Voltei para o ninho — disse ele.",
+"A Tamara saltou-lhe para os braços com tanta força que quase caíram os dois.",
+"Nessa noite, o pai adormeceu ao lado dela, na cama pequenina, com os pés de fora. A Tamara olhou pela janela, para o ninho vazio coberto de neve.",
+"— Kiko — sussurrou. — As cegonhas ainda não voltaram.",
+"— Vão voltar — disse o Kiko. — Em março. Tu vais ver.",
+"E sabes que mais? Em março, numa manhã de sol, a Tamara acordou com um barulho estranho. Clac-clac-clac-clac. Era o som de uma cegonha a bater o bico.",
+"Correu à janela.",
+"Lá estavam elas. No mesmo ninho. No mesmo telhado. Tinham voado milhares de quilómetros, por cima do mar e das montanhas, e tinham voltado para casa.",
+"Agora fecha os olhos. Pensa em alguém de quem gostas e que às vezes está longe. Essa pessoa tem o caminho de casa guardado no coração. E volta sempre. Boa noite."
+],
+"audio": null
+},
+{
+"id": 127,
+"col": "animais",
+"titulo": "O lince que ninguém vê",
+"kikoEm": "gato",
+"cenario": "a floresta do Jura, no fim do inverno, com pegadas na neve",
+"licao": "ser calado e tímido também é uma maneira de ser especial",
+"estilo": "misteriosa e silenciosa, como um jogo de escondidas",
+"cenas": [
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "neve",
+"kiko": "gato",
+"de": 12
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 18
+},
+{
+"fundo": "neve",
+"kiko": "cara-curiosa",
+"de": 24
+},
+{
+"fundo": "neve",
+"kiko": "cara-surpreendida",
+"de": 28
+},
+{
+"fundo": "neve",
+"kiko": "cara-feliz",
+"de": 37
+},
+{
+"fundo": "quarto",
+"kiko": "gato",
+"de": 40
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 43
+}
+],
+"palavras": 751,
+"paragrafos": [
+"Shhh. Fala baixinho. Nesta história, temos de estar muito calados.",
+"Porque vamos à procura do animal mais tímido da Suíça.",
+"O lince.",
+"É um gato grande, maior do que um cão médio, com pelo cor de mel cheio de pintinhas escuras. Tem patas largas, que parecem pantufas, para andar na neve sem se afundar. Tem uma cauda curtinha, como se alguém lha tivesse cortado. E nas pontas das orelhas, tem dois pincéis de pelo preto, espetados para cima, como antenas.",
+"Vive nas florestas do Jura e dos Alpes. Mas quase ninguém o vê. Há guardas florestais que trabalham a vida inteira na floresta e só viram um lince duas ou três vezes.",
+"O Fabian tinha oito anos e não gostava muito de falar. Na escola, os outros meninos eram barulhentos. Ele preferia ficar a ver. A ver os pássaros. A ver as nuvens. A ver as formigas. Às vezes, os outros chamavam-lhe esquisito.",
+"A avó Heidi era guarda florestal no Jura. E num sábado de fevereiro, levou-o à floresta.",
+"— Hoje vamos procurar o lince — disse ela.",
+"— Vamos vê-lo? — perguntou o Fabian, com os olhos a brilhar.",
+"A avó riu-se.",
+"— Provavelmente não. Mas ele, de certeza, vai ver-nos a nós.",
+"Entraram na floresta. Havia neve no chão e silêncio entre as árvores. Os pinheiros eram altos e escuros.",
+"E no meio do caminho, sentado num tronco caído, estava um gato. Um gato azul, de olhos amarelos. O Fabian parou. A avó continuou a andar, como se não visse nada.",
+"— Olá, Fabian — disse o gato, muito baixinho. — Eu sou o Kiko. Vou ajudar-te. Mas tens de fazer uma coisa difícil.",
+"— O quê?",
+"— Estar calado. Muito calado. E olhar com atenção.",
+"O Fabian sorriu. Isso, ele sabia fazer melhor do que ninguém.",
+"Andaram pela floresta. A avó falava baixinho. O Fabian não dizia nada. E porque não dizia nada, reparava em tudo.",
+"Reparou numa pegada na neve. Redonda, grande, com quatro dedinhos e sem marcas de unhas.",
+"— Avó — sussurrou. — Olha.",
+"A avó agachou-se. Ficou muito séria.",
+"— É dele — disse. — É do lince. As unhas não aparecem porque ele as esconde, como os gatos. Fabian, eu passei mesmo ao lado disto e não vi.",
+"O Fabian sentiu um calorzinho no peito.",
+"Seguiram as pegadas. O Fabian reparou num tufo de pelo cor de mel preso numa casca de árvore. Reparou num arranhão alto num tronco. Reparou que os pássaros, numa clareira, estavam calados de repente.",
+"— Os pássaros calaram-se — sussurrou ele. — Porquê?",
+"A avó parou. Olhou à volta, devagar.",
+"— Porque há alguém a olhar para eles.",
+"Ficaram os dois muito quietos. O Kiko, ao lado deles, nem mexia os bigodes. O vento passava nos pinheiros, shhh. Um floco de neve caiu de um ramo.",
+"E então, o Fabian viu.",
+"Lá no alto de uma rocha, entre os ramos, meio escondido, havia dois pincéis pretos. Duas orelhas. E por baixo delas, dois olhos amarelos, redondos, calmos, a olhar diretamente para ele.",
+"O Fabian não gritou. Não apontou. Não se mexeu. Ficou só a olhar. E o lince ficou a olhar para ele.",
+"Durante um segundo. Dois. Três. Quatro.",
+"Foi o segundo mais comprido e mais bonito da vida do Fabian.",
+"E depois, sem barulho nenhum, o lince virou-se e desapareceu. Como se nunca tivesse estado ali.",
+"O Fabian virou-se para a avó. A avó estava de boca aberta, com os olhos cheios de lágrimas.",
+"— Tu viste-o — sussurrou ela. — Viste-o mesmo.",
+"— Ele também me viu — disse o Fabian.",
+"No caminho para casa, a avó deu-lhe a mão.",
+"— Sabes porque é que o viste, e tanta gente não vê? — disse ela. — Porque és calado. Porque olhas com atenção. Porque reparas no que os outros não reparam. Isso não é ser esquisito, Fabian. Isso é um dom.",
+"O Fabian não disse nada. Mas apertou a mão da avó com força.",
+"Nessa noite, o gato azul enroscou-se aos pés da cama dele.",
+"— O lince é como tu — disse o Kiko, a ronronar. — Não faz barulho. Não precisa que toda a gente olhe para ele. Mas é um dos animais mais extraordinários da floresta.",
+"O Fabian sorriu no escuro.",
+"Lá longe, no Jura, entre os pinheiros cobertos de neve, um lince deitava-se numa rocha, a olhar para as estrelas, em silêncio.",
+"E aqui, um menino calado adormecia, a sentir-se especial.",
+"Shhh. Agora tu também. Em silêncio. Como o lince. Boa noite."
+],
+"audio": null
+},
+{
+"id": 128,
+"col": "animais",
+"titulo": "Imagina que és uma camurça",
+"kikoEm": "pirilampo",
+"cenario": "as encostas de pedra do Säntis, numa manhã de junho",
+"licao": "com alguém de confiança ao lado, o medo fica mais pequeno",
+"estilo": "interativa, contada a ti, como se fosses tu a camurça",
+"cenas": [
+{
+"fundo": "nuvens",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"de": 5
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 10
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"de": 17
+},
+{
+"fundo": "caminho",
+"kiko": "cara-a-consolar",
+"de": 24
+},
+{
+"fundo": "caminho",
+"kiko": "a-voar",
+"de": 29
+},
+{
+"fundo": "caminho",
+"kiko": "cara-feliz",
+"de": 32
+},
+{
+"fundo": "caminho",
+"kiko": "cara-orgulhosa",
+"de": 35
+},
+{
+"fundo": "nuvens",
+"kiko": "a-bocejar",
+"de": 39
+},
+{
+"fundo": "nuvens",
+"kiko": "a-dormir",
+"de": 43
+}
+],
+"palavras": 712,
+"paragrafos": [
+"Esta noite, vamos fazer uma coisa diferente. Vais fechar os olhos e imaginar.",
+"Imagina que és uma camurça.",
+"Uma camurça bebé. Nasceste há poucos dias, lá no alto da montanha do Säntis, entre pedras e flores. Tens o pelo castanho-claro, macio como um peluche. Tens uma risca escura de cada lado da cara, dos olhos até ao focinho, como se alguém te tivesse pintado com um pincel. E na cabeça, ainda não tens cornos. Só dois botõezinhos.",
+"Tens patas compridas e finas. E por baixo de cada pata, tens uma coisa especial: uns cascos com almofadinhas, que se agarram às pedras como ventosas.",
+"Mas tu ainda não sabes isso.",
+"Esta manhã, a tua mãe acorda-te com um toque do focinho.",
+"— Hoje vamos subir — diz ela.",
+"Olhas para cima. A montanha é enorme. É feita de rochas cinzentas, umas em cima das outras, como uma escada de gigantes. Lá muito em cima, há uma pastagem verde, cheia de flores, onde as outras camurças estão a comer.",
+"E entre ti e a pastagem, há pedras. Muitas pedras. Algumas estreitinhas. Algumas com buracos pelo meio.",
+"Sentes as pernas a tremer.",
+"E então, vês uma luzinha azul a dançar à tua frente, por cima de uma pedra. Um pirilampo.",
+"— Olá — diz ele. — Eu sou o Kiko. Estás com medo?",
+"Abanas as orelhas. Sim. Muito.",
+"— É normal — diz o Kiko. — Todas as camurças pequeninas têm medo da primeira vez. Mas olha para a tua mãe.",
+"Olhas. A tua mãe está na primeira pedra. Não vai depressa. Espera por ti. Olha para trás, a ver se vens.",
+"— Ela não te vai deixar cair — diz o Kiko. — Põe as patas onde ela põe as dela. Um salto de cada vez.",
+"Respiras fundo. E saltas.",
+"Hop.",
+"As tuas patas tocam na pedra. E agarram-se. Os cascos com almofadinhas fazem tchac, e ficas ali, firme, como se a pedra te tivesse apanhado.",
+"É uma surpresa tão grande que espirras.",
+"A tua mãe salta para a pedra seguinte. Tu vais atrás. Hop.",
+"E outra. Hop.",
+"E outra. Hop.",
+"Há uma pedra mais longe. Tens de dar um salto maior. Olhas para baixo e vês o vale lá ao fundo, muito pequenino, com casas do tamanho de dados. As pernas voltam a tremer.",
+"Paras.",
+"A tua mãe volta para trás. Encosta a cabeça à tua. Está quente. Cheira a erva e a montanha. E faz um som baixinho, um som que só as mães camurça fazem, que quer dizer: estou aqui.",
+"O Kiko pousa na pedra do outro lado.",
+"— Não olhes para baixo — diz ele. — Olha para mim. Olha só para onde vais.",
+"Olhas para a luzinha azul. Dobras as pernas. E saltas.",
+"Voas. Durante um segundinho, estás no ar, com o vento nas orelhas.",
+"E aterras. Tchac. Do outro lado.",
+"Conseguiste!",
+"A tua mãe dá-te uma lambidela na testa. O Kiko faz piruetas no ar, a brilhar de contente.",
+"Depois disso, a subida é diferente. Ainda tens um bocadinho de medo, mas agora sabes uma coisa. Sabes que as tuas patas se agarram. Sabes que a tua mãe está sempre um passo à frente, a olhar para trás. E sabes que, quando não consegues olhar para baixo, podes olhar para onde vais.",
+"Hop. Hop. Hop.",
+"E de repente, chegaste.",
+"A pastagem lá em cima é tão verde que parece pintada. Tem flores amarelas, azuis, cor-de-rosa. O ar é fresco e cheira a mel. As outras camurças levantam a cabeça e olham para ti, como quem diz: olha, chegou mais uma.",
+"E lá em baixo, muito em baixo, as pedras que subiste parecem pequeninas.",
+"Comes uma flor. Sabe a sol.",
+"À noite, deitas-te junto à barriga da tua mãe, no meio das flores. As estrelas aparecem por cima das montanhas, uma a uma. Tão perto que parece que podias lamber uma.",
+"O Kiko pousa na ponta da tua orelha, a brilhar baixinho.",
+"— Amanhã já vais subir mais depressa — sussurra ele.",
+"E tu, camurça pequenina, já estás a dormir.",
+"Agora volta a ser tu. Mas guarda este bocadinho de camurça dentro de ti. Quando tiveres medo de alguma coisa, lembra-te: um salto de cada vez, a olhar para onde vais, com alguém de confiança ao lado.",
+"Boa noite."
+],
+"audio": null
 }
 ];
