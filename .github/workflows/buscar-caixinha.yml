@@ -1,0 +1,24 @@
+name: buscar-caixinha
+on:
+  push:
+    branches: [buscar-caixinha]
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarregar notas reais de caixinha de música (folkman, Freesound pack 4540, CC0)
+        run: |
+          mkdir -p tools/amostras/folkman
+          for id in $(seq 70170 70192); do
+            for q in hq lq; do
+              if curl -fsSL -o tools/amostras/folkman/$id-$q.mp3 "https://cdn.freesound.org/previews/${id:0:2}/${id}_1022894-$q.mp3"; then echo "ok $id $q"; else rm -f tools/amostras/folkman/$id-$q.mp3; fi
+            done
+          done
+          ls -la tools/amostras/folkman
+      - name: Guardar no ramo
+        run: |
+          git config user.name "kiko-bot"; git config user.email "actions@users.noreply.github.com"
+          git add tools/amostras && git commit -m "Amostras de caixinha de música (CC0)" && git push origin HEAD:amostras-caixinha --force
