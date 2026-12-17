@@ -32,7 +32,9 @@ window.KIKO_TRAD["it"]={
 "Ma adesso è ora di riposare. Tira su la coperta fino al mento. Io resto qui vicino a te, a brillare piano piano, come una lucina da notte.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte. A domani."
-]
+],
+"audio": null,
+"marcas": null
 },
 "13": {
 "titulo": "La pecora diversa",
@@ -77,7 +79,9 @@ window.KIKO_TRAD["it"]={
 "E Sofia, ormai a letto, rimase ad ascoltare la neve che cadeva fuori, calma e morbida.",
 "Respirò profondamente una volta… due volte… tre volte.",
 "E si addormentò contando le pecore. Venti bianche. E una nera, che era la più bella di tutte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "19": {
 "titulo": "Il cavallo e la corsa",
@@ -121,7 +125,9 @@ window.KIKO_TRAD["it"]={
 "Lampo appoggiò il muso caldo sulla spalla di Jonas. Kiko accese la pancia piano piano.",
 "E adesso chiudi gli occhi. Respira profondamente una volta… due volte… tre volte.",
 "Laggiù nella valle, la neve cade piano sul lago ghiacciato. E in una stalla calda, un pony con una stella sulla fronte dorme felice."
-]
+],
+"audio": null,
+"marcas": null
 },
 "20": {
 "titulo": "Il regalo fatto a mano",
@@ -164,7 +170,9 @@ window.KIKO_TRAD["it"]={
 "Elias si accoccolò sotto il piumone. Fuori, la neve cadeva sullo chalet, morbida e silenziosa.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E sogna un laboratorio che profuma di pino, e un pomeriggio che non finisce mai."
-]
+],
+"audio": null,
+"marcas": null
 },
 "31": {
 "titulo": "La mucca che contava le stelle",
@@ -220,7 +228,9 @@ window.KIKO_TRAD["it"]={
 "Una… respira…",
 "Due… respira…",
 "Tre…"
-]
+],
+"audio": null,
+"marcas": null
 },
 "32": {
 "titulo": "Il maialino che non voleva fare il bagno",
@@ -266,7 +276,9 @@ window.KIKO_TRAD["it"]={
 "E tu? Hai fatto il bagno oggi? Sei pulito e al calduccio nel pigiama?",
 "Allora respira profondamente una volta… due volte… tre volte.",
 "E dormi bene, come un maialino rosa nella paglia asciutta."
-]
+],
+"audio": null,
+"marcas": null
 },
 "33": {
 "titulo": "La pecorella che aveva perso il sonno",
@@ -315,7 +327,9 @@ window.KIKO_TRAD["it"]={
 "«Zampette stanche, a riposare,\nlana calda, ti puoi accoccolare,\nocchi pesanti, vi potete chiudere,\ndomani il sole viene a giocare.»",
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "34": {
 "titulo": "Il paperotto ritardatario",
@@ -362,7 +376,9 @@ window.KIKO_TRAD["it"]={
 "E anche tu non hai fretta. Cresci con i tuoi tempi, impari con i tuoi tempi, e va tutto bene.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Laggiù, sullo stagno, sette anatroccoli dormono sotto l’ala della mamma. E il più piccolo è il più al calduccio di tutti."
-]
+],
+"audio": null,
+"marcas": null
 },
 "35": {
 "titulo": "Il cavallo e il fienile vuoto",
@@ -405,7 +421,9 @@ window.KIKO_TRAD["it"]={
 "Risero tutti.",
 "E tu, chiudi gli occhi. Ascolta la pioggia sul tetto. Respira profondamente una volta… due volte… tre volte.",
 "Nel fienile caldo, gli animali della fattoria dormono insieme in mezzo al fieno dorato. E il cavallo più forte di tutti ha imparato che anche lui può chiedere aiuto."
-]
+],
+"audio": null,
+"marcas": null
 },
 "37": {
 "titulo": "Il cane pastore",
@@ -446,7 +464,9 @@ window.KIKO_TRAD["it"]={
 "E anche tu hai qualcuno che si prende cura di te. Qualcuno che viene a vedere se sei ben coperto, se sei al calduccio, se stai dormendo.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Lassù sulle Alpi, un cane grande e dolce dorme davanti alla porta di una baita. E il gregge dorme tranquillo."
-]
+],
+"audio": null,
+"marcas": null
 },
 "38": {
 "titulo": "L’anatra e l’uovo sorpresa",
@@ -497,7 +517,9 @@ window.KIKO_TRAD["it"]={
 "— Sì — disse. — È stata la sorpresa più bella della mia vita.",
 "E adesso chiudi gli occhi. Respira profondamente una volta… due volte… tre volte.",
 "Laggiù, in riva allo stagno, una piccola anatra dorme con una grande oca sotto l’ala. Ed è molto felice."
-]
+],
+"audio": null,
+"marcas": null
 },
 "39": {
 "titulo": "La notte dei grilli",
@@ -551,7 +573,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "Cri-cri… shhhh… tum-tum…",
 "Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "40": {
 "titulo": "Il giorno in cui piovve alla fattoria",
@@ -599,7 +623,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "E ascolta. Magari, fuori, sta piovendo anche da te. Tic, tic, tic. La terra che beve. Le piante che crescono.",
 "Buonanotte, fattoria. Buonanotte, pioggia."
-]
+],
+"audio": null,
+"marcas": null
 },
 "41": {
 "titulo": "L’orso che non voleva andare in letargo",
@@ -649,7 +675,9 @@ window.KIKO_TRAD["it"]={
 "Adesso tocca a te. Non ti perderai niente. Domani sarà ancora tutto qui ad aspettarti.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E dormi al calduccio, come un orso nella tana."
-]
+],
+"audio": null,
+"marcas": null
 },
 "47": {
 "titulo": "Il fiore che si apriva solo di notte",
@@ -696,7 +724,9 @@ window.KIKO_TRAD["it"]={
 "E adesso chiudi gli occhi. Là fuori, qualche fiore si sta aprendo. Qualche animale si sta svegliando. Anche la notte è bella.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E lascia che la bellezza della notte si prenda cura di te, mentre dormi."
-]
+],
+"audio": null,
+"marcas": null
 },
 "53": {
 "titulo": "La barchetta del lago",
@@ -739,7 +769,9 @@ window.KIKO_TRAD["it"]={
 "Quella sera, in albergo, Simone si addormentò sentendo la barca dondolare. Avanti e indietro. Avanti e indietro.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E lasciati andare, piano piano, su una barchetta dorata, dentro il sonno."
-]
+],
+"audio": null,
+"marcas": null
 },
 "59": {
 "titulo": "Il cane che aveva paura dell’acqua",
@@ -785,7 +817,9 @@ window.KIKO_TRAD["it"]={
 "E tu? C’è qualcosa che hai paura di provare? Non devi fare tutto in una volta. Un pezzetto alla volta.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Laggiù, sul lago, l’acqua è calma. E un cane enorme dorme, sognando di nuotare."
-]
+],
+"audio": null,
+"marcas": null
 },
 "62": {
 "titulo": "I campanacci del Chalandamarz",
@@ -830,7 +864,9 @@ window.KIKO_TRAD["it"]={
 "Fuori, la neve continuava a sciogliersi, piano piano. Plic… plic… plic.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Tlin… la primavera sta arrivando. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "63": {
 "titulo": "La salita delle mucche all’alpeggio",
@@ -873,7 +909,9 @@ window.KIKO_TRAD["it"]={
 "— È il tuo posto — disse Kiko. — E un giorno, quando sarai grande e saggia, sarai tu ad andare davanti. Ma adesso sei la vitellina. E anche questo è bello.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Din… don… lassù all’alpeggio, i campanacci suonano piano piano. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "64": {
 "titulo": "Il pupazzo di neve del Sechseläuten",
@@ -913,7 +951,9 @@ window.KIKO_TRAD["it"]={
 "— All’inverno farà piacere sapere che qualcuno si ricorda di lui — sussurrò.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Lontano, tra le montagne, l’inverno sta già dormendo. E sognerà te fino a quando tornerà."
-]
+],
+"audio": null,
+"marcas": null
 },
 "65": {
 "titulo": "Le maschere della Fasnacht",
@@ -954,7 +994,9 @@ window.KIKO_TRAD["it"]={
 "— Dietro le maschere siamo tutti amici — sussurrò.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Tum-tum-tum, fanno i tamburi lontano, sempre più piano. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "66": {
 "titulo": "La festa del Primo Agosto",
@@ -1000,7 +1042,9 @@ window.KIKO_TRAD["it"]={
 "— Gute Nacht. Bonne nuit. Buona notte. Buna notg.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Fuori, sulle colline, gli ultimi falò si spengono piano piano. Buonanotte, in tutte le lingue."
-]
+],
+"audio": null,
+"marcas": null
 },
 "67": {
 "titulo": "La fonduta in famiglia",
@@ -1050,7 +1094,9 @@ window.KIKO_TRAD["it"]={
 "— A tavola c’è sempre posto per tutti — sussurrò Kiko. — Basta avvicinare le sedie.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E sogna una tavola piena e calda, dove c’è sempre posto per uno in più."
-]
+],
+"audio": null,
+"marcas": null
 },
 "69": {
 "titulo": "Lo slittino sul pendio",
@@ -1099,7 +1145,9 @@ window.KIKO_TRAD["it"]={
 "E quando si sdraiò a letto, sentiva ancora lo slittino scivolare.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Un passo… due passi… tre… e adesso, piano piano, lasciati scivolare nel sonno. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "70": {
 "titulo": "Il trenino rosso delle Alpi",
@@ -1142,7 +1190,9 @@ window.KIKO_TRAD["it"]={
 "E adesso, questa è l’ultima storia della collezione della Svizzera. Abbiamo viaggiato tra le lanterne di rapa, i campanacci del Chalandamarz, le mucche all’alpeggio, il Böögg, la Fasnacht, i falò d’agosto, la fonduta, le cipolle di Berna, lo slittino e il trenino rosso.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Ciuf-ciuf… ciuf-ciuf… il treno del sonno sta partendo. Buon viaggio. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "91": {
 "titulo": "La stella in cima all’albero",
@@ -1180,7 +1230,9 @@ window.KIKO_TRAD["it"]={
 "Quella sera Lena andò a letto presto. Dalla porta socchiusa si vedeva la stella brillare, storta e dorata.",
 "Tirò su la coperta fino al mento. Respirò profondamente una volta… due volte… tre volte.",
 "E di là, in soggiorno, nascosta tra i rami, una lucciola piccina piccina spense la sua luce e si addormentò anche lei."
-]
+],
+"audio": null,
+"marcas": null
 },
 "92": {
 "titulo": "Il primo fiocco di neve",
@@ -1219,7 +1271,9 @@ window.KIKO_TRAD["it"]={
 "Anna tornò a letto. Tirò su la coperta fino al mento e restò a guardare la finestra finché gli occhi le diventarono pesanti.",
 "Fuori, la neve continuava a cadere, bianca e calma, e copriva tutto il villaggio.",
 "E sul vetro, un fiocco piccolino con un braccio storto continuò a salutarla finché lei non si addormentò."
-]
+],
+"audio": null,
+"marcas": null
 },
 "93": {
 "titulo": "Il regalo che nessuno vedeva",
@@ -1258,7 +1312,9 @@ window.KIKO_TRAD["it"]={
 "Tomás andò a letto stanco e felice. Fuori, nella neve, adesso c’erano due file di impronte: impronte grandi e impronte piccole, una accanto all’altra.",
 "Respirò profondamente una volta… due volte… tre volte.",
 "E alla finestra, la lucina di Kiko si spense piano piano, come chi dice buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "95": {
 "titulo": "L’asinello del Samichlaus",
@@ -1298,7 +1354,9 @@ window.KIKO_TRAD["it"]={
 "Quella sera Nina si addormentò con il sacchetto accanto al cuscino e il profumo di mandarino nella stanza.",
 "Respirò profondamente una volta… due volte… tre volte.",
 "E sognò un asinello dalle orecchie lunghe che provava, ancora una volta, a imparare un Versli."
-]
+],
+"audio": null,
+"marcas": null
 },
 "96": {
 "titulo": "Le candele dell’Avvento",
@@ -1337,7 +1395,9 @@ window.KIKO_TRAD["it"]={
 "Quella sera la mamma spense le candele con cura, una a una. Clara andò a letto senza chiedere quanto mancava.",
 "Tirò su la coperta fino al mento. Respirò profondamente una volta… due volte… tre volte.",
 "E si addormentò canticchiando piano piano, sempre più lentamente: una candela… due candele… tre…"
-]
+],
+"audio": null,
+"marcas": null
 },
 "97": {
 "titulo": "Il Grittibänz che voleva vedere la neve",
@@ -1377,7 +1437,9 @@ window.KIKO_TRAD["it"]={
 "Ma credo che abbia ragione.",
 "E adesso che ho raccontato la mia storia, vado a riposare. Chiudi gli occhi anche tu. Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte. Dal Grittibänz che ha visto la neve."
-]
+],
+"audio": null,
+"marcas": null
 },
 "98": {
 "titulo": "Il Christkind perduto nella neve",
@@ -1413,7 +1475,9 @@ window.KIKO_TRAD["it"]={
 "Kiko tornò a casa piano piano, con la pancia calda.",
 "E anche tu. Accoccolati bene. Respira profondamente una volta… due volte… tre volte.",
 "Laggiù nel bosco, sotto la neve tranquilla, un gufo e una lucciola dormono già, uno accanto all’altra, su un ramo alto."
-]
+],
+"audio": null,
+"marcas": null
 },
 "99": {
 "titulo": "La torta dei Re della nonna",
@@ -1450,7 +1514,9 @@ window.KIKO_TRAD["it"]={
 "Beatriz sorrise. Il sasso della nostalgia non pesava più così tanto.",
 "Tirò su la coperta fino al mento. Respirò profondamente una volta… due volte… tre volte.",
 "E si addormentò sognando due cucine, una in città e una in montagna, con la stessa luce accesa e lo stesso profumo nell’aria."
-]
+],
+"audio": null,
+"marcas": null
 },
 "100": {
 "titulo": "La notte più luminosa dell’anno",
@@ -1478,7 +1544,9 @@ window.KIKO_TRAD["it"]={
 "E adesso tocca a te. Chiudi gli occhi. Pensa a qualcuno a cui vuoi tanto bene. È vicino o è lontano? Non importa. State guardando la stessa stella.",
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte. Buon Natale."
-]
+],
+"audio": null,
+"marcas": null
 },
 "101": {
 "titulo": "La pentola di cioccolato dell’Escalade",
@@ -1518,7 +1586,9 @@ window.KIKO_TRAD["it"]={
 "Quella sera Léa si addormentò con un pezzetto di cioccolato all’angolo della bocca. Fuori, nella città vecchia, anche le antiche mura dormivano. E le campane tacevano.",
 "Respira profondamente una volta… due volte… tre volte.",
 "La città è salva. La minestra è nella pentola. E tu puoi dormire tranquillo."
-]
+],
+"audio": null,
+"marcas": null
 },
 "102": {
 "titulo": "I Silvesterchläuse dell’Appenzello",
@@ -1563,7 +1633,9 @@ window.KIKO_TRAD["it"]={
 "Fiona tornò a letto, al calduccio.",
 "Respira profondamente una volta… due volte… tre volte.",
 "E anche tu augura una cosa bella a qualcuno a cui vuoi bene. Piano piano. Ooo… uuu… buonanotte. E buon anno."
-]
+],
+"audio": null,
+"marcas": null
 },
 "103": {
 "titulo": "Il giorno dei Bärzeli",
@@ -1606,7 +1678,9 @@ window.KIKO_TRAD["it"]={
 "— È vero — disse Kiko. — E la paura diventa molto più piccola quando guardiamo con attenzione.",
 "Ho sbadigliato. La paglia mi faceva il solletico all’orecchio.",
 "Chiudi gli occhi anche tu. Fuori, la neve cade piano sul paese, e i Bärzeli sono già andati a dormire, stanchi di tanto ballare. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "105": {
 "titulo": "La corsa delle uova",
@@ -1656,7 +1730,9 @@ window.KIKO_TRAD["it"]={
 "— È vero — disse Kiko. — A volte, quello che va storto è quello che ci fa ridere di più. Soprattutto quando siamo insieme.",
 "Adesso contiamo all’indietro, piano piano, per addormentarci. Cinque uova nel cesto… quattro… tre… due… uno.",
 "Shhh. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "106": {
 "titulo": "La mucca che voleva essere regina",
@@ -1703,7 +1779,9 @@ window.KIKO_TRAD["it"]={
 "A volte vinciamo. A volte perdiamo. Ma chi ci vuole bene continua a volerci bene, esattamente uguale.",
 "Adesso appoggia la testa sul cuscino, come Élodie nella paglia calda. Ascolta il campanaccio laggiù, in montagna… din… din… sempre più piano.",
 "Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "107": {
 "titulo": "Tutti con la mano alzata",
@@ -1760,7 +1838,9 @@ window.KIKO_TRAD["it"]={
 "E adesso l’ultima votazione della giornata. Chi è a favore di dormire?",
 "Alza la mano, piano piano… e appoggiala sul cuscino.",
 "Approvato. Buonanotte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "201": {
 "titulo": "Babi e i riccioli di stelle",
@@ -1798,7 +1878,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte, Babi. Questa è stata la prima avventura di Babi con Kiko. Domani ce ne saranno altre."
 ],
-"serie": "Babi"
+"serie": "Babi",
+"audio": null,
+"marcas": null
 },
 "202": {
 "titulo": "Karoline e la stella caduta in giardino",
@@ -1836,7 +1918,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte, Karoline. Questa è stata la prima di tante avventure con Kiko."
 ],
-"serie": "Karoline"
+"serie": "Karoline",
+"audio": null,
+"marcas": null
 },
 "203": {
 "titulo": "Balu, guardiano della notte",
@@ -1877,7 +1961,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte. Io faccio la guardia per te.",
 "Buonanotte. Firmato: Balu, Guardiano della Notte. Domani altri giri."
 ],
-"serie": "Balu"
+"serie": "Balu",
+"audio": null,
+"marcas": null
 },
 "204": {
 "titulo": "Il naso di Maria",
@@ -1916,7 +2002,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte, Maria, detective dalle orecchie lunghe. Il tuo naso risolverà ancora tanti misteri."
 ],
-"serie": "Maria"
+"serie": "Maria",
+"audio": null,
+"marcas": null
 },
 "205": {
 "titulo": "Wini e la Luna nella ciotola",
@@ -1955,7 +2043,9 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte.",
 "Buonanotte, Wini. Domani sera la Luna tornerà. E anche Kiko."
 ],
-"serie": "Wini"
+"serie": "Wini",
+"audio": null,
+"marcas": null
 },
 "206": {
 "titulo": "Maggie e le nuvole che non volevano dormire",
@@ -1991,6 +2081,8 @@ window.KIKO_TRAD["it"]={
 "Respira profondamente una volta… due volte… tre volte. Come Maggie.",
 "Buonanotte, Maggie. Lassù le nuvole ti stanno già aspettando per la prossima avventura."
 ],
-"serie": "Maggie"
+"serie": "Maggie",
+"audio": null,
+"marcas": null
 }
 };
