@@ -1,5 +1,5 @@
 import wave,numpy as np,glob,subprocess
-D='/tmp/amostras/limpas/'
+D='/tmp/amostras/limpas2/'
 ids={'D5':70181,'E5':70184,'F#5':70173,'G5':70174,'A5':70175,'B5':70177,'C#6':70179,'D6':70182,'E6':70185,'F#6':70187,'G6':70188,'A6':70176,'B6':70178,'C#7':70180,'D7':70183,'E7':70186}
 sr=44100
 def load(i):
