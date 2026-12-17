@@ -27,10 +27,10 @@ MEL=[('m',1,'I'),('m',1,'I'),
  ('f',2,'V'),('m',2,'V'),('r',2,'V'),
  ('d',6,'I'),(None,4,None)]
 AC={'I':('D5',['F#5','A5','D6']),'V':('A5',['E5','G5','C#6']),'IV':('G5',['B5','D6','G5'])}
-INI,DUR=16,20; FIM=INI+DUR; tempo=.27
-def abr(t): p=min(1,max(0,(t-INI)/DUR)); return 1+1.1*p*p
+INI,DUR=16,34; FIM=INI+DUR; tempo=.38
+def abr(t): p=min(1,max(0,(t-INI)/DUR)); return 1+0.5*p*p
 rng=np.random.default_rng(3); notas=[]; t=0.0
-for rep in range(3):
+for rep in range(2):
     ant=None
     for g,d,ac in MEL:
         if t>FIM: break
