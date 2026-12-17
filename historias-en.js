@@ -32,7 +32,9 @@ window.KIKO_TRAD["en"]={
 "But now it’s time to rest. Pull the blanket up to your chin. I’ll stay right here beside you, glowing softly, like a night-light.",
 "Take a deep breath once… twice… three times.",
 "Good night. See you tomorrow."
-]
+],
+"audio": null,
+"marcas": null
 },
 "13": {
 "titulo": "The different sheep",
@@ -77,7 +79,9 @@ window.KIKO_TRAD["en"]={
 "And Sofia, back in bed, listened to the snow falling outside, calm and soft.",
 "She took a deep breath once… twice… three times.",
 "And she fell asleep counting sheep. Twenty white ones. And one black one, the most beautiful of all."
-]
+],
+"audio": null,
+"marcas": null
 },
 "19": {
 "titulo": "The horse and the race",
@@ -121,7 +125,9 @@ window.KIKO_TRAD["en"]={
 "Lightning rested his warm nose on Jonas’s shoulder. Kiko slowly lit up his tummy.",
 "And now, close your eyes. Take a deep breath once… twice… three times.",
 "Down in the valley, snow is falling softly on the frozen lake. And in a warm stable, a pony with a star on his forehead is sleeping happily."
-]
+],
+"audio": null,
+"marcas": null
 },
 "20": {
 "titulo": "The handmade present",
@@ -164,7 +170,9 @@ window.KIKO_TRAD["en"]={
 "Elias snuggled under his duvet. Outside, snow was falling on the chalet, soft and silent.",
 "Take a deep breath once… twice… three times.",
 "And dream of a workshop that smells of pine, and an afternoon that never ends."
-]
+],
+"audio": null,
+"marcas": null
 },
 "31": {
 "titulo": "The cow who counted stars",
@@ -220,7 +228,9 @@ window.KIKO_TRAD["en"]={
 "One… breathe…",
 "Two… breathe…",
 "Three…"
-]
+],
+"audio": null,
+"marcas": null
 },
 "32": {
 "titulo": "The piglet who didn’t want a bath",
@@ -266,7 +276,9 @@ window.KIKO_TRAD["en"]={
 "And you? Have you had your bath today? Are you nice and clean and warm in your pyjamas?",
 "Then take a deep breath once… twice… three times.",
 "And sleep well, like a pink piglet in dry straw."
-]
+],
+"audio": null,
+"marcas": null
 },
 "33": {
 "titulo": "The sheep who lost her sleep",
@@ -315,7 +327,9 @@ window.KIKO_TRAD["en"]={
 "“Tired little legs, it’s time to rest,\nwarm woolly coat, curl up the best,\nheavy eyes, you can close tight,\nthe sun will come to play when it’s light.”",
 "Take a deep breath once… twice… three times.",
 "Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "34": {
 "titulo": "The late little duckling",
@@ -362,7 +376,9 @@ window.KIKO_TRAD["en"]={
 "And you’re in no hurry either. You grow at your own pace, you learn at your own pace, and that’s just fine.",
 "Take a deep breath once… twice… three times.",
 "Down by the pond, seven ducklings are sleeping under their mother’s wing. And the smallest one is the cosiest of all."
-]
+],
+"audio": null,
+"marcas": null
 },
 "35": {
 "titulo": "The horse and the empty barn",
@@ -405,7 +421,9 @@ window.KIKO_TRAD["en"]={
 "Everyone laughed.",
 "And now you, close your eyes. Listen to the rain on the roof. Take a deep breath once… twice… three times.",
 "In the warm barn, the farm animals are sleeping together in the golden hay. And the strongest horse of all has learned that he can ask for help too."
-]
+],
+"audio": null,
+"marcas": null
 },
 "37": {
 "titulo": "The sheepdog",
@@ -446,7 +464,9 @@ window.KIKO_TRAD["en"]={
 "And you have someone who looks after you too. Someone who comes to check that you’re tucked in, that you’re warm, that you’re asleep.",
 "Take a deep breath once… twice… three times.",
 "Up in the Alps, a big gentle dog is sleeping by the door of a hut. And the herd sleeps peacefully."
-]
+],
+"audio": null,
+"marcas": null
 },
 "38": {
 "titulo": "The duck and the surprise egg",
@@ -497,7 +517,9 @@ window.KIKO_TRAD["en"]={
 "“It was,” she said. “It was the best surprise of my life.”",
 "And now, close your eyes. Take a deep breath once… twice… three times.",
 "Down by the pond, a little duck is sleeping with a big goose under her wing. And she is very happy."
-]
+],
+"audio": null,
+"marcas": null
 },
 "39": {
 "titulo": "The night of the crickets",
@@ -551,7 +573,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Chirp-chirp… shhhh… thump-thump…",
 "Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "40": {
 "titulo": "The day it rained on the farm",
@@ -599,7 +623,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "And listen. Maybe it’s raining outside your window too. Tip, tip, tip. The earth drinking. The plants growing.",
 "Goodnight, farm. Goodnight, rain."
-]
+],
+"audio": null,
+"marcas": null
 },
 "41": {
 "titulo": "The bear who didn’t want to hibernate",
@@ -649,7 +675,9 @@ window.KIKO_TRAD["en"]={
 "Now it’s your turn. You won’t miss a thing. Tomorrow, everything will still be here waiting for you.",
 "Take a deep breath once… twice… three times.",
 "And sleep snug and warm, like a bear in his den."
-]
+],
+"audio": null,
+"marcas": null
 },
 "47": {
 "titulo": "The flower that only opened at night",
@@ -696,7 +724,9 @@ window.KIKO_TRAD["en"]={
 "And now, close your eyes. Outside, a flower is opening. An animal is waking up. The night is beautiful too.",
 "Take a deep breath once… twice… three times.",
 "And let the beauty of the night look after you while you sleep."
-]
+],
+"audio": null,
+"marcas": null
 },
 "53": {
 "titulo": "The little boat on the lake",
@@ -739,7 +769,9 @@ window.KIKO_TRAD["en"]={
 "That night, at the hotel, Simon fell asleep feeling the boat rocking. Forwards and back. Forwards and back.",
 "Take a deep breath once… twice… three times.",
 "And let yourself drift, very slowly, on a little golden boat, into sleep."
-]
+],
+"audio": null,
+"marcas": null
 },
 "59": {
 "titulo": "The dog who was afraid of water",
@@ -785,7 +817,9 @@ window.KIKO_TRAD["en"]={
 "And you? Is there something you’re scared to try? You don’t have to do it all at once. One little bit at a time.",
 "Take a deep breath once… twice… three times.",
 "Down on the lake, the water is calm. And an enormous dog is sleeping, dreaming that he’s swimming."
-]
+],
+"audio": null,
+"marcas": null
 },
 "62": {
 "titulo": "The bells of Chalandamarz",
@@ -830,7 +864,9 @@ window.KIKO_TRAD["en"]={
 "Outside, the snow kept melting, ever so slowly. Plip… plip… plip.",
 "Take a deep breath once… twice… three times.",
 "Ting… spring is on its way. Good night."
-]
+],
+"audio": null,
+"marcas": null
 },
 "63": {
 "titulo": "The cows go up to the Alps",
@@ -873,7 +909,9 @@ window.KIKO_TRAD["en"]={
 "“It’s your place,” said Kiko. “And one day, when you’re grown-up and wise, you’ll be the one at the front. But right now, you’re the little calf. And that’s good too.”",
 "Take a deep breath once… twice… three times.",
 "Ding… dong… up on the high pasture, the bells are ringing softly. Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "64": {
 "titulo": "The snowman of Sechseläuten",
@@ -913,7 +951,9 @@ window.KIKO_TRAD["en"]={
 "“Winter will be glad to know someone remembers him,” he whispered.",
 "Take a deep breath once… twice… three times.",
 "Far away, in the mountains, winter is already asleep. And it will dream of you until it comes back."
-]
+],
+"audio": null,
+"marcas": null
 },
 "65": {
 "titulo": "The masks of Fasnacht",
@@ -954,7 +994,9 @@ window.KIKO_TRAD["en"]={
 "“Behind the masks, we’re all friends,” he whispered.",
 "Take a deep breath once… twice… three times.",
 "Rum-tum-tum go the drums far away, softer and softer. Good night."
-]
+],
+"audio": null,
+"marcas": null
 },
 "66": {
 "titulo": "The First of August party",
@@ -1000,7 +1042,9 @@ window.KIKO_TRAD["en"]={
 "“Gute Nacht. Bonne nuit. Buona notte. Buna notg.”",
 "Take a deep breath once… twice… three times.",
 "Outside, on the hills, the last bonfires are slowly going out. Goodnight, in every language."
-]
+],
+"audio": null,
+"marcas": null
 },
 "67": {
 "titulo": "The family fondue",
@@ -1050,7 +1094,9 @@ window.KIKO_TRAD["en"]={
 "“There’s always room at the table for everyone,” whispered Kiko. “You just have to move the chairs closer.”",
 "Take a deep breath once… twice… three times.",
 "And dream of a full, warm table where there’s always room for one more."
-]
+],
+"audio": null,
+"marcas": null
 },
 "69": {
 "titulo": "The sledge on the hill",
@@ -1099,7 +1145,9 @@ window.KIKO_TRAD["en"]={
 "And when she lay down in bed, she could still feel the sledge sliding.",
 "Take a deep breath once… twice… three times.",
 "One step… two steps… three… and now, very gently, let yourself slide into sleep. Good night."
-]
+],
+"audio": null,
+"marcas": null
 },
 "70": {
 "titulo": "The little red train of the Alps",
@@ -1142,7 +1190,9 @@ window.KIKO_TRAD["en"]={
 "And now, this is the last story in the Switzerland collection. We’ve travelled through turnip lanterns, the bells of Chalandamarz, the cows in the Alps, the Böögg, Fasnacht, the August bonfires, fondue, the onions of Bern, the sledge and the little red train.",
 "Take a deep breath once… twice… three times.",
 "Choo-choo… choo-choo… the sleepy train is leaving. Have a good journey. Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "91": {
 "titulo": "The star on top of the tree",
@@ -1180,7 +1230,9 @@ window.KIKO_TRAD["en"]={
 "That night, Lena went to bed early. Through the half-open door, she could see the star shining, crooked and golden.",
 "She pulled the blanket up to her chin. She took a deep breath once… twice… three times.",
 "And there in the living room, hidden among the branches, a tiny firefly turned off his light and fell asleep too."
-]
+],
+"audio": null,
+"marcas": null
 },
 "92": {
 "titulo": "The first snowflake",
@@ -1219,7 +1271,9 @@ window.KIKO_TRAD["en"]={
 "Anna went back to bed. She pulled the blanket up to her chin and watched the window until her eyes grew heavy.",
 "Outside, the snow kept falling, white and calm, covering the whole village.",
 "And on the glass, a tiny snowflake with a crooked arm kept waving to her until she fell asleep."
-]
+],
+"audio": null,
+"marcas": null
 },
 "93": {
 "titulo": "The gift nobody could see",
@@ -1258,7 +1312,9 @@ window.KIKO_TRAD["en"]={
 "Tomás went to bed tired and happy. Outside in the snow, there were now two trails of footprints: big ones and little ones, side by side.",
 "He took a deep breath once… twice… three times.",
 "And at the window, Kiko’s little light slowly went out, as if to say good night."
-]
+],
+"audio": null,
+"marcas": null
 },
 "95": {
 "titulo": "Samichlaus’s little donkey",
@@ -1298,7 +1354,9 @@ window.KIKO_TRAD["en"]={
 "That night, Nina fell asleep with the little bag beside her pillow and the smell of tangerines in her room.",
 "She took a deep breath once… twice… three times.",
 "And she dreamed of a little donkey with long ears, trying once again to learn a Versli."
-]
+],
+"audio": null,
+"marcas": null
 },
 "96": {
 "titulo": "The Advent candles",
@@ -1337,7 +1395,9 @@ window.KIKO_TRAD["en"]={
 "That night, Mum carefully blew out the candles, one by one. Clara went to bed without asking how long it would be.",
 "She pulled the blanket up to her chin. She took a deep breath once… twice… three times.",
 "And she fell asleep humming softly, slower and slower: one little candle… two little candles… three…"
-]
+],
+"audio": null,
+"marcas": null
 },
 "97": {
 "titulo": "The Grittibänz who wanted to see the snow",
@@ -1377,7 +1437,9 @@ window.KIKO_TRAD["en"]={
 "But I think he’s right.",
 "And now that I’ve told you my story, I’m going to rest. You close your eyes too. Take a deep breath once… twice… three times.",
 "Good night. From the Grittibänz who saw the snow."
-]
+],
+"audio": null,
+"marcas": null
 },
 "98": {
 "titulo": "The Christkind lost in the snow",
@@ -1413,7 +1475,9 @@ window.KIKO_TRAD["en"]={
 "Kiko flew home slowly, his tummy nice and warm.",
 "And you too. Snuggle up. Take a deep breath once… twice… three times.",
 "There in the forest, under the quiet snow, an owl and a firefly are already asleep, side by side, on a high branch."
-]
+],
+"audio": null,
+"marcas": null
 },
 "99": {
 "titulo": "Granny’s Three Kings cake",
@@ -1450,7 +1514,9 @@ window.KIKO_TRAD["en"]={
 "Beatriz smiled. The stone of missing Granny didn’t feel so heavy any more.",
 "She pulled the blanket up to her chin. She took a deep breath once… twice… three times.",
 "And she fell asleep dreaming of two kitchens, one in the city and one in the mountains, with the same light on and the same smell in the air."
-]
+],
+"audio": null,
+"marcas": null
 },
 "100": {
 "titulo": "The brightest night of the year",
@@ -1478,7 +1544,9 @@ window.KIKO_TRAD["en"]={
 "And now it’s your turn. Close your eyes. Think of someone you love very much. Are they near or far away? It doesn’t matter. You’re looking at the same star.",
 "Take a deep breath once… twice… three times.",
 "Good night. Merry Christmas."
-]
+],
+"audio": null,
+"marcas": null
 },
 "101": {
 "titulo": "The chocolate pot of the Escalade",
@@ -1518,7 +1586,9 @@ window.KIKO_TRAD["en"]={
 "That night, Léa fell asleep with a little bit of chocolate in the corner of her mouth. Outside, in the old town, the ancient walls were sleeping too. And the bells were quiet.",
 "Take a deep breath once… twice… three times.",
 "The town is safe. The soup is in the pot. And you can sleep soundly."
-]
+],
+"audio": null,
+"marcas": null
 },
 "102": {
 "titulo": "The Silvesterchläuse of Appenzell",
@@ -1563,7 +1633,9 @@ window.KIKO_TRAD["en"]={
 "Fiona went back to bed, warm and snug.",
 "Take a deep breath once… twice… three times.",
 "And you too, wish something good for someone you love. Softly. Ooo… oooh… good night. And happy new year."
-]
+],
+"audio": null,
+"marcas": null
 },
 "103": {
 "titulo": "Bärzeli Day",
@@ -1606,7 +1678,9 @@ window.KIKO_TRAD["en"]={
 "“That’s true,” said Kiko. “And fear gets much smaller when we look carefully.”",
 "I yawned. The straw was tickling my ear.",
 "You close your eyes too. Outside, the snow is falling softly on the village, and the Bärzeli have already gone to bed, tired from all that dancing. Good night."
-]
+],
+"audio": null,
+"marcas": null
 },
 "105": {
 "titulo": "The egg race",
@@ -1656,7 +1730,9 @@ window.KIKO_TRAD["en"]={
 "“It was,” said Kiko. “Sometimes the things that go wrong are the ones that make us laugh the most. Especially when we’re together.”",
 "Now let’s count backwards, very slowly, to fall asleep. Five eggs in the basket… four… three… two… one.",
 "Shhh. Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "106": {
 "titulo": "The cow who wanted to be queen",
@@ -1703,7 +1779,9 @@ window.KIKO_TRAD["en"]={
 "Sometimes we win. Sometimes we lose. But the people who love us go on loving us, exactly the same.",
 "Now rest your head on your pillow, like Élodie in the warm straw. Listen to the bell far away on the mountain… ding… ding… softer and softer.",
 "Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "107": {
 "titulo": "Everyone, hands up",
@@ -1760,7 +1838,9 @@ window.KIKO_TRAD["en"]={
 "And now, the last vote of the day. Who is in favour of going to sleep?",
 "Raise your hand, very slowly… and lay it down on your pillow.",
 "Approved. Goodnight."
-]
+],
+"audio": null,
+"marcas": null
 },
 "201": {
 "titulo": "Babi and the starry curls",
@@ -1798,7 +1878,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Good night, Babi. That was Babi’s first adventure with Kiko. There’ll be more tomorrow."
 ],
-"serie": "Babi"
+"serie": "Babi",
+"audio": null,
+"marcas": null
 },
 "202": {
 "titulo": "Karoline and the star that fell in the garden",
@@ -1836,7 +1918,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Good night, Karoline. That was the first of many adventures with Kiko."
 ],
-"serie": "Karoline"
+"serie": "Karoline",
+"audio": null,
+"marcas": null
 },
 "203": {
 "titulo": "Balu, guardian of the night",
@@ -1877,7 +1961,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times. I’ll keep watch for you.",
 "Good night. Signed: Balu, Guardian of the Night. More rounds tomorrow."
 ],
-"serie": "Balu"
+"serie": "Balu",
+"audio": null,
+"marcas": null
 },
 "204": {
 "titulo": "Maria’s nose",
@@ -1916,7 +2002,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Good night, Maria, the long-eared detective. Your nose will solve many more mysteries."
 ],
-"serie": "Maria"
+"serie": "Maria",
+"audio": null,
+"marcas": null
 },
 "205": {
 "titulo": "Wini and the Moon in the bowl",
@@ -1955,7 +2043,9 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Good night, Wini. Tomorrow night, the Moon will be back. And so will Kiko."
 ],
-"serie": "Wini"
+"serie": "Wini",
+"audio": null,
+"marcas": null
 },
 "206": {
 "titulo": "Maggie and the clouds who wouldn’t sleep",
@@ -1991,6 +2081,8 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times. Just like Maggie.",
 "Good night, Maggie. Up in the sky, the clouds are already waiting for you for the next adventure."
 ],
-"serie": "Maggie"
+"serie": "Maggie",
+"audio": null,
+"marcas": null
 }
 };
