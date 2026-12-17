@@ -1,7 +1,7 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.3.0 · 17.12.2026';
+const VERSAO = '2.4.0 · 17.12.2026';
 const H = window.KIKO_HISTORIAS || [];
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -15,7 +15,7 @@ const guardar = () => localStorage.setItem(CHAVE, JSON.stringify(S));
 /* ---------- línguas ---------- */
 const LINGUAS = window.KIKO_LINGUAS, TX = window.KIKO_T;
 if(!S.lingua || !TX[S.lingua]){ const n=(navigator.language||'pt').toLowerCase();
-  S.lingua = n.startsWith('fr') ? 'fr' : n.startsWith('it') ? 'it' : n.startsWith('en') ? 'en' : 'pt-PT'; }
+  S.lingua = n.startsWith('fr') ? 'fr' : n.startsWith('it') ? 'it' : n.startsWith('en') ? 'en' : n.startsWith('de') ? 'gsw' : 'pt-PT'; }
 const TRAD = window.KIKO_TRAD = window.KIKO_TRAD || {};
 function t(k, v){ let x = (TX[S.lingua]||TX['pt-PT'])[k]; if(x===undefined) x = TX['pt-PT'][k];
   if(v && typeof x==='string') for(const i in v) x = x.replace('{'+i+'}', v[i]); return x; }
@@ -25,7 +25,7 @@ function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
   if(carregadas[l]) return depois && depois();
-  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=23';
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=24';
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }

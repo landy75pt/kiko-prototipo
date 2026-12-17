@@ -191,6 +191,6 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .cartao-h p.serie{color:var(--ouro2);font-weight:700;font-size:12px;margin-top:3px}
 /* línguas na abertura */
 .tab b{font-weight:inherit}
-.linguas{display:flex;flex-wrap:nowrap;justify-content:center;gap:6px;margin:0 0 16px}
+.linguas{display:flex;flex-wrap:wrap;max-width:340px;justify-content:center;gap:6px;margin:0 auto 16px}
 .linguas button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:var(--suave);font:inherit;font-size:13px;font-weight:700;padding:6px 10px;white-space:nowrap;border-radius:999px}
 .linguas button.sel{background:rgba(255,214,120,.16);border-color:var(--ouro2);color:var(--ouro2)}
