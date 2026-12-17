@@ -281,7 +281,9 @@ function fimHistoria(){
   setTimeout(()=>{
     $('#boanoite').classList.add('ativo');
     const linhas = $$('#letra p');
-    linhas.forEach((l,i)=> setTimeout(()=> atual==='historia' && l.classList.add('ve'), 1500 + i*3200));
+    // cada linha entra com a sua frase da melodia de Brahms (tempos medidos em tools/celesta.py; o som começa 0,3 s depois)
+    const FRASES=[0, 4.94, 9.64, 14.44];
+    linhas.forEach((l,i)=> setTimeout(()=> atual==='historia' && l.classList.add('ve'), S.cancao ? 300 + FRASES[i]*1000 - 150 : 1500 + i*3200));
     if(S.cancao) tocarCancao();
     setTimeout(()=> atual==='historia' && $('#escuro').classList.add('ativo'), ESCURO_INI*1000 + 300);
   }, 1200);
