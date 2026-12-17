@@ -30,7 +30,7 @@ for d in sorted(glob.glob('historias/*/')):
         # áudio gravado nesta língua: audio/<língua>/h<id>.mp3 + .json (início de cada parágrafo, em segundos)
         a='audio/%s/h%d'%(lg,fm['id'])
         if os.path.exists(a+'.mp3'):
-            e['audio']=a+'.mp3?v=1'; e['marcas']=json.load(open(a+'.json')) if os.path.exists(a+'.json') else None
+            e['audio']=a+'.mp3?v=%d'%(os.path.getsize(a+'.mp3')%100000); e['marcas']=json.load(open(a+'.json')) if os.path.exists(a+'.json') else None
             if e['marcas']: assert len(e['marcas'])==len(paras),(f,'marcas')
         else: e['audio']=None; e['marcas']=None
         tr[fm['id']]=e
