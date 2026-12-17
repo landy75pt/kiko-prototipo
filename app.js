@@ -393,7 +393,7 @@ function tocarCancao(){
   if(!AC) return; pararCancao();
   if(!bufReal && !bufCaixinha) bufCaixinha=sintetizarCaixinha();
   const mestre=AC.createGain(), seco=AC.createGain(), molhado=AC.createGain(), sala=salaSuave();
-  seco.gain.value=1; molhado.gain.value=bufReal ? .08 : .22;
+  seco.gain.value=1; molhado.gain.value=bufReal ? 0 : .22;
   const fonte=AC.createBufferSource(); fonte.buffer=bufReal||bufCaixinha;
   fonte.connect(seco); fonte.connect(sala); sala.connect(molhado);
   seco.connect(mestre); molhado.connect(mestre); mestre.connect(AC.destination);
