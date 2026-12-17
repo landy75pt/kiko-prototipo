@@ -32,7 +32,9 @@ window.KIKO_TRAD["gsw"]={
 "Aber jetzt isch Ziit zum Uusruebe. Zieh d Decki bis as Chini ufe. Ich bliibe grad näbe dir und lüüchte liisli, wie es Nachtliechtli.",
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht. Bis morn."
-]
+],
+"audio": null,
+"marcas": null
 },
 "13": {
 "titulo": "S anders Schaf",
@@ -77,7 +79,9 @@ window.KIKO_TRAD["gsw"]={
 "Und d Sofia, scho im Bett, hät em Schnee zueglost, wo dusse abegheit isch, ruehig und weich.",
 "Si hät tüüf iigschnuufet, eimal… zweimal… drüümal.",
 "Und si isch iigschlafe am Schäfli-Zelle. Zwänzg wiissi. Und eis schwarzes, wo s schönscht vo allne gsi isch."
-]
+],
+"audio": null,
+"marcas": null
 },
 "19": {
 "titulo": "S Ross und s Rennen",
@@ -121,7 +125,9 @@ window.KIKO_TRAD["gsw"]={
 "De Blitz hät sini warmi Schnauze a d Schultere vom Jonas ghebt. De Kiko hät sis Büüchli langsam aazündt.",
 "Und jetzt mach d Auge zue. Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Det im Tal gheit de Schnee langsam uf de gfrorni See. Und imene warme Stall schlaft es Pony mit emene Stärn uf de Stirn, ganz glücklich."
-]
+],
+"audio": null,
+"marcas": null
 },
 "20": {
 "titulo": "S sälbergmachte Gschänk",
@@ -164,7 +170,268 @@ window.KIKO_TRAD["gsw"]={
 "De Elias hät sich under de Duvet iigchuschlet. Dusse hät s uf s Chalet abegschneit, fiin und ganz still.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Und tröim vonere Wärchstatt, wo nach Tanne schmöckt, und vonere Namittag, wo nie uufhört."
-]
+],
+"audio": null,
+"marcas": null
+},
+"31": {
+"titulo": "D Chue, wo Stärne zellt hät",
+"licao": "langsam zelle hilft bim Iischlafe",
+"paragrafos": [
+"Uf em Hof vom Herr Gerber, zmittst i de grüene Hügel vom Ämmital, hät e Chue gläbt, wo Rosa gheisse hät.",
+"D Rosa isch bruun und wiiss gsii, hät e Glogge am Hals gha, wo «dling, dlong» gmacht hät, wänn si gloffe isch, und grossi Auge mit lange Wimpere, schoggibruun.",
+"Und d Rosa hät es Problem gha. Si hät nöd chöne schlafe.",
+"Jede Abig händ sich di andere Chüe is Strau im Stall gleit, d Bei iizoge, d Auge zuegmacht, und fertig. In zwei Minute händ sie gschnarchlet. Aber d Rosa isch wach gsii, mit offnige Auge, hät mit de Ohre gwacklet und a alles Mögliche tänkt.",
+"A s Gras, wo si morn wott ässe. A s Chälbli vo de Nochberi, wo i dere Wuche uf d Wält cho isch. A d Flüüge, wo si am Namittag plaget hät. A d Wolke, wo usgseh hät wie en Chäs.",
+"— Du studiersch z vill, Rosa — hät di eltscht Chue, d Berta, gsait und gäänet. — Schlaf.",
+"Aber d Rosa hät nöd chöne.",
+"Eines Nachts isch si ganz liisli usem Stall, dling, dlong, und hät sich uf d Matte gleit, under de Himmel. D Nacht isch klar und früsch gsii. Und obe hät s Stärne gha. Ganz vill Stärne.",
+"Da isch eine abecho.",
+"Es isch kei Stärn gsii. Es isch es chliises, gääls Liechtli gsii, wo grad uf de Nase vo de Rosa glandet isch. Und wo d Rosa nöch aneglueget hät, hät si gseh, dass es es Chüeli isch. Es Chüeli so gross wie e Nuss, blau, mit wiisse Fläcke, zwei chliine Hörnli und emene Buuch, wo gglüüchtet hät.",
+"— Muuh — hät s Chüeli liisli gsait. — Ich bin de Kiko. Chasch au nöd schlafe?",
+"— Nei — hät d Rosa gsait. — Min Chopf wott eifach nöd still sii.",
+"— Ich kenn en Trick — hät de Kiko gsait. — Mir zelled Stärne. Aber langsam. Ganz langsam. So langsam, wie e Chue chäut.",
+"D Rosa hät das komisch gfunde. Aber si hät s probiert.",
+"— Eis — hät de Kiko gsait und uf en grosse, gääle Stärn über em Bärg zeigt.",
+"— Eis — hät d Rosa nachegsait.",
+"— Jetzt schnuuf — hät de Kiko gsait. — Ganz langsam. Dur d Nase.",
+"D Rosa hät gschnuufet. D Nachtluft hät nach Gras und Heu gschmöckt.",
+"— Zwei — hät de Kiko gsait und uf es chliises, bläulichs Stärnli näbem Mond zeigt.",
+"— Zwei — hät d Rosa gsait.",
+"— Schnuuf.",
+"D Rosa hät gschnuufet.",
+"— Drüü — hät de Kiko gsait. — Dä det, wo blinzlet.",
+"— Drüü…",
+"Und d Rosa hät gmerkt, dass ere s Gras für morn gar nümme so wichtig vorchunnt.",
+"— Vier. Dä det, über em Stalldach.",
+"— Vier…",
+"Und s Chälbli vo de Nochberi, und d Flüüge, und d Wolke wie en Chäs sind wiit, wiit ewäg gsii, wie wänn sie imene Zug devo fahred.",
+"— Füf — hät de Kiko gflüschteret. — Dä, wo grad über eus isch.",
+"— Füf… — hät d Rosa gsait, und ihri Stimm isch scho langsamer gsii.",
+"D Glogge hät dling gmacht… ganz liisli.",
+"— Sächs… — hät de Kiko gsait.",
+"— Sääächs… — hät d Rosa gsait, und di lange Wimpere sind schwer worde.",
+"— Sibe… de Stärn, wo usgseht wie es Maischorn…",
+"— Siiibe…",
+"D Ohre vo de Rosa händ ufghört wackle. D Bei händ sich langsam under de Buuch zoge. De Hals isch schwer und warm worde.",
+"— Acht… — hät de Kiko gflüschteret, fascht ohni Stimm.",
+"D Rosa hät nüt meh gantwortet. Si hät nur es langs, liislis «mmm» gmacht, wie e ganz glückligi Chue.",
+"— Nüün…",
+"Di schoggibruune Auge sind zuegange.",
+"De Kiko hät glächlet und sin Buuch ganz langsam aazündt, ganz, ganz langsam, wie en Stärn, wo Guet Nacht seit.",
+"— Zäh — hät er gsait, für niemert.",
+"Und d Rosa hät gschlafe. Di erscht Chue vom Hof vom Herr Gerber, wo under de Stärne iigschlafe isch.",
+"Am Morge hät si d Berta uf de Matte gfunde, früsch und guet gluunt am Verwache.",
+"— Wie häsch du chöne schlafe? — hät d Berta gstuunet gfröget.",
+"— Ich han Stärne zellt — hät d Rosa gsait. — Ganz langsam. Ich bin nur bis nüün cho.",
+"Und jetzt bisch du draa. Lueg a d Decki oder zum Fänschter und stell der d Stärne vor. Zell mit mir, langsam.",
+"Eis… schnuuf…",
+"Zwei… schnuuf…",
+"Drüü…"
+],
+"audio": null,
+"marcas": null
+},
+"32": {
+"titulo": "S Söili, wo nöd hät wöle bade",
+"licao": "suuber schlaft mer besser",
+"paragrafos": [
+"Uf em Hof vom Herr Gerber hät es Söili gläbt, wo Eichle gheisse hät.",
+"S Eichle isch rosa gsii. Oder besser gsait: es hett sölle rosa sii. Will s Eichle de Dräck über alles gärn gha hät. Es hät sich gärn im Dräck gwälzt, in Dräck gjuckt, Dräckbäder gno und Dräckschlösser baut. Es hät Dräck i de Ohre gha, Dräck am grollete Schwänzli, Dräck zwüsche de Zeche und mängisch sogar Dräck i de Nase.",
+"D Söili händ de Dräck gärn, das stimmt. Er hilft ene, dass ene nöd z heiss isch. Aber s Eichle hät übertriibe.",
+"Und am Abig, wänn s Ziit gsii isch für is Bett, hät sis Mami immer s Gliiche gsait:",
+"— Eichle, bevor du schlafsch, gahsch no zum Brunnetrog und wäschisch di chli.",
+"Und s Eichle hät immer s Gliiche gantwortet:",
+"— Oink! Ich wott nöd! S Wasser isch chalt und nass!",
+"— S Wasser isch immer nass, Eichle.",
+"— Dänn wott ich no weniger!",
+"Und es isch eifach eso go lige, voll Dräck.",
+"Aber dänn isch öppis passiert. De Dräck isch tröchnet. Und wänn de Dräck tröchnet, wird er hert und biisst. Ganz fescht. S Eichle hät sich di ganz Nacht gchratzt: a de Ohre, am Rugge, am Buuch. Es hät sich im Strau hin und her gwälzt. Es hät sich a de Wand griibe. Es hät gar nöd gschlafe.",
+"Und am Morge isch es mit Ringe under de Auge und schlächter Luune verwachet.",
+"Eines Nachts hät sich s Eichle grad amene Zuunpfoschte gchratzt und gmotzt, da isch es gääls Liechtli cho.",
+"Es isch es Söili gsii. Es Söili so gross wie e Nuss, blau, mit rosa Ohre und emene grollete Schwänzli. Und es hät gglüüchtet. Und es isch blitzsuuber gsii.",
+"— Oink — hät s gsait. — Guete Abig. Ich bin de Kiko. Biisst s di?",
+"— Ganz fescht — hät s Eichle gsait und sich mit em Hinderbei am Ohr gchratzt. — Tröchne Dräck biisst gruusig.",
+"— Hmm — hät de Kiko gsait. — Und wänn du de Dräck abmachsch?",
+"— Das wär ja bade — hät s Eichle gsait, ganz misstrauisch. — Ich bade nöd gärn. Das isch langwiilig.",
+"De Kiko hät es Wiili überleit.",
+"— Und wänn s Bade nöd langwiilig wär?",
+"S Eichle hät ufghört chratze.",
+"— Wie meinsch das?",
+"De Kiko isch zum Brunnetrog gfloge, emene grosse Steitrog voll Wasser. Er hät s Wasser mit de Flügelspitz berüert. Und s Wasser hät aagfange lüüchte, goldig, wie wänn Stärne drin wäred. Und us em Trog sind Blaatere cho. Grossi, rundi Blaatere, wo dur d Luft gfloge und mit emene «plopp!» verplatzt sind.",
+"— Das isch es Glüehwürmlibad — hät de Kiko gsait. — Probier s.",
+"S Eichle hät zögeret. Es hät eis Bei is Wasser gstreckt. Es isch lauwarm gsii! Schön warm, wie e Decki.",
+"Es hät s ander Bei ine. Und dänn, platsch!, isch es ganz inegjuckt.",
+"Und es isch s gröscht Fäscht vom ganze Hof gsii. S Eichle isch abtaucht und wider usecho und hät Blaatere dur de Rüessel blaase. Es hät mit em Schwänzli Wälle gmacht. Es hät Blaatere mit em Muul gfange. De Dräck isch abgange, zerscht vo de Bei, dänn vom Buuch, dänn vo de Ohre. Und drunder isch… es rosa Söili füre cho. Würkli rosa.",
+"— Das bin ja ich! — hät s Eichle gsait und sis Spiegelbild im Wasser aagluegt. — Ich han gar nümme gwüsst, was ich für e Farb han!",
+"Di andere Tier sind vom Lärm verwachet und händ über de Zuun gluegt. D Rosa, d Chue, hät so fescht glachet, dass ihri Glogge dling, dlong, dling, dlong gmacht hät.",
+"Wo s usem Trog cho isch, hät sich s Eichle gschüttlet wie en Hund. Es isch früsch gsii und hät nach suuberem Wasser gschmöckt. Und es hät sich is troche Strau gleit.",
+"Und es isch öppis Ussergwöhnlichs passiert.",
+"Es hät nüt meh bisse. Gar nüt. S Strau isch weich gsii. De Chörper isch liecht gsii. D Auge sind vo sälber zuegange.",
+"— Kiko — hät s gsait und gäänet. — Ich glaub, es suubers Söili schlaft besser.",
+"— Ich glaub, du häsch rächt — hät de Kiko gsait und liisli glachet.",
+"— Aber morn dörf ich wider im Dräck spile?",
+"— Klar dörfsch — hät de Kiko gsait. — Am Tag Dräck. Am Abig bade. Und dänn schöni Tröim.",
+"S Eichle hät s nümme ghört. Es hät gschnarchlet. Oink… oink… oink… ganz liisli.",
+"Und du? Häsch hüt scho badet? Bisch suuber und warm im Pyjama?",
+"Dänn schnuuf eimal tüüf ii… zweimal… drüümal.",
+"Und schlaf guet, wie es rosa Söili im troche Strau."
+],
+"audio": null,
+"marcas": null
+},
+"33": {
+"titulo": "S Schaf, wo de Schlaf verlore hät",
+"licao": "en müede Chörper bruucht Rueh",
+"paragrafos": [
+"Uf em Hof vom Herr Gerber hät es ganz es gwundrigs Schaf gläbt, wo Wättli gheisse hät.",
+"S Wättli hät alles wöle gseh. Es hät wöle wüsse, was d Eule znacht macht. Es hät de Igel wöle gseh im Garte spaziere. Es hät wöle ghöre, was d Grille säged, und wüsse, wo de Mond hiigaht, wänn er hinder em Bärg verschwindet.",
+"Drum hät s eines Nachts öppis beschlosse.",
+"— Hüt znacht schlaf ich nöd — hät s de andere Schaf gsait. — Ich bliibe di ganz Nacht wach und luege alles aa.",
+"Und das hät s gmacht.",
+"Es isch am Stallfänschter gstande und hät d Eule verbiifliege gseh. Es hät d Glüehwürmli uf de Matte zellt. Es hät de Grille zueglost, zirp-zirp, zirp-zirp, bis am Morge.",
+"Und wo d Sunne ufgange isch, isch s Wättli immer na wach gsii.",
+"A dem Tag isch d Vreni, s Grosschind vom Herr Gerber, in Stall cho, zum mit de Schaf spile, wie immer.",
+"— Wättli! Chumm, mir springed über d Matte!",
+"Aber s Wättli hät nöd chöne springe. D Bei sind gsii wie us Blei. Es isch über en Stei gstolperet. Es isch mit de Schnorre is Gras gheit.",
+"— Wättli! Chumm, mir gumped über de Zuun!",
+"Aber s Wättli hät kei Chraft gha zum Gumpe. Es isch i de Mitti hange bliibe, d Wulle im Draht verwicklet.",
+"— Wättli, du bisch hüt aber gnietig! — hät d Vreni gsait.",
+"Und das hät gstimmt. S Wättli isch gnietig gsii. Alles hät s gstört. D Sunne isch z hell gsii. S Gras isch z grüen gsii. Di andere Schaf sind z luut gsii. Und wo eis us Versehe uf sis Bei trampet isch, hät s Wättli aagfange briegge.",
+"Am Abig isch s so müed gsii, dass s nöd emal hät chöne d Auge zuemache. Das isch komisch, aber es passiert: mängisch, wänn mer z müed isch, lauft de Schlaf devo.",
+"Es hät sich is Strau gleit und gschnüfelet. Und da isch es gääls Liechtli uf sini Wulle gsässe. Es isch es Schäfli gsii. So chlii wie e Nuss, blau, mit wiisser, grollter Wulle und emene Buuch, wo gglüüchtet hät.",
+"— Mäh — hät s liisli gsait. — Ich bin de Kiko. Bisch trurig, Wättli?",
+"— Ich bin müed — hät s Wättli gsait. — Aber ich cha nöd schlafe. Und hüt han ich gar nüt chöne mache. Nöd springe, nöd gumpe, nöd mit de Vreni spile.",
+"De Kiko hät sich i sini Wulle iigchuschlet.",
+"— Weisch werum? — hät er gsait. — Din Chörper isch wie e Taschelampe. Am Tag bruucht er s Liecht zum Springe, zum Gumpe, zum Spile. Und znacht, wänn du schlafsch, füllt er sich wider mit Liecht. Wänn du nöd schlafsch, sind d Batterie leer.",
+"S Wättli hät drüber nachetänkt.",
+"— Aber ich han d Nacht wöle gseh — hät s gsait.",
+"— D Nacht isch schön — hät de Kiko gsait. — Aber si ghört de Eule und de Grille. Für dich isch d Nacht zum Ruebe. Und weisch was? D Tröim sind au e Art, d Wält aazluege.",
+"Und dänn hät em de Kiko liisli es Versli gsunge:",
+"«Müedi Bei, jetzt dörfed s rueh,\nwarmi Wulle, deck mi zue,\nschweri Äugli, gönd scho zue,\nmorn chunnt d Sunne und spilt dezue.»",
+"— Nomal — hät s Wättli gfröget, scho mit ere langsame Stimm.",
+"«Müedi Bei, jetzt dörfed s rueh,…»",
+"D Bei vom Wättli sind weich worde.",
+"«…warmi Wulle, deck mi zue,…»",
+"Sin Chörper isch is weiche Strau iigsunke.",
+"«…schweri Äugli, gönd scho zue,…»",
+"D Auge sind zuegange.",
+"«…morn chunnt d Sunne und spilt dezue.»",
+"Und s Wättli hät gschlafe. Di ganz Nacht, ohni es einzigs Mal z verwache.",
+"Am Morge isch d Vreni in Stall cho.",
+"— Wättli! Springed mer?",
+"Und s Wättli isch gsprunge. Es isch so vill gsprunge, dass s drüümal um d Matte gsauset isch. Es isch mit eim Satz über de Zuun gumpet. Es hät mit de Vreni glachet, bis beidi rückwärts is Gras gheit sind.",
+"— Hüt bisch wider du! — hät d Vreni gsait und s umarmet.",
+"Und s Wättli hät gwüsst, werum.",
+"Jetzt bisch du draa. Dini Bei sind hüt au gsprunge. Dini Taschelampe mues sich au wider mit Liecht fülle.",
+"«Müedi Bei, jetzt dörfed s rueh,\nwarmi Wulle, deck mi zue,\nschweri Äugli, gönd scho zue,\nmorn chunnt d Sunne und spilt dezue.»",
+"Schnuuf eimal tüüf ii… zweimal… drüümal.",
+"Guet Nacht."
+],
+"audio": null,
+"marcas": null
+},
+"34": {
+"titulo": "S Äntli, wo z spoot cho isch",
+"licao": "jede hät sini Ziit",
+"paragrafos": [
+"Am Weiher vom Hof vom Herr Gerber, versteckt zwüsche de Binse, hät s es Näscht gha. Und im Näscht hät d Äntemueter sibe Eier usbrüetet.",
+"D Vreni, s Grosschind vom Herr Gerber, isch jede Tag nach de Schuel go luege. Si isch ganz still am Ufer ghocket, zum d Äntemueter nöd verschrecke, und hät d Eier zellt.",
+"— Eis, zwei, drüü, vier, füf, sächs, sibe — hät si liisli gsait. — Wänn schlüüfed sie?",
+"— Wänn sie parat sind — hät de Grosspapi gsait.",
+"Und amene Früeligsmorge, chrack! S erscht Ei isch ufgange. Es gääls Äntli isch usecho, nass und verstrublet, und hät pfiifelet. Dänn chrack, s zweit. Chrack, s dritt. Und bis am Abig sind sächs Äntli gschlüüft gsii, flauschig und gääl, und sind de Mueter im Gänsemarsch am Ufer naa gloffe.",
+"Aber s sibet Ei isch zue bliibe.",
+"Am nächschte Tag isch s immer na zue gsii.",
+"Und am übernächschte Tag au.",
+"D Äntemueter isch scho mit de sächs Äntli go schwümme. Und s sibet Ei isch ellei im Näscht gläge, still, wiiss, stumm.",
+"D Vreni hät sich Sorge gmacht.",
+"— Grosspapi, s letscht Ei schlüüft nöd. Isch es öppe kaputt?",
+"De Grosspapi hät s Ei aagluegt und mit de Schultere zuckt.",
+"— Mängisch bruuched di Letschte länger — hät er gsait. — Jede hät sini Ziit.",
+"Aber d Vreni isch nöd beruehigt gsii. I dere Nacht hät si nöd chöne schlafe, will si a das Ei hät müese tänke, ellei und chalt, während sini Gschwüschterti under em Flügel vo de Mueter schlafed.",
+"Si hät d Jagge über s Pyjama aagleit und isch mit ere Taschelampe zum Weiher.",
+"Und wo si det aacho isch, hät si es gääls Liechtli grad näbem Ei gseh. Es isch es Äntli gsii. Es blaus Äntli, so chlii wie e Nuss, mit emene gääle Schnabel und emene Buuch, wo gglüüchtet hät wie es Lämpli.",
+"— Gwaak — hät s liisli gsait. — Hoi Vreni. Ich bin de Kiko. Bisch au cho, zum em Ei Gsellschaft leischte?",
+"— Ja — hät d Vreni gsait. — Sini Gschwüschterti sind alli scho gschlüüft. Es isch z spoot.",
+"De Kiko hät sin warme Buuch as Ei gleint.",
+"— Z spoot im Vergliich zu was? — hät er gfröget.",
+"D Vreni hät nöd gwüsst, was säge.",
+"— Weisch — hät de Kiko gsait — d Bibeli schlüüfed amene Tag, d Äntli amene andere, d Schildchrotte na vill spöter. Es paar Chind laufed mit nüün Mönet, anderi mit füfzäh. Es paar lehred mit füfi läse, anderi mit sibni. Das isch kei Wettrenne. Jede chunnt, wänn er parat isch.",
+"D Vreni isch näbem Näscht abghocket. Si hät d Hand ganz vorsichtig uf s Ei gleit. Es isch warm gsii, wäge em Liecht vom Kiko.",
+"Und dänn hät si s gspürt.",
+"Tock.",
+"Öppis ganz Chliises, wo dinne klopfet.",
+"Tock. Tock.",
+"— Es bewegt sich! — hät si gflüschteret.",
+"Tock, tock, chrack!",
+"Es chliises Riissli isch cho. Dänn es chliises Schnäbeli. Dänn es nasses Chöpfli, mit schwarze, glänzige Äugli, wo is Liecht vo de Taschelampe blinzlet händ.",
+"Und mit emene letschte Stupf isch s sibet Äntli usem Ei cho. Es isch chliiner gsii als sini Gschwüschterti. Und es isch nöd gääl gsii. Es isch hellbruun gsii, mit emene wiisse Tüpfli uf em Chopf.",
+"— Piip — hät s gsait.",
+"D Vreni hät Träne i de Auge gha.",
+"— Hoi — hät si gsait. — Mir händ uf dich gwartet.",
+"D Äntemueter hät s Pfiifele ghört und isch grad cho z schwümme, mit de sächs Äntli hinedra. Si hät s sibet under de Flügel gno, zu sine Gschwüschterti. Und s bruune Äntli hät d Auge zuegmacht, schön warm, zmittst zwüsche allne.",
+"— Ich tauf s Gedult — hät d Vreni gsait.",
+"— Das isch en schöne Name — hät de Kiko gsait. — Und de richtig.",
+"D Vreni isch langsam hei, dur s nass Gras. Hinder ihre, am Weiher, isch s Liechtli vom Kiko zwüsche de Binse langsam usgange.",
+"Und du au, du muesch di nöd beeile. Du wachsch i dim Tempo, du lehrsch i dim Tempo, und alles isch guet.",
+"Schnuuf eimal tüüf ii… zweimal… drüümal.",
+"Det am Weiher schlafed sibe Äntli under em Flügel vo de Mueter. Und s chliinscht isch s wärmscht vo allne."
+],
+"audio": null,
+"marcas": null
+},
+"38": {
+"titulo": "D Ente und s Überraschigs-Ei",
+"licao": "di schöne Überraschige chömed mit Gedult",
+"paragrafos": [
+"Amene Morge isch d Ente Dora i ihrem Näscht am Weiher vom Hof verwachet und hät öppis gfunde, wo am Abig vorher na nöd det gsii isch.",
+"Es Ei.",
+"Aber es isch kes Äntenei gsii. Es isch vill grösser gsii. Vill runder. Und es hät bruuni Tüpfli gha, wie Märzetüpfli.",
+"— Wem ghört das Ei? — hät d Dora ganz verwunderet gfröget.",
+"Niemert hät s gwüsst. Es isch znacht eifach det gsii, wie verzauberet.",
+"Und de ganz Hof isch cho luege.",
+"— Es isch es Dinosaurierei! — hät s Eichle, s Söili, mit grosse Auge gsait. — Da chunnt en riisige Dino use und frisst de ganz Chabis!",
+"— So en Seich — hät d Rosa, d Chue, gsait. — Das isch es Straussenei. Ich han s im Fernseh vom Herr Gerber gseh. D Strauss händ riisigi Eier.",
+"— Es isch es Dracheei — hät de Fritz, s Müüsli, gsait und zitteret. — De chunnt use und spöit Füür.",
+"D Dora hät sich fescht Sorge gmacht. En Dino? En Strauss? En Drache?",
+"Aber s Ei isch det gläge, i ihrem Näscht, ganz ellei. Und d Nächt am Weiher sind chalt gsii.",
+"— Was es au isch — hät d Dora gsait —, es cha nöd i de Chälti bliibe.",
+"Und si isch druf ghocket.",
+"D Täg sind vergange. D Dora isch vo morgens bis abigs uf em Ei ghocket. Di andere Ente sind im Weiher gschwumme und händ grüeft:",
+"— Dora! Chumm go schwümme!",
+"— Ich cha nöd — hät si gsait. — Ich brüete.",
+"— Aber du weisch ja nöd emal, was es isch!",
+"— Nei — hät d Dora gsait. — Aber eines Tages weiss ich s.",
+"Eines Nachts, scho ganz müed, isch d Dora uf em Ei am Iinicke gsii, da isch es gääls Liechtli uf de Rand vom Näscht gsässe. Es isch es Äntli gsii. Blau, so chlii wie e Nuss, mit emene Buuch, wo gglüüchtet hät.",
+"— Gwaak — hät s gsait. — Ich bin de Kiko. Du hocksch scho vill Täg da, Dora.",
+"— Ja — hät d Dora gsait. — Mängisch tänk ich, ich hör uuf. Ich weiss nöd, öb s sich lohnt. Ich weiss nöd emal, was usechunnt.",
+"De Kiko hät sis Ohr as Ei gha und glost.",
+"— Los — hät er gsait.",
+"D Dora hät de Chopf as Ei gleint. Und si hät s ghört. Dinne, ganz liisli: bum-bum, bum-bum. Es chliises Härzli, wo schlaat.",
+"— Es läbt — hät si gflüschteret.",
+"— Ja — hät de Kiko gsait. — Und es isch fascht parat. Di schönschte Überraschige sind eso: sie bruuched Ziit. Aber wer mit Liebi wartet, gseht sie immer als Erschte.",
+"D Dora hät nöd ufghört.",
+"Und am nächschte Morge, wo d Sunne hinder de Bärge ufgange isch, hät mer ghört:",
+"Chrack.",
+"De ganz Hof isch cho z renne. S Eichle hät sich hinder de Rosa versteckt. De Fritz hät sich d Auge mit de Pfötli zuehebt.",
+"Chrack. Chrack. CHRACK!",
+"Und usem Ei isch cho…",
+"Kein Dino. Kein Strauss. Kein Drache.",
+"Es isch es Gänsli gsii. Grau und gääl, flauschig wie e Söiblueme, mit emene orange Schnabel und riisige, ungschickte Füess, wo übereinander gstolperet sind.",
+"S Gänsli hät umegluegt. Es hät d Dora gseh. Und gsait:",
+"— Mami!",
+"D Dora isch ganz still gsii. Dänn isch si voll öppis Warmem worde, vom Schnabel bis zu de Schwanzfädere.",
+"— Mami — hät si liisli nachegsait. — Ja. Das bin ich.",
+"Spöter händ sie alles usegfunde. S Ei isch usem Näscht vo de wilde Gäns grollt, wo i ere windige Nacht am Weiher verbiicho sind. Und es isch im Näscht vo de Dora glandet.",
+"Aber das hät nümme zellt. S Gänsli hät Pipo gheisse, und es isch de Dora überall naa gloffe. An Weiher, is Gras, is Näscht. Und won es gross worde isch, isch es vill grösser worde als sie. Aber es hät immer na am Flügel vo de Mueter gschlafe.",
+"— Hät sich s Warte glohnt? — hät de Kiko amene Mondabig gfröget.",
+"D Dora hät de Pipo aagluegt, wo riisig und ungschickt under ihrem Flügel gschlafe hät.",
+"— Ja — hät si gsait. — Es isch di schönscht Überraschig vo mim Läbe gsii.",
+"Und jetzt mach d Auge zue. Schnuuf eimal tüüf ii… zweimal… drüümal.",
+"Det am Weiher schlaft e chliini Ente mit emene grosse Gans under em Flügel. Und si isch ganz glücklich."
+],
+"audio": null,
+"marcas": null
 },
 "41": {
 "titulo": "De Bär, wo kei Winterschlaf hät wöle mache",
@@ -214,7 +481,9 @@ window.KIKO_TRAD["gsw"]={
 "Jetzt bisch du draa. Du verpassisch nüt. Morn isch alles na da und wartet uf dich.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Und schlaf schön warm, wie en Bär i sim Bau."
-]
+],
+"audio": null,
+"marcas": null
 },
 "62": {
 "titulo": "D Glogge vom Chalandamarz",
@@ -259,7 +528,54 @@ window.KIKO_TRAD["gsw"]={
 "Dusse isch de Schnee wiiter gschmolze, ganz langsam. Plitsch… plitsch… plitsch.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Tling… de Früelig chunnt. Guet Nacht."
-]
+],
+"audio": null,
+"marcas": null
+},
+"63": {
+"titulo": "D Alpufzug vo de Chüe",
+"licao": "jede hät sin Platz i de Herde",
+"paragrafos": [
+"Im Appizöll, wänn de Früelig z Änd gaht und de Schnee uf de obere Weide schmilzt, git s es Fäscht. D Chüe gönd z Alp, wo sie de Summer lang früsches Gras und Blueme frässed.",
+"Das heisst Alpufzug. Und es isch es wunderschöns Fäscht.",
+"D Senne händ rooti Hemmli aa, gääli Gilet und churzi Lederhose. D Chüe händ Blueme uf em Chopf und riisigi Glogge am Hals. Und alli zieched zäme de Bärgwäg ufe, eis hinder em andere, mit Glogge und Gsang.",
+"Uf em Hof vo de Familie vo de Seraina hät s es Chälbli gha, wo Brünneli gheisse hät. Es isch hellbruun gsii, mit emene wiisse Stärn uf de Stirn. Es isch i dem Winter uf d Wält cho. Und es isch s erscht Mal gsii, dass s z Alp gaht.",
+"S Brünneli isch mega ufgregt gsii.",
+"— Ich wott zvorderscht gaa! — hät s gsait. — Ich wott di Erscht sii!",
+"Aber zvorderscht isch immer d Bella gloffe. D Bella isch di eltscht und gschiidscht Chue vo de Herde gsii. Si hät di gröscht Glogge vo allne gha, mit emene bestickte Band, und hät de Wäg mit zuene Auge kännt.",
+"— Du gahsch zhinderscht — hät s Mami vom Brünneli gsait. — Mit de Chälbli.",
+"— Zhinderscht isch langwiilig — hät s Brünneli gsait. — Mer gseht gar nüt!",
+"Am Abig vor em Alpufzug isch d Seraina in Stall, zum de Tier Guet Nacht säge. Und si hät s Brünneli wach gfunde, am Motze.",
+"Uf de Chrippe isch es gääls Liechtli gsii. Es blaus Chüeli, so chlii wie e Nuss, mit wiisse Fläcke und emene Buuch, wo gglüüchtet hät.",
+"— Muuh — hät s gsait. — Ich bin de Kiko. Morn gang ich au ufe. Werum bisch tämpig, Brünneli?",
+"— Will ich zhinderscht mues — hät s Chälbli gsait. — Ich wott zvorderscht, wie d Bella.",
+"De Kiko hät glächlet.",
+"— Morn luegemer di ganz Herde aa. Und dänn redemer.",
+"Früe am Morge, d Sunne isch na nöd ufgange gsii, isch de Hof mit de Glogge verwachet. Dlang, dlong, dlang.",
+"D Herde hät sich in e Reihe gstellt. Und hät aagfange ufelaufe.",
+"Zvorderscht isch de Senn gloffe und hät es Jodel gsunge, wo dur d Bärge ghallt hät. «Holadiriho!» Und hinder ihm d Bella, mit de grosse Glogge. DLONG. DLONG.",
+"De Kiko und s Brünneli sind zhinderscht gloffe. Aber de Kiko isch hin und her gfloge und hät verzellt.",
+"— Lueg, Brünneli. Di erscht isch d Bella. Si kännt de Wäg. Ohni sie würd sich d Herde verlaufe.",
+"— Di zweit und di dritt sind di stärchschte. Sie mached de Wäg frei, wänn s Schnee oder Stei hät.",
+"— Die i de Mitti sind d Müettere. Sie sind i de Mitti, dass sie gschützt sind und nöch bi allne.",
+"— Und di letschte sind d Chälbli. Sie gönd hine, zum de Wäg lehre, und luegt de Grosse zue.",
+"— Und hinder de Chälbli? — hät s Brünneli gfröget.",
+"— De Sennehund und d Seraina — hät de Kiko gsait. — Dass keis verlore gaht. Jedi hät ihre Platz. Und alli Plätz sind wichtig.",
+"S Brünneli isch still gsii und hät studiert.",
+"De Wäg isch ufe gange. Und ufe. Sie sind dur Tannewälder cho. Über iischalti Bächli. Über Matte volle gääle, blaue und wiisse Blueme. D Lüüt i de Dörfer sind vor d Tür cho go luege und händ gwunke.",
+"Zmittst im Ufstiig isch s Brünneli uf emene Stei usgrutscht. Aber sofort isch sis Mami, wo vorne gloffe isch, stoh bliibe und hät gwartet. Und d Seraina, wo hine cho isch, hät em mit emene Streichle ufghulfe.",
+"— Gsehsch? — hät de Kiko gsait. — Zhinderscht bisch nie ellei. Du bisch gschützt vo dene vorne und vo dene hine.",
+"Und am Mittag sind sie aacho.",
+"D Alp isch de schönscht Ort gsii, wo s Brünneli je gseh hät. Grüens, weichs Gras, so wiit mer luege cha. Blueme i allne Farbe. E Holzhütte mit emene Steidach. Und rundume di riisige Bärge, mit na es bitzli Schnee uf de Spitze.",
+"D Bella isch stoh bliibe und hät de Chopf abe zum Frässe. D Herde hät sich uf de Weid verteilt. Und s Brünneli isch gsprunge, gumpet und hät sich im früsche Gras gwälzt.",
+"Am Abig händ sich d Chüe zäme uf d Weid gleit, under de Stärne. D Bella vorne, d Müettere i de Mitti, d Chälbli a d Müettere gchuschlet.",
+"— Kiko — hät s Brünneli gsait und gäänet. — Min Platz isch ja doch guet.",
+"— Es isch din Platz — hät de Kiko gsait. — Und eines Tages, wänn du gross und gschiid bisch, gahsch du zvorderscht. Aber jetzt bisch s Chälbli. Und das isch au schön.",
+"Schnuuf eimal tüüf ii… zweimal… drüümal.",
+"Dlang… dlong… det obe uf de Alp lüüted d Glogge ganz liisli. Guet Nacht."
+],
+"audio": null,
+"marcas": null
 },
 "65": {
 "titulo": "D Larve vo de Fasnacht",
@@ -300,7 +616,9 @@ window.KIKO_TRAD["gsw"]={
 "— Hinder de Larve simmer alli Fründe — hät er gflüschteret.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Tum-tum-tum, mached d Trummle wiit weg, immer liisliger. Guet Nacht."
-]
+],
+"audio": null,
+"marcas": null
 },
 "67": {
 "titulo": "S Fondue vo de Familie",
@@ -350,7 +668,9 @@ window.KIKO_TRAD["gsw"]={
 "— Am Tisch hät s immer für alli Platz — hät de Kiko gflüschteret. — Mer mues nur d Stüel zämerücke.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Und tröim vomene volle, warme Tisch, wo s immer na Platz hät für eine meh."
-]
+],
+"audio": null,
+"marcas": null
 },
 "69": {
 "titulo": "Mit em Schlitte de Hang ab",
@@ -399,7 +719,9 @@ window.KIKO_TRAD["gsw"]={
 "Und won si is Bett isch, hät si de Schlitte immer na gspürt rutsche.",
 "Schnuuf eimal tüüf ii… zweimal… drüümal.",
 "Eis… zwei… drüü… und jetzt, ganz langsam, lass di in Schlaf ine rutsche. Guet Nacht."
-]
+],
+"audio": null,
+"marcas": null
 },
 "91": {
 "titulo": "De Stärn zoberscht uf em Christbaum",
@@ -437,7 +759,9 @@ window.KIKO_TRAD["gsw"]={
 "A dem Abig isch d Lena früeh is Bett. Dur d Türe, wo es Spältli offe gsi isch, hät mer de Stärn gseh lüüchte, chrumm und goldig.",
 "Si hät d Decki bis as Chini ufezoge. Si hät tüüf iigschnuufet, eimal… zweimal… drüümal.",
 "Und det i de Stube, versteckt zwüsched de Äscht, hät es chlises Glüehwürmli sis Liecht usgmacht und isch au iigschlafe."
-]
+],
+"audio": null,
+"marcas": null
 },
 "92": {
 "titulo": "D erscht Schneeflocke",
@@ -476,7 +800,9 @@ window.KIKO_TRAD["gsw"]={
 "D Anna isch zrugg is Bett. Si hät d Decki bis as Chini ufezoge und is Fänschter gluegt, bis ihri Auge schwär worde sind.",
 "Dusse hät s wiiter gschneit, wiiss und ruehig, und s ganz Dorf zuedeckt.",
 "Und am Glas hät e chlini Flocke mit emene chrumme Arm ere zuegwunke, bis si iigschlafe isch."
-]
+],
+"audio": null,
+"marcas": null
 },
 "93": {
 "titulo": "S Gschänk, wo niemer gseh hät",
@@ -515,7 +841,9 @@ window.KIKO_TRAD["gsw"]={
 "De Tomas isch müed und glücklich is Bett. Dusse im Schnee sind jetzt zwei Fuessstapfe-Wäg gsi: grossi und chlini, nebedenand.",
 "Er hät tüüf iigschnuufet, eimal… zweimal… drüümal.",
 "Und am Fänschter isch s Liechtli vom Kiko langsam usgange, wie wänn s guet Nacht säge würd."
-]
+],
+"audio": null,
+"marcas": null
 },
 "95": {
 "titulo": "S Eseli vom Samichlaus",
@@ -555,7 +883,9 @@ window.KIKO_TRAD["gsw"]={
 "A dem Abig isch d Nina mit em Seckli näbem Chüssi iigschlafe, und im Zimmer hät s nach Mandarindli gschmöckt.",
 "Si hät tüüf iigschnuufet, eimal… zweimal… drüümal.",
 "Und si hät vo emene Eseli mit lange Ohre tröimt, wo wieder probiert, es Versli z lerne."
-]
+],
+"audio": null,
+"marcas": null
 },
 "96": {
 "titulo": "D Cherze vom Advänt",
@@ -594,7 +924,9 @@ window.KIKO_TRAD["gsw"]={
 "A dem Abig hät s Mami d Cherze vorsichtig usblase, eini nach de andere. D Clara isch is Bett, ohni z frage, wie lang s no gaht.",
 "Si hät d Decki bis as Chini ufezoge. Si hät tüüf iigschnuufet, eimal… zweimal… drüümal.",
 "Und si isch iigschlafe, am liisli Singe, immer langsamer: eis Liechtli… zwei Liechtli… drü…"
-]
+],
+"audio": null,
+"marcas": null
 },
 "97": {
 "titulo": "De Grittibänz, wo de Schnee hät wöle gseh",
@@ -634,7 +966,9 @@ window.KIKO_TRAD["gsw"]={
 "Aber ich glaub, er hät rächt.",
 "Und jetzt, won ich mini Gschicht verzellt ha, ruen ich mich uus. Mach du au d Auge zue. Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht. Vom Grittibänz, wo de Schnee gseh hät."
-]
+],
+"audio": null,
+"marcas": null
 },
 "98": {
 "titulo": "S Christkind, wo sich im Schnee verloffe hät",
@@ -670,7 +1004,9 @@ window.KIKO_TRAD["gsw"]={
 "De Kiko isch langsam heigfloge, mit emene warme Büüchli.",
 "Und du au. Kuschle di guet ii. Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Det im Wald, under em ruehige Schnee, schlafed scho en Uhu und es Glüehwürmli, nebedenand, uf emene hohe Ascht."
-]
+],
+"audio": null,
+"marcas": null
 },
 "99": {
 "titulo": "De Dreikönigskuchen vo de Grossmami",
@@ -707,7 +1043,9 @@ window.KIKO_TRAD["gsw"]={
 "D Beatrice hät glächlet. De Heiwehstei isch nümme so schwer gsii.",
 "Si hät d Decki bis as Chinn zoge. Si hät eimal tüüf iigschnuufet… zweimal… drüümal.",
 "Und isch iigschlafe und hät tröimt vo zwei Chuchine, eini i de Stadt und eini i de Bärge, mit em gliiche Liecht aa und em gliiche Duft i de Luft."
-]
+],
+"audio": null,
+"marcas": null
 },
 "100": {
 "titulo": "Di hellscht Nacht vom Jahr",
@@ -735,7 +1073,9 @@ window.KIKO_TRAD["gsw"]={
 "Und jetzt bisch du dra. Mach d Auge zue. Tänk a öpper, wo du ganz fescht gärn häsch. Isch er nöch oder wiit ewäg? Das spielt kei Rolle. Ihr lueged de gliich Stärn aa.",
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht. Schöni Wiehnachte."
-]
+],
+"audio": null,
+"marcas": null
 },
 "101": {
 "titulo": "D Schoggi-Marmite vo de Escalade",
@@ -775,7 +1115,9 @@ window.KIKO_TRAD["gsw"]={
 "A dem Abig isch d Léa mit emene bitzeli Schoggi im Muulegge iigschlafe. Dusse i de Altstadt händ di alte Muure au gschlafe. Und d Glogge sind still gsi.",
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "D Stadt isch grettet. D Suppe isch im Chessel. Und du chasch ruehig schlafe."
-]
+],
+"audio": null,
+"marcas": null
 },
 "102": {
 "titulo": "D Silvesterchläuse vo Appezell",
@@ -820,7 +1162,9 @@ window.KIKO_TRAD["gsw"]={
 "D Fiona isch wieder is Bett, schön warm.",
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Und wünsch du au öpperem, wo du gärn häsch, öppis Schöns. Ganz liisli. Ooo… uuu… guet Nacht. Und es guets Neus."
-]
+],
+"audio": null,
+"marcas": null
 },
 "103": {
 "titulo": "De Bärzelistag",
@@ -863,7 +1207,9 @@ window.KIKO_TRAD["gsw"]={
 "— Das stimmt — hät de Kiko gsait. — Und d Angscht wird ganz chlii, wänn mer guet aneluegt.",
 "Ich han gäänet. S Strau hät mi am Ohr gchützlet.",
 "Mach du au d Auge zue. Dusse falled d Schneeflöckli langsam uf s Dorf, und d Bärzeli sind scho go schlafe, müed vom vile Tanze. Guet Nacht."
-]
+],
+"audio": null,
+"marcas": null
 },
 "201": {
 "titulo": "D Babi und d Stärnli-Löckli",
@@ -901,7 +1247,9 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht, Babi. Das isch s erscht Abentüür vo de Babi mit em Kiko gsi. Morn gahts wiiter."
 ],
-"serie": "Babi"
+"serie": "Babi",
+"audio": null,
+"marcas": null
 },
 "202": {
 "titulo": "D Karoline und de Stärn im Garte",
@@ -939,7 +1287,41 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht, Karoline. Das isch s erscht vo vielne Abentüür mit em Kiko gsi."
 ],
-"serie": "Karoline"
+"serie": "Karoline",
+"audio": "audio/gsw/h202.mp3?v=1",
+"marcas": [
+0.6,
+18.59,
+23.47,
+41.36,
+44.44,
+50.95,
+63.33,
+72.59,
+83.68,
+103.77,
+117.31,
+120.65,
+130.42,
+141.73,
+147.2,
+163.02,
+168.74,
+174.37,
+191.9,
+204.6,
+207.64,
+213.6,
+229.6,
+238.41,
+250.27,
+257.03,
+265.94,
+276.57,
+288.86,
+295.2,
+303.95
+]
 },
 "203": {
 "titulo": "De Balu, de Wächter vo de Nacht",
@@ -980,7 +1362,9 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal. Ich halte Wach für dich.",
 "Guet Nacht. Underschribe: Balu, Wächter vo de Nacht. Morn gits meh Runde."
 ],
-"serie": "Balu"
+"serie": "Balu",
+"audio": null,
+"marcas": null
 },
 "204": {
 "titulo": "D Nase vo de Maria",
@@ -1019,7 +1403,9 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht, Maria, Detektivin mit de lange Ohre. Dini Nase wird no vill Rätsel löse."
 ],
-"serie": "Maria"
+"serie": "Maria",
+"audio": null,
+"marcas": null
 },
 "205": {
 "titulo": "De Wini und de Mond im Schüsseli",
@@ -1058,7 +1444,9 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal.",
 "Guet Nacht, Wini. Morn znacht chunnt de Mond wieder. Und de Kiko au."
 ],
-"serie": "Wini"
+"serie": "Wini",
+"audio": null,
+"marcas": null
 },
 "206": {
 "titulo": "D Maggie und d Wolke, wo nöd händ wöle schlafe",
@@ -1094,6 +1482,8 @@ window.KIKO_TRAD["gsw"]={
 "Schnuuf tüüf ii, eimal… zweimal… drüümal. Wie d Maggie.",
 "Guet Nacht, Maggie. Det obe warted d Wolke scho uf dich, für s nächscht Abentüür."
 ],
-"serie": "Maggie"
+"serie": "Maggie",
+"audio": null,
+"marcas": null
 }
 };

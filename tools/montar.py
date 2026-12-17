@@ -27,6 +27,12 @@ for d in sorted(glob.glob('historias/*/')):
         assert len(paras)==len(o['paragrafos']),(f,len(paras),len(o['paragrafos']))
         e={'titulo':fm['titulo'],'licao':fm['licao'],'paragrafos':paras}
         if fm.get('serie'): e['serie']=fm['serie']
+        # áudio gravado nesta língua: audio/<língua>/h<id>.mp3 + .json (início de cada parágrafo, em segundos)
+        a='audio/%s/h%d'%(lg,fm['id'])
+        if os.path.exists(a+'.mp3'):
+            e['audio']=a+'.mp3?v=1'; e['marcas']=json.load(open(a+'.json')) if os.path.exists(a+'.json') else None
+            if e['marcas']: assert len(e['marcas'])==len(paras),(f,'marcas')
+        else: e['audio']=None; e['marcas']=None
         tr[fm['id']]=e
     js='// Gerado por tools/montar.py a partir de historias/'+lg+'/*.md. Não editar à mão.\nwindow.KIKO_TRAD=window.KIKO_TRAD||{};\nwindow.KIKO_TRAD['+json.dumps(lg)+']='+json.dumps(tr,ensure_ascii=False,indent=0)+';\n'
     open('historias-'+lg+'.js','w').write(js); print(lg,len(tr),'traduzidas')
