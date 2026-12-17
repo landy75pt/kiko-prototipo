@@ -321,7 +321,7 @@ const MELODIA = [
 ];
 const ACORDES = { C:['C3','G3','C4','E4','G4'], G:['G2','D4','G3','B3','D4'], G7:['G2','F4','G3','B3','D4'] };
 function freq(n){ const i={C:-9,D:-7,E:-5,F:-4,G:-2,A:0,B:2}[n[0]]; return 440*Math.pow(2,(i+12*(+n[1]-4))/12); }
-const ESCURO_INI = 16, ESCURO_DUR = 20;
+const ESCURO_INI = 16, ESCURO_DUR = 34;
 function notasCancao(){
   // [frequência, início em s, força]: melodia + baixo e arpejo suave do acorde, como num cilindro de caixinha de música
   const notas=[]; let t=0; const tempo=.46, fim=ESCURO_INI+ESCURO_DUR;
@@ -399,7 +399,7 @@ function tocarCancao(){
   seco.connect(mestre); molhado.connect(mestre); mestre.connect(AC.destination);
   // volume acompanha a luz: cheio até o ecrã começar a escurecer, depois desce até ao silêncio em 20 s
   const t0=AC.currentTime+.3, V=.5, curva=new Float32Array(64);
-  for(let i=0;i<64;i++){ const p=i/63; curva[i]=V*Math.pow(1-p,2.2)+.0001; }
+  for(let i=0;i<64;i++){ const p=i/63; curva[i]=V*Math.pow(1-p,1.3)+.0001; }
   mestre.gain.setValueAtTime(V,t0);
   mestre.gain.setValueCurveAtTime(curva,t0+ESCURO_INI,ESCURO_DUR);
   fonte.start(t0); fonte.stop(t0+ESCURO_INI+ESCURO_DUR+.5);
