@@ -283,7 +283,7 @@ function fimHistoria(){
     const linhas = $$('#letra p');
     linhas.forEach((l,i)=> setTimeout(()=> atual==='historia' && l.classList.add('ve'), 1500 + i*3200));
     if(S.cancao) tocarCancao();
-    setTimeout(()=> atual==='historia' && $('#escuro').classList.add('ativo'), 16000);
+    setTimeout(()=> atual==='historia' && $('#escuro').classList.add('ativo'), ESCURO_INI*1000 + 300);
   }, 1200);
 }
 $('#escuro').onclick = () => $('#escuro').classList.remove('ativo');
@@ -308,6 +308,7 @@ function neve(on){
 /* ---------- canção do Kiko (caixinha de música, melodia «Schlaf, Chindli, schlaf») ---------- */
 let AC=null, cancaoNos=[];
 function desbloquearSom(){ try{ if(!AC){ AC=new (window.AudioContext||window.webkitAudioContext)(); } if(AC.state==='suspended') AC.resume();
+  setTimeout(()=>{ try{ if(!bufCaixinha) bufCaixinha=sintetizarCaixinha(); }catch(e){} }, 1500);
   const b=AC.createBuffer(1,1,22050), s=AC.createBufferSource(); s.buffer=b; s.connect(AC.destination); s.start(0);}catch(e){} }
 const N = {C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392.00,A4:440.00,C5:523.25};
 const MELODIA = [ // [nota, tempos]
@@ -315,27 +316,72 @@ const MELODIA = [ // [nota, tempos]
   ['F4',1],['F4',1],['D4',1],['D4',1],['F4',1],['F4',1],['D4',2], ['E4',1],['E4',1],['C4',1],['C4',1],['E4',1],['E4',1],['C4',2],
   ['G4',1],['E4',1],['G4',1],['E4',2], ['G4',1],['G4',1],['F4',1],['E4',1],['D4',1],['D4',1],['C4',3]
 ];
+// Som de caixinha de música de corda: cada nota é uma lamela metálica (parciais inarmónicos que se apagam depressa,
+// um «tic» no ataque e um ligeiro batimento), com sala suave. Ao escurecer o ecrã (16 s → 36 s) a música abranda,
+// como a corda a acabar, e o volume desce até ao silêncio ao mesmo ritmo da luz.
+const ESCURO_INI = 16, ESCURO_DUR = 20;
+function notasCancao(){
+  const notas=[]; let t=0, tempo=.5;
+  const dentroFim = s => Math.max(0, Math.min(1, (s-ESCURO_INI)/ESCURO_DUR));
+  for(let rep=0; rep<3 && t<ESCURO_INI+ESCURO_DUR; rep++){
+    for(const [n,d] of MELODIA){
+      if(t>ESCURO_INI+ESCURO_DUR) break;
+      notas.push([N[n]*4, t, 1]);                        // melodia duas oitavas acima (C6…)
+      if(d>=2) notas.push([N[n]*2, t+.02, .35]);         // nota longa: oitava de baixo, como nas caixinhas
+      const p=dentroFim(t); t += d*tempo*(1 + 0.9*p*p);   // abranda devagar, como a corda a acabar
+    }
+    t += tempo*2;
+  }
+  return notas;
+}
+function sintetizarCaixinha(){
+  const sr=AC.sampleRate, notas=notasCancao();
+  const dur=Math.min(ESCURO_INI+ESCURO_DUR+2, notas[notas.length-1][1]+3);
+  const buf=AC.createBuffer(2, Math.ceil(dur*sr), sr), L=buf.getChannelData(0), R=buf.getChannelData(1);
+  // parciais de uma lamela: [razão, amplitude, tempo de queda em s]
+  const PARC=[[1,1,1.4],[1.0025,.45,1.2],[2.76,.18,.35],[5.40,.12,.14],[8.93,.05,.06]];
+  let semente=7; const rnd=()=> (semente=(semente*16807)%2147483647)/2147483647-.5;
+  for(const [f0,t0,vol] of notas){
+    const i0=Math.floor(t0*sr), n=Math.min(Math.floor(2.6*sr), L.length-i0);
+    const pan=.5+ (Math.log2(f0/1046)*.25);              // agudos um pouco à direita
+    for(const [r,a,tau] of PARC){
+      const f=f0*r; if(f>sr*.45) continue;
+      const w=2*Math.PI*f/sr, k=Math.exp(-1/(tau*sr)), amp=a*vol*.22, np=Math.min(n, Math.floor(tau*5*sr));
+      const c2=2*Math.cos(w), gl=1.15-pan, gr=.85+pan; let y1=0, y2=-Math.sin(w), e=amp;   // seno recursivo (rápido)
+      for(let i=0;i<np;i++){
+        const y=c2*y1-y2; y2=y1; y1=y;
+        const v=y*e*(i<60 ? i/60 : 1); e*=k;
+        L[i0+i]+=v*gl; R[i0+i]+=v*gr;
+      }
+    }
+    const nc=Math.floor(.004*sr);                         // «tic» do pino a tocar na lamela
+    let ant=0; for(let i=0;i<nc && i0+i<L.length;i++){ const x=rnd(), hp=x-ant; ant=x; const v=hp*.05*vol*(1-i/nc); L[i0+i]+=v; R[i0+i]+=v; }
+  }
+  let pico=0; for(let i=0;i<L.length;i++){ pico=Math.max(pico,Math.abs(L[i]),Math.abs(R[i])); }
+  const g=pico>0 ? .85/pico : 1; for(let i=0;i<L.length;i++){ L[i]*=g; R[i]*=g; }
+  return buf;
+}
+function salaSuave(){
+  const sr=AC.sampleRate, n=Math.floor(1.6*sr), ir=AC.createBuffer(2,n,sr);
+  for(let c=0;c<2;c++){ const d=ir.getChannelData(c); for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3); }
+  const cv=AC.createConvolver(); cv.buffer=ir; return cv;
+}
+let bufCaixinha=null;
 function tocarCancao(){
   if(!AC) return; pararCancao();
-  const mestre=AC.createGain(); mestre.gain.value=.22; mestre.connect(AC.destination);
-  const eco=AC.createDelay(); eco.delayTime.value=.32; const fb=AC.createGain(); fb.gain.value=.28;
-  eco.connect(fb); fb.connect(eco); eco.connect(mestre);
+  if(!bufCaixinha) bufCaixinha=sintetizarCaixinha();
+  const mestre=AC.createGain(), seco=AC.createGain(), molhado=AC.createGain(), sala=salaSuave();
+  seco.gain.value=1; molhado.gain.value=.22;
+  const fonte=AC.createBufferSource(); fonte.buffer=bufCaixinha;
+  fonte.connect(seco); fonte.connect(sala); sala.connect(molhado);
+  seco.connect(mestre); molhado.connect(mestre); mestre.connect(AC.destination);
+  // volume acompanha a luz: cheio até o ecrã começar a escurecer, depois desce até ao silêncio em 20 s
+  const t0=AC.currentTime+.3, V=.5, curva=new Float32Array(64);
+  for(let i=0;i<64;i++){ const p=i/63; curva[i]=V*Math.pow(1-p,2.2)+.0001; }
+  mestre.gain.setValueAtTime(V,t0);
+  mestre.gain.setValueCurveAtTime(curva,t0+ESCURO_INI,ESCURO_DUR);
+  fonte.start(t0); fonte.stop(t0+ESCURO_INI+ESCURO_DUR+.5);
   cancaoNos=[mestre];
-  let t=AC.currentTime+.3; const tempo=.62;
-  for(let rep=0; rep<2; rep++){
-    for(const [n,d] of MELODIA){
-      const f=N[n];
-      [[1,1],[2,.25],[3,.08]].forEach(([m,g])=>{
-        const o=AC.createOscillator(), ga=AC.createGain();
-        o.type='sine'; o.frequency.value=f*m*2; // uma oitava acima: som de caixinha
-        ga.gain.setValueAtTime(0,t); ga.gain.linearRampToValueAtTime(g,t+.01); ga.gain.exponentialRampToValueAtTime(.0008,t+1.8);
-        o.connect(ga); ga.connect(mestre); ga.connect(eco); o.start(t); o.stop(t+1.9);
-      });
-      t+=d*tempo;
-    }
-    t+=tempo*2;
-  }
-  mestre.gain.setValueAtTime(.22, t-6); mestre.gain.linearRampToValueAtTime(.0001, t+1);
 }
 function pararCancao(){ cancaoNos.forEach(n=>{ try{ n.gain.cancelScheduledValues(0); n.gain.value=0; n.disconnect(); }catch(e){} }); cancaoNos=[]; }
 
@@ -370,5 +416,5 @@ $('#planos').addEventListener('click', e=>{ const b=e.target.closest('.plano .bt
 /* ---------- arranque ---------- */
 if(S.iniciou) $('#amigoMini').src=img(S.amigo);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.KIKO = {ir, abrirHistoria, fimHistoria, S}; // para testes
+window.KIKO = {ir, abrirHistoria, fimHistoria, S, sintetizarCaixinha, desbloquearSom, ESCURO_INI, ESCURO_DUR}; // para testes
 })();
