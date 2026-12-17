@@ -308,7 +308,7 @@ function neve(on){
 /* ---------- canção do Kiko (caixinha de música, melodia «Schlaf, Chindli, schlaf») ---------- */
 let AC=null, cancaoNos=[];
 function desbloquearSom(){ try{ if(!AC){ AC=new (window.AudioContext||window.webkitAudioContext)(); } if(AC.state==='suspended') AC.resume();
-  setTimeout(()=>{ try{ if(!bufCaixinha) bufCaixinha=sintetizarCaixinha(); }catch(e){} }, 1500);
+  setTimeout(()=>{ try{ carregarCaixinhaReal(); }catch(e){} }, 1500);
   const b=AC.createBuffer(1,1,22050), s=AC.createBufferSource(); s.buffer=b; s.connect(AC.destination); s.start(0);}catch(e){} }
 // Melodia «Schlaf, Chindli, schlaf» (Reichardt), em Dó: mi ré ré dó / dó mi sol sol fá fá mi / ...
 // [nota da melodia, duração em tempos, acorde]
@@ -382,13 +382,19 @@ function salaSuave(){
   for(let c=0;c<2;c++){ const d=ir.getChannelData(c); for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3); }
   const cv=AC.createConvolver(); cv.buffer=ir; return cv;
 }
-let bufCaixinha=null;
+let bufCaixinha=null, bufReal=null, aCarregarReal=false;
+// gravação montada com notas de uma caixinha de música verdadeira (audio/caixinha.mp3); o sintetizador fica só de reserva
+function carregarCaixinhaReal(){
+  if(bufReal||aCarregarReal||!AC) return; aCarregarReal=true;
+  fetch('audio/caixinha.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(ab=>new Promise((ok,ko)=>AC.decodeAudioData(ab,ok,ko)))
+    .then(b=>{ bufReal=b; }).catch(()=>{ aCarregarReal=false; });
+}
 function tocarCancao(){
   if(!AC) return; pararCancao();
-  if(!bufCaixinha) bufCaixinha=sintetizarCaixinha();
+  if(!bufReal && !bufCaixinha) bufCaixinha=sintetizarCaixinha();
   const mestre=AC.createGain(), seco=AC.createGain(), molhado=AC.createGain(), sala=salaSuave();
-  seco.gain.value=1; molhado.gain.value=.22;
-  const fonte=AC.createBufferSource(); fonte.buffer=bufCaixinha;
+  seco.gain.value=1; molhado.gain.value=bufReal ? .08 : .22;
+  const fonte=AC.createBufferSource(); fonte.buffer=bufReal||bufCaixinha;
   fonte.connect(seco); fonte.connect(sala); sala.connect(molhado);
   seco.connect(mestre); molhado.connect(mestre); mestre.connect(AC.destination);
   // volume acompanha a luz: cheio até o ecrã começar a escurecer, depois desce até ao silêncio em 20 s
@@ -432,5 +438,5 @@ $('#planos').addEventListener('click', e=>{ const b=e.target.closest('.plano .bt
 /* ---------- arranque ---------- */
 if(S.iniciou) $('#amigoMini').src=img(S.amigo);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.KIKO = {ir, abrirHistoria, fimHistoria, S, sintetizarCaixinha, notasCancao, desbloquearSom, ESCURO_INI, ESCURO_DUR}; // para testes
+window.KIKO = {ir, abrirHistoria, fimHistoria, S, sintetizarCaixinha, notasCancao, desbloquearSom, carregarCaixinhaReal, temReal:()=>!!bufReal, ESCURO_INI, ESCURO_DUR}; // para testes
 })();
