@@ -129,7 +129,7 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .letra p{margin:4px 0;font-size:19px;font-style:italic;color:var(--creme);opacity:0;transition:opacity 2.2s}
 .letra p.ve{opacity:.92}
 .bn-botoes{margin-top:26px;opacity:.55}
-.escuro{position:absolute;inset:0;z-index:5;background:#02030a;opacity:0;pointer-events:none;transition:opacity 34s linear}
+.escuro{position:absolute;inset:0;z-index:5;background:#02030a;opacity:0;pointer-events:none;transition:opacity 25s linear}
 .escuro.ativo{opacity:.9}
 
 /* PORTA */
