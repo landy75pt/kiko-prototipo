@@ -1,7 +1,7 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.2.1 · 16.12.2026';
+const VERSAO = '2.3.0 · 17.12.2026';
 const H = window.KIKO_HISTORIAS || [];
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
@@ -11,6 +11,38 @@ const CHAVE = 'kiko.app.v2';
 const S = Object.assign({amigo:'cao', nome:'', ritmo:'1', letra:'m', cancao:true, amigoHist:true, plano:'biblioteca', vistas:{}, iniciou:false},
   JSON.parse(localStorage.getItem(CHAVE) || '{}'));
 const guardar = () => localStorage.setItem(CHAVE, JSON.stringify(S));
+
+/* ---------- línguas ---------- */
+const LINGUAS = window.KIKO_LINGUAS, TX = window.KIKO_T;
+if(!S.lingua || !TX[S.lingua]){ const n=(navigator.language||'pt').toLowerCase();
+  S.lingua = n.startsWith('fr') ? 'fr' : n.startsWith('it') ? 'it' : n.startsWith('en') ? 'en' : 'pt-PT'; }
+const TRAD = window.KIKO_TRAD = window.KIKO_TRAD || {};
+function t(k, v){ let x = (TX[S.lingua]||TX['pt-PT'])[k]; if(x===undefined) x = TX['pt-PT'][k];
+  if(v && typeof x==='string') for(const i in v) x = x.replace('{'+i+'}', v[i]); return x; }
+// história na língua escolhida (as cenas e imagens são sempre as do original)
+function hl(h){ if(S.lingua==='pt-PT') return h; const tr=(TRAD[S.lingua]||{})[h.id]; return tr ? Object.assign({}, h, tr) : null; }
+function disponiveis(){ return H.map(hl).filter(Boolean); }
+const carregadas = {'pt-PT':true};
+function carregarLingua(l, depois){
+  if(carregadas[l]) return depois && depois();
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=23';
+  sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
+  document.head.appendChild(sc);
+}
+function aplicarLingua(){
+  document.documentElement.lang = S.lingua;
+  $$('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+  $$('[data-tp]').forEach(e => e.placeholder = t(e.dataset.tp));
+  $$('[data-ta]').forEach(e => e.setAttribute('aria-label', t(e.dataset.ta)));
+  $('#letra').innerHTML = t('letra').map(l=>`<p>${l}</p>`).join('');
+  $('#linguas').innerHTML = LINGUAS.map(l=>`<button data-l="${l.id}" class="${l.id===S.lingua?'sel':''}">${l.nome}</button>`).join('');
+  $('#pLingua').innerHTML = LINGUAS.map(l=>`<option value="${l.id}"${l.id===S.lingua?' selected':''}>${l.nome}</option>`).join('');
+  $('#grelhaAmigos').innerHTML = '';
+}
+function mudarLingua(l){
+  S.lingua=l; guardar(); aplicarLingua();
+  carregarLingua(l, () => { if(atual==='biblioteca') desenharBiblioteca(); if(atual==='amigo') desenharAmigos(); });
+}
 
 const AMIGOS = [
   ['cao','Cão'],['gato','Gato'],['coelho','Coelho'],['rato','Rato'],['cavalo','Cavalo'],['mocho','Mocho'],
@@ -88,7 +120,7 @@ function desenharAmigos(){
   escolha = S.amigo;
   const g = $('#grelhaAmigos');
   if(!g.childElementCount){
-    g.innerHTML = AMIGOS.map(([id,n]) => `<button class="amigo-op" data-a="${id}"><img src="${img(id)}" alt="" loading="lazy"><span>${n}</span></button>`).join('');
+    g.innerHTML = AMIGOS.map(([id]) => `<button class="amigo-op" data-a="${id}"><img src="${img(id)}" alt="" loading="lazy"><span>${t('amigos')[id]}</span></button>`).join('');
     g.onclick = e => { const b=e.target.closest('.amigo-op'); if(!b) return; escolha=b.dataset.a; marcarAmigo(); };
   }
   marcarAmigo();
@@ -103,23 +135,24 @@ $('#btnAmigoOk').onclick = () => { S.amigo=escolha; S.iniciou=true; guardar(); i
 /* ---------- biblioteca ---------- */
 function desenharBiblioteca(){
   $('#amigoMini').src = img(S.amigo);
-  $('#ola').textContent = S.nome ? `Olá, ${S.nome}!` : 'Olá!';
+  $('#ola').textContent = S.nome ? t('olaNome',{n:S.nome}) : t('ola');
   let html = '';
-  const vazias = [];
+  const vazias = [], HL = disponiveis();
   for(const c of colecoesOrdenadas()){
-    const lista = H.filter(h => h.col===c.id);
-    if(!lista.length){ vazias.push([c.nome, c.sub]); continue; }
-    html += `<div class="col"><div class="col-titulo"><h3>${c.nome}</h3><small>${c.sub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
+    const lista = HL.filter(h => h.col===c.id);
+    const [cNome, cSub] = t('colecoes')[c.id] || [c.nome, c.sub];
+    if(!lista.length){ vazias.push([cNome, cSub]); continue; }
+    html += `<div class="col"><div class="col-titulo"><h3>${cNome}</h3><small>${cSub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
       html += `<button class="cartao-h" data-h="${h.id}">
-        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?'Grátis':h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
-        <div class="info"><b>${h.titulo}</b>${h.serie?`<p class="serie">${h.serie} · 1.ª aventura · mais em breve</p>`:''}<p>${minutos(h)} min · ${h.licao}</p></div></button>`;
+        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?t('gratis'):h.id}</span>${S.vistas[h.id]?`<span class="vista">🌙 ${t('vista')}</span>`:''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
+        <div class="info"><b>${h.titulo}</b>${h.serie?`<p class="serie">${h.serie} · ${t('aventura1')}</p>`:''}<p>${minutos(h)} ${t('min')} · ${h.licao}</p></div></button>`;
     }
     html += '</div></div>';
   }
-  if(vazias.length) html += `<div class="col"><div class="col-titulo"><h3>Em breve</h3><small>100 histórias</small></div><div class="embreve">${vazias.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('')}</div></div>`;
+  if(vazias.length) html += `<div class="col"><div class="col-titulo"><h3>${t('emBreve')}</h3><small>${S.lingua==='pt-PT'?t('cemHistorias'):t('maisTraducoes')}</small></div><div class="embreve">${vazias.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('')}</div></div>`;
   $('#colecoes').innerHTML = html;
 }
 $('#colecoes').addEventListener('click', e => { const b=e.target.closest('.cartao-h'); if(b){ desbloquearSom(); abrirHistoria(+b.dataset.h); } });
@@ -139,7 +172,7 @@ const POS = [[50,27],[30,30],[70,26],[36,24],[64,31]];
 const POS_PAR = [[68,22],[72,27],[64,20]]; // quando há companheiro, o Kiko fica à direita, por cima
 
 function abrirHistoria(id){
-  H0 = H.find(h => h.id===id); if(!H0) return;
+  const h0 = H.find(h => h.id===id); H0 = h0 && (hl(h0) || h0); if(!H0) return;
   p=0; cenaAtual=-1; modoEu=false; aTocar=false; acabou=false;
   $('#hTitulo').textContent = H0.titulo;
   $('#boanoite').classList.remove('ativo'); $('#escuro').classList.remove('ativo');
@@ -220,7 +253,7 @@ function parAudio(t){
 }
 /* relógio da leitura: as palavras acendem-se ao ritmo de uma narradora calma e a história avança sozinha */
 let palavrasEl=[], parT=0, parDur=1, lidas=-1, ultimo=0, acabou=false;
-function botaoPlay(){ $('#btnPlay').textContent = aTocar ? '❚❚' : '▶'; $('#btnPlay').setAttribute('aria-label', aTocar?'Pausa':'Continuar'); }
+function botaoPlay(){ $('#btnPlay').textContent = aTocar ? '❚❚' : '▶'; $('#btnPlay').setAttribute('aria-label', aTocar?t('pausa'):t('continuarPlay')); }
 function tocar(){
   aTocar=true; ultimo=performance.now(); botaoPlay();
   if(audio && !modoEu) audio.play().catch(()=>{});
@@ -249,8 +282,9 @@ function saltar(d){
   mostrar(n);
 }
 function atualizarInfo(){
-  $('#modoInfo').textContent = modoEu ? `Ler eu · ${p+1} de ${H0.paragrafos.length} · toca ⏭ para avançar`
-    : (aTocar ? `${p+1} de ${H0.paragrafos.length}` : (p===0 && parT===0 ? 'Carrega no ▶ para começar' : 'Em pausa'));
+  const ab={a:p+1, b:H0.paragrafos.length};
+  $('#modoInfo').textContent = modoEu ? t('lerEuInfo',ab)
+    : (aTocar ? t('deN',ab) : (p===0 && parT===0 ? t('carregaPlay') : t('emPausa')));
 }
 $('#btnPlay').onclick = () => { desbloquearSom(); aTocar ? pausar() : tocar(); };
 $('#btnAnt').onclick = () => saltar(-1);
@@ -258,13 +292,14 @@ $('#btnSeg').onclick = () => saltar(1);
 $('#btnFechar').onclick = () => ir('biblioteca');
 $('#btnModo').onclick = () => {
   modoEu = !modoEu; $('#btnModo').classList.toggle('on', modoEu);
-  if(modoEu){ palavrasEl.forEach(x=>x.classList.add('lida')); if(audio) audio.pause(); aviso('Modo «Ler eu»: os pais leem, o texto só avança quando tocarem.'); }
-  else { aviso('O Kiko volta a contar.'); if(aTocar) tocar(); }
+  if(modoEu){ palavrasEl.forEach(x=>x.classList.add('lida')); if(audio) audio.pause(); aviso(t('avisoLerEu')); }
+  else { aviso(t('avisoVolta')); if(aTocar) tocar(); }
   atualizarInfo();
 };
 function outra(){
-  const vistas = H.filter(h=>!S.vistas[h.id] && h.id!==H0.id);
-  const pool = vistas.length ? vistas : H.filter(h=>h.id!==H0.id);
+  const HL = disponiveis(), vistas = HL.filter(h=>!S.vistas[h.id] && h.id!==H0.id);
+  const pool = vistas.length ? vistas : HL.filter(h=>h.id!==H0.id);
+  if(!pool.length) return ir('biblioteca');
   abrirHistoria(pool[Math.floor(Math.random()*pool.length)].id);
 }
 $('#btnOutra').onclick = () => { pararHistoria(); outra(); };
@@ -277,7 +312,7 @@ function fimHistoria(){
   if(acabou) return; acabou=true;
   S.vistas[H0.id]=true; guardar();
   $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
-  $('#bnTitulo').textContent = S.nome ? `Boa noite, ${S.nome}` : 'Boa noite';
+  $('#bnTitulo').textContent = S.nome ? t('boaNoiteNome',{n:S.nome}) : t('boaNoite');
   setTimeout(()=>{
     $('#boanoite').classList.add('ativo');
     const linhas = $$('#letra p');
@@ -422,22 +457,26 @@ function novaConta(){ const a=4+Math.floor(Math.random()*6), b=3+Math.floor(Math
 /* ---------- pais ---------- */
 function preencherPais(){
   $('#pNome').value=S.nome; $('#pRitmo').value=S.ritmo; $('#pLetra').value=S.letra; $('#pCancao').checked=S.cancao; $('#pAmigoHist').checked=S.amigoHist;
-  $('#pPlano').textContent = {biblioteca:'Biblioteca (teste grátis)',familia:'Família',voz:'Voz dos pais'}[S.plano];
-  $('#versao').textContent = 'Versão '+VERSAO+' · tudo fica guardado só neste aparelho.';
+  $('#pPlano').textContent = {biblioteca:t('planoTeste'),familia:t('pFamilia'),voz:t('pVoz')}[S.plano];
+  $('#versao').textContent = t('versao',{v:VERSAO});
+  $('#pLingua').value = S.lingua;
 }
 $('#pNome').oninput=e=>{ S.nome=e.target.value.trim().slice(0,20); guardar(); };
+$('#pLingua').onchange=e=>mudarLingua(e.target.value);
+$('#linguas').onclick=e=>{ const b=e.target.closest('[data-l]'); if(b) mudarLingua(b.dataset.l); };
 $('#pRitmo').onchange=e=>{ S.ritmo=e.target.value; guardar(); };
 $('#pLetra').onchange=e=>{ S.letra=e.target.value; guardar(); };
 $('#pCancao').onchange=e=>{ S.cancao=e.target.checked; guardar(); };
 $('#pAmigoHist').onchange=e=>{ S.amigoHist=e.target.checked; guardar(); };
-$('#pReset').onclick=()=>{ S.vistas={}; guardar(); aviso('Pronto: todas as histórias voltam a ser novas.'); };
+$('#pReset').onclick=()=>{ S.vistas={}; guardar(); aviso(t('avisoReset')); };
 
 /* ---------- planos ---------- */
 function marcarPlano(){ $$('.plano').forEach(p=>p.classList.toggle('atual', p.dataset.plano===S.plano)); }
 $('#planos').addEventListener('click', e=>{ const b=e.target.closest('.plano .btn-ouro'); if(!b) return;
-  aviso('Os pagamentos ainda não estão ligados. Isto é só para ver os planos.'); });
+  aviso(t('avisoPagar')); });
 
 /* ---------- arranque ---------- */
+aplicarLingua(); carregarLingua(S.lingua, () => { if(atual==='biblioteca') desenharBiblioteca(); });
 if(S.iniciou) $('#amigoMini').src=img(S.amigo);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 window.KIKO = {ir, abrirHistoria, fimHistoria, S, sintetizarCaixinha, notasCancao, desbloquearSom, carregarCaixinhaReal, temReal:()=>!!bufReal, ESCURO_INI, ESCURO_DUR}; // para testes

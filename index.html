@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=22">
+<link rel="stylesheet" href="app.css?v=23">
 </head>
 <body>
 <div id="ceu" aria-hidden="true"></div>
@@ -25,9 +25,10 @@
   <div class="abertura-meio">
     <div class="kiko-flutua grande"><img src="img/kiko/na-lua.webp" alt="O Kiko sentado na lua"></div>
     <h1 class="logo">Kiko</h1>
-    <p class="sub">Histórias para adormecer</p>
+    <p class="sub" data-t="sub">Histórias para adormecer</p>
   </div>
-  <button class="btn-ouro" id="btnComecar">Começar</button>
+  <div class="linguas" id="linguas"></div>
+  <button class="btn-ouro" id="btnComecar" data-t="comecar">Começar</button>
   <div class="selo-wrap"></div>
 </section>
 
@@ -35,23 +36,23 @@
 <section class="ecra" id="nome">
   <div class="nome-meio">
     <div class="kiko-flutua medio"><img src="img/kiko/a-acenar.webp" alt="O Kiko a acenar"></div>
-    <h2>Olá! Eu sou o Kiko.</h2>
-    <p class="nota">Como te chamas?</p>
-    <input id="nomeCrianca" maxlength="20" placeholder="O teu nome" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+    <h2 data-t="olaKiko">Olá! Eu sou o Kiko.</h2>
+    <p class="nota" data-t="comoTeChamas">Como te chamas?</p>
+    <input id="nomeCrianca" maxlength="20" placeholder="O teu nome" data-tp="oTeuNome" autocomplete="off" autocapitalize="words" enterkeyhint="done">
   </div>
-  <div class="rodape-fixo"><button class="btn-ouro" id="btnNomeOk" disabled>Continuar</button></div>
+  <div class="rodape-fixo"><button class="btn-ouro" id="btnNomeOk" disabled data-t="continuar">Continuar</button></div>
 </section>
 
 <!-- AMIGO -->
 <section class="ecra" id="amigo">
-  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span></span></header>
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar" data-ta="voltar">‹</button><span></span></header>
   <div class="amigo-head">
     <div class="kiko-flutua medio"><img id="amigoGrande" src="img/kiko/cao.webp" alt=""></div>
-    <h2>Quem é o teu amigo esta noite?</h2>
-    <p class="nota">O Kiko transforma-se um bocadinho no animal que escolheres.</p>
+    <h2 data-t="quemAmigo">Quem é o teu amigo esta noite?</h2>
+    <p class="nota" data-t="amigoNota">O Kiko transforma-se um bocadinho no animal que escolheres.</p>
   </div>
   <div class="grelha-amigos" id="grelhaAmigos"></div>
-  <div class="rodape-fixo"><button class="btn-ouro" id="btnAmigoOk">Vamos lá!</button></div>
+  <div class="rodape-fixo"><button class="btn-ouro" id="btnAmigoOk" data-t="vamos">Vamos lá!</button></div>
 </section>
 
 <!-- BIBLIOTECA -->
@@ -59,15 +60,15 @@
   <div class="bib-head">
     <div>
       <p class="ola" id="ola">Olá!</p>
-      <h2>Que história vamos ouvir?</h2>
+      <h2 data-t="queHistoria">Que história vamos ouvir?</h2>
     </div>
-    <button class="amigo-mini" data-ir="amigo" aria-label="Trocar de amigo"><img id="amigoMini" src="img/kiko/cao.webp" alt=""></button>
+    <button class="amigo-mini" data-ir="amigo" aria-label="Trocar de amigo" data-ta="trocarAmigo"><img id="amigoMini" src="img/kiko/cao.webp" alt=""></button>
   </div>
   <div id="colecoes"></div>
   <nav class="tabs">
-    <button class="tab ativo" data-ir="biblioteca"><span>📚</span>Histórias</button>
-    <button class="tab" data-ir="amigo"><span>✨</span>Amigo</button>
-    <button class="tab" data-ir="porta"><span>🔒</span>Pais</button>
+    <button class="tab ativo" data-ir="biblioteca"><span>📚</span><b data-t="tabHistorias">Histórias</b></button>
+    <button class="tab" data-ir="amigo"><span>✨</span><b data-t="tabAmigo">Amigo</b></button>
+    <button class="tab" data-ir="porta"><span>🔒</span><b data-t="tabPais">Pais</b></button>
   </nav>
 </section>
 
@@ -87,18 +88,18 @@
     </div>
   </div>
   <header class="h-topo">
-    <button class="redondo" id="btnFechar" aria-label="Fechar">✕</button>
+    <button class="redondo" id="btnFechar" aria-label="Fechar" data-ta="fechar">✕</button>
     <div class="h-titulo" id="hTitulo"></div>
-    <button class="redondo" id="btnModo" aria-label="Ler eu">📖</button>
+    <button class="redondo" id="btnModo" aria-label="Ler eu" data-ta="lerEu">📖</button>
   </header>
   <div class="painel" id="painel">
     <p class="texto" id="texto"></p>
     <div class="progresso"><div id="barra"></div></div>
     <div class="controlos">
-      <button class="ctl" id="btnAnt" aria-label="Anterior">⏮</button>
+      <button class="ctl" id="btnAnt" aria-label="Anterior" data-ta="anterior">⏮</button>
       <button class="ctl grande" id="btnPlay" aria-label="Pausa">❚❚</button>
-      <button class="ctl" id="btnSeg" aria-label="Seguinte">⏭</button>
-      <button class="ctl txt" id="btnOutra">Outra</button>
+      <button class="ctl" id="btnSeg" aria-label="Seguinte" data-ta="seguinte">⏭</button>
+      <button class="ctl txt" id="btnOutra" data-t="outra">Outra</button>
     </div>
     <p class="modo-info" id="modoInfo"></p>
   </div>
@@ -113,8 +114,8 @@
       <p>para te ver sonhar.</p>
     </div>
     <div class="bn-botoes">
-      <button class="btn-linha" id="bnOutra">Outra história</button>
-      <button class="btn-linha" id="bnVoltar">Biblioteca</button>
+      <button class="btn-linha" id="bnOutra" data-t="outraHistoria">Outra história</button>
+      <button class="btn-linha" id="bnVoltar" data-t="biblioteca">Biblioteca</button>
     </div>
   </div>
   <div class="escuro" id="escuro"></div>
@@ -122,10 +123,10 @@
 
 <!-- PORTA DOS PAIS -->
 <section class="ecra" id="porta">
-  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span>Área dos pais</span></header>
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar" data-ta="voltar">‹</button><span data-t="areaPais">Área dos pais</span></header>
   <div class="porta-meio">
     <div class="cadeado">🔒</div>
-    <p>Esta parte é só para os crescidos.</p>
+    <p data-t="soCrescidos">Esta parte é só para os crescidos.</p>
     <h2 id="conta">7 + 5 = ?</h2>
     <div class="resposta" id="resposta"></div>
     <div class="teclado" id="teclado"></div>
@@ -134,51 +135,45 @@
 
 <!-- PAIS -->
 <section class="ecra" id="pais">
-  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar">‹</button><span>Área dos pais</span></header>
+  <header class="topo"><button class="voltar" data-ir="biblioteca" aria-label="Voltar" data-ta="voltar">‹</button><span data-t="areaPais">Área dos pais</span></header>
   <div class="lista">
     <div class="cartao">
-      <h3>A criança</h3>
-      <label>Nome <input id="pNome" placeholder="Ex.: Vicente" autocomplete="off"></label>
-      <p class="nota">Na biblioteca as histórias não usam nomes reais. O nome aparece na saudação e no «Boa noite». As histórias com o nome, os animais e os avós são do plano Família.</p>
+      <h3 data-t="aCrianca">A criança</h3>
+      <label><span data-t="nome">Nome</span> <input id="pNome" placeholder="Ex.: Vicente" data-tp="exNome" autocomplete="off"></label>
+      <p class="nota" data-t="notaNome">Na biblioteca as histórias não usam nomes reais. O nome aparece na saudação e no «Boa noite». As histórias com o nome, os animais e os avós são do plano Família.</p>
     </div>
     <div class="cartao">
-      <h3>Leitura</h3>
-      <label>Língua
-        <select id="pLingua">
-          <option value="pt-PT">Português de Portugal</option>
-          <option value="gsw" disabled>Schweizerdeutsch (em breve)</option>
-          <option value="fr" disabled>Français (em breve)</option>
-          <option value="it" disabled>Italiano (em breve)</option>
-          <option value="en" disabled>English (em breve)</option>
-        </select>
+      <h3 data-t="leitura">Leitura</h3>
+      <label><span data-t="lingua">Língua</span>
+        <select id="pLingua"></select>
       </label>
-      <label>Ritmo do texto
+      <label><span data-t="ritmo">Ritmo do texto</span>
         <select id="pRitmo">
-          <option value="0.8">Muito calmo</option>
-          <option value="1">Calmo</option>
-          <option value="1.3">Normal</option>
+          <option value="0.8" data-t="muitoCalmo">Muito calmo</option>
+          <option value="1" data-t="calmo">Calmo</option>
+          <option value="1.3" data-t="normal">Normal</option>
         </select>
       </label>
-      <label>Tamanho da letra
+      <label><span data-t="tamanhoLetra">Tamanho da letra</span>
         <select id="pLetra">
-          <option value="p">Pequena</option>
-          <option value="m">Média</option>
-          <option value="g">Grande</option>
+          <option value="p" data-t="pequena">Pequena</option>
+          <option value="m" data-t="media">Média</option>
+          <option value="g" data-t="grande">Grande</option>
         </select>
       </label>
-      <label class="linha">Canção do Kiko no fim <input type="checkbox" id="pCancao"></label>
-      <label class="linha">O Kiko aparece como o amigo escolhido <input type="checkbox" id="pAmigoHist"></label>
-      <p class="nota">Voz: a narradora ainda está a ser preparada. Quando os áudios estiverem gravados, cada história passa a ser lida em voz alta e o texto acompanha a voz.</p>
+      <label class="linha"><span data-t="cancaoFim">Canção do Kiko no fim</span> <input type="checkbox" id="pCancao"></label>
+      <label class="linha"><span data-t="amigoHist">O Kiko aparece como o amigo escolhido</span> <input type="checkbox" id="pAmigoHist"></label>
+      <p class="nota" data-t="notaVoz">Voz: a narradora ainda está a ser preparada. Quando os áudios estiverem gravados, cada história passa a ser lida em voz alta e o texto acompanha a voz.</p>
     </div>
     <div class="cartao">
-      <h3>Plano</h3>
+      <h3 data-t="plano">Plano</h3>
       <p id="pPlano">Biblioteca (teste)</p>
-      <button class="btn-ouro peq" data-ir="planos">Ver planos</button>
+      <button class="btn-ouro peq" data-ir="planos" data-t="verPlanos">Ver planos</button>
     </div>
     <div class="cartao">
-      <h3>Outros</h3>
-      <button class="btn-linha" id="pReset">Apagar histórias vistas</button>
-      <a class="btn-linha" href="antigo/">Abrir a versão anterior</a>
+      <h3 data-t="outros">Outros</h3>
+      <button class="btn-linha" id="pReset" data-t="apagarVistas">Apagar histórias vistas</button>
+      <a class="btn-linha" href="antigo/" data-t="versaoAnterior">Abrir a versão anterior</a>
       <p class="nota" id="versao"></p>
     </div>
   </div>
@@ -186,29 +181,29 @@
 
 <!-- PLANOS -->
 <section class="ecra" id="planos">
-  <header class="topo"><button class="voltar" data-ir="pais" aria-label="Voltar">‹</button><span>Planos</span></header>
+  <header class="topo"><button class="voltar" data-ir="pais" aria-label="Voltar" data-ta="voltar">‹</button><span data-t="planos">Planos</span></header>
   <div class="lista">
-    <p class="planos-intro">Primeira semana grátis. Pode mudar de plano todos os meses.</p>
+    <p class="planos-intro" data-t="planosIntro">Primeira semana grátis. Pode mudar de plano todos os meses.</p>
     <div class="plano" data-plano="biblioteca">
-      <div class="plano-topo"><h3>Biblioteca</h3><b>7,90 CHF<small>/mês</small></b></div>
-      <ul><li>100 histórias gravadas, 10 coleções</li><li>18 amigos animais</li><li>Várias línguas, incluindo Schweizerdeutsch</li><li>Sem anúncios</li></ul>
-      <button class="btn-ouro peq">Escolher</button>
+      <div class="plano-topo"><h3 data-t="pBiblioteca">Biblioteca</h3><b>7,90 CHF<small data-t="porMes">/mês</small></b></div>
+      <ul><li data-t="bib1">100 histórias gravadas, 10 coleções</li><li data-t="bib2">18 amigos animais</li><li data-t="bib3">Várias línguas, incluindo Schweizerdeutsch</li><li data-t="bib4">Sem anúncios</li></ul>
+      <button class="btn-ouro peq" data-t="escolher">Escolher</button>
     </div>
     <div class="plano destaque" data-plano="familia">
-      <span class="fita">Mais escolhido</span>
-      <div class="plano-topo"><h3>Família</h3><b>9,90 CHF<small>/mês</small></b></div>
-      <ul><li>Tudo da Biblioteca</li><li>Histórias com o nome da criança, os animais e os avós</li><li>Histórias novas todas as semanas</li></ul>
-      <button class="btn-ouro peq">Escolher</button>
+      <span class="fita" data-t="maisEscolhido">Mais escolhido</span>
+      <div class="plano-topo"><h3 data-t="pFamilia">Família</h3><b>9,90 CHF<small data-t="porMes">/mês</small></b></div>
+      <ul><li data-t="fam1">Tudo da Biblioteca</li><li data-t="fam2">Histórias com o nome da criança, os animais e os avós</li><li data-t="fam3">Histórias novas todas as semanas</li></ul>
+      <button class="btn-ouro peq" data-t="escolher">Escolher</button>
     </div>
     <div class="plano" data-plano="voz">
-      <div class="plano-topo"><h3>Voz dos pais</h3><b>14,90 CHF<small>/mês</small></b></div>
-      <ul><li>Tudo do Família</li><li>3 histórias novas por mês lidas na voz do pai ou da mãe</li></ul>
-      <button class="btn-ouro peq">Escolher</button>
+      <div class="plano-topo"><h3 data-t="pVoz">Voz dos pais</h3><b>14,90 CHF<small data-t="porMes">/mês</small></b></div>
+      <ul><li data-t="voz1">Tudo do Família</li><li data-t="voz2">3 histórias novas por mês lidas na voz do pai ou da mãe</li></ul>
+      <button class="btn-ouro peq" data-t="escolher">Escolher</button>
     </div>
     <div class="plano" data-plano="avulsa">
-      <div class="plano-topo"><h3>Coleção avulsa</h3><b>3,90 CHF<small>/coleção</small></b></div>
-      <ul><li>Sem mensalidade: paga uma vez e fica sua</li><li>10 histórias gravadas, por exemplo a coleção de Natal</li></ul>
-      <button class="btn-ouro peq">Comprar</button>
+      <div class="plano-topo"><h3 data-t="pAvulsa">Coleção avulsa</h3><b>3,90 CHF<small data-t="porColecao">/coleção</small></b></div>
+      <ul><li data-t="av1">Sem mensalidade: paga uma vez e fica sua</li><li data-t="av2">10 histórias gravadas, por exemplo a coleção de Natal</li></ul>
+      <button class="btn-ouro peq" data-t="comprar">Comprar</button>
     </div>
     <div class="selo-wrap estatico"></div>
   </div>
@@ -216,7 +211,8 @@
 
 <div class="aviso" id="aviso"></div>
 
-<script src="historias.js?v=22"></script>
-<script src="app.js?v=22"></script>
+<script src="i18n.js?v=23"></script>
+<script src="historias.js?v=23"></script>
+<script src="app.js?v=23"></script>
 </body>
 </html>
