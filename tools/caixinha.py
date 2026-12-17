@@ -26,7 +26,7 @@ MEL=[('m',1,'I'),('m',1,'I'),
  ('s',4,'I'),('m',1,'I'),('d',1,'I'),
  ('f',2,'V'),('m',2,'V'),('r',2,'V'),
  ('d',6,'I'),(None,4,None)]
-AC={'I':('D5',['F#5','A5','D6']),'V':('A5',['E5','G5','C#6']),'IV':('G5',['B5','D6','G5'])}
+AC={'I':('D5',['F#5','D6','D5']),'V':('E5',['E5','E6','B6']),'V7':('E5',['E5','E6','G6']),'IV':('D5',['D6','G6','B6'])}  # só lamelas limpas no acompanhamento
 INI,DUR=16,34; FIM=INI+DUR; tempo=.38
 def abr(t): p=min(1,max(0,(t-INI)/DUR)); return 1+0.5*p*p
 rng=np.random.default_rng(3); notas=[]; t=0.0
