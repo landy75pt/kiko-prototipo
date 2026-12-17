@@ -19,6 +19,7 @@ const AMIGOS = [
 ];
 const COLECOES = [
   {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
+  {id:'especiais', nome:'Histórias especiais', sub:'Grátis · uma para cada um'},
   {id:'natal', nome:'Natal na Suíça', sub:'Dezembro', meses:[12]},
   {id:'inverno', nome:'Inverno', sub:'Tradições e neve', meses:[1,2]},
   {id:'primavera', nome:'Primavera', sub:'Tradições e flores', meses:[3,4,5]},
@@ -34,11 +35,13 @@ const COLECOES = [
 function colecoesOrdenadas(){
   const mes = new Date().getMonth()+1;
   const daEpoca = COLECOES.find(c => c.meses && c.meses.includes(mes));
-  return daEpoca ? [COLECOES[0], daEpoca, ...COLECOES.filter(c => c!==COLECOES[0] && c!==daEpoca)] : COLECOES;
+  const fixas = COLECOES.slice(0,2); // «Começa aqui» e «Histórias especiais» ficam sempre no topo
+  return daEpoca ? [...fixas, daEpoca, ...COLECOES.filter(c => !fixas.includes(c) && c!==daEpoca)] : COLECOES;
 }
 const NEVA = {neve:1, lanternas:1, igreja:1};
 const img = n => 'img/kiko/' + n + '.webp';
 const fundo = n => 'img/fundos/' + n + '.webp';
+const familia = n => 'img/familia/' + n + '.webp';
 
 /* ---------- céu estrelado ---------- */
 (function(){ const c=$('#ceu'); for(let i=0;i<70;i++){ const e=document.createElement('i');
@@ -111,8 +114,8 @@ function desenharBiblioteca(){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
       html += `<button class="cartao-h" data-h="${h.id}">
-        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?'Grátis':h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img src="${img(pose)}" alt="" loading="lazy"></div>
-        <div class="info"><b>${h.titulo}</b><p>${minutos(h)} min · ${h.licao}</p></div></button>`;
+        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?'Grátis':h.id}</span>${S.vistas[h.id]?'<span class="vista">🌙 vista</span>':''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
+        <div class="info"><b>${h.titulo}</b>${h.serie?`<p class="serie">${h.serie} · 1.ª aventura · mais em breve</p>`:''}<p>${minutos(h)} min · ${h.licao}</p></div></button>`;
     }
     html += '</div></div>';
   }
@@ -133,6 +136,7 @@ function poseKiko(h, pose){
 /* ---------- leitor da história ---------- */
 let H0=null, p=0, aTocar=false, modoEu=false, temporizador=null, audio=null, inicioPar=0, restante=0, fundoVez=0, cenaAtual=-1, posVez=0;
 const POS = [[50,27],[30,30],[70,26],[36,24],[64,31]];
+const POS_PAR = [[68,22],[72,27],[64,20]]; // quando há companheiro, o Kiko fica à direita, por cima
 
 function abrirHistoria(id){
   H0 = H.find(h => h.id===id); if(!H0) return;
@@ -179,9 +183,15 @@ function mudarCena(k, primeira){
   a.className = 'fundo ativo ' + (fundoVez%2 ? 'anda1' : 'anda2');
   b.classList.remove('ativo');
   neve(!!NEVA[c.fundo]);
+  // companheiro da família (Babi, Karoline, Balu, Maria, Wini, Maggie), numa camada à parte
+  const par = $('#parImg');
+  if(c.par){ const src = familia(c.par);
+    if(!par.src.endsWith(src)){ par.classList.remove('ve'); setTimeout(()=>{ par.src = src; par.classList.add('ve'); }, primeira?0:600); }
+    else par.classList.add('ve');
+  } else par.classList.remove('ve');
   // o Kiko voa para o novo sítio e muda de pose
   const voo = $('#kikoVoo'), im = $('#kikoImg'), nova = img(poseKiko(H0, c.kiko));
-  const pos = POS[(posVez++)%POS.length];
+  const pos = c.par ? POS_PAR[(posVez++)%POS_PAR.length] : POS[(posVez++)%POS.length];
   if(primeira){ im.src = nova; voo.style.left=pos[0]+'%'; voo.style.top=pos[1]+'%'; return; }
   voo.classList.add('troca');
   setTimeout(() => { im.src = nova; voo.style.left=pos[0]+'%'; voo.style.top=pos[1]+'%'; }, 650);

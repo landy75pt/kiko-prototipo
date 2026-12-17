@@ -9242,5 +9242,560 @@ window.KIKO_HISTORIAS=[
 "Boa noite."
 ],
 "audio": null
+},
+{
+"id": 201,
+"col": "especiais",
+"titulo": "A Babi e os caracóis de estrelas",
+"serie": "Babi",
+"kikoEm": "pirilampo",
+"cenario": "quarto à noite",
+"licao": "o que é nosso também guarda luz",
+"estilo": "humor e carinho",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"par": "babi",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"par": "babi",
+"de": 5
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"par": "babi",
+"de": 8
+},
+{
+"fundo": "quarto",
+"kiko": "cara-surpreendida",
+"par": "babi",
+"de": 11
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"par": "babi",
+"de": 16
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"par": "babi",
+"de": 20
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"par": "maria",
+"de": 24
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "babi",
+"de": 28
+}
+],
+"palavras": 568,
+"paragrafos": [
+"A Babi tinha cinco anos e um cabelo que não se deixava pentear. Eram caracóis. Caracóis castanhos, fofos e saltitões, que iam para todos os lados ao mesmo tempo, como as molas de um colchão.",
+"Durante o dia, a Babi nem pensava neles. Corria, saltava, e os caracóis saltavam com ela.",
+"Mas nesse dia, no Kindergarten, um menino tinha-se rido.",
+"— O teu cabelo parece um ninho de pássaros! — tinha dito ele.",
+"E a Babi passou a tarde inteira com o capuz do casaco na cabeça.",
+"À noite, à frente do espelho, molhou o cabelo com água. Puxou-o com a escova. Prendeu-o com três ganchos e um elástico. Mas os caracóis, um a um, foram-se soltando. Boing. Boing. Boing.",
+"— Não gosto do meu cabelo — disse a Babi, e enfiou-se debaixo do cobertor.",
+"Aos pés da cama, o Balu, o gato cor de laranja, abriu um olho. A Maria, a cadela de orelhas compridas, suspirou no tapete.",
+"Foi então que, toc, toc, uma luzinha amarela bateu à janela. A janela abriu-se devagar e entrou um pirilampo redondinho e azul, com a barriga cheia de luz.",
+"— Boa noite, Babi. Eu sou o Kiko. Ouvi alguém dizer que não gostava de uma coisa. E eu sou especialista em coisas de que ninguém gosta. Como o escuro.",
+"A Babi espreitou de debaixo do cobertor. Um caracol saltou-lhe para cima do nariz.",
+"— Ohh — disse o Kiko, a voar mais perto. — Que floresta tão bonita. Posso entrar?",
+"E antes que a Babi respondesse, o Kiko mergulhou nos caracóis dela.",
+"— Kiko? Onde estás?",
+"— Estou perdido! — riu-se uma vozinha, lá do meio. — Isto é um labirinto! Há caminhos para a esquerda, caminhos para a direita, escorregas, baloiços… É o melhor parque do mundo!",
+"A Babi começou a rir-se. Tinha cócegas.",
+"— Babi — disse o Kiko, lá de dentro. — Vai ao espelho. Devagarinho.",
+"A Babi levantou-se, em bicos de pés, e olhou.",
+"O Kiko tinha acendido a barriga. E a luz dele, lá no meio dos caracóis, saltava de caracol em caracol, como uma bola dourada num escorrega. Cada caracol ficou com um brilhozinho na ponta. A cabeça da Babi parecia uma coroa cheia de estrelas.",
+"— Uau — sussurrou ela.",
+"— Num cabelo liso, a minha luz escorregava logo para o chão — disse o Kiko, a sair por cima da orelha dela. — Nos teus caracóis, fica presa e brilha. Os teus caracóis guardam a luz.",
+"A Babi tocou num caracol. Boing. Riu-se outra vez.",
+"— E se o menino se rir outra vez?",
+"— Então diz-lhe que é verdade — disse o Kiko. — Parece um ninho. Um ninho onde mora a luz de um pirilampo.",
+"A Babi tirou os ganchos e o elástico e pousou-os na mesinha. Abanou a cabeça, e os caracóis saltaram livres, todos contentes.",
+"O Balu veio aninhar-se ao pé da almofada. A Maria pousou o focinho na beira da cama.",
+"— Kiko — disse a Babi, a bocejar. — Voltas amanhã?",
+"— Volto — disse o Kiko. — Ainda não explorei os caracóis do lado esquerdo.",
+"A Babi deitou-se com os caracóis espalhados na almofada, como raios de sol. O Kiko pousou num deles, a brilhar baixinho, como uma luz de presença.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite, Babi. Esta foi a primeira aventura da Babi com o Kiko. Amanhã há mais."
+],
+"audio": null
+},
+{
+"id": 202,
+"col": "especiais",
+"titulo": "A Karoline e a estrela que caiu no jardim",
+"serie": "Karoline",
+"kikoEm": "pirilampo",
+"cenario": "quarto e jardim à noite",
+"licao": "quem ajuda os outros nunca fica no escuro",
+"estilo": "aventura pequena",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"par": "karoline",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"par": "balu",
+"de": 5
+},
+{
+"fundo": "caminho",
+"kiko": "lanterna",
+"par": "karoline",
+"de": 8
+},
+{
+"fundo": "caminho",
+"kiko": "cara-curiosa",
+"par": "balu",
+"de": 13
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"par": "karoline",
+"de": 17
+},
+{
+"fundo": "espaco",
+"kiko": "coracao",
+"par": "karoline",
+"de": 22
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "balu",
+"de": 27
+}
+],
+"palavras": 614,
+"paragrafos": [
+"A Karoline tinha o cabelo comprido e castanho e uns olhos que reparavam em tudo. Reparava nas formigas em fila. Reparava quando a mãe estava cansada. E reparava sempre, sempre, em quem precisava de ajuda.",
+"Nessa noite, foi ela a primeira a reparar.",
+"Estava quase a adormecer quando viu, pela janela, uma luz a cair do céu. Uma luz pequenina, prateada, a rodopiar devagar como uma folha. E caiu… plof… mesmo no meio do jardim.",
+"— Balu! — sussurrou a Karoline. — Viste aquilo?",
+"O Balu, o gato cor de laranja, já estava de pé na beira da cama, com as orelhas espetadas.",
+"Toc, toc. Na janela apareceu outra luz, esta amarela e quentinha. Era o Kiko, o pirilampo azul de barriga brilhante.",
+"— Karoline! — disse ele, muito aflito. — Caiu uma estrela no teu jardim. Uma estrela bebé. Preciso de ajuda.",
+"A Karoline calçou as pantufas e vestiu o casaco por cima do pijama. O Balu foi atrás dela, sem fazer barulho, como só os gatos sabem.",
+"Lá fora, a relva estava fria e o céu cheio de estrelas. E no meio do jardim, encolhida ao pé do baloiço, estava uma estrelinha do tamanho de uma maçã. Tinha cinco pontas, um brilho fraquinho, e tremia.",
+"— Escorreguei — disse a estrelinha, com uma voz de sininho. — Estava a aprender a brilhar e escorreguei da nuvem. E agora não consigo voltar para casa.",
+"O Kiko voou à volta dela.",
+"— Eu bem queria levar-te — disse ele. — Mas sou pequenino, do tamanho de uma noz. E tu és maior do que eu.",
+"A Karoline pegou na estrelinha com as duas mãos, com todo o cuidado. Estava morna, como um pãozinho acabado de sair do forno.",
+"— E agora? — perguntou ela. — Eu também não chego ao céu.",
+"Todos pensaram. O Kiko pensou com as antenas. A Karoline pensou com a testa franzida. E o Balu… o Balu saltou para o baloiço e começou a empurrá-lo com a pata.",
+"Para a frente. Para trás. Para a frente. Para trás.",
+"— O baloiço! — disse a Karoline. — Balu, és um génio!",
+"A Karoline sentou-se no baloiço com a estrelinha ao colo. O Kiko pôs-se à frente, a iluminar o caminho. E o Balu empurrou com a cabeça, com toda a força de um gato cor de laranja.",
+"Para a frente, mais alto. Para trás. Para a frente, ainda mais alto. Até os pés da Karoline quase tocarem nos ramos da macieira.",
+"— Agora! — disse o Kiko.",
+"E lá no alto, no ponto mais alto de todos, a Karoline abriu as mãos.",
+"A estrelinha subiu. Subiu, subiu, a rodopiar, cada vez mais brilhante, até chegar ao seu lugar no céu. E lá em cima, piscou. Uma vez. Duas vezes. Três vezes.",
+"— Está a agradecer — disse o Kiko. — E as estrelas que agradecem dão sempre um desejo.",
+"A Karoline pensou muito. Podia pedir brinquedos. Podia pedir neve. Podia pedir um gelado do tamanho de uma casa.",
+"— Desejo — disse ela, baixinho — que o Kiko nunca fique sem luz.",
+"O Kiko ficou muito quietinho. E a barriga dele acendeu-se, mais quente do que nunca.",
+"— Sabes, Karoline? — disse ele. — Uma vez fiquei sem luz, e foste tu que me ajudaste. Quem ajuda os outros nunca fica no escuro.",
+"Voltaram para dentro devagarinho. O Balu enroscou-se aos pés da cama, a ronronar como um motor pequenino. O Kiko pousou na janela.",
+"E lá fora, no céu, havia uma estrela nova a brilhar só para a Karoline.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite, Karoline. Esta foi a primeira de muitas aventuras com o Kiko."
+],
+"audio": null
+},
+{
+"id": 203,
+"col": "especiais",
+"titulo": "O Balu, guarda da noite",
+"serie": "Balu",
+"kikoEm": "gato",
+"cenario": "casa da família à noite",
+"licao": "quem gosta, cuida",
+"estilo": "contada pelo gato, com humor",
+"gratis": true,
+"cenas": [
+{
+"fundo": "sala",
+"kiko": "cara-curiosa",
+"par": "balu",
+"de": 0
+},
+{
+"fundo": "sala",
+"kiko": "gato",
+"par": "balu",
+"de": 4
+},
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"par": "balu",
+"de": 10
+},
+{
+"fundo": "sala",
+"kiko": "cara-surpreendida",
+"par": "balu",
+"de": 15
+},
+{
+"fundo": "quarto",
+"kiko": "lanterna",
+"par": "balu",
+"de": 22
+},
+{
+"fundo": "sala",
+"kiko": "cara-orgulhosa",
+"par": "balu",
+"de": 26
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "balu",
+"de": 30
+}
+],
+"palavras": 503,
+"paragrafos": [
+"Eu sou o Balu. Sou um gato cor de laranja, com riscas, bigodes compridos e uma cauda que diz tudo o que eu penso.",
+"E tenho um trabalho muito importante. À noite, quando a família dorme, eu guardo a casa.",
+"Bem… durante o dia durmo. Durmo no sofá, durmo ao sol, durmo em cima da roupa lavada. Um guarda tem de descansar.",
+"Mas à noite, sou o Balu, Guarda da Noite.",
+"Nessa noite, estava a fazer a minha ronda quando vi uma coisa a brilhar no corredor. Uma luzinha amarela. Agachei-me. Abanei o rabo. Preparei-me para saltar.",
+"— Calma! — disse a luzinha. — Sou eu, o Kiko!",
+"Era um pirilampo azul. Mas naquela noite tinha orelhas bicudas, bigodes e uma cauda. Parecia um gato. Um gato pequenino, do tamanho de uma noz, mas um gato.",
+"— Hoje vim de gato — disse ele. — Posso fazer a ronda contigo?",
+"Pensei no assunto. Lambi uma pata. Pensei mais um bocadinho.",
+"— Podes — disse eu. — Mas quem manda sou eu.",
+"E fomos. Primeiro, o quarto da Karoline. Ela dormia de lado, com a mão debaixo da bochecha. O cobertor tinha escorregado.",
+"— Problema número um — disse eu. — Pés destapados.",
+"— E agora? — perguntou o Kiko.",
+"— Agora, técnica secreta de gato. — Saltei para a cama e deitei-me em cima dos pés dela. Quentinho. Ela suspirou e sorriu a dormir.",
+"— Uau — disse o Kiko.",
+"Depois, a cozinha. Ouvimos um barulho. Tic. Tic. Tic.",
+"O Kiko escondeu-se atrás da minha orelha.",
+"— É um monstro? — sussurrou ele.",
+"Avancei devagar. Tic. Tic. Era a torneira, a pingar para dentro do lava-loiça.",
+"— Problema número dois — disse eu. — Torneira mal-educada.",
+"Não sei fechar torneiras. Mas sei miar muito bem. Miei à porta do quarto dos pais até o pai aparecer, de olhos fechados, a resmungar. Fechou a torneira. Fez-me uma festa. Voltou para a cama.",
+"— Missão cumprida — disse eu.",
+"Depois, o corredor. A luz de presença tinha-se apagado, e a Babi, a mais pequenina, fica com medo quando acorda e está tudo escuro.",
+"— Problema número três — disse eu. — Este é teu, Kiko.",
+"O Kiko voou até à porta do quarto dela e acendeu a barriga. Uma luzinha suave, dourada, como uma lua pequenina.",
+"— Perfeito — disse eu. Raramente digo perfeito.",
+"No fim da ronda, sentámo-nos os dois na janela da sala. Lá fora, a rua dormia. Os candeeiros dormiam. Até a lua parecia ter sono.",
+"— Balu — disse o Kiko. — Porque é que guardas a casa?",
+"Pensei. Os gatos pensam devagar, com a cauda.",
+"— Porque gosto deles — disse eu. — E quem gosta, cuida.",
+"O Kiko ficou a brilhar à porta da Babi. Eu voltei para os pés da Karoline. Fechei um olho. Depois o outro.",
+"Um guarda também tem de descansar.",
+"Respira fundo uma vez… duas vezes… três vezes. Eu fico de guarda por ti.",
+"Boa noite. Assinado: Balu, Guarda da Noite. Amanhã há mais rondas."
+],
+"audio": null
+},
+{
+"id": 204,
+"col": "especiais",
+"titulo": "O nariz da Maria",
+"serie": "Maria",
+"kikoEm": "cão",
+"cenario": "casa e jardim à noite",
+"licao": "cada um tem um talento, e juntos nada fica perdido",
+"estilo": "mistério",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-a-consolar",
+"par": "maria",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "cao",
+"par": "maria",
+"de": 6
+},
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"par": "maria",
+"de": 10
+},
+{
+"fundo": "sala",
+"kiko": "lanterna",
+"par": "maria",
+"de": 13
+},
+{
+"fundo": "caminho",
+"kiko": "cara-surpreendida",
+"par": "maria",
+"de": 18
+},
+{
+"fundo": "quarto",
+"kiko": "cara-orgulhosa",
+"par": "maria",
+"de": 23
+},
+{
+"fundo": "quarto",
+"kiko": "coracao",
+"par": "maria",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "maria",
+"de": 29
+}
+],
+"palavras": 540,
+"paragrafos": [
+"A Maria era uma beagle. Tinha orelhas compridas e macias como meias de lã, manchas castanhas e pretas, e o nariz mais curioso do mundo.",
+"Com aquele nariz, a Maria sabia tudo. Sabia que havia bolo na cozinha antes de alguém abrir a caixa. Sabia quando a avó vinha a chegar, ainda ela estava no fundo da rua.",
+"Mas naquela noite, o nariz da Maria não estava a ajudar ninguém.",
+"A Babi estava a chorar baixinho na cama. Tinha perdido o Pompom, o coelhinho de pano com que dormia todas as noites.",
+"— Procurámos em todo o lado — disse a mãe, cansada. — Amanhã aparece.",
+"Mas a Babi não conseguia dormir sem o Pompom.",
+"Toc, toc. Na janela apareceu uma luzinha amarela. Era o Kiko. E naquela noite tinha orelhas caídas, um focinho pequenino e uma cauda que abanava.",
+"— Ão — disse ele. — Hoje sou cão. E vim buscar a melhor detetive desta casa.",
+"A Maria levantou as orelhas. Detetive? Ela?",
+"— Tu tens o nariz mais forte da casa — disse o Kiko. — Eu tenho luz. Juntos, encontramos o Pompom.",
+"A Maria encostou o nariz à almofada da Babi. Snif, snif. Cheirava a sabonete, a leite morno e a coelhinho de pano.",
+"— Já tenho a pista — disse ela, com a cauda a abanar.",
+"E começou a busca.",
+"Snif, snif pelo corredor. Snif, snif pela sala. O Kiko voava por cima dela, a iluminar o caminho.",
+"Debaixo do sofá? Não. Só uma meia e três migalhas de bolacha. A Maria comeu as migalhas. Uma detetive também tem fome.",
+"Na cesta da roupa? Não. Só toalhas.",
+"Na cozinha, o nariz da Maria parou. Cheirava a… queijo. Mas não. Concentração, Maria. Concentração.",
+"Snif, snif. A pista ia para a porta do jardim.",
+"Lá fora estava frio e escuro. A relva brilhava de orvalho. A Maria seguiu a pista, com o nariz encostado ao chão e as orelhas a varrer a relva.",
+"Snif, snif, até ao baloiço. Snif, snif, até à caixa de areia. Snif, snif… até à casinha de madeira ao fundo do jardim.",
+"E lá dentro, encostado à parede, meio escondido na palha, estava o Pompom.",
+"— Encontrei! — ladrou a Maria. Só um latido, baixinho, para não acordar os vizinhos.",
+"— Ah! — disse o Kiko. — A Babi esteve a brincar aqui à tarde, lembras-te? Deve ter-se esquecido dele.",
+"A Maria pegou no Pompom com a boca, com todo o cuidado, como as cadelas pegam nos filhotes. E levou-o pela relva, pela porta, pelo corredor, até ao quarto da Babi.",
+"Pousou-o na almofada.",
+"A Babi abriu os olhos, viu o coelhinho e agarrou-o com força.",
+"— Pompom! Maria, foste tu?",
+"A Maria abanou a cauda tão depressa que parecia uma hélice.",
+"— Vês? — sussurrou o Kiko à Maria. — Cada um tem um talento. O meu é a luz. O teu é esse nariz. E quando os talentos se juntam, nada fica perdido muito tempo.",
+"A Maria deitou-se no tapete, ao pé da cama. A Babi adormeceu abraçada ao Pompom. E o Kiko pousou na mesinha, a brilhar baixinho.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite, Maria, detetive de orelhas compridas. O teu nariz ainda vai resolver muitos mistérios."
+],
+"audio": null
+},
+{
+"id": 205,
+"col": "especiais",
+"titulo": "O Wini e a Lua na tigela",
+"serie": "Wini",
+"kikoEm": "gato",
+"cenario": "cozinha e janela à noite",
+"licao": "as coisas mais bonitas não se apanham: olham-se com calma",
+"estilo": "encanto e calma",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"par": "wini",
+"de": 0
+},
+{
+"fundo": "sala",
+"kiko": "cara-surpreendida",
+"par": "wini",
+"de": 5
+},
+{
+"fundo": "sala",
+"kiko": "gato",
+"par": "wini",
+"de": 11
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"par": "wini",
+"de": 16
+},
+{
+"fundo": "nuvens",
+"kiko": "com-luz-nas-maos",
+"par": "wini",
+"de": 22
+},
+{
+"fundo": "quarto",
+"kiko": "cara-com-sono",
+"par": "wini",
+"de": 25
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "wini",
+"de": 28
+}
+],
+"palavras": 500,
+"paragrafos": [
+"Esta é a história de um gato castanho, cor de chocolate quente, com uns olhos cor de laranja que brilhavam como duas lanternas.",
+"Chamava-se Wini. Escreve-se com W, mas diz-se «Vini».",
+"O Wini era um gato calado. Não miava muito. Gostava de ver. Ver os pássaros, ver a chuva, ver as pessoas a cozinhar. Mas do que gostava mais, mais do que tudo, era de ver a Lua.",
+"Todas as noites, sentava-se no parapeito da janela e ficava a olhar para ela, redonda e branca, lá no alto.",
+"— Um dia apanho-te — dizia o Wini, baixinho.",
+"Uma noite, o Wini foi beber água à sua tigela, na cozinha. E parou.",
+"Dentro da tigela estava a Lua!",
+"Pequenina, redondinha, a tremer na água.",
+"O Wini levantou a pata devagar… devagar… e plim! Mergulhou-a na água.",
+"A Lua desfez-se em mil bocadinhos. Ficou só água a balançar e uma pata molhada.",
+"O Wini sacudiu a pata, ofendido.",
+"— Isso não funciona — disse uma vozinha, a rir.",
+"Na borda da tigela estava um gatinho azul, pequenino como uma noz, com orelhas bicudas, bigodes e duas antenas com luzinhas na ponta. A barriga brilhava.",
+"— Eu sou o Kiko — disse ele. — Hoje sou gato, como tu. E também já tentei apanhar a Lua. Muitas vezes.",
+"— E conseguiste? — perguntou o Wini.",
+"— Nunca — disse o Kiko. — Mas descobri uma coisa melhor. Anda.",
+"Subiram os dois para o parapeito da janela. A Lua estava lá fora, grande e prateada, por cima dos telhados e das árvores.",
+"— Fecha os olhos — disse o Kiko.",
+"O Wini fechou.",
+"— Agora abre-os, devagarinho.",
+"O Wini abriu. E viu a Lua outra vez. Mas desta vez não tentou apanhá-la. Ficou só a olhar.",
+"Viu que a Lua tinha buracos e manchas, como um queijo suíço. Viu uma nuvem fininha a passar à frente dela, como um lenço. E viu que, quando olhava muito tempo, a Lua parecia sorrir.",
+"— Há coisas que não se apanham — disse o Kiko, baixinho. — A Lua. O arco-íris. O cheiro do bolo. Um abraço que já acabou. Mas se olhares para elas com calma, ficam guardadas aqui dentro.",
+"E tocou com a pata no peito do Wini.",
+"O Wini ficou muito quieto. Os olhos cor de laranja brilhavam. Sentia a Lua lá dentro. Quentinha. Dele.",
+"— Kiko — disse ele, ao fim de muito tempo. — Já a apanhei.",
+"— Eu sei — disse o Kiko.",
+"E ficaram os dois no parapeito, um gato castanho e um gatinho azul, a olhar para a Lua, sem pressa nenhuma.",
+"Quando a Lua se escondeu atrás das árvores, o Wini desceu, enroscou-se na sua almofada e fechou os olhos. Lá dentro, a Lua continuava acesa.",
+"E agora fecha também os teus olhos. Pensa numa coisa bonita que viste hoje. Guarda-a aí dentro, ao pé do coração.",
+"Respira fundo uma vez… duas vezes… três vezes.",
+"Boa noite, Wini. Amanhã à noite, a Lua volta. E o Kiko também."
+],
+"audio": null
+},
+{
+"id": 206,
+"col": "especiais",
+"titulo": "A Maggie e as nuvens que não queriam dormir",
+"serie": "Maggie",
+"kikoEm": "pirilampo",
+"cenario": "casa e céu de nuvens",
+"licao": "ser meiga também é uma força",
+"estilo": "encanto e humor",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-feliz",
+"par": "maggie",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"par": "maggie",
+"de": 3
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"par": "maggie",
+"de": 9
+},
+{
+"fundo": "nuvens",
+"kiko": "a-voar",
+"par": "maggie",
+"de": 12
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-com-sono",
+"par": "maggie",
+"de": 16
+},
+{
+"fundo": "espaco",
+"kiko": "com-luz-nas-maos",
+"par": "maggie",
+"de": 21
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"par": "maggie",
+"de": 26
+}
+],
+"palavras": 547,
+"paragrafos": [
+"A Maggie era uma cadelinha branca. Tão branca, tão fofa e tão redondinha que, quando se deitava no tapete, parecia que alguém tinha deixado cair uma nuvem dentro de casa.",
+"Tinha uns olhos pretos e brilhantes, um nariz como um botão e uma língua cor-de-rosa que espreitava sempre que estava contente. E estava contente quase sempre.",
+"A Maggie não era grande nem forte. Não corria tão depressa como os outros cães do parque. Mas tinha uma coisa especial: onde ela se deitava, tudo ficava mais calmo.",
+"Nessa noite, a Maggie estava a dormir no tapete quando uma luzinha amarela pousou mesmo em cima da cabeça dela.",
+"— Ah, finalmente — disse uma vozinha. — Uma nuvem macia para descansar.",
+"A Maggie abriu um olho.",
+"— Eu não sou uma nuvem.",
+"O pirilampo deu um salto de susto e quase caiu.",
+"— Desculpa! — disse ele. — És tão branca e tão fofa… Eu sou o Kiko. E, por acaso, ando à procura de ajuda para umas nuvens.",
+"Lá em cima, no céu, explicou o Kiko, as nuvens estavam agitadas. Tinham passado o dia a correr com o vento, e agora não conseguiam parar. Empurravam-se, resmungavam, davam encontrões umas às outras. E com tanta confusão, as estrelas não conseguiam brilhar e as crianças não conseguiam sonhar.",
+"— Eu sou pequenina — disse a Maggie. — Como é que posso ajudar?",
+"— Tu sabes uma coisa que elas esqueceram — disse o Kiko. — Sabes estar calma.",
+"A barriga do Kiko brilhou, e a Maggie ficou levezinha como uma pena. E subiram, devagar, devagarinho, pela janela, por cima dos telhados, até às nuvens.",
+"Lá em cima estava tudo numa grande confusão. Uma nuvem gorda empurrava uma nuvem fininha. Duas nuvens pequenas discutiam qual delas era a mais branca.",
+"— Sou eu! — Não, sou eu!",
+"A Maggie olhou para elas. Depois fez o que sabia fazer melhor.",
+"Deu três voltinhas sobre si mesma, como fazem os cães antes de se deitarem. Deitou-se no meio delas. Pousou o focinho nas patas. E suspirou. Um suspiro comprido e calmo, de quem está bem onde está.",
+"As nuvens pararam.",
+"— O que está ela a fazer? — sussurrou a nuvem gorda.",
+"— A descansar — sussurrou o Kiko.",
+"A nuvem fininha deitou-se ao lado da Maggie. Depois as duas pequeninas, encostadas uma à outra, já sem discutir. Depois a nuvem gorda, devagar, como um edredão a cair na cama.",
+"E uma a uma, as nuvens foram-se acalmando, até o céu inteiro ficar macio e quieto. E as estrelas, que estavam escondidas, começaram a espreitar. Uma. Duas. Mil.",
+"— Conseguiste — disse o Kiko, baixinho. — Sem correr, sem ladrar, sem empurrar ninguém.",
+"— Só me deitei — disse a Maggie, admirada.",
+"— Pois — sorriu o Kiko. — Ser meiga também é uma força. A calma passa de uns para os outros, como um bocejo.",
+"E a Maggie bocejou. E as nuvens bocejaram. E até o Kiko bocejou.",
+"Voltaram para casa devagar. A Maggie deitou-se no tapete, branca e redondinha, e o Kiko pousou no pelo dela, a brilhar como uma estrela numa nuvem.",
+"Respira fundo uma vez… duas vezes… três vezes. Como a Maggie.",
+"Boa noite, Maggie. Lá em cima, as nuvens já estão à tua espera para a próxima aventura."
+],
+"audio": null
 }
 ];
