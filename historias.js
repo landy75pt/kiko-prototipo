@@ -9961,6 +9961,37 @@ window.KIKO_HISTORIAS=[
 "Respira fundo uma vez… duas vezes… três vezes. Como a Maggie.",
 "Boa noite, Maggie. Lá em cima, as nuvens já estão à tua espera para a próxima aventura."
 ],
-"audio": null
+"audio": "audio/pt/h206.mp3?v=49481",
+"marcas": [
+0.6,
+13.7,
+25.95,
+38.59,
+47.15,
+52.31,
+54.08,
+55.7,
+59.32,
+68.49,
+91.0,
+95.54,
+101.17,
+112.88,
+124.44,
+126.06,
+130.84,
+146.02,
+147.41,
+151.18,
+153.5,
+166.98,
+179.31,
+185.71,
+188.72,
+197.63,
+206.0,
+216.0,
+225.0
+]
 }
 ];
