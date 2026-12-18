@@ -25,7 +25,7 @@ function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
   if(carregadas[l]) return depois && depois();
-  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=40';
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=41';
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }
@@ -244,6 +244,18 @@ function prepararAudio(){
   audio = new Audio(H0.audio); audio.preload='auto';
   audio.addEventListener('timeupdate', () => { if(acabou) return; const i = parAudio(audio.currentTime); if(i!==p) mostrar(i); });
   audio.addEventListener('ended', fimHistoria);
+  sessaoMedia();
+}
+// ecrã bloqueado: mostra o Kiko e a história, com botões de tocar/pausa
+function sessaoMedia(){
+  if(!('mediaSession' in navigator) || !H0) return;
+  try{
+    navigator.mediaSession.metadata = new MediaMetadata({title: H0.titulo, artist: 'Kiko', album: 'Kiko · '+(S.nome||''),
+      artwork: [{src: new URL('icons/icon-512.png', location.href).href, sizes:'512x512', type:'image/png'},
+                {src: new URL('icons/icon-192.png', location.href).href, sizes:'192x192', type:'image/png'}]});
+    navigator.mediaSession.setActionHandler('play', () => tocar());
+    navigator.mediaSession.setActionHandler('pause', () => pausar());
+  }catch(e){}
 }
 function parAudio(t){
   if(H0.marcas){ let k=0; H0.marcas.forEach((m,j)=>{ if(m<=t) k=j; }); return k; }
