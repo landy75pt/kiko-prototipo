@@ -70,8 +70,8 @@ input,select{font:inherit}
 .col-titulo small{color:var(--suave);font-weight:700}
 .fila{display:flex;gap:14px;overflow-x:auto;padding:12px 20px 6px;scroll-snap-type:x mandatory;scroll-padding-inline:20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .fila::-webkit-scrollbar{display:none}
-.cartao-h{flex:none;padding:0;margin:0;border:0;display:block;color:inherit;-webkit-appearance:none;appearance:none;width:62vw;max-width:250px;scroll-snap-align:start;text-align:left;border-radius:22px;overflow:hidden;background:var(--noite2);box-shadow:0 8px 22px rgba(0,0,0,.35);position:relative}
-.cartao-h .capa{height:150px;background-size:cover;background-position:center;position:relative}
+.cartao-h{flex:none;padding:0;margin:0;border:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;color:inherit;-webkit-appearance:none;appearance:none;width:62vw;max-width:250px;scroll-snap-align:start;text-align:left;border-radius:22px;overflow:hidden;background:var(--noite2);box-shadow:0 8px 22px rgba(0,0,0,.35);position:relative}
+.cartao-h .capa{flex:none;width:100%;height:150px;background-size:cover;background-position:center;position:relative}
 .cartao-h .capa img{position:absolute;height:105px;bottom:8px;right:10px;filter:drop-shadow(0 0 12px rgba(255,214,110,.55))}
 .cartao-h .num{position:absolute;top:10px;left:10px;background:rgba(11,21,64,.75);border-radius:12px;padding:3px 9px;font-size:12px;font-weight:800;color:var(--ouro2)}
 .cartao-h .vista{position:absolute;top:10px;right:10px;background:rgba(11,21,64,.75);border-radius:12px;padding:3px 8px;font-size:12px}
