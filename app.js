@@ -91,6 +91,7 @@ $$('.selo-wrap').forEach(e => e.innerHTML = SELO);
 let atual = 'abertura';
 function ir(id){
   if(id===atual) return;
+  if(id!=='historia') ecraLigado(false);
   if(atual==='historia') pararHistoria();
   $('#'+atual).classList.remove('ativo');
   $('#'+id).classList.add('ativo');
@@ -266,13 +267,25 @@ function parAudio(t){
 /* relógio da leitura: as palavras acendem-se ao ritmo de uma narradora calma e a história avança sozinha */
 let palavrasEl=[], parT=0, parDur=1, lidas=-1, ultimo=0, acabou=false;
 function botaoPlay(){ $('#btnPlay').textContent = aTocar ? '❚❚' : '▶'; $('#btnPlay').setAttribute('aria-label', aTocar?t('pausa'):t('continuarPlay')); }
+/* ecrã sempre ligado enquanto o Kiko conta a história (o telemóvel não bloqueia) */
+let wakeLock=null, querEcra=false;
+async function ecraLigado(on){
+  querEcra=on;
+  try{
+    if(on && !wakeLock && 'wakeLock' in navigator && document.visibilityState==='visible'){
+      wakeLock = await navigator.wakeLock.request('screen');
+      wakeLock.addEventListener('release', () => { wakeLock=null; });
+    } else if(!on && wakeLock){ const w=wakeLock; wakeLock=null; await w.release(); }
+  }catch(e){ wakeLock=null; }
+}
+document.addEventListener('visibilitychange', () => { if(document.visibilityState==='visible' && querEcra) ecraLigado(true); });
 function tocar(){
-  aTocar=true; ultimo=performance.now(); botaoPlay();
+  aTocar=true; ultimo=performance.now(); botaoPlay(); ecraLigado(true);
   if(audio && !modoEu) audio.play().catch(()=>{});
   atualizarInfo();
 }
 function pausar(){
-  aTocar=false; botaoPlay();
+  aTocar=false; botaoPlay(); if(!acabou) ecraLigado(false);
   if(audio) audio.pause();
   atualizarInfo();
 }
