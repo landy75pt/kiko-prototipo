@@ -25,7 +25,7 @@ function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
   if(carregadas[l]) return depois && depois();
-  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=27';
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=28';
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }
