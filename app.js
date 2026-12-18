@@ -206,7 +206,7 @@ function mostrar(i, primeira){
     if(modoEu) palavrasEl.forEach(x=>x.classList.add('lida'));
     t.classList.remove('some');
   }, primeira ? 0 : 450);
-  $('#barra').style.width = (p/H0.paragrafos.length*100)+'%';
+  if(!aArrastar && !(audio && audio.duration)) $('#barra').style.width = (p/H0.paragrafos.length*100)+'%';
   atualizarInfo();
 }
 function mudarCena(k, primeira){
@@ -243,7 +243,8 @@ function prepararAudio(){
   if(audio){ audio.pause(); audio=null; }
   if(!H0.audio) return;
   audio = new Audio(H0.audio); audio.preload='auto';
-  audio.addEventListener('timeupdate', () => { if(acabou) return; const i = parAudio(audio.currentTime); if(i!==p) mostrar(i); });
+  audio.addEventListener('timeupdate', () => { if(acabou || !audio) return; const i = parAudio(audio.currentTime); if(i!==p) mostrar(i);
+    if(!aArrastar && audio.duration) $('#barra').style.width = (audio.currentTime/audio.duration*100)+'%'; });
   audio.addEventListener('ended', fimHistoria);
   sessaoMedia();
 }
@@ -256,6 +257,7 @@ function sessaoMedia(){
                 {src: new URL('icons/icon-192.png', location.href).href, sizes:'192x192', type:'image/png'}]});
     navigator.mediaSession.setActionHandler('play', () => tocar());
     navigator.mediaSession.setActionHandler('pause', () => pausar());
+    navigator.mediaSession.setActionHandler('seekto', d => { if(audio && audio.duration) irPara(d.seekTime/audio.duration); });
   }catch(e){}
 }
 function parAudio(t){
@@ -296,7 +298,7 @@ setInterval(() => {
   const n = Math.floor(parT/(parDur-1200) * palavrasEl.length);
   if(n!==lidas){ lidas=n; palavrasEl.forEach((x,i)=>x.classList.toggle('lida', i<n)); }
   const tot=H0.paragrafos.length;
-  $('#barra').style.width = ((p + Math.min(1,parT/parDur))/tot*100)+'%';
+  if(!aArrastar) $('#barra').style.width = ((p + Math.min(1,parT/parDur))/tot*100)+'%';
   if(parT>=parDur){ if(p<tot-1) mostrar(p+1); else fimHistoria(); }
 }, 100);
 function pararHistoria(){ if(audio){audio.pause();} pararCancao(); neve(false); aTocar=false; botaoPlay(); }
@@ -306,6 +308,34 @@ function saltar(d){
   if(audio && H0.marcas){ audio.currentTime = H0.marcas[n]; }
   mostrar(n);
 }
+/* barra da história: arrastar com o dedo para a frente e para trás */
+let aArrastar=false;
+function irPara(f){
+  f = Math.max(0, Math.min(.999, f)); if(!H0 || acabou) return;
+  const tot = H0.paragrafos.length;
+  if(audio && audio.duration){
+    audio.currentTime = f*audio.duration;
+    const i = parAudio(audio.currentTime); if(i!==p) mostrar(i);
+    $('#barra').style.width = (f*100)+'%';
+  } else {
+    const x = f*tot, i = Math.floor(x);
+    if(i!==p) mostrar(i);
+    parT = (x-i)*parDur; lidas=-1; ultimo=performance.now();
+    $('#barra').style.width = (f*100)+'%';
+  }
+}
+(function(){
+  // só muda de sítio quando se arrasta (mais de 8 px); um toque acidental não faz saltar a história
+  const zona = $('.progresso'); let x0=0, mexeu=false;
+  const fr = e => Math.max(0, Math.min(1, (e.clientX - zona.getBoundingClientRect().left)/zona.getBoundingClientRect().width));
+  zona.addEventListener('pointerdown', e => { if(modoEu || acabou) return; aArrastar=true; mexeu=false; x0=e.clientX;
+    try{ zona.setPointerCapture(e.pointerId); }catch(_){} e.preventDefault(); });
+  zona.addEventListener('pointermove', e => { if(!aArrastar) return;
+    if(!mexeu && Math.abs(e.clientX-x0) > 8){ mexeu=true; zona.classList.add('arrasta'); }
+    if(mexeu) $('#barra').style.width = (fr(e)*100)+'%'; });
+  const larga = e => { if(!aArrastar) return; aArrastar=false; zona.classList.remove('arrasta'); if(mexeu) irPara(fr(e)); };
+  zona.addEventListener('pointerup', larga); zona.addEventListener('pointercancel', () => { aArrastar=false; zona.classList.remove('arrasta'); });
+})();
 function atualizarInfo(){
   const ab={a:p+1, b:H0.paragrafos.length};
   $('#modoInfo').textContent = modoEu ? t('lerEuInfo',ab)
