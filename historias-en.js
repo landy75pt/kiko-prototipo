@@ -33,8 +33,36 @@ window.KIKO_TRAD["en"]={
 "Take a deep breath once… twice… three times.",
 "Good night. See you tomorrow."
 ],
-"audio": null,
-"marcas": null
+"audio": "audio/en/h0.mp3?v=28456",
+"marcas": [
+0.6,
+10.26,
+24.92,
+38.48,
+55.38,
+72.0,
+77.2,
+81.74,
+85.83,
+103.56,
+122.32,
+134.02,
+139.31,
+155.0,
+167.41,
+183.97,
+193.77,
+200.11,
+205.94,
+212.7,
+224.02,
+241.52,
+250.56,
+262.89,
+275.99,
+286.89,
+290.61
+]
 },
 "13": {
 "titulo": "The different sheep",
