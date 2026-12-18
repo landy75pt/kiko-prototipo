@@ -25,7 +25,7 @@ function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
   if(carregadas[l]) return depois && depois();
-  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=29';
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=30';
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }
@@ -139,14 +139,14 @@ function desenharBiblioteca(){
   let html = '';
   const vazias = [], HL = disponiveis();
   for(const c of colecoesOrdenadas()){
-    const lista = HL.filter(h => h.col===c.id);
+    const lista = HL.filter(h => h.col===c.id).sort((a,b)=>(!!S.vistas[a.id])-(!!S.vistas[b.id]));
     const [cNome, cSub] = t('colecoes')[c.id] || [c.nome, c.sub];
     if(!lista.length){ vazias.push([cNome, cSub]); continue; }
     html += `<div class="col"><div class="col-titulo"><h3>${cNome}</h3><small>${cSub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
-      html += `<button class="cartao-h" data-h="${h.id}">
+      html += `<button class="cartao-h${S.vistas[h.id]?' lido':''}" data-h="${h.id}">
         <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?t('gratis'):h.id}</span>${S.vistas[h.id]?`<span class="vista">🌙 ${t('vista')}</span>`:''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
         <div class="info"><b>${h.titulo}</b>${h.serie?`<p class="serie">${h.serie} · ${t('aventura1')}</p>`:''}<p>${minutos(h)} ${t('min')} · ${h.licao}</p></div></button>`;
     }
@@ -242,7 +242,7 @@ function prepararAudio(){
   if(audio){ audio.pause(); audio=null; }
   if(!H0.audio) return;
   audio = new Audio(H0.audio); audio.preload='auto';
-  audio.addEventListener('timeupdate', () => { const i = parAudio(audio.currentTime); if(i!==p) mostrar(i); });
+  audio.addEventListener('timeupdate', () => { if(acabou) return; const i = parAudio(audio.currentTime); if(i!==p) mostrar(i); });
   audio.addEventListener('ended', fimHistoria);
 }
 function parAudio(t){
@@ -311,6 +311,13 @@ $('#texto').onclick = () => { if(modoEu) saltar(1); };
 function fimHistoria(){
   if(acabou) return; acabou=true;
   S.vistas[H0.id]=true; guardar();
+  // canção no mesmo leitor da voz, logo a seguir (assim toca mesmo com o ecrã bloqueado); no fim volta à biblioteca
+  const fimTotal = ESCURO_INI+ESCURO_DUR+3;
+  let cancaoNoLeitor = false;
+  if(audio && S.cancao){
+    try{ audio.pause(); audio.src='audio/caixinha-fim.mp3?v=1'; audio.currentTime=0; audio.onended=voltarDoFim; audio.play().catch(()=>{}); cancaoNoLeitor=true; }catch(e){}
+  }
+  clearTimeout(fimTimer); fimTimer = setTimeout(voltarDoFim, (S.cancao ? 1.2+fimTotal : 20)*1000);
   $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
   $('#bnTitulo').textContent = S.nome ? t('boaNoiteNome',{n:S.nome}) : t('boaNoite');
   setTimeout(()=>{
@@ -319,11 +326,13 @@ function fimHistoria(){
     // cada linha entra com a sua frase da melodia de Brahms (tempos medidos em tools/celesta.py; o som começa 0,3 s depois)
     const FRASES=[0, 4.94, 9.64, 14.44];
     linhas.forEach((l,i)=> setTimeout(()=> atual==='historia' && l.classList.add('ve'), S.cancao ? 300 + FRASES[i]*1000 - 150 : 1500 + i*3200));
-    if(S.cancao) tocarCancao();
+    if(S.cancao && !cancaoNoLeitor) tocarCancao();
     setTimeout(()=> atual==='historia' && $('#escuro').classList.add('ativo'), ESCURO_INI*1000 + 300);
   }, 1200);
 }
 $('#escuro').onclick = () => $('#escuro').classList.remove('ativo');
+let fimTimer=0;
+function voltarDoFim(){ clearTimeout(fimTimer); if(atual==='historia' && acabou){ $('#escuro').classList.remove('ativo'); ir('biblioteca'); window.scrollTo(0,0); } }
 
 /* ---------- neve ---------- */
 let neveLiga=false, flocos=[], neveRAF=0;
