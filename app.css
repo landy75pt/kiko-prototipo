@@ -115,8 +115,12 @@ input,select{font:inherit}
 .texto{margin:0;min-height:6.2em;font-size:19px;line-height:1.55;font-weight:600;color:#f4f2ff;transition:opacity .5s;white-space:pre-line}
 body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .texto.some{opacity:0}
-.progresso{height:4px;background:rgba(255,255,255,.12);border-radius:3px;margin:12px 4px 6px;overflow:hidden}
-#barra{height:100%;width:0;background:var(--ouro);border-radius:3px;transition:width .6s}
+.progresso{position:relative;height:36px;margin:4px 4px 6px;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none}
+.progresso::before{content:'';position:absolute;left:0;right:0;top:15px;height:6px;background:rgba(255,255,255,.16);border-radius:3px}
+#barra{position:absolute;left:0;top:15px;height:6px;width:0;background:var(--ouro);border-radius:3px;transition:width .6s}
+#barra::after{content:'';position:absolute;right:-10px;top:-7px;width:20px;height:20px;border-radius:50%;background:var(--ouro);box-shadow:0 0 10px rgba(255,210,110,.7);transition:transform .15s}
+.progresso.arrasta #barra{transition:none}
+.progresso.arrasta #barra::after{transform:scale(1.35)}
 .controlos{display:flex;align-items:center;justify-content:center;gap:18px}
 .ctl{width:46px;height:46px;border-radius:50%;font-size:17px;color:var(--ouro2)}
 .ctl.grande{width:60px;height:60px;background:linear-gradient(180deg,var(--ouro2),var(--ouro));color:#2a1d00;font-size:20px;font-weight:800}
