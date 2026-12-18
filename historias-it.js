@@ -1879,7 +1879,7 @@ window.KIKO_TRAD["it"]={
 "Buonanotte, Babi. Questa è stata la prima avventura di Babi con Kiko. Domani ce ne saranno altre."
 ],
 "serie": "Babi",
-"audio": null,
+"audio": "audio/it/h201.mp3?v=62144",
 "marcas": null
 },
 "202": {
@@ -1919,8 +1919,40 @@ window.KIKO_TRAD["it"]={
 "Buonanotte, Karoline. Questa è stata la prima di tante avventure con Kiko."
 ],
 "serie": "Karoline",
-"audio": null,
-"marcas": null
+"audio": "audio/it/h202.mp3?v=99313",
+"marcas": [
+0.6,
+16.45,
+19.64,
+36.57,
+39.68,
+46.97,
+56.95,
+66.68,
+76.91,
+94.18,
+108.02,
+109.78,
+118.08,
+128.73,
+133.09,
+146.01,
+149.84,
+153.88,
+168.54,
+178.26,
+179.9,
+184.85,
+198.93,
+206.43,
+217.22,
+222.41,
+227.93,
+238.55,
+249.01,
+255.11,
+259.55
+]
 },
 "203": {
 "titulo": "Balu, guardiano della notte",
