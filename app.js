@@ -25,7 +25,7 @@ function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
   if(carregadas[l]) return depois && depois();
-  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=30';
+  const sc=document.createElement('script'); sc.src='historias-'+l+'.js?v=31';
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }
@@ -332,7 +332,7 @@ function fimHistoria(){
 }
 $('#escuro').onclick = () => $('#escuro').classList.remove('ativo');
 let fimTimer=0;
-function voltarDoFim(){ clearTimeout(fimTimer); if(atual==='historia' && acabou){ $('#escuro').classList.remove('ativo'); ir('biblioteca'); window.scrollTo(0,0); } }
+function voltarDoFim(){ clearTimeout(fimTimer); if(atual==='historia' && acabou){ $('#escuro').classList.remove('ativo'); $('#boanoite').classList.remove('ativo'); ir('biblioteca'); window.scrollTo(0,0); } }
 
 /* ---------- neve ---------- */
 let neveLiga=false, flocos=[], neveRAF=0;
