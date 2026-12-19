@@ -1,8 +1,9 @@
 /* Kiko · app de histórias para adormecer (protótipo instalável) */
 (function(){
 'use strict';
-const VERSAO = '2.4.0 · 17.12.2026';
-const H = window.KIKO_HISTORIAS || [];
+const VERSAO = '2.5.0 · 19.12.2026';
+const H = window.KIKO_HISTORIAS = window.KIKO_HISTORIAS || [];
+window.KIKO = window.KIKO || {};
 const $ = s => document.querySelector(s);
 const $$ = s => Array.from(document.querySelectorAll(s));
 
@@ -20,7 +21,7 @@ const TRAD = window.KIKO_TRAD = window.KIKO_TRAD || {};
 function t(k, v){ let x = (TX[S.lingua]||TX['pt-PT'])[k]; if(x===undefined) x = TX['pt-PT'][k];
   if(v && typeof x==='string') for(const i in v) x = x.replace('{'+i+'}', v[i]); return x; }
 // história na língua escolhida (as cenas e imagens são sempre as do original)
-function hl(h){ if(S.lingua==='pt-PT') return h; const tr=(TRAD[S.lingua]||{})[h.id]; return tr ? Object.assign({}, h, tr) : null; }
+function hl(h){ if(S.lingua==='pt-PT' || h.propria) return h; const tr=(TRAD[S.lingua]||{})[h.id]; return tr ? Object.assign({}, h, tr) : null; }
 function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
@@ -40,7 +41,7 @@ function aplicarLingua(){
   $('#grelhaAmigos').innerHTML = '';
 }
 function mudarLingua(l){
-  S.lingua=l; guardar(); aplicarLingua();
+  S.lingua=l; guardar(); aplicarLingua(); (window.KIKO.aoMudarLingua||[]).forEach(f=>f());
   carregarLingua(l, () => { if(atual==='biblioteca') desenharBiblioteca(); if(atual==='amigo') desenharAmigos(); });
 }
 
@@ -50,6 +51,7 @@ const AMIGOS = [
   ['ovelha','Ovelha'],['vaca','Vaca'],['porco','Porquinho'],['pato','Pato'],['dinossauro','Dinossauro'],['unicornio','Unicórnio']
 ];
 const COLECOES = [
+  {id:'minhas', nome:'As minhas histórias', sub:'Criadas por ti com o Kiko'},
   {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
   {id:'especiais', nome:'Histórias especiais', sub:'Grátis · uma para cada um'},
   {id:'natal', nome:'Natal na Suíça', sub:'Dezembro', meses:[12]},
@@ -67,7 +69,7 @@ const COLECOES = [
 function colecoesOrdenadas(){
   const mes = new Date().getMonth()+1;
   const daEpoca = COLECOES.find(c => c.meses && c.meses.includes(mes));
-  const fixas = COLECOES.slice(0,2); // «Começa aqui» e «Histórias especiais» ficam sempre no topo
+  const fixas = COLECOES.slice(0,3); // «As minhas histórias», «Começa aqui» e «Histórias especiais» ficam sempre no topo
   return daEpoca ? [...fixas, daEpoca, ...COLECOES.filter(c => !fixas.includes(c) && c!==daEpoca)] : COLECOES;
 }
 const NEVA = {neve:1, lanternas:1, igreja:1};
@@ -137,18 +139,18 @@ $('#btnAmigoOk').onclick = () => { S.amigo=escolha; S.iniciou=true; guardar(); i
 function desenharBiblioteca(){
   $('#amigoMini').src = img(S.amigo);
   $('#ola').textContent = S.nome ? t('olaNome',{n:S.nome}) : t('ola');
-  let html = '';
+  let html = window.KIKO.cartaoCriar ? window.KIKO.cartaoCriar() : '';
   const vazias = [], HL = disponiveis();
   for(const c of colecoesOrdenadas()){
     const lista = HL.filter(h => h.col===c.id).sort((a,b)=>(!!S.vistas[a.id])-(!!S.vistas[b.id]));
-    const [cNome, cSub] = t('colecoes')[c.id] || [c.nome, c.sub];
-    if(!lista.length){ vazias.push([cNome, cSub]); continue; }
+    const [cNome, cSub] = (window.KIKO.nomeColecao && window.KIKO.nomeColecao(c.id)) || t('colecoes')[c.id] || [c.nome, c.sub];
+    if(!lista.length){ if(c.id!=='minhas') vazias.push([cNome, cSub]); continue; }
     html += `<div class="col"><div class="col-titulo"><h3>${cNome}</h3><small>${cSub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
       html += `<button class="cartao-h${S.vistas[h.id]?' lido':''}" data-h="${h.id}">
-        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.gratis?t('gratis'):h.id}</span>${S.vistas[h.id]?`<span class="vista">🌙 ${t('vista')}</span>`:''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
+        <div class="capa" style="background-image:url(${fundo(cena.fundo)})"><span class="num">${h.propria?'✨':h.gratis?t('gratis'):h.id}</span>${S.vistas[h.id]?`<span class="vista">🌙 ${t('vista')}</span>`:''}<img class="${cena.par?'par':''}" src="${cena.par?familia(cena.par):img(pose)}" alt="" loading="lazy"></div>
         <div class="info"><b>${h.titulo}</b>${h.serie?`<p class="serie">${h.serie} · ${t('aventura1')}</p>`:''}<p>${minutos(h)} ${t('min')} · ${h.licao}</p></div></button>`;
     }
     html += '</div></div>';
@@ -537,11 +539,14 @@ $('#pReset').onclick=()=>{ S.vistas={}; guardar(); aviso(t('avisoReset')); };
 /* ---------- planos ---------- */
 function marcarPlano(){ $$('.plano').forEach(p=>p.classList.toggle('atual', p.dataset.plano===S.plano)); }
 $('#planos').addEventListener('click', e=>{ const b=e.target.closest('.plano .btn-ouro'); if(!b) return;
-  aviso(t('avisoPagar')); });
+  const pl=b.closest('.plano').dataset.plano;
+  if(pl==='avulsa') return aviso(t('avisoPagar'));
+  // protótipo: os pagamentos ainda não estão ligados; escolher ativa o plano em modo de teste
+  S.plano=pl; guardar(); marcarPlano(); window.KIKO.cTeste ? window.KIKO.cTeste(t({biblioteca:'pBiblioteca',familia:'pFamilia',voz:'pVoz'}[pl])) : aviso(t('avisoPagar')); });
 
 /* ---------- arranque ---------- */
 aplicarLingua(); carregarLingua(S.lingua, () => { if(atual==='biblioteca') desenharBiblioteca(); });
 if(S.iniciou) $('#amigoMini').src=img(S.amigo);
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
-window.KIKO = {ir, abrirHistoria, fimHistoria, S, sintetizarCaixinha, notasCancao, desbloquearSom, carregarCaixinhaReal, temReal:()=>!!bufReal, ESCURO_INI, ESCURO_DUR}; // para testes
+Object.assign(window.KIKO, {ir, abrirHistoria, fimHistoria, S, t, aviso, guardar, desenharBiblioteca, sintetizarCaixinha, notasCancao, desbloquearSom, carregarCaixinhaReal, temReal:()=>!!bufReal, ESCURO_INI, ESCURO_DUR}); // também usado por criar.js
 })();
