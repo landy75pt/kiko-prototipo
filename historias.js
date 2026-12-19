@@ -12052,9 +12052,9 @@ window.KIKO_HISTORIAS=[
 "de": 30
 }
 ],
-"palavras": 822,
+"palavras": 820,
 "paragrafos": [
-"O Vicente tinha cinco anos, um boné preto que usava sempre virado para trás e umas sapatilhas brancas e pretas que, segundo ele, eram as mais rápidas do mundo. À noite, até o boné ia dormir: ficava pendurado na cadeira, ao lado da cama.",
+"O Vicente tinha seis anos, um boné preto que usava sempre virado para trás e umas sapatilhas pretas que, segundo ele, eram as mais rápidas do mundo. À noite, até o boné ia dormir: ficava pendurado na cadeira, ao lado da cama.",
 "Nessa noite, o quarto já estava escuro e quietinho. O Vicente tinha os olhos quase fechados quando ouviu um zumbido pequenino mesmo ao pé da orelha.",
 "— Vicente… Vicente! Acorda só um bocadinho.",
 "Era o Kiko, o pirilampo azul de barriga brilhante, do tamanho de uma noz. Estava pousado na almofada, com as antenas a piscar.",
@@ -12088,41 +12088,41 @@ window.KIKO_HISTORIAS=[
 "Respira fundo uma vez… duas vezes… três vezes.",
 "Boa noite, Vicente. A Lua já está no sítio dela, e esta noite está a brilhar por ti."
 ],
-"audio": "audio/pt/h207.mp3?v=40031",
+"audio": "audio/pt/h207.mp3?v=60407",
 "marcas": [
 0.6,
-18.24,
-30.33,
-36.02,
-46.22,
-53.23,
-71.44,
-75.34,
-79.46,
-86.18,
-103.32,
-106.89,
-110.42,
-119.29,
-142.31,
-153.98,
-161.54,
-168.5,
-175.07,
-178.21,
-182.35,
-210.27,
-224.79,
-229.72,
-242.64,
-251.2,
-260.28,
-269.29,
-279.41,
-305.66,
-316.2,
-333.52,
-344.99
+19.93,
+32.02,
+37.71,
+47.91,
+54.92,
+73.13,
+77.03,
+81.15,
+87.87,
+105.01,
+108.58,
+112.11,
+120.98,
+144.0,
+155.67,
+163.23,
+170.19,
+176.76,
+179.9,
+184.04,
+211.96,
+226.48,
+231.41,
+244.33,
+252.89,
+261.97,
+270.98,
+281.1,
+307.35,
+317.89,
+335.21,
+346.68
 ]
 },
 {
@@ -12139,47 +12139,56 @@ window.KIKO_HISTORIAS=[
 {
 "fundo": "quarto",
 "kiko": "cara-curiosa",
-"de": 0
+"de": 0,
+"par": "kaleo"
 },
 {
 "fundo": "quarto",
 "kiko": "a-acenar",
-"de": 3
+"de": 3,
+"par": "kaleo"
 },
 {
 "fundo": "quarto",
 "kiko": "com-luz-nas-maos",
-"de": 6
+"de": 6,
+"par": "kaleo"
 },
 {
 "fundo": "neve",
 "kiko": "a-voar",
-"de": 13
+"de": 13,
+"par": "kaleo"
 },
 {
 "fundo": "nuvens",
 "kiko": "cara-a-consolar",
-"de": 14
+"de": 14,
+"par": "kaleo"
 },
 {
 "fundo": "espaco",
 "kiko": "cara-surpreendida",
-"de": 17
+"de": 17,
+"par": "kaleo"
 },
 {
 "fundo": "espaco",
 "kiko": "cara-orgulhosa",
-"de": 25
+"de": 25,
+"par": "kaleo"
 },
 {
 "fundo": "quarto",
 "kiko": "a-bocejar",
-"de": 28
+"de": 28,
+"par": "kaleo"
 },
 {
 "fundo": "quarto",
 "kiko": "a-dormir",
-"de": 33
+"de": 33,
+"par": "kaleo"
 }
 ],
 "palavras": 784,
