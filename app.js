@@ -382,7 +382,8 @@ function fimHistoria(){
   }
   clearTimeout(fimTimer); fimTimer = setTimeout(voltarDoFim, (S.cancao ? 1.2+fimTotal : 20)*1000);
   $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
-  $('#bnTitulo').textContent = S.nome ? t('boaNoiteNome',{n:S.nome}) : t('boaNoite');
+  const nomeFim = (H0 && H0.col==='especiais' && H0.serie) ? H0.serie : S.nome; // nas especiais, o nome da criança (ou animal) da história
+  $('#bnTitulo').textContent = nomeFim ? t('boaNoiteNome',{n:nomeFim}) : t('boaNoite');
   setTimeout(()=>{
     $('#boanoite').classList.add('ativo');
     const linhas = $$('#letra p');
