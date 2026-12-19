@@ -1,0 +1,9 @@
+{
+  "name": "kiko-api",
+  "private": true,
+  "type": "module",
+  "description": "Servidor do Kiko: escreve as histórias criadas pelas crianças (plano Família). As chaves ficam só aqui, nunca na app.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.23.0", "zod": "^4.6.7" }
+}
