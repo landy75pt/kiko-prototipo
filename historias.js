@@ -12089,5 +12089,102 @@ window.KIKO_HISTORIAS=[
 "Boa noite, Vicente. A Lua já está no sítio dela, e esta noite está a brilhar por ti."
 ],
 "audio": null
+},
+{
+"id": 208,
+"col": "especiais",
+"titulo": "O Kaleo e a Grande Corrida das Estrelas",
+"serie": "Kaleo",
+"kikoEm": "pirilampo",
+"cenario": "quarto e céu por cima da Suíça",
+"licao": "ajudar vale mais do que ganhar",
+"estilo": "aventura pequena",
+"gratis": true,
+"cenas": [
+{
+"fundo": "quarto",
+"kiko": "cara-curiosa",
+"de": 0
+},
+{
+"fundo": "quarto",
+"kiko": "a-acenar",
+"de": 3
+},
+{
+"fundo": "quarto",
+"kiko": "com-luz-nas-maos",
+"de": 6
+},
+{
+"fundo": "neve",
+"kiko": "a-voar",
+"de": 13
+},
+{
+"fundo": "nuvens",
+"kiko": "cara-a-consolar",
+"de": 14
+},
+{
+"fundo": "espaco",
+"kiko": "cara-surpreendida",
+"de": 17
+},
+{
+"fundo": "espaco",
+"kiko": "cara-orgulhosa",
+"de": 25
+},
+{
+"fundo": "quarto",
+"kiko": "a-bocejar",
+"de": 28
+},
+{
+"fundo": "quarto",
+"kiko": "a-dormir",
+"de": 33
+}
+],
+"palavras": 784,
+"paragrafos": [
+"Era uma vez um menino chamado Kaleo, que tinha uns olhos castanhos enormes e um sorriso maroto, daqueles que aparecem quando ele está prestes a fazer uma traquinice.",
+"O Kaleo tinha um tesouro: uma caixa cheia de carrinhos pequeninos e aviões em miniatura. De todos, o seu preferido era o Pistão, um carrinho de corrida vermelho-cereja com um número 7 dourado na porta. Tinha ainda a Nuvenzinha, um aviãozinho branco de asas azuis que cabia na palma da mão.",
+"Todas as noites, antes de dormir, o Kaleo punha o Pistão e a Nuvenzinha na mesinha de cabeceira e dizia baixinho: — Boa noite, campeões.",
+"Naquela noite aconteceu uma coisa diferente. Quando a luz se apagou, apareceu na janela um pontinho dourado a piscar… pisca, pisca, pisca. Era o Kiko, o pirilampo mágico!",
+"— Olá, Kaleo — sussurrou o Kiko, com uma voz suave como o vento. — Esta noite há uma corrida muito especial, e o Pistão foi convidado. Mas ele precisa de um piloto. Queres vir?",
+"O Kaleo sentou-se na cama de um salto. — Eu?!",
+"O Kiko deu três voltinhas no ar e espalhou um pó brilhante. Shhhh… De repente, o Kaleo começou a ficar pequenino, pequenino, até ficar do tamanho de um carrinho de brincar! E o Pistão, ali ao lado, abriu os faróis e piscou-lhe o olho.",
+"— Finalmente, parceiro! — disse o Pistão, com o motor a ronronar. — Sobe!",
+"O Kaleo sentou-se ao volante. O quarto parecia agora um mundo gigante: o tapete era uma estrada enorme, os chinelos eram montanhas e o peluche parecia um gigante a dormir.",
+"— Onde é a corrida? — perguntou o Kaleo.",
+"— Lá em cima — disse o Kiko, a apontar para o céu. — Na Pista das Estrelas, por cima das montanhas da Suíça.",
+"Mas como é que um carrinho chega ao céu? Nesse momento, ouviu-se um zumbido doce. Vvvvuuuum… Era a Nuvenzinha, de asas abertas, pronta para voar.",
+"— Eu levo-vos! — disse ela.",
+"O Pistão subiu para as costas da Nuvenzinha, com o Kaleo ao volante, e lá foram eles pela janela fora, a voar na noite fria de inverno. Lá em baixo, o lago de Zurique brilhava como um espelho prateado, as casinhas tinham luzes de Natal nas janelas e a neve cobria as montanhas como um cobertor macio.",
+"— Estás com medo? — perguntou o Kiko.",
+"O Kaleo pensou um bocadinho. — Só um bocadinho. Mas tu estás aqui.",
+"— Estou sempre — respondeu o Kiko, e brilhou um pouco mais forte.",
+"Lá no alto, entre as nuvens, havia uma pista feita de luz de estrelas. E à espera estavam outros carrinhos: um camião azul, um jipe verde e um carrinho amarelo muito rápido chamado Zás.",
+"— Preparados… — disse a Lua, que era a juíza. — Partida!",
+"Vruuum! O Pistão arrancou! O Kaleo agarrou bem o volante. Fizeram curvas à volta das estrelas e passaram por cima de um cometa. O Zás ia à frente, muito veloz… mas, de repente, o camião azul derrapou numa nuvem escorregadia e ficou parado, sem conseguir andar.",
+"— Socorro! — chamou o camião. — Fiquei preso!",
+"O Kaleo olhou para a meta, ali tão perto. Se continuasse, ganhava. Mas olhou também para o camião azul, sozinho e assustado.",
+"— Pistão — disse ele —, vamos ajudar.",
+"O Pistão travou, deu meia-volta e encostou-se devagarinho ao camião. Empurrou, empurrou… até o camião azul sair da nuvem escorregadia.",
+"— Obrigado, pequenino — disse o camião, com os faróis a brilhar de alegria.",
+"Entretanto, o Zás cortou a meta e ganhou a corrida. Mas sabes o que aconteceu? Todas as estrelas do céu começaram a piscar para o Kaleo. A Lua sorriu e pôs-lhe ao pescoço uma medalha pequenina de luz.",
+"— Esta medalha é a mais importante de todas — disse a Lua. — É para quem tem um coração grande.",
+"O Kaleo sorriu, aquele sorriso maroto, mas agora também muito orgulhoso.",
+"Depois, a Nuvenzinha levou-os de volta a casa, devagarinho, a planar por cima da neve. O vento era fresquinho, as estrelas iam ficando para trás, e o Kaleo começou a bocejar… aaaah.",
+"Entraram pela janela. O Kiko espalhou outra vez o pó brilhante, e o Kaleo voltou ao seu tamanho de menino, quentinho debaixo do cobertor.",
+"O Pistão voltou para a mesinha, a Nuvenzinha poisou ao lado dele, e o Kiko ficou a brilhar baixinho no canto do quarto.",
+"— Kiko… — murmurou o Kaleo, de olhos quase fechados. — Amanhã há mais corridas?",
+"— Há sempre — sussurrou o Kiko. — Mas agora os campeões precisam de descansar.",
+"E o Kaleo adormeceu, com um sorriso nos lábios e uma medalha de luz invisível no coração.",
+"Boa noite, Kaleo."
+],
+"audio": null
 }
 ];
