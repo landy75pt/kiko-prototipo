@@ -293,6 +293,14 @@ function pausar(){
 }
 setInterval(() => {
   const agora=performance.now(), dt=agora-ultimo; ultimo=agora;
+  // voz gravada: as palavras acendem-se ao ritmo do áudio, entre o início deste parágrafo e o do seguinte
+  if(audio && H0 && H0.marcas && atual==='historia' && aTocar && !modoEu && !acabou && !document.hidden && palavrasEl.length){
+    const t=audio.currentTime, ini=H0.marcas[p];
+    const fim=(p+1<H0.marcas.length ? H0.marcas[p+1] : (audio.duration||t+1)) - 0.9;
+    if(fim>ini){ const n=Math.max(0,Math.min(palavrasEl.length, Math.round((t-ini)/(fim-ini)*palavrasEl.length + 0.5)));
+      if(n!==lidas){ lidas=n; palavrasEl.forEach((x,i)=>x.classList.toggle('lida', i<n)); } }
+    return;
+  }
   if(atual!=='historia' || !H0 || !aTocar || modoEu || audio || acabou || document.hidden) return;
   parT += Math.min(dt, 400);
   const n = Math.floor(parT/(parDur-1200) * palavrasEl.length);
