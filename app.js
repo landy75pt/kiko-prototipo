@@ -163,7 +163,7 @@ function minutos(h){ return Math.max(3, Math.round(duracaoTotal(h)/60)); }
 const POSES_AMIGO = {'a-acenar':1,'a-voar':1,'cara-feliz':1,'cara-curiosa':1};
 function poseKiko(h, pose){
   if(pose==='amigo') return S.amigo;
-  if(S.amigoHist && h.kikoEm.startsWith('pirilampo') && POSES_AMIGO[pose]) return S.amigo;
+  if(S.amigoHist && h.col!=='especiais' && h.kikoEm.startsWith('pirilampo') && POSES_AMIGO[pose]) return S.amigo;
   return pose;
 }
 
