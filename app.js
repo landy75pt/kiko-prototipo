@@ -73,7 +73,7 @@ function colecoesOrdenadas(){
 const NEVA = {neve:1, lanternas:1, igreja:1};
 const img = n => 'img/kiko/' + n + '.webp';
 const fundo = n => 'img/fundos/' + n + '.webp';
-const familia = n => 'img/familia/' + n + '.webp';
+const familia = n => 'img/familia/' + n + '.webp?v=54'; // mudar o número quando um desenho muda (o telemóvel guarda as imagens)
 
 /* ---------- céu estrelado ---------- */
 (function(){ const c=$('#ceu'); for(let i=0;i<70;i++){ const e=document.createElement('i');
