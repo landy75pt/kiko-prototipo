@@ -4,7 +4,7 @@
 (function(){
 'use strict';
 const K = window.KIKO, S = K.S, $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
-const API = window.KIKO_API || 'https://kiko-api.onrender.com';
+const API = window.KIKO_API || 'https://kiko-api-74na.onrender.com';
 const LIMITE_MES = 8;                       // histórias próprias por mês no plano Família (decisão do Carlos)
 const PREMIUM = () => S.plano==='familia' || S.plano==='voz';
 
