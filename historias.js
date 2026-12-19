@@ -8311,7 +8311,39 @@ window.KIKO_HISTORIAS=[
 "E tu também. Aconchega-te bem. Respira fundo uma vez… duas vezes… três vezes.",
 "Lá na floresta, debaixo da neve calma, um mocho e um pirilampo já dormem, lado a lado, num ramo alto."
 ],
-"audio": null
+"audio": "audio/pt/h98.mp3?v=55728",
+"marcas": [
+0.6,
+25.19,
+31.95,
+43.3,
+54.39,
+66.23,
+73.01,
+78.05,
+91.97,
+96.6,
+104.48,
+111.79,
+113.89,
+128.91,
+134.78,
+145.04,
+155.03,
+166.92,
+179.6,
+189.87,
+202.95,
+221.56,
+225.74,
+247.56,
+252.42,
+255.31,
+263.17,
+271.29,
+276.3,
+285.21
+]
 },
 {
 "id": 99,
@@ -8463,7 +8495,31 @@ window.KIKO_HISTORIAS=[
 "Respira fundo uma vez… duas vezes… três vezes.",
 "Boa noite. Feliz Natal."
 ],
-"audio": null
+"audio": "audio/pt/h100.mp3?v=96495",
+"marcas": [
+0.6,
+27.44,
+34.56,
+37.66,
+63.05,
+67.48,
+80.13,
+83.71,
+88.3,
+105.39,
+113.62,
+118.33,
+143.59,
+147.56,
+171.26,
+182.49,
+196.59,
+210.59,
+215.5,
+233.85,
+247.38,
+253.95
+]
 },
 {
 "id": 101,
