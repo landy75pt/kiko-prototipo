@@ -200,11 +200,13 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .linguas button.sel{background:rgba(255,214,120,.16);border-color:var(--ouro2);color:var(--ouro2)}
 .cartao-h.lido .capa,.cartao-h.lido .info{opacity:.55}
 
-/* Histórias especiais: grelha de 2 colunas no topo, todas à vista */
-.fila.grelha{display:grid;grid-template-columns:1fr 1fr;gap:12px;overflow:visible;scroll-snap-type:none}
-.fila.grelha .cartao-h{width:auto;max-width:none;border-radius:18px}
-.fila.grelha .capa{height:118px}
-.fila.grelha .cartao-h .capa img.par{height:104px;right:50%;transform:translateX(50%)}
-.fila.grelha .info{padding:8px 10px 11px}
-.fila.grelha .cartao-h b{font-size:13.5px}
-.fila.grelha .cartao-h p:not(.serie){display:none}
+/* Histórias especiais: grelha de 3 colunas no topo, todas à vista sem deslizar */
+.fila.grelha{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;overflow:visible;scroll-snap-type:none;padding:10px 16px 4px}
+.fila.grelha .cartao-h{width:auto;max-width:none;border-radius:14px}
+.fila.grelha .capa{height:92px}
+.fila.grelha .cartao-h .capa img.par{height:84px;bottom:2px;right:50%;transform:translateX(50%)}
+.fila.grelha .cartao-h .num,.fila.grelha .cartao-h .vista{display:none}
+.fila.grelha .info{padding:6px 8px 8px}
+.fila.grelha .cartao-h b{font-size:12px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fila.grelha .cartao-h p{display:none}
+.fila.grelha .cartao-h.lido .capa,.fila.grelha .cartao-h.lido .info{opacity:1}
