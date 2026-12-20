@@ -50,8 +50,8 @@ const AMIGOS = [
   ['ovelha','Ovelha'],['vaca','Vaca'],['porco','Porquinho'],['pato','Pato'],['dinossauro','Dinossauro'],['unicornio','Unicórnio']
 ];
 const COLECOES = [
-  {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
   {id:'especiais', nome:'Histórias especiais', sub:'Grátis · uma para cada um'},
+  {id:'inicio', nome:'Começa aqui', sub:'Sempre grátis'},
   {id:'natal', nome:'Natal na Suíça', sub:'Dezembro', meses:[12]},
   {id:'inverno', nome:'Inverno', sub:'Tradições e neve', meses:[1,2]},
   {id:'primavera', nome:'Primavera', sub:'Tradições e flores', meses:[3,4,5]},
@@ -67,7 +67,7 @@ const COLECOES = [
 function colecoesOrdenadas(){
   const mes = new Date().getMonth()+1;
   const daEpoca = COLECOES.find(c => c.meses && c.meses.includes(mes));
-  const fixas = COLECOES.slice(0,2); // «Começa aqui» e «Histórias especiais» ficam sempre no topo
+  const fixas = COLECOES.slice(0,2); // «Histórias especiais» (em grelha, lado a lado) e «Começa aqui» ficam sempre no topo
   return daEpoca ? [...fixas, daEpoca, ...COLECOES.filter(c => !fixas.includes(c) && c!==daEpoca)] : COLECOES;
 }
 const NEVA = {neve:1, lanternas:1, igreja:1};
@@ -140,10 +140,11 @@ function desenharBiblioteca(){
   let html = '';
   const vazias = [], HL = disponiveis();
   for(const c of colecoesOrdenadas()){
-    const lista = HL.filter(h => h.col===c.id).sort((a,b)=>(!!S.vistas[a.id])-(!!S.vistas[b.id]));
+    const grelha = c.id==='especiais';
+    const lista = HL.filter(h => h.col===c.id).sort((a,b)=> grelha ? a.id-b.id : (!!S.vistas[a.id])-(!!S.vistas[b.id]));
     const [cNome, cSub] = t('colecoes')[c.id] || [c.nome, c.sub];
     if(!lista.length){ vazias.push([cNome, cSub]); continue; }
-    html += `<div class="col"><div class="col-titulo"><h3>${cNome}</h3><small>${cSub}</small></div><div class="fila${lista.length===1?' so1':''}">`;
+    html += `<div class="col"><div class="col-titulo"><h3>${cNome}</h3><small>${cSub}</small></div><div class="fila${grelha?' grelha':''}${lista.length===1?' so1':''}">`;
     for(const h of lista){
       const cena = h.cenas[0];
       const pose = poseKiko(h, h.cenas[Math.min(1,h.cenas.length-1)].kiko);
