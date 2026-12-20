@@ -20,7 +20,7 @@ const TRAD = window.KIKO_TRAD = window.KIKO_TRAD || {};
 function t(k, v){ let x = (TX[S.lingua]||TX['pt-PT'])[k]; if(x===undefined) x = TX['pt-PT'][k];
   if(v && typeof x==='string') for(const i in v) x = x.replace('{'+i+'}', v[i]); return x; }
 // história na língua escolhida (as cenas e imagens são sempre as do original)
-function hl(h){ if(S.lingua==='pt-PT') return h; const tr=(TRAD[S.lingua]||{})[h.id]; return tr ? Object.assign({}, h, tr) : null; }
+function hl(h){ if(S.lingua==='pt-PT') return h; const tr=(TRAD[S.lingua]||{})[h.id]; return tr ? Object.assign({}, h, tr) : (h.col==='especiais' ? h : null); } // especiais ainda sem tradução aparecem em português
 function disponiveis(){ return H.map(hl).filter(Boolean); }
 const carregadas = {'pt-PT':true};
 function carregarLingua(l, depois){
