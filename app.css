@@ -199,3 +199,12 @@ body.letra-p .texto{font-size:16.5px} body.letra-g .texto{font-size:22px}
 .linguas button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:var(--suave);font:inherit;font-size:13px;font-weight:700;padding:6px 10px;white-space:nowrap;border-radius:999px}
 .linguas button.sel{background:rgba(255,214,120,.16);border-color:var(--ouro2);color:var(--ouro2)}
 .cartao-h.lido .capa,.cartao-h.lido .info{opacity:.55}
+
+/* Histórias especiais: grelha de 2 colunas no topo, todas à vista */
+.fila.grelha{display:grid;grid-template-columns:1fr 1fr;gap:12px;overflow:visible;scroll-snap-type:none}
+.fila.grelha .cartao-h{width:auto;max-width:none;border-radius:18px}
+.fila.grelha .capa{height:118px}
+.fila.grelha .cartao-h .capa img.par{height:104px;right:50%;transform:translateX(50%)}
+.fila.grelha .info{padding:8px 10px 11px}
+.fila.grelha .cartao-h b{font-size:13.5px}
+.fila.grelha .cartao-h p:not(.serie){display:none}
