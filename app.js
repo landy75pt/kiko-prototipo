@@ -29,12 +29,24 @@ function carregarLingua(l, depois){
   sc.onload=()=>{ carregadas[l]=true; depois && depois(); }; sc.onerror=()=>{ depois && depois(); };
   document.head.appendChild(sc);
 }
+// canção do fim: menino ou menina (área dos pais); sem escolha, adivinha pelo nome (acaba em «a» = menina)
+const NOMES_M_EM_A = /^(luca|andrea|nicola|elia|mattia|tobia|enea|joshua|jonah|noah|ilya|nikita|sasha|garcia)$/i; // nomes de menino que acabam em «a»
+function sexoDe(nome){ const n=(nome||'').trim(); return /a$/i.test(n) && !NOMES_M_EM_A.test(n) ? 'f' : 'm'; }
+function sexoCrianca(){ return S.sexo || sexoDe(S.nome); }
+// nas especiais conta a criança (ou o animal) da história
+const SEXO_ESPECIAIS = {201:'f',202:'f',203:'m',204:'f',205:'m',206:'f',207:'m',208:'m'};
+function pintarLetra(h){
+  const sx = (h && h.col==='especiais') ? (SEXO_ESPECIAIS[h.id] || sexoDe(h.serie)) : sexoCrianca();
+  const L = TX[S.lingua] || TX['pt-PT'];
+  const l = (sx==='f' && L.letraF) || L.letra || TX['pt-PT'].letra;
+  $('#letra').innerHTML = l.map(x=>`<p>${x}</p>`).join('');
+}
 function aplicarLingua(){
   document.documentElement.lang = S.lingua;
   $$('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
   $$('[data-tp]').forEach(e => e.placeholder = t(e.dataset.tp));
   $$('[data-ta]').forEach(e => e.setAttribute('aria-label', t(e.dataset.ta)));
-  $('#letra').innerHTML = t('letra').map(l=>`<p>${l}</p>`).join('');
+  pintarLetra();
   $('#linguas').innerHTML = LINGUAS.map(l=>`<button data-l="${l.id}" class="${l.id===S.lingua?'sel':''}">${l.nome}</button>`).join('');
   $('#pLingua').innerHTML = LINGUAS.map(l=>`<option value="${l.id}"${l.id===S.lingua?' selected':''}>${l.nome}</option>`).join('');
   $('#grelhaAmigos').innerHTML = '';
@@ -384,6 +396,7 @@ function fimHistoria(){
   clearTimeout(fimTimer); fimTimer = setTimeout(voltarDoFim, (S.cancao ? 1.2+fimTotal : 20)*1000);
   $('#painel').style.opacity=0; $('.h-topo').style.opacity=0;
   const nomeFim = (H0 && H0.col==='especiais' && H0.serie) ? H0.serie : S.nome; // nas especiais, o nome da criança (ou animal) da história
+  pintarLetra(H0);
   $('#bnTitulo').textContent = nomeFim ? t('boaNoiteNome',{n:nomeFim}) : t('boaNoite');
   setTimeout(()=>{
     $('#boanoite').classList.add('ativo');
@@ -530,7 +543,7 @@ function novaConta(){ const a=4+Math.floor(Math.random()*6), b=3+Math.floor(Math
 
 /* ---------- pais ---------- */
 function preencherPais(){
-  $('#pNome').value=S.nome; $('#pRitmo').value=S.ritmo; $('#pLetra').value=S.letra; $('#pCancao').checked=S.cancao; $('#pAmigoHist').checked=S.amigoHist;
+  $('#pNome').value=S.nome; $('#pSexo').value=sexoCrianca(); $('#pRitmo').value=S.ritmo; $('#pLetra').value=S.letra; $('#pCancao').checked=S.cancao; $('#pAmigoHist').checked=S.amigoHist;
   $('#pPlano').textContent = {biblioteca:t('planoTeste'),familia:t('pFamilia'),voz:t('pVoz')}[S.plano];
   $('#versao').textContent = t('versao',{v:VERSAO});
   $('#pLingua').value = S.lingua;
@@ -538,6 +551,7 @@ function preencherPais(){
 $('#pNome').oninput=e=>{ S.nome=e.target.value.trim().slice(0,20); guardar(); };
 $('#pLingua').onchange=e=>mudarLingua(e.target.value);
 $('#linguas').onclick=e=>{ const b=e.target.closest('[data-l]'); if(b) mudarLingua(b.dataset.l); };
+$('#pSexo').onchange=e=>{ S.sexo=e.target.value; guardar(); };
 $('#pRitmo').onchange=e=>{ S.ritmo=e.target.value; guardar(); };
 $('#pLetra').onchange=e=>{ S.letra=e.target.value; guardar(); };
 $('#pCancao').onchange=e=>{ S.cancao=e.target.checked; guardar(); };
