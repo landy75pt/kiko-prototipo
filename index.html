@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=70">
+<link rel="stylesheet" href="app.css?v=71">
 </head>
 <body>
 <div id="ceu" aria-hidden="true"></div>
@@ -140,6 +140,12 @@
     <div class="cartao">
       <h3 data-t="aCrianca">A criança</h3>
       <label><span data-t="nome">Nome</span> <input id="pNome" placeholder="Ex.: Vicente" data-tp="exNome" autocomplete="off"></label>
+      <label><span data-t="sexo">Menino ou menina</span>
+        <select id="pSexo">
+          <option value="m" data-t="menino">Menino</option>
+          <option value="f" data-t="menina">Menina</option>
+        </select>
+      </label>
       <p class="nota" data-t="notaNome">Na biblioteca as histórias não usam nomes reais. O nome aparece na saudação e no «Boa noite». As histórias com o nome, os animais e os avós são do plano Família.</p>
     </div>
     <div class="cartao">
@@ -211,8 +217,8 @@
 
 <div class="aviso" id="aviso"></div>
 
-<script src="i18n.js?v=70"></script>
-<script src="historias.js?v=70"></script>
-<script src="app.js?v=70"></script>
+<script src="i18n.js?v=71"></script>
+<script src="historias.js?v=71"></script>
+<script src="app.js?v=71"></script>
 </body>
 </html>
