@@ -2,7 +2,7 @@
 // para o iPhone poder pedir o mp3 por partes) e o kiko-api (/api/historia), tudo no mesmo sítio.
 // Publicar: npx wrangler deploy   (chaves: npx wrangler secret put ANTHROPIC_API_KEY  ou  GEMINI_API_KEY)
 {
-  "name": "kiko",
+  "name": "kiko-prototipo",
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
